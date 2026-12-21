@@ -2191,33 +2191,6 @@ It gives you an intuitive, easy to use wallet with no seed phrase to sweat over.
 0:37:57.3 --> 0:38:01.4
 And it has a strong recovery system and built inheritance for long-term peace of mind.
 
-0:38:01.4 --> 0:38:06.4
-.
-
-0:38:06.4 --> 0:38:09.4
-.
-
-0:38:09.4 --> 0:38:12.4
-.
-
-0:38:12.4 --> 0:38:15.4
-.
-
-0:38:15.4 --> 0:38:18.4
-.
-
-0:38:18.4 --> 0:38:21.4
-.
-
-0:38:21.4 --> 0:38:24.4
-.
-
-0:38:24.4 --> 0:38:27.4
-.
-
-0:38:27.4 --> 0:38:30.4
-.
-
 0:38:01.5 --> 0:38:03.6
 And Bitkey's just had a massive upgrade.
 
