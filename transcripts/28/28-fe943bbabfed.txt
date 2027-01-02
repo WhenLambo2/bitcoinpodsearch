@@ -1,0 +1,2309 @@
+0:00:06.4 --> 0:00:12.3
+What's up Bitcoin magazine podcast listeners welcome back to the show bro. Let's go
+
+0:00:12.7 --> 0:00:19.7
+I'm Dave and that's Graham over there kind of brooding. Yeah, it's a classic Graham over here
+
+0:00:20.0 --> 0:00:23.0
+Came back and actually brought Dave some pickles
+
+0:00:23.4 --> 0:00:26.5
+Well Graham thanks for this jar of pickles
+
+0:00:27.2 --> 0:00:29.2
+Now I made those Dave those are for my garden
+
+0:00:30.1 --> 0:00:36.2
+Mr. Green thumb. Thank you. She tried one. Oh, I'll try one after the show try one now
+
+0:00:36.2 --> 0:00:39.6
+So we haven't done news in a while.
+
+0:00:39.6 --> 0:00:40.9
+No, we haven't.
+
+0:00:40.9 --> 0:00:42.8
+Which isn't weird at all.
+
+0:00:42.8 --> 0:00:44.6
+No, it's not unusual.
+
+0:00:44.6 --> 0:00:46.0
+Well, okay.
+
+0:00:46.0 --> 0:00:49.2
+What's going on in the Bitcoin universe right now, Dave?
+
+0:00:49.2 --> 0:00:50.6
+Well, Mr. Peterson...
+
+0:00:50.6 --> 0:00:53.0
+Don't say my last name on air.
+
+0:00:53.0 --> 0:00:54.4
+We've talked about this.
+
+0:00:54.4 --> 0:00:59.2
+Well, Mr. Peterson, after the news today, we're talking with Max Webster.
+
+0:00:59.2 --> 0:01:03.4
+And we're going to interview him about a recent study his company has published about
+
+0:01:03.4 --> 0:01:05.4
+Bitcoin adoption in Latin America.
+
+0:01:05.4 --> 0:01:07.4
+That's right, Mr. Hollerith.
+
+0:01:07.4 --> 0:01:11.2
+And he's also a Bitcoin rapper by the name of Cypher Perro,
+
+0:01:11.2 --> 0:01:14.8
+which of course translates to Cypher Dog.
+
+0:01:14.8 --> 0:01:17.0
+And we're gonna play his tune,
+
+0:01:17.0 --> 0:01:19.2
+We Take Bitcoin at the end of the episode,
+
+0:01:19.2 --> 0:01:21.8
+so make sure you stick around for that.
+
+0:01:21.8 --> 0:01:29.8
+That comes later, but first, the news.
+
+0:01:29.8 --> 0:01:32.8
+In a sign of privacy preserving and open source solidarity,
+
+0:01:32.8 --> 0:01:35.8
+the Bitcoin payment processor BTCPay Server
+
+0:01:35.8 --> 0:01:38.6
+has launched a crowdfunding campaign for Tor.
+
+0:01:38.6 --> 0:01:43.7
+BTC Pay told Bitcoin Magazine that it wanted to help raise money for Tor because it appreciates
+
+0:01:43.7 --> 0:01:48.7
+the browser's privacy features and because it noticed that it was previously soliciting donations
+
+0:01:48.7 --> 0:01:53.6
+through BitPay, which it feels do not protect the privacy of contributors as well as its own
+
+0:01:53.6 --> 0:01:58.8
+services could. If you're interested, you can make a donation to Tor through the browser's subdomain
+
+0:01:58.8 --> 0:02:04.6
+through July 29th. In an emerging Bitcoin use case that would certainly not protect your privacy,
+
+0:02:04.6 --> 0:02:09.0
+A city in Canada has become the first to allow Bitcoin-based municipal tax payments.
+
+0:02:09.0 --> 0:02:13.4
+Richmond Hill, a city of 20,000 constituents, will enable the payment option through a
+
+0:02:13.4 --> 0:02:18.6
+partnership with Coinbase Exchange. In September, city staffers will report on its effectiveness
+
+0:02:18.6 --> 0:02:22.4
+and determine whether the payment option could be expanded to more city levies.
+
+0:02:22.4 --> 0:02:26.3
+A representative of Coinbase told Bitcoin Magazine that the group is hopeful the option
+
+0:02:26.3 --> 0:02:29.4
+will expand to other municipalities soon, even Toronto.
+
+0:02:29.4 --> 0:02:36.3
+While Canadians can pay their taxes in BTC, the US government has taken a decidedly different
+
+0:02:36.3 --> 0:02:38.6
+stance on Bitcoin.
+
+0:02:38.6 --> 0:02:44.2
+When President Trump tweeted last week that he is not a fan of Bitcoin and other cryptocurrencies,
+
+0:02:44.2 --> 0:02:48.7
+he said that their value is highly volatile and based on thin air.
+
+0:02:48.7 --> 0:02:53.7
+The president's post ignited an epic Twitter thread but didn't really accomplish anything.
+
+0:02:53.7 --> 0:02:59.1
+For the most part, Bitcoin's Twitter reactions to Trump's stance are snarky and combative.
+
+0:02:59.1 --> 0:03:03.2
+If nothing else, it was a moment that galvanized the community and brought more notoriety to
+
+0:03:03.2 --> 0:03:04.9
+Bitcoin than usual.
+
+0:03:04.9 --> 0:03:07.0
+Plus, the price got pumped.
+
+0:03:07.0 --> 0:03:11.0
+Speaking of things Donald Trump doesn't like, Iran has been a hotbed for Bitcoin mining
+
+0:03:11.0 --> 0:03:15.8
+activity for some time thanks to the subsidized energy offered there and the bevy of US sanctions
+
+0:03:15.8 --> 0:03:17.9
+that hinder the national economy.
+
+0:03:17.9 --> 0:03:21.9
+While news of Iran cracking down on miners has been prevalent, recent local reports suggest
+
+0:03:21.9 --> 0:03:25.1
+that the government will soon officially authorize Bitcoin mining.
+
+0:03:25.1 --> 0:03:28.5
+While it's unclear what a government sanctioned mining industry would look like in Iran, it
+
+0:03:28.5 --> 0:03:32.2
+would certainly be a major development for the country and the international mining ecosystem
+
+0:03:32.2 --> 0:03:39.9
+overall.
+
+0:03:39.9 --> 0:03:44.8
+Max Webster got his start in crowd-sourced local energy projects for schools, churches,
+
+0:03:44.8 --> 0:03:46.2
+and small businesses.
+
+0:03:46.2 --> 0:03:51.4
+Three years later, he was in Mexico City leading growth and adoption for solar energy.
+
+0:03:51.4 --> 0:03:56.6
+This year, he's co-founder of NTN Day Bitcoin, a consultancy focused on spreading Bitcoin
+
+0:03:56.6 --> 0:03:57.6
+adoption.
+
+0:03:57.6 --> 0:04:02.2
+We brought Max on the show to talk about a recent study his companies publish, measuring
+
+0:04:02.2 --> 0:04:04.5
+Bitcoin adoption throughout Latin America.
+
+0:04:05.7 --> 0:04:07.4
+Before we get into the study though,
+
+0:04:07.4 --> 0:04:09.9
+I wanted to ask, how did you get into cryptocurrency?
+
+0:04:09.9 --> 0:04:11.5
+What was your entry point?
+
+0:04:11.5 --> 0:04:13.9
+Yeah, so like a lot of people,
+
+0:04:13.9 --> 0:04:16.6
+I had read about Bitcoin a long time ago.
+
+0:04:16.6 --> 0:04:19.9
+I think I read about it in 2011 for the first time.
+
+0:04:19.9 --> 0:04:22.0
+I thought it was a really cool idea,
+
+0:04:22.0 --> 0:04:23.4
+but I thought, well, this will never work.
+
+0:04:23.4 --> 0:04:26.0
+I mean, it's interesting, but there's no chance
+
+0:04:26.0 --> 0:04:27.7
+Bitcoin is actually gonna catch on and stick around.
+
+0:04:27.7 --> 0:04:29.9
+I didn't understand the intricacies of how it would work
+
+0:04:29.9 --> 0:04:31.6
+or what the blockchain was.
+
+0:04:32.2 --> 0:04:34.6
+So I kind of just, I was cool, then forgot about it.
+
+0:04:34.8 --> 0:04:43.1
+Fast forward, you know, I moved down to Mexico in 2015 to help start a solar energy company. And while I was living there,
+
+0:04:43.1 --> 0:04:46.7
+I saw that all my friends, you had their savings in pesos and
+
+0:04:47.6 --> 0:04:54.8
+over the three or four years I was living in Mexico, I saw the peso to dollar conversion rate go from about 13 or 14 pesos to the dollar
+
+0:04:54.9 --> 0:05:00.5
+to about 19 or 20 pesos to the dollar today. And I remember thinking, man, like, you know,
+
+0:05:00.5 --> 0:05:02.4
+you're purchasing power if you're saving a basis,
+
+0:05:02.4 --> 0:05:04.8
+it's just getting eroded very slowly.
+
+0:05:04.8 --> 0:05:07.4
+I started reading more about that and saw that
+
+0:05:07.4 --> 0:05:09.2
+there were obviously countries where that was way worse
+
+0:05:09.2 --> 0:05:11.7
+and I made some friends from Argentina from Venezuela.
+
+0:05:11.7 --> 0:05:14.8
+And so I was interested already in finding a way
+
+0:05:14.8 --> 0:05:17.3
+for people to save in dollars or some other
+
+0:05:17.3 --> 0:05:19.1
+sort of harder currency.
+
+0:05:19.1 --> 0:05:20.6
+Ultimately stumbled upon Bitcoin.
+
+0:05:20.6 --> 0:05:23.1
+I was also looking at Ethereum for the idea
+
+0:05:23.1 --> 0:05:25.0
+of sort of decentralized energy trading
+
+0:05:25.0 --> 0:05:27.5
+related to what we were doing with the solar company.
+
+0:05:27.5 --> 0:05:29.4
+Ultimately came back to Bitcoin and said,
+
+0:05:29.4 --> 0:05:32.0
+Holy crap, I can't believe this thing hasn't died.
+
+0:05:32.0 --> 0:05:33.7
+I went on like a three month binge
+
+0:05:33.7 --> 0:05:36.4
+and two years later, here we are.
+
+0:05:36.4 --> 0:05:37.5
+Yeah, yeah.
+
+0:05:37.5 --> 0:05:40.4
+So, Inti-Ande Bitcoin, is that a company
+
+0:05:40.4 --> 0:05:42.2
+or is that just the name of your study?
+
+0:05:42.2 --> 0:05:44.2
+Can you explain more about what it is?
+
+0:05:44.2 --> 0:05:46.9
+Yeah, Inti-Ande Bitcoin is a consultancy.
+
+0:05:46.9 --> 0:05:48.8
+We sort of focus on two things.
+
+0:05:48.8 --> 0:05:53.6
+One, we help Bitcoin companies, Bitcoin focus companies,
+
+0:05:53.6 --> 0:05:56.0
+develop and distribute products in Latin America
+
+0:05:56.0 --> 0:05:57.9
+and eventually other emerging markets.
+
+0:05:57.9 --> 0:06:03.2
+The second thing we do is we try and create open source resources, educational resources,
+
+0:06:03.2 --> 0:06:08.0
+and research that the whole community can use it to build better products to include more people
+
+0:06:08.0 --> 0:06:16.3
+in the Bitcoin revolution. Yeah, I was struck when I read your study, just generally how easy it was
+
+0:06:16.3 --> 0:06:22.5
+to digest, which I think is not always the most common thing with the Bitcoin study. Yeah, definitely.
+
+0:06:22.5 --> 0:06:29.7
+Yeah, and I think that's the real value that it's bringing is that there's actually very
+
+0:06:29.7 --> 0:06:37.4
+few surveys that I see about Bitcoin adoption, let alone Bitcoin adoption in emerging markets.
+
+0:06:37.4 --> 0:06:45.0
+Yeah, and that was our goal as I feel like in general, anything that seems complex, including,
+
+0:06:45.0 --> 0:06:47.4
+for example, the financial system day probably shouldn't be.
+
+0:06:47.4 --> 0:06:52.1
+So, our goal is how can we make our findings as easy to just as possibly want everyone to
+
+0:06:52.1 --> 0:06:55.6
+able to read it. So that was our goal. Happy to hear it worked.
+
+0:06:56.3 --> 0:07:01.6
+Yeah, dude. And I'm just curious what your take is on sort of the current
+
+0:07:01.6 --> 0:07:06.7
+standard of the financial system. I mean, people who come to Bitcoin can come
+
+0:07:06.7 --> 0:07:11.5
+for a variety of reasons from just wanting to diversify their investment
+
+0:07:11.5 --> 0:07:18.6
+portfolio to wanting to start a new monetary order. So, so like, where do you
+
+0:07:18.6 --> 0:07:19.7
+fall on that spectrum?
+
+0:07:19.7 --> 0:07:21.6
+Oh man, it depends on the day.
+
+0:07:21.6 --> 0:07:22.4
+No, I'm kidding.
+
+0:07:22.4 --> 0:07:26.8
+I think in general, I feel like, you know,
+
+0:07:26.8 --> 0:07:29.0
+I guess this is something I've had since childhood.
+
+0:07:29.0 --> 0:07:32.9
+I feel like it's wrong to try and make things
+
+0:07:32.9 --> 0:07:33.7
+or make for people.
+
+0:07:33.7 --> 0:07:35.3
+I feel like in general, you know,
+
+0:07:35.3 --> 0:07:38.4
+the very few things in the world are truly complex.
+
+0:07:38.4 --> 0:07:40.5
+And, you know, well, obviously there's a lot of things
+
+0:07:40.5 --> 0:07:41.8
+are complex, but I feel like a lot of things
+
+0:07:41.8 --> 0:07:43.0
+are made complex, immediately.
+
+0:07:43.0 --> 0:07:45.0
+You know, people try and sort of pull the wool
+
+0:07:45.0 --> 0:07:46.2
+over other people's eyes.
+
+0:07:46.2 --> 0:07:47.7
+And I think, you know, for me, this was, I guess,
+
+0:07:47.7 --> 0:07:51.8
+kind of a question of social inclusion.
+
+0:07:51.8 --> 0:07:54.0
+I grew up in the US and had access
+
+0:07:54.0 --> 0:07:55.2
+to all kinds of opportunities,
+
+0:07:55.2 --> 0:07:58.2
+a stable currency, all kinds of financial,
+
+0:07:58.2 --> 0:08:00.1
+a working financial system.
+
+0:08:00.1 --> 0:08:02.9
+Moving down to Mexico taught me how lucky I was.
+
+0:08:02.9 --> 0:08:04.3
+The US is not perfect by any means
+
+0:08:04.3 --> 0:08:07.0
+and I certainly do share some of the Bitcoin communities
+
+0:08:07.0 --> 0:08:10.9
+concerns around inflation, around having a monetary system
+
+0:08:10.9 --> 0:08:12.3
+that's controlled arbitrarily.
+
+0:08:12.3 --> 0:08:14.6
+But I think it really shocked us.
+
+0:08:14.6 --> 0:08:17.2
+It put a light for me on how lucky I was living
+
+0:08:17.2 --> 0:08:22.2
+in another country where my friends just by virtue of being on the wrong side of an imaginary
+
+0:08:22.2 --> 0:08:25.2
+line did not have access to these same tools.
+
+0:08:25.2 --> 0:08:30.2
+For me, I think if you want a functioning global system and you want the most creative output,
+
+0:08:30.2 --> 0:08:32.0
+you got to get people access.
+
+0:08:32.0 --> 0:08:36.2
+I think in the 90s as a kid, I was eight or nine when I first started playing with the
+
+0:08:36.2 --> 0:08:39.2
+internet and I thought, man, how cool.
+
+0:08:39.2 --> 0:08:44.9
+Anyone anywhere in the world can have access to the library of Alexandria at their fingertips.
+
+0:08:44.9 --> 0:08:46.5
+Who knows what people are going to make with that?
+
+0:08:46.5 --> 0:08:50.7
+And I feel the same way with Bitcoin, there's four or five billion people that lack access
+
+0:08:50.7 --> 0:08:55.1
+to basic financial resources, basic banking, basic stable currencies.
+
+0:08:55.1 --> 0:08:58.1
+Who knows what they're going to, all of us are going to come up with over the next 10,
+
+0:08:58.1 --> 0:08:59.1
+20, 30 years.
+
+0:08:59.1 --> 0:09:03.4
+So for me, it's an issue of inclusion, it's an issue of creativity, it's an issue of justice.
+
+0:09:03.4 --> 0:09:07.8
+And just in general, it really frustrates me when people that already have a lot of power,
+
+0:09:07.8 --> 0:09:11.7
+already have a lot of wealth, try and sort of pull the role over everyone else's eyes.
+
+0:09:11.7 --> 0:09:16.9
+Bitcoin is the most interesting political project I've ever seen to combat that.
+
+0:09:17.7 --> 0:09:26.5
+Yeah, yeah. Some people say that Bitcoin is inherently not a political object. It's completely
+
+0:09:26.5 --> 0:09:33.8
+irrelevant. It doesn't care about your ideological beliefs. So you sound like you're saying something
+
+0:09:33.8 --> 0:09:40.2
+different.
+
+0:09:34.6 --> 0:09:39.6
+Well, I think Bitcoin is apolitical in the sense that it doesn't have a political ideology,
+
+0:09:39.6 --> 0:09:44.0
+so to speak, but I think it's very much a political project and the idea that politics
+
+0:09:44.0 --> 0:09:46.2
+at some level is the study of power.
+
+0:09:46.2 --> 0:09:51.0
+And one of the two ways power usually gets controlled is through force, military and
+
+0:09:51.0 --> 0:09:55.2
+obviously now through economics or money, money creation.
+
+0:09:55.2 --> 0:10:01.7
+I think the ability to create and distribute money is one of the most powerful tools in
+
+0:10:01.7 --> 0:10:08.4
+the world. That's why governments in the banking system have such a privileged position. And
+
+0:10:08.4 --> 0:10:13.1
+I think Bitcoin basically says, well, what if we take the ability to create money and
+
+0:10:13.1 --> 0:10:19.6
+we take the ability to regulate who can and cannot send a transaction and make that neutral,
+
+0:10:19.6 --> 0:10:23.4
+even though it's apolitical, it opens up all kinds of possibilities for people today who
+
+0:10:23.4 --> 0:10:28.4
+are oppressed. And so from a perspective of power, I think that's a seismic shift.
+
+0:10:28.4 --> 0:10:33.3
+Right. Sorry, if this goes too full as well, I can bring it down to, you know,
+
+0:10:33.3 --> 0:10:39.1
+no, totally. I mean, I went there. I mean, it's more than anything. It's a mechanism for money is
+
+0:10:39.1 --> 0:10:45.4
+a mechanism for control land. And this is sort of a way to theoretically, at least we haven't really
+
+0:10:45.4 --> 0:10:50.7
+seen it in practice to give everybody the opportunity to be at least in control of their end stuff.
+
+0:10:51.5 --> 0:10:56.3
+Yeah. And just, you know, for some very simple examples, I mean, you know, someone today that can't,
+
+0:10:56.3 --> 0:11:25.3
+you know, save, you know, they don't have access to a bank account or they don't have access to a PayPal account, you know, who knows what, you know, people in communities that don't have these tools already, who knows what kinds of interesting businesses or projects they're going to start when they can start, you know, taking jobs that pay European salaries or taking jobs or creating companies that can create products and services that, you know, Americans are, you know, people in the US never would have thought of just because they have a totally different backdrop and a totally different set of context.
+
+0:11:25.3 --> 0:11:30.0
+I think the way I like to think about this is that Bitcoin facilitates a flourishing of
+
+0:11:30.0 --> 0:11:31.6
+worldwide creativity.
+
+0:11:31.6 --> 0:11:36.7
+It helps people break free of artificial bondage and who knows what's going to come out of it.
+
+0:11:36.7 --> 0:11:40.6
+I feel excited and privileged to be in a small part of that.
+
+0:11:40.6 --> 0:11:45.1
+Beyond even that, I think one of the things that like terrifies me the most is the idea
+
+0:11:45.1 --> 0:11:52.5
+of diswinding gap between people who have access to all these amazing technological products
+
+0:11:52.5 --> 0:11:55.8
+in people who don't and what kind of riff that would create.
+
+0:11:55.8 --> 0:11:59.5
+I mean, I'm not necessarily like a pro like technocrat,
+
+0:11:59.5 --> 0:12:03.7
+but I do think that, you know, creating such a division,
+
+0:12:03.7 --> 0:12:06.8
+you know, it can create a very widening gap
+
+0:12:06.8 --> 0:12:09.7
+of what humanity is.
+
+0:12:09.7 --> 0:12:10.6
+Absolutely, absolutely.
+
+0:12:10.6 --> 0:12:13.3
+And I think, you know, at an even more basic level,
+
+0:12:13.3 --> 0:12:15.6
+you know, you've got a lot of folks in this community
+
+0:12:15.6 --> 0:12:17.2
+who, you know, I guess come from the Austrian school,
+
+0:12:17.2 --> 0:12:18.8
+whatever, I don't necessarily agree with all of that,
+
+0:12:18.8 --> 0:12:19.8
+I think.
+
+0:12:19.8 --> 0:12:22.0
+But I do think that there's something to be said
+
+0:12:22.0 --> 0:12:29.8
+for the massive wealth inequality in the world that comes from the ability for those
+
+0:12:29.8 --> 0:12:34.8
+that have assets to artificially inflate the price of those assets versus those that don't.
+
+0:12:34.8 --> 0:12:39.1
+And I think what I love about Bitcoin is anyone can buy Bitcoin and no one can take
+
+0:12:39.1 --> 0:12:40.1
+it away from you.
+
+0:12:40.1 --> 0:12:46.3
+So maybe you only have $100 or even $50 or something to start, but you can buy Bitcoin
+
+0:12:46.3 --> 0:12:47.3
+with that.
+
+0:12:47.3 --> 0:12:57.0
+unlike buying real estate or even gold or potentially stocks, the barrier to access is
+
+0:12:57.0 --> 0:12:58.0
+dramatically lowered.
+
+0:12:58.0 --> 0:12:59.0
+And I think that's a big deal.
+
+0:12:59.0 --> 0:13:00.0
+Right.
+
+0:13:00.0 --> 0:13:02.0
+And that's what I thought was so interesting about your study.
+
+0:13:02.0 --> 0:13:06.4
+I mean, so important about it is that you're literally at the front lines of trying to
+
+0:13:06.4 --> 0:13:14.0
+teach people how to use this technology and see if it's actually viable from a user standpoint.
+
+0:13:14.0 --> 0:13:16.8
+So I mean, you started off doing it in Mexico City.
+
+0:13:16.8 --> 0:13:17.8
+Right.
+
+0:13:17.8 --> 0:13:20.3
+And why did you pick Mexico City?
+
+0:13:20.3 --> 0:13:23.2
+So I picked Mexico City for, I guess, two reasons.
+
+0:13:23.2 --> 0:13:25.9
+One, I wanted to go somewhere in Latin America.
+
+0:13:25.9 --> 0:13:30.8
+And two, Mexico City was where I had sort of most of my connections and experience working.
+
+0:13:30.8 --> 0:13:34.2
+I've been living there for almost four years on and off.
+
+0:13:34.2 --> 0:13:36.5
+And it was just a natural place to get started.
+
+0:13:36.5 --> 0:13:38.0
+There's also, you know, 30 million people.
+
+0:13:38.0 --> 0:13:44.4
+There's a pretty wide, you know, variety of social classes, a wide variety of users.
+
+0:13:44.4 --> 0:13:46.1
+It seemed like a good place to start.
+
+0:13:46.1 --> 0:13:51.1
+of like the start, did you seek funding first or did you try this under
+
+0:13:51.1 --> 0:13:55.5
+our own and because I know you did you did this study in two waves.
+
+0:13:55.8 --> 0:13:59.6
+Yeah. So I mean, you know, like sort of casually I've been playing with this
+
+0:13:59.6 --> 0:14:03.0
+and trying to just get on a prince to adopt in Mexico for a while,
+
+0:14:03.2 --> 0:14:04.6
+obviously back in the States as well.
+
+0:14:04.8 --> 0:14:11.3
+And I guess the end of last year, I've been kind of trying to decide, okay, how can we make this a bit more sustainable?
+
+0:14:11.5 --> 0:14:19.6
+So we were very fortunate. We purchased a few folks. The first study we did was with around 40 people. That was in November, December 2018.
+
+0:14:19.6 --> 0:14:26.6
+And then we partnered with Give Crypto, which is a nonprofit here in the United States, San Francisco.
+
+0:14:26.9 --> 0:14:31.8
+They funded the first project. Then, you know, that was only 40 people. We had some interesting results.
+
+0:14:31.8 --> 0:14:33.4
+And I said, let's go get more data.
+
+0:14:33.4 --> 0:14:35.0
+Let's do a much more in depth study.
+
+0:14:35.0 --> 0:14:37.0
+And so we approached a few more folks.
+
+0:14:37.0 --> 0:14:39.1
+We found an awesome partner in Bitso.
+
+0:14:39.1 --> 0:14:42.7
+Bitso is like the Coinbase or the leading cryptocurrency
+
+0:14:42.7 --> 0:14:46.1
+exchange of Mexico and eventually Latin America.
+
+0:14:46.1 --> 0:14:48.1
+And we basically approached them and said,
+
+0:14:48.1 --> 0:14:49.2
+hey, we'd like to go deeper.
+
+0:14:49.2 --> 0:14:51.3
+We think we could come up with some interesting product
+
+0:14:51.3 --> 0:14:53.2
+and strategy ideas for you guys.
+
+0:14:53.2 --> 0:14:56.4
+They were really excited and were a great partner to work with.
+
+0:14:56.4 --> 0:14:58.4
+Could we dig into the methodology a little bit?
+
+0:14:58.4 --> 0:15:01.7
+Could you explain the criteria, the role set,
+
+0:15:01.7 --> 0:15:08.0
+all that. Yeah, totally. So the first study was pretty simple. We had I think 38 people in total,
+
+0:15:08.5 --> 0:15:15.3
+29 of whom were from Mexico and living in Mexico and the nine of them were foreigners or immigrants
+
+0:15:15.3 --> 0:15:20.0
+living in Mexico. And we basically took those two groups, split them in half, the group with
+
+0:15:20.0 --> 0:15:25.0
+the locals, we basically gave them a two hour workshop. And in that workshop, we explained
+
+0:15:25.0 --> 0:15:30.5
+them what Bitcoin was, why it and stablecoins, we also use stablecoins in the study. And I can
+
+0:15:30.5 --> 0:15:32.3
+I can explain why as well,
+
+0:15:32.3 --> 0:15:34.2
+but why they were both potentially good stores
+
+0:15:34.2 --> 0:15:35.8
+of value relative to the peso.
+
+0:15:37.1 --> 0:15:39.4
+Then we help people buy their first Bitcoin.
+
+0:15:39.4 --> 0:15:43.1
+We talk in the difference between using a custodial wallet
+
+0:15:43.1 --> 0:15:44.1
+and a non-custodial wallet,
+
+0:15:44.1 --> 0:15:46.2
+so keeping their keys with an exchange
+
+0:15:46.2 --> 0:15:47.7
+or keeping them themselves,
+
+0:15:47.7 --> 0:15:49.3
+and then let them decide how they wanted
+
+0:15:49.3 --> 0:15:50.7
+to store their Bitcoin.
+
+0:15:50.7 --> 0:15:54.3
+The second group, we then focused on ordinances
+
+0:15:54.3 --> 0:15:55.4
+or international payments.
+
+0:15:55.4 --> 0:15:57.8
+These are all people living in Mexico City,
+
+0:15:57.8 --> 0:15:59.6
+who maybe they were from a different Mexican town
+
+0:15:59.6 --> 0:16:04.9
+from a different country and we help them use Bitcoin to send a payment back to their families
+
+0:16:05.7 --> 0:16:10.4
+and get that money into their family's bank accounts. Could you give us some of the user
+
+0:16:10.4 --> 0:16:16.7
+demographics? Absolutely. So the first study, we don't have quite as much data on that. The second
+
+0:16:16.7 --> 0:16:22.0
+study, I can go in much more detail. The second study, we had some interesting findings from the
+
+0:16:22.0 --> 0:16:27.2
+first study, but it was only like I said, 30, 40 people. We came back and said, let's get a 10x
+
+0:16:27.2 --> 0:16:32.4
+larger sample size. So this time we had around 300 people, and then to give you just some quick
+
+0:16:32.4 --> 0:16:38.4
+demographics, two-thirds male, one-third female, 65% were millennials, so under the age of 30,
+
+0:16:38.4 --> 0:16:45.2
+25% were between the age of 30 and 45, and then 10% were baby boomers. So over the age of 45,
+
+0:16:45.2 --> 0:16:52.2
+80% had university or higher level of education, and the other 20% high school or less. And I think
+
+0:16:52.2 --> 0:16:58.0
+that is indicative of the fact that our group was a more middle class Mexican group. We ended up
+
+0:16:58.0 --> 0:17:03.8
+choosing that group for a couple of reasons. But yeah, that was kind of what we focused on.
+
+0:17:03.8 --> 0:17:07.8
+They in general had more money to get started to buy us in Bitcoin with more space on their
+
+0:17:07.8 --> 0:17:14.1
+phone, those kinds of things. And then 80% of those people were Native Mexicans. The other 20%
+
+0:17:14.8 --> 0:17:18.0
+were either foreigners from another Latin American country or from Europe.
+
+0:17:18.0 --> 0:17:24.4
+Overall, what was the sentiment that you felt towards Bitcoin after the workshops and after
+
+0:17:24.4 --> 0:17:26.4
+working with these people?
+
+0:17:26.4 --> 0:17:30.4
+In general, the 100 people that came to workshops, we did much more in-depth interviews.
+
+0:17:30.4 --> 0:17:35.2
+I would say the general sentiment was people were interested.
+
+0:17:35.2 --> 0:17:39.4
+I would say, I think we had about 40% that had no sentiment whatsoever.
+
+0:17:39.4 --> 0:17:42.3
+I'd heard of Bitcoin, don't really know too much about it.
+
+0:17:42.3 --> 0:17:46.2
+About a third of them were super skeptical.
+
+0:17:46.2 --> 0:17:50.0
+They were skeptical because they've been introduced to Bitcoin via scams.
+
+0:17:50.0 --> 0:17:53.6
+So I mean, BitConnect was obviously really famous here in the US, but there's a ton of
+
+0:17:53.6 --> 0:17:57.4
+those kinds of scams in Latin America, which is pretty frustrating because most people hear
+
+0:17:57.4 --> 0:18:00.2
+Bitcoin and they say, oh, you know, I'm going to lose all my money with that.
+
+0:18:00.2 --> 0:18:04.2
+So I think in general, people either didn't have much of an opinion or had a mildly negative
+
+0:18:04.2 --> 0:18:06.3
+opinion when we started.
+
+0:18:06.3 --> 0:18:10.4
+Part of the conversation around regulation of cryptocurrency in general is the fact that
+
+0:18:10.4 --> 0:18:15.2
+you can't really, I mean, there's a sense that you can't really advance what's good about
+
+0:18:15.2 --> 0:18:21.2
+the sector without somehow creating a filter to cut out the scams. It looked like from the study
+
+0:18:21.2 --> 0:18:27.7
+I read you had two pervading hypotheses going into the study. What were those?
+
+0:18:28.5 --> 0:18:34.4
+Yes, there are two main hypotheses. One was that bitcoin and stablecoins would be an interesting
+
+0:18:35.5 --> 0:18:40.8
+store of value. So for anyone that was afraid of the peso made that devalue versus the dollar,
+
+0:18:40.8 --> 0:18:46.0
+that Bitcoin and stablecoins could provide them an alternative mechanism for storing their wealth.
+
+0:18:46.0 --> 0:18:51.5
+The second hypothesis was that people that were sending remittances or international payments
+
+0:18:51.5 --> 0:18:57.7
+would be open and excited to use Bitcoin to save 10 to 20% in fees.
+
+0:18:57.7 --> 0:19:02.5
+What did you find out after the study based on what you initially thought would change?
+
+0:19:02.5 --> 0:19:10.2
+Yeah, so two things. One, we found on the first hypothesis, I'm more bullish than ever on Bitcoin
+
+0:19:10.2 --> 0:19:15.3
+and potentially be short-term stable coins as a story value. What we found there was really interesting.
+
+0:19:16.0 --> 0:19:21.5
+So over 70% of the people that we surveyed were fearful of the peso devaluing versus the
+
+0:19:21.5 --> 0:19:22.9
+dollar in the next one to three years.
+
+0:19:22.9 --> 0:19:24.6
+That was across the board.
+
+0:19:24.6 --> 0:19:29.1
+People were generally in agreement that they didn't think peso, the peso was a good store
+
+0:19:29.1 --> 0:19:30.1
+of value.
+
+0:19:30.1 --> 0:19:38.5
+Now, of those same people, only 11% had access to a dollar-denominated savings account.
+
+0:19:38.5 --> 0:19:41.9
+And that was the highest percentage.
+
+0:19:41.9 --> 0:19:45.1
+That was the most common other financial instrument they had access to.
+
+0:19:45.1 --> 0:19:51.1
+So almost no one had access to stocks, almost no one had access to other more exotic products.
+
+0:19:51.1 --> 0:19:54.9
+So most people simply had a base of savings account or nothing else.
+
+0:19:54.9 --> 0:19:57.7
+They were storing dollars under their mattress.
+
+0:19:57.7 --> 0:19:59.2
+And by the way, that's for the middle class.
+
+0:19:59.2 --> 0:20:01.5
+The lower classes may not even have a bank account.
+
+0:20:01.5 --> 0:20:07.4
+I think 60% of Mexico is relatively under-extrantly under-banked.
+
+0:20:07.4 --> 0:20:10.6
+So that was really interesting to us because people, they want a way out of the base.
+
+0:20:10.6 --> 0:20:12.8
+So they don't think it's a good store value.
+
+0:20:12.8 --> 0:20:18.6
+seen the base of devalue two or three times in their lifetime, but they don't have any options
+
+0:20:18.6 --> 0:20:23.4
+for storing their wealth elsewhere other than physical dollars under the mattress. So I believe
+
+0:20:23.4 --> 0:20:28.2
+there's a huge opportunity there for Bitcoin and stablecoins. Why don't they have access to other
+
+0:20:28.2 --> 0:20:33.9
+financial assets or instruments? Yeah, this is a really good question and something I'm certainly
+
+0:20:33.9 --> 0:20:41.4
+not an expert in, but first of all, there's a lot of regulatory issues. So for companies like PayPal
+
+0:20:41.4 --> 0:20:47.0
+or other companies that want to offer access to stocks and ETFs that's been, I think,
+
+0:20:47.0 --> 0:20:52.0
+regularly very difficult to do so. The other thing is it just feels like the financial services
+
+0:20:52.0 --> 0:20:59.6
+industry has been pretty complacent for the last couple of decades. Most of their users,
+
+0:21:00.2 --> 0:21:03.4
+they're targeting the very wealthy class, they have the majority of the money. Obviously,
+
+0:21:03.8 --> 0:21:08.8
+there would be a lot of opportunity in reaching the long tail of people,
+
+0:21:08.8 --> 0:21:12.1
+But that would also take a lot of work to reach them.
+
+0:21:12.1 --> 0:21:14.2
+For example, building physical bank branches,
+
+0:21:14.2 --> 0:21:15.8
+that's not gonna happen in smaller towns,
+
+0:21:15.8 --> 0:21:16.8
+that sort of thing.
+
+0:21:16.8 --> 0:21:19.7
+I think it's a mixture of regulatory issues
+
+0:21:19.7 --> 0:21:21.4
+and then also just general complacency
+
+0:21:21.4 --> 0:21:24.6
+from the legacy financial system.
+
+0:21:25.6 --> 0:21:28.9
+Yeah, I mean, I think some of the discussion
+
+0:21:28.9 --> 0:21:31.5
+around Facebook's Libra is like,
+
+0:21:31.5 --> 0:21:34.2
+there are a lot of people are thinking and betting
+
+0:21:34.2 --> 0:21:37.3
+that it's Facebook looking at a way to get into Africa.
+
+0:21:37.3 --> 0:21:39.8
+And like I've had conversations with people
+
+0:21:39.8 --> 0:21:42.4
+and in that scenario, it's the same problem.
+
+0:21:42.4 --> 0:21:44.4
+Can you imagine what that process is
+
+0:21:44.4 --> 0:21:47.7
+to actually get people there to teach, you know,
+
+0:21:47.7 --> 0:21:51.2
+small villages of people how to use a Bitcoin,
+
+0:21:51.2 --> 0:21:53.0
+like how to use a Bitcoin wallet,
+
+0:21:53.0 --> 0:21:54.0
+like it would be-
+
+0:21:54.0 --> 0:21:55.3
+How to use a phone in some cases?
+
+0:21:55.3 --> 0:21:56.8
+Yeah, yeah.
+
+0:21:56.8 --> 0:21:58.8
+Yeah, I mean, you know, what's interesting is that
+
+0:21:58.8 --> 0:22:00.6
+I do think, you know, when we talk about labor,
+
+0:22:00.6 --> 0:22:02.1
+that's a whole separate conversation.
+
+0:22:02.1 --> 0:22:03.0
+Yeah, we should probably-
+
+0:22:03.0 --> 0:22:03.8
+Yeah, we should probably-
+
+0:22:03.8 --> 0:22:04.8
+That's what's going to rabbit hole.
+
+0:22:04.8 --> 0:22:08.4
+But I do think that Mexico is an interesting country,
+
+0:22:08.4 --> 0:22:11.1
+because most people do have smartphones.
+
+0:22:11.1 --> 0:22:13.7
+Most people are relatively internet literate.
+
+0:22:13.7 --> 0:22:17.0
+So I do think if you had an easy to use product on their phone
+
+0:22:17.0 --> 0:22:19.5
+and maybe that will be a lever or something like it,
+
+0:22:19.5 --> 0:22:21.7
+I do think people can figure this out pretty quickly.
+
+0:22:21.7 --> 0:22:25.3
+It just hasn't been, I guess, a priority for companies yet.
+
+0:22:25.3 --> 0:22:30.3
+And I think one thing that Bitcoin has done,
+
+0:22:31.0 --> 0:22:33.0
+and I believe Bitcoin is specifically valuable
+
+0:22:33.0 --> 0:22:34.1
+for a lot of other reasons.
+
+0:22:34.1 --> 0:22:37.7
+It's finite supply, it's censorship resistance, it's security model, etc.
+
+0:22:37.7 --> 0:22:43.5
+But I do think one sort of undervalued thing that Bitcoin is doing in the world is it's forcing competition.
+
+0:22:43.5 --> 0:22:48.3
+You know, it's saying, okay, legacy financial system and big tech companies, you know,
+
+0:22:48.3 --> 0:22:52.3
+you guys have to compete now with an open decentralized world's currency.
+
+0:22:52.3 --> 0:22:55.7
+And if you can create products and services that are better, great, people will use them.
+
+0:22:55.7 --> 0:22:57.7
+And if you can't, you know, we're here.
+
+0:22:57.7 --> 0:23:00.3
+So I think at the very least it's putting a lot of pressure to innovate.
+
+0:23:00.3 --> 0:23:02.3
+And I would argue Libra has resulted that.
+
+0:23:02.3 --> 0:23:06.1
+Yeah, but back to the demographics of your study.
+
+0:23:06.1 --> 0:23:11.2
+So I saw sort of an interesting thing where a lot of times when people talk about Bitcoin
+
+0:23:11.2 --> 0:23:16.2
+and they try and justify why it will be massively adopted in the future,
+
+0:23:16.2 --> 0:23:21.2
+they point to millennials in the younger generations and they say something like,
+
+0:23:21.2 --> 0:23:24.5
+you know, they're tech savvy and they'll get this, you know,
+
+0:23:24.5 --> 0:23:28.0
+they play video games on their phone, like it'll be intuitive for them.
+
+0:23:28.2 --> 0:23:34.2
+Whereas like the older generations will not get this and your studies seem to indicate something different
+
+0:23:34.6 --> 0:23:35.2
+Well, yeah
+
+0:23:35.2 --> 0:23:37.4
+So you know I mentioned we had a couple of big findings
+
+0:23:37.4 --> 0:23:43.6
+So one of those big findings and I'm really excited about is I think the key to Bitcoin adoption in Latin America
+
+0:23:43.6 --> 0:23:49.6
+Or at least in Mexico is going to be making it a family affair. All right. I think that we saw two different
+
+0:23:49.8 --> 0:23:54.8
+Things from the millennials and the baby boomers. So the baby boomers they were harder to get to a workshop or share
+
+0:23:54.8 --> 0:23:57.2
+But if we get them to a workshop, the baby boomers
+
+0:23:57.9 --> 0:24:00.5
+understood the use case for Bitcoin immediately, right?
+
+0:24:00.5 --> 0:24:07.8
+We didn't have to explain why Bitcoin when we could go up there and say look we have a currency that is modeled after gold as a finite supply
+
+0:24:07.8 --> 0:24:11.8
+It can't be inflated. It can't be confiscated. Everyone got it like that, right?
+
+0:24:11.8 --> 0:24:16.3
+They've lived in Mexico. There was a massive evaluation of any of these there was the tequila crisis in the 90s
+
+0:24:16.3 --> 0:24:20.0
+And like I mentioned even since I've been there, there's been a steady devaluation the last five years
+
+0:24:20.0 --> 0:24:24.6
+So these adults understood the use case for Bitcoin without any explanation.
+
+0:24:24.6 --> 0:24:27.5
+Now they didn't trust having any kind of digital currency.
+
+0:24:27.5 --> 0:24:30.8
+If it's something they can't hold in their hands, they can't really grasp their mind around
+
+0:24:30.8 --> 0:24:33.9
+the idea that, okay, this is really scarce, right?
+
+0:24:33.9 --> 0:24:36.0
+The kids had kind of the opposite perception.
+
+0:24:36.0 --> 0:24:38.9
+The kids were open to the idea of digital currencies.
+
+0:24:38.9 --> 0:24:43.1
+They were, I think, certainly quicker on the uptake with the apps and more interested in
+
+0:24:43.1 --> 0:24:45.9
+doing research around how Bitcoin works.
+
+0:24:45.9 --> 0:24:49.6
+But they haven't necessarily lived as an adult with assets through a massive financial
+
+0:24:49.6 --> 0:24:53.8
+crisis. So they were generally skeptical of the peso as well, but not like your parents.
+
+0:24:53.8 --> 0:24:57.9
+So my sort of thinking and what we're developing with some of our clients right now is, okay,
+
+0:24:57.9 --> 0:25:05.9
+cool. How do you get the kids excited first and have them onboard their parents who have
+
+0:25:05.9 --> 0:25:10.1
+the savings, who have the assets to convert into stablecoins of Bitcoin? I think that's
+
+0:25:10.1 --> 0:25:13.1
+going to be a really big opportunity.
+
+0:25:13.1 --> 0:25:20.8
+Yeah, that's really interesting. Speaking about past financial crises and
+
+0:25:20.8 --> 0:25:25.7
+in Mexico, could you explain them a little bit more specifically the tequila crisis that
+
+0:25:25.7 --> 0:25:26.7
+you mentioned?
+
+0:25:26.7 --> 0:25:31.0
+Yeah, so I'm probably not the right person.
+
+0:25:31.0 --> 0:25:33.2
+I'm not a super expert in this.
+
+0:25:33.2 --> 0:25:40.2
+But at a very high level, what you have with any of these kinds of currency crises is whenever
+
+0:25:40.2 --> 0:25:44.8
+a country or companies have debt denominated, for example, in dollars, and they take out
+
+0:25:44.8 --> 0:25:47.6
+the loan at a very low interest rate, and then all of a sudden the interest rate starts
+
+0:25:47.6 --> 0:25:48.6
+rising.
+
+0:25:48.6 --> 0:25:49.6
+They have to pay the debt back in dollars.
+
+0:25:49.6 --> 0:25:52.8
+They don't have the developers to pay it back, which means they have to print more of the local
+
+0:25:52.8 --> 0:25:58.8
+currency pesos to pay the currency back. That's kind of a general formula for crises we've seen
+
+0:25:58.8 --> 0:26:04.3
+all around the world. So again, I can't speak exactly the specifics on each of those. But what
+
+0:26:04.3 --> 0:26:10.8
+ended up happening in both cases is the government had a peg between the peso and the dollar. They had
+
+0:26:10.8 --> 0:26:16.8
+to break the peg because they didn't have enough pesos to pay back their dollar to nominated debts.
+
+0:26:16.8 --> 0:26:22.1
+And then all of a sudden they have to print more Bezos and this creates a devaluation.
+
+0:26:22.1 --> 0:26:27.9
+So again, it's certainly not claiming to be an economist there and may have gotten some things
+
+0:26:27.9 --> 0:26:31.2
+wrong, but at a very high level that's generally how it works.
+
+0:26:31.2 --> 0:26:34.6
+We don't even have Bitcoin economists yet. So as long as you stick to Bitcoin,
+
+0:26:34.6 --> 0:26:35.8
+I'm not even wrong.
+
+0:26:36.8 --> 0:26:43.3
+Well, I mean, again, I think that the major idea is that when you're holding a currency that can
+
+0:26:43.3 --> 0:26:45.8
+can be manipulated by a small group of people
+
+0:26:45.8 --> 0:26:47.9
+whenever for whatever reason they decide
+
+0:26:47.9 --> 0:26:49.7
+to print more of that currency,
+
+0:26:49.7 --> 0:26:52.2
+your relative purchasing power as a percentage of the currency
+
+0:26:52.2 --> 0:26:53.7
+your hold is gonna go down.
+
+0:26:53.7 --> 0:26:56.2
+That's basically what you would see over and over and over again.
+
+0:26:56.2 --> 0:26:57.6
+And Bitcoin can't do that.
+
+0:26:57.6 --> 0:27:00.0
+And I think that's attractive for a lot of people.
+
+0:27:00.0 --> 0:27:02.6
+Yeah, it's the upside down.
+
+0:27:02.6 --> 0:27:06.8
+But also, when we're thinking about Bitcoin,
+
+0:27:06.8 --> 0:27:09.0
+a lot of times I hear when I'm talking to people
+
+0:27:09.0 --> 0:27:12.9
+and trying to explain it to people who don't use it,
+
+0:27:12.9 --> 0:27:15.1
+I hear the, you know, it's not controlled by anyone.
+
+0:27:15.1 --> 0:27:16.2
+That's weird.
+
+0:27:16.2 --> 0:27:18.1
+Did you get anything of that?
+
+0:27:18.1 --> 0:27:21.1
+Like, did you get any sort of like, like concerned
+
+0:27:21.1 --> 0:27:24.0
+that it was not being controlled or monitored
+
+0:27:24.0 --> 0:27:25.5
+by some entity?
+
+0:27:25.5 --> 0:27:27.3
+Was that like, expressed at all?
+
+0:27:27.3 --> 0:27:28.7
+Well, maybe to take a step back,
+
+0:27:28.7 --> 0:27:30.2
+one thing that I think is important is, you know,
+
+0:27:30.2 --> 0:27:33.4
+we would give sort of an overview on Bitcoin.
+
+0:27:33.4 --> 0:27:35.5
+But a lot of cases we found that
+
+0:27:35.5 --> 0:27:37.3
+that wasn't necessarily the most important thing.
+
+0:27:37.3 --> 0:27:38.5
+There was a certain group of people
+
+0:27:38.5 --> 0:27:40.5
+that want to understand all the governance
+
+0:27:40.5 --> 0:27:41.6
+and security models.
+
+0:27:41.6 --> 0:27:43.2
+There's a lot more people that basically just said,
+
+0:27:43.2 --> 0:27:44.3
+look, I have a problem.
+
+0:27:44.3 --> 0:27:46.9
+And that problem is I want to have money
+
+0:27:46.9 --> 0:27:48.4
+that can't be confiscated or inflated.
+
+0:27:48.4 --> 0:27:51.4
+I want to send cheaper payments overseas.
+
+0:27:51.4 --> 0:27:54.6
+And I want the basics of why this is going to work,
+
+0:27:54.6 --> 0:27:56.6
+and then I want to test it and see if it works.
+
+0:27:56.6 --> 0:27:58.3
+So I think a lot of people weren't necessarily
+
+0:27:58.3 --> 0:28:01.4
+going into those deeper philosophical or technical
+
+0:28:01.4 --> 0:28:03.8
+sort of understandings of how Bitcoin works.
+
+0:28:03.8 --> 0:28:05.9
+Now, for those that wanted to go deeper,
+
+0:28:05.9 --> 0:28:07.4
+and I've seen this even back in the States,
+
+0:28:07.4 --> 0:28:09.1
+explaining this to family and friends.
+
+0:28:09.0 --> 0:28:14.5
+The idea of a decentralized network is kind of hard to grasp. So I always start by saying,
+
+0:28:14.5 --> 0:28:18.9
+hey, do you guys know what BitTorrent is, for example? Do you know why BitTorrent hasn't been
+
+0:28:18.9 --> 0:28:22.8
+killed after all of these decades? And people start thinking, oh, wait a second, because there's not
+
+0:28:22.8 --> 0:28:27.4
+one server hosting BitTorrent. There's hundreds of thousands or whatever it is, thousands of computers
+
+0:28:27.4 --> 0:28:32.8
+now that are running this software. And that's what Bitcoin is. And Bitcoin is a decentralized
+
+0:28:32.8 --> 0:28:38.7
+peer-to-peer network that also has properties around admission of Bitcoin, the creation of Bitcoin,
+
+0:28:38.7 --> 0:28:43.1
+already written in. And at first people look at me like, man, I don't really trust computers.
+
+0:28:43.1 --> 0:28:46.4
+And then I say something along the lines of, yeah, I mean, who do you trust more? You know,
+
+0:28:46.4 --> 0:28:51.8
+the software that you can openly audit yourself, run on hundreds or tens of thousands of computers
+
+0:28:51.8 --> 0:28:58.0
+right now, or a small cadre of people controlled by bankers, you may not know or politicians,
+
+0:28:58.0 --> 0:29:01.4
+you may disagree with it. And then folks start thinking, wait a second, you know, this is kind
+
+0:29:01.4 --> 0:29:06.0
+of interesting. And yeah, I think in general, like understanding a little bit about peer-to-peer
+
+0:29:06.0 --> 0:29:07.7
+your networks as help people.
+
+0:29:07.7 --> 0:29:09.7
+And if you don't have that initial,
+
+0:29:09.7 --> 0:29:11.2
+you know, a mental model or building block,
+
+0:29:11.2 --> 0:29:12.5
+it's a bit harder.
+
+0:29:12.5 --> 0:29:13.5
+Sure.
+
+0:29:13.5 --> 0:29:15.7
+And then on the other side of it,
+
+0:29:15.7 --> 0:29:19.9
+you also invested into sentiment about Bitcoin
+
+0:29:19.9 --> 0:29:22.7
+as an international payment or a remittance tool.
+
+0:29:22.7 --> 0:29:24.7
+Can you explain what you learned
+
+0:29:24.7 --> 0:29:26.9
+from the study in that scenario?
+
+0:29:26.9 --> 0:29:27.7
+Yeah.
+
+0:29:27.7 --> 0:29:29.8
+So are there, you know, again, hypothesis was
+
+0:29:29.8 --> 0:29:33.3
+we can say people 10 to 20% on international payments
+
+0:29:33.3 --> 0:29:34.2
+if they use Bitcoin.
+
+0:29:34.2 --> 0:29:35.5
+Great.
+
+0:29:35.5 --> 0:29:37.6
+This one was a big challenge.
+
+0:29:37.6 --> 0:29:39.7
+First of all, it was really difficult to get people
+
+0:29:39.7 --> 0:29:43.1
+to come to the workshops and spend two hours of their life
+
+0:29:43.1 --> 0:29:46.6
+learning about Bitcoin just to save 10 or 20%.
+
+0:29:46.6 --> 0:29:51.1
+What we ended up finding was unless you have a real need,
+
+0:29:51.1 --> 0:29:52.7
+unless you're sending money to a place
+
+0:29:52.7 --> 0:29:53.7
+where you don't have any other options.
+
+0:29:53.7 --> 0:29:55.9
+And in the case of Venezuela, that actually might be the case
+
+0:29:55.9 --> 0:29:58.1
+or potentially other sanctioned states.
+
+0:29:58.1 --> 0:30:01.0
+But unless you have that specific use case,
+
+0:30:01.0 --> 0:30:04.7
+10 to 20% savings was not enough of an incentive for people.
+
+0:30:04.7 --> 0:30:06.6
+And it makes sense because it's really hard.
+
+0:30:06.6 --> 0:30:08.5
+Like in order to send Bitcoin,
+
+0:30:08.5 --> 0:30:11.3
+we had to help people open a cryptocurrency exchange account
+
+0:30:11.3 --> 0:30:13.2
+in Mexico, in our case we use Bitso.
+
+0:30:13.2 --> 0:30:14.7
+Then they had to take that money,
+
+0:30:14.7 --> 0:30:16.6
+they had to send it to another exchange
+
+0:30:16.6 --> 0:30:19.1
+in another country, so open up another exchange account,
+
+0:30:19.1 --> 0:30:20.2
+or in the case of Venezuela,
+
+0:30:20.2 --> 0:30:23.3
+open up a local Bitcoins account, which is even harder to use.
+
+0:30:23.3 --> 0:30:24.5
+Then once they have it there,
+
+0:30:24.5 --> 0:30:26.4
+they have to figure out how to withdraw the Bitcoin
+
+0:30:26.4 --> 0:30:30.6
+from that second exchange into their,
+
+0:30:30.6 --> 0:30:33.1
+usually their parents and their families bank accounts,
+
+0:30:33.1 --> 0:30:34.9
+because their parents were not going to figure this out.
+
+0:30:34.9 --> 0:30:38.0
+So the people that did take the time
+
+0:30:38.0 --> 0:30:39.6
+and sit with us and do it,
+
+0:30:39.6 --> 0:30:42.0
+usually took at least one to two sessions,
+
+0:30:42.0 --> 0:30:45.8
+plus a follow up to get them to fully figure this out,
+
+0:30:45.8 --> 0:30:47.7
+feel comfortable sending Bitcoin on their own.
+
+0:30:47.7 --> 0:30:49.8
+Now they're hooked and they're going to use Bitcoin forever.
+
+0:30:49.8 --> 0:30:52.0
+But that was hours and hours of time.
+
+0:30:52.0 --> 0:30:54.4
+Most people aren't going to make that kind of upfront investment.
+
+0:30:54.4 --> 0:30:58.2
+So our takeaway is that Bitcoin is probably not ready
+
+0:30:58.2 --> 0:31:00.8
+for prime time in terms of international payments yet,
+
+0:31:00.8 --> 0:31:05.7
+frankly, something like Libra or whatever is probably better for that in the short term.
+
+0:31:05.7 --> 0:31:13.1
+But Bitcoin makes a lot of sense for bigger companies or trading groups who are already
+
+0:31:13.1 --> 0:31:17.8
+doer-menses, who already have customers trust, who just want to use the Bitcoin rails in the
+
+0:31:17.8 --> 0:31:18.8
+background.
+
+0:31:18.8 --> 0:31:20.2
+Can we prove this?
+
+0:31:20.2 --> 0:31:24.5
+This is just a hunch that a lot of the volume you see on local Bitcoins in countries like
+
+0:31:24.5 --> 0:31:28.3
+in this way, like Colombia, Peru, Mexico, whatever.
+
+0:31:28.3 --> 0:31:31.0
+It's probably from companies or groups like that.
+
+0:31:31.0 --> 0:31:34.2
+And can you explain what that kind of system
+
+0:31:34.2 --> 0:31:36.3
+would look like if companies were doing that?
+
+0:31:36.3 --> 0:31:38.5
+Yeah, I mean, a very high level.
+
+0:31:38.5 --> 0:31:41.4
+You could just say, hey, I'm your trader
+
+0:31:41.4 --> 0:31:43.2
+that you've been trading with or your remittance company
+
+0:31:43.2 --> 0:31:45.0
+that you've been using for the last two years.
+
+0:31:45.0 --> 0:31:46.6
+You know me, you trust me.
+
+0:31:46.6 --> 0:31:48.5
+And you give me money.
+
+0:31:48.5 --> 0:31:51.1
+I'm gonna get that money into your family's bank account
+
+0:31:51.1 --> 0:31:54.5
+another country, you know, within a day or whatever time I period.
+
+0:31:54.8 --> 0:31:55.8
+And that's all you care about.
+
+0:31:56.0 --> 0:31:57.8
+You want to make sure that money gets there for the greed,
+
+0:31:57.8 --> 0:31:59.7
+agreed upon amount at the agreed upon time.
+
+0:31:59.7 --> 0:32:00.7
+And you don't care how I do it.
+
+0:32:01.0 --> 0:32:04.1
+Now, if I'm smart and I recognize, okay, I could use, you know,
+
+0:32:04.2 --> 0:32:07.0
+say in the case of Venezuela, I know some folks that are actually doing this.
+
+0:32:07.3 --> 0:32:09.2
+I'm going to use local bitcoins myself, right?
+
+0:32:09.2 --> 0:32:10.8
+So I'm going to take the money you give me.
+
+0:32:10.9 --> 0:32:13.8
+I'll use local bitcoins and get the, believe it,
+
+0:32:13.8 --> 0:32:17.0
+I use in the account of someone that's living over in Venezuela.
+
+0:32:17.2 --> 0:32:18.6
+And you never know Bitcoin was used.
+
+0:32:18.6 --> 0:32:21.1
+All you know is your money reached your, you know, your parents account.
+
+0:32:21.1 --> 0:32:22.9
+I think that's what people are doing.
+
+0:32:22.9 --> 0:32:27.2
+Yeah, in that scenario, I guess, with transaction fees still be an issue.
+
+0:32:27.2 --> 0:32:31.6
+I mean, I know this is something more you're suspecting, so feel free to say that you just
+
+0:32:31.6 --> 0:32:32.9
+have not looked into it.
+
+0:32:32.9 --> 0:32:39.0
+Yeah, I mean, I think certainly, again, I haven't looked super deep in that, but transaction
+
+0:32:39.0 --> 0:32:46.9
+fees, when it's less than $2, it's probably worthwhile to use Bitcoin because of its liquidity.
+
+0:32:46.9 --> 0:32:50.2
+of that, if you're doing much larger transactions,
+
+0:32:50.2 --> 0:32:52.7
+and you could, for example, transfer the money into one
+
+0:32:52.7 --> 0:32:55.8
+Venezuelan's account, and maybe then retransmit
+
+0:32:55.8 --> 0:32:57.5
+that money to lots of their accounts for you,
+
+0:32:57.5 --> 0:32:59.4
+there's probably clever ways to do this.
+
+0:32:59.4 --> 0:33:02.2
+I think the key that Bitcoin has over any other currency
+
+0:33:02.2 --> 0:33:05.0
+there, and again, some people, if they're using Ethereum,
+
+0:33:05.0 --> 0:33:06.9
+or they're using their soon-leaborated as great,
+
+0:33:06.9 --> 0:33:08.1
+that's what works for them.
+
+0:33:07.8 --> 0:33:11.8
+But I think the key with Bitcoin is its security and its liquidity.
+
+0:33:11.8 --> 0:33:14.8
+And liquidity is absolutely key.
+
+0:33:14.8 --> 0:33:18.8
+The ability to be able to cash out your Bitcoin for a local currency anywhere in the world,
+
+0:33:18.8 --> 0:33:20.8
+that's critical for people doing this.
+
+0:33:20.8 --> 0:33:26.8
+Payments aside, what did you see as the biggest challenges facing Bitcoin adoption in Latin America?
+
+0:33:26.8 --> 0:33:30.8
+I think the biggest challenge right now is it's too hard for people to use
+
+0:33:30.8 --> 0:33:34.8
+and people either have no opinion or a negative opinion of it.
+
+0:33:34.8 --> 0:33:37.6
+So I think we need two things.
+
+0:33:37.6 --> 0:33:40.8
+I think we need much easier tools, right?
+
+0:33:40.8 --> 0:33:44.5
+We need for people to see use cases
+
+0:33:44.5 --> 0:33:47.2
+and see easy solutions for those use cases.
+
+0:33:47.2 --> 0:33:49.2
+And then eventually over the long haul,
+
+0:33:49.2 --> 0:33:52.3
+I do think we need to see sort of more scalability
+
+0:33:52.3 --> 0:33:53.2
+around Bitcoin.
+
+0:33:53.2 --> 0:33:55.3
+Obviously fees can't be like they were in 2017.
+
+0:33:55.3 --> 0:33:57.3
+That's just, that's not viable,
+
+0:33:57.3 --> 0:33:59.7
+at least for the users we're talking about.
+
+0:33:59.7 --> 0:34:01.6
+But I think we're gonna get there.
+
+0:34:01.6 --> 0:34:02.7
+I think it's gonna take some time.
+
+0:34:02.7 --> 0:34:04.3
+I think it's why it's good we're doing research now.
+
+0:34:04.3 --> 0:34:05.7
+This is not going to get done overnight.
+
+0:34:05.7 --> 0:34:07.9
+This is not going to get done by one group.
+
+0:34:07.9 --> 0:34:11.6
+I think this is going to be hundreds of companies
+
+0:34:11.6 --> 0:34:14.1
+and organizations that are figuring this stuff out.
+
+0:34:14.1 --> 0:34:18.8
+I think though, the most important thing
+
+0:34:18.8 --> 0:34:21.6
+is that we help people solve problems.
+
+0:34:21.6 --> 0:34:24.3
+A lot of us that listen to this podcast, myself included,
+
+0:34:24.3 --> 0:34:25.9
+are kind of, we're cryptocurrency geeks.
+
+0:34:25.9 --> 0:34:27.5
+This is fun for us.
+
+0:34:27.5 --> 0:34:28.8
+It's not fun for most people.
+
+0:34:28.8 --> 0:34:29.6
+And we have to remember that.
+
+0:34:29.6 --> 0:34:30.9
+So you have to solve problems.
+
+0:34:30.9 --> 0:34:32.2
+And that's what business is about,
+
+0:34:32.2 --> 0:34:33.6
+is finding a problem offering a solution.
+
+0:34:33.6 --> 0:34:34.6
+It's not about technology.
+
+0:34:34.6 --> 0:34:36.1
+The technology is a tool.
+
+0:34:36.1 --> 0:34:39.0
+So I think, you know, and to that end,
+
+0:34:39.0 --> 0:34:41.9
+we're working with a few clients on this right now.
+
+0:34:41.9 --> 0:34:43.6
+I think instead of saying, hey, use Bitcoin,
+
+0:34:43.6 --> 0:34:45.7
+you don't say, hey, use Bitcoin, you say, hey,
+
+0:34:45.7 --> 0:34:49.1
+you have Bezos and you're afraid they're gonna devalue.
+
+0:34:49.1 --> 0:34:52.3
+I have a solution to help you hedge against that currency
+
+0:34:52.3 --> 0:34:54.3
+or ask and that solution maybe is a combination
+
+0:34:54.3 --> 0:34:57.2
+of storing in stablecoins, dollar back stablecoins
+
+0:34:57.2 --> 0:34:58.6
+and a little bit of Bitcoin.
+
+0:34:58.6 --> 0:35:01.6
+Or, hey, you have, you know, you need to send money
+
+0:35:01.6 --> 0:35:03.8
+to a place to your family that for whatever reason,
+
+0:35:03.8 --> 0:35:06.2
+it's difficult to get money in or it's highly expensive.
+
+0:35:06.2 --> 0:35:08.1
+I have a solution to help you do it easily.
+
+0:35:08.1 --> 0:35:10.4
+I think we need solutions oriented thinking,
+
+0:35:10.4 --> 0:35:11.5
+not just technology.
+
+0:35:11.5 --> 0:35:13.0
+So going into that too,
+
+0:35:13.0 --> 0:35:16.0
+I hadn't asked about the stable coins yet.
+
+0:35:16.0 --> 0:35:18.6
+What did you find about stable coins from the study?
+
+0:35:18.6 --> 0:35:20.4
+This is not super surprising,
+
+0:35:20.4 --> 0:35:22.5
+but we saw it in both studies very clearly,
+
+0:35:22.5 --> 0:35:24.0
+people want dollars, right?
+
+0:35:24.0 --> 0:35:25.8
+So we think in the US,
+
+0:35:25.8 --> 0:35:27.4
+we're very fortunate to have access
+
+0:35:27.4 --> 0:35:30.5
+to the global reserve currency, right?
+
+0:35:30.5 --> 0:35:32.3
+Most people don't have that access.
+
+0:35:32.3 --> 0:35:34.0
+And if they do, they're having to buy to them,
+
+0:35:34.0 --> 0:35:35.9
+on gray markets on the street.
+
+0:35:35.9 --> 0:35:38.7
+So almost every single person we talked to,
+
+0:35:38.7 --> 0:35:40.0
+if we said, hey, would you rather keep your money
+
+0:35:40.0 --> 0:35:40.8
+in dollars or business?
+
+0:35:40.8 --> 0:35:42.2
+Obviously they want dollars.
+
+0:35:42.2 --> 0:35:43.5
+That's, I think that's probably true
+
+0:35:43.5 --> 0:35:44.5
+around the entire world.
+
+0:35:44.5 --> 0:35:46.1
+But most of them can't get access to dollars,
+
+0:35:46.1 --> 0:35:47.0
+at least digitally.
+
+0:35:47.0 --> 0:35:49.2
+So what we saw is that when we told people,
+
+0:35:49.2 --> 0:35:52.3
+hey, through cryptocurrency, you can get access
+
+0:35:52.3 --> 0:35:53.9
+to a dollar back stablecoin,
+
+0:35:53.9 --> 0:35:55.8
+they were extremely excited about that.
+
+0:35:55.8 --> 0:35:57.2
+They were also excited about Bitcoin
+
+0:35:57.2 --> 0:35:59.6
+for its gold-like scarcity properties.
+
+0:35:59.6 --> 0:36:02.4
+And so one thing we've been playing with is the ability
+
+0:36:02.4 --> 0:36:05.8
+to help people gauge their own risk profile
+
+0:36:05.8 --> 0:36:07.7
+and based on that split their savings
+
+0:36:07.7 --> 0:36:09.4
+between stablecoins and Bitcoin.
+
+0:36:09.4 --> 0:36:12.0
+Most people wanted a mix of both,
+
+0:36:12.0 --> 0:36:14.0
+but I would say stablecoins
+
+0:36:14.0 --> 0:36:16.3
+were probably the thing that excites people the most.
+
+0:36:16.3 --> 0:36:19.2
+Okay, that makes sense as far as like trying to
+
+0:36:19.2 --> 0:36:23.6
+store value versus investment asset.
+
+0:36:23.6 --> 0:36:24.4
+That's right, yeah.
+
+0:36:24.4 --> 0:36:26.2
+You know, if you wanted a little bit of speculation
+
+0:36:26.2 --> 0:36:27.1
+and to be clear, right?
+
+0:36:27.1 --> 0:36:28.4
+Like humans are humans.
+
+0:36:28.4 --> 0:36:29.6
+People always want to speculate.
+
+0:36:29.6 --> 0:36:34.3
+So there was some of that in there driving the Bitcoin piece, but in general, people trust
+
+0:36:34.3 --> 0:36:35.3
+dollars.
+
+0:36:35.3 --> 0:36:39.2
+Now, do they trust the new cryptocurrencies that are quote unquote dollar backed like,
+
+0:36:39.2 --> 0:36:42.0
+you know, tethers obviously had all of its issues.
+
+0:36:42.0 --> 0:36:45.5
+Who knows if these new companies that are coming out, you know, we did our best.
+
+0:36:45.5 --> 0:36:50.2
+And in the case of Mexico, we only which help people acquire two things, Bitcoin and TrueUSD
+
+0:36:50.2 --> 0:36:51.2
+and that's it.
+
+0:36:51.2 --> 0:36:57.0
+And the reason is liquidity, you know, bits O basically has offer amps for, for TrueUSD.
+
+0:36:57.0 --> 0:36:58.6
+So that's what we help people get.
+
+0:36:58.6 --> 0:37:00.8
+So where are you now after the report?
+
+0:37:00.8 --> 0:37:03.0
+You brought up a little bit about this,
+
+0:37:03.0 --> 0:37:04.5
+but I was just curious.
+
+0:37:04.5 --> 0:37:05.3
+Yeah.
+
+0:37:05.3 --> 0:37:08.7
+So right now, I'm actually on a family road trip,
+
+0:37:08.7 --> 0:37:13.0
+but I'm actually going to share findings
+
+0:37:13.0 --> 0:37:15.6
+with a couple of other groups over the next two weeks
+
+0:37:15.6 --> 0:37:17.8
+in San Francisco and then Hong Kong.
+
+0:37:17.8 --> 0:37:20.0
+And then we're going to pick which sort of project to you
+
+0:37:20.0 --> 0:37:20.4
+next.
+
+0:37:20.4 --> 0:37:22.6
+We have a couple of different potential projects
+
+0:37:22.6 --> 0:37:26.6
+in the works either in Mexico, with some of our current
+
+0:37:26.6 --> 0:37:27.6
+clients.
+
+0:37:27.6 --> 0:37:29.3
+We also have a couple of other opportunities
+
+0:37:29.3 --> 0:37:31.2
+we're exploring in other countries.
+
+0:37:31.2 --> 0:37:33.1
+I would, you know, obviously I think going deep
+
+0:37:33.1 --> 0:37:34.9
+around Mexico, we see a lot of opportunity there.
+
+0:37:34.9 --> 0:37:37.7
+I also think though, Bitcoin's gonna get even more adoption
+
+0:37:37.7 --> 0:37:39.3
+in places like Argentina or Turkey,
+
+0:37:39.3 --> 0:37:41.3
+where there's a lot of inflation.
+
+0:37:41.3 --> 0:37:44.1
+So, you know, we're at this moment,
+
+0:37:44.1 --> 0:37:45.8
+trying to pick out what's the most.
+
+0:37:45.6 --> 0:37:49.7
+effective project we can undertake. Where should there be work that there's not work right now?
+
+0:37:49.7 --> 0:37:53.7
+Can you name a few other places in the world that you're looking at specifically?
+
+0:37:53.7 --> 0:37:58.5
+Yeah, I'd say Argentina is probably top of the list. In Latin America, Spanish-speaking,
+
+0:37:59.3 --> 0:38:03.6
+you know, history of currency manipulation, high, high, super high inflation right now,
+
+0:38:03.6 --> 0:38:08.2
+but not Venezuela level. Obviously, Venezuela is the sort of poster child for this right now with
+
+0:38:08.2 --> 0:38:13.5
+hyperinflation. Unfortunately, I think that while that work is extremely important,
+
+0:38:13.5 --> 0:38:16.9
+There's a lot of other stuff that needs to happen there just around basic human security,
+
+0:38:16.9 --> 0:38:21.4
+food, access, water access. So I think in my mind, it's more interesting to get Bitcoin distributed
+
+0:38:21.4 --> 0:38:27.2
+a place before it hits that level of crisis. Turkey is interesting. Iran is interesting.
+
+0:38:27.2 --> 0:38:32.3
+The Philippines are interesting. Brazil is interesting. Anywhere where you see lack of access to financial
+
+0:38:32.3 --> 0:38:37.8
+services, history of inflation, or currency controls, currency controls particularly.
+
+0:38:37.8 --> 0:38:43.3
+And people, I think this is under value, but people that are entrepreneurial, creative,
+
+0:38:43.3 --> 0:38:45.4
+willing to try and adopt new things.
+
+0:38:45.4 --> 0:38:50.3
+I think Argentina has a long history of that because of all their currency crises.
+
+0:38:50.3 --> 0:38:53.1
+So that's a really attractive one for me.
+
+0:38:53.1 --> 0:38:58.1
+Max, I'm curious if you think there's a use case for Bitcoin adoption with the whole
+
+0:38:58.1 --> 0:39:00.6
+immigration crisis in the US?
+
+0:39:00.6 --> 0:39:02.9
+Yeah, that's interesting.
+
+0:39:02.9 --> 0:39:10.1
+So to give people a bit of context, the US Mexican remittance corridors, I think it's
+
+0:39:10.1 --> 0:39:11.9
+the largest or second largest in the world.
+
+0:39:11.9 --> 0:39:13.7
+It's around $30 billion a year.
+
+0:39:13.7 --> 0:39:15.1
+It's massive.
+
+0:39:15.1 --> 0:39:18.5
+And before I went down to Mexico, I was in San Francisco and I was living in the mission
+
+0:39:18.5 --> 0:39:19.5
+at the time.
+
+0:39:19.5 --> 0:39:24.6
+And so I went to just a bunch of Western unions and those kinds of money-sending or money-remitting
+
+0:39:24.6 --> 0:39:30.0
+stores, and basically just asked people online, I was like, hey, you have your to Bitcoin?
+
+0:39:30.0 --> 0:39:35.5
+you be willing to send money to someone overseas or in Mexico, if I can help you save a little
+
+0:39:35.5 --> 0:39:37.3
+bit of money doing that?
+
+0:39:37.3 --> 0:39:41.6
+And what I found is that that particular corridor is pretty well oiled, right?
+
+0:39:41.6 --> 0:39:45.4
+People that are using Western Union, I found we're paying five to ten dollars on average,
+
+0:39:45.4 --> 0:39:49.5
+and let's assume their average transaction is the same as in our study, which is about
+
+0:39:49.5 --> 0:39:51.5
+$100, $120.
+
+0:39:51.5 --> 0:39:52.7
+It's not terrible, right?
+
+0:39:52.7 --> 0:39:56.0
+It's not good, and we could certainly do a lot better.
+
+0:39:56.0 --> 0:40:01.6
+But when people, like the number one thing we found people wanted when sending money to
+
+0:40:01.6 --> 0:40:03.1
+their country is trust, right?
+
+0:40:03.1 --> 0:40:05.6
+They're going to pay more if they know it's going to get there.
+
+0:40:05.6 --> 0:40:09.0
+They're not going to like try and skip, you know, save a couple bucks.
+
+0:40:09.0 --> 0:40:12.3
+If there's the question of, will this reach my family?
+
+0:40:12.3 --> 0:40:14.4
+So long term, yeah, I do think there's a huge opportunity.
+
+0:40:14.4 --> 0:40:18.3
+I think there's some, some creative companies will figure out cool solutions.
+
+0:40:18.3 --> 0:40:21.5
+Short term, I don't think it's top of the party list.
+
+0:40:21.5 --> 0:40:27.9
+like outside of your study and workshops on the ground in Mexico around Bitcoin. You also
+
+0:40:27.9 --> 0:40:30.0
+rap about Bitcoin?
+
+0:40:30.0 --> 0:40:35.5
+That's right. So my side passion for a long time is rap. I have actually a hip hop group
+
+0:40:35.5 --> 0:40:43.1
+in Mexico called AI. I go by the name Cyber Perro and yeah, I published last year a song
+
+0:40:43.1 --> 0:40:48.3
+called We Take Bitcoin that to my knowledge is the only rap song that focuses on Bitcoin's
+
+0:40:48.3 --> 0:40:52.3
+core principles rather than just getting rich or getting lambos.
+
+0:40:52.3 --> 0:40:57.3
+And so I'm pretty proud of trying to spread the message through music.
+
+0:40:57.3 --> 0:41:00.1
+Well, awesome, man. I think that's everything we have, right, dude?
+
+0:41:00.1 --> 0:41:03.0
+That's it, Max. Yeah, thanks for taking the time to talk.
+
+0:41:03.5 --> 0:41:07.1
+Cool. All right, take care, guys. I see the world fall apart.
+
+0:41:07.1 --> 0:41:11.4
+I'll brain no heart. Assumptions like Descartes trap in their own compartment.
+
+0:41:11.4 --> 0:41:16.8
+Special thanks to Max, aka Cypher Battle. You can find more information about
+
+0:41:16.8 --> 0:41:21.1
+in the end a Bitcoin and its music in the show's notes.
+
+0:41:21.1 --> 0:41:24.6
+The Bitcoin Magazine podcast is a BTC Media-produced podcast
+
+0:41:24.6 --> 0:41:26.7
+on the Let's Talk Bitcoin network.
+
+0:41:26.7 --> 0:41:28.4
+Stories in this episode come from articles
+
+0:41:28.4 --> 0:41:31.0
+written by Bitcoin Magazine rock stars Peter Chihuaga
+
+0:41:31.0 --> 0:41:32.1
+and Colin Harper.
+
+0:41:32.1 --> 0:41:35.1
+The music provided by Billy Sly from the crypto cantina.
+
+0:41:35.1 --> 0:41:37.7
+Outro music courtesy of Cypher Pero.
+
+0:41:37.7 --> 0:41:40.8
+Visit Bitcoin Magazine.com for more in-depth news analysis
+
+0:41:40.8 --> 0:41:43.8
+and resources about the most successful peer-to-peer currency.
+
+0:41:43.8 --> 0:41:46.9
+and make sure to follow us on Twitter at the Bitcoin magazine.
+
+0:41:46.9 --> 0:41:50.4
+Find and subscribe to the show on Apple Podcast App, Spotify,
+
+0:41:50.4 --> 0:41:52.3
+or wherever else you get your podcast.
+
+0:41:52.3 --> 0:41:54.7
+And if you're in a particularly generous mood,
+
+0:41:54.7 --> 0:41:56.1
+drop us a review.
+
+0:41:56.1 --> 0:41:57.2
+Thanks for tuning in, guys.
+
+0:41:57.2 --> 0:41:58.2
+We'll see you next time.
+
+0:41:58.2 --> 0:42:00.4
+Take Bitcoin.
+
+0:42:00.4 --> 0:42:03.3
+Yeah, we take Bitcoin.
+
+0:42:03.3 --> 0:42:05.4
+We take Bitcoin.

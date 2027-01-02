@@ -1,0 +1,2912 @@
+0:00:00.0 --> 0:00:04.8
+Hey Bitcoin Magazine podcast listeners, we're excited to announce a new sponsor of the show,
+
+0:00:04.8 --> 0:00:05.8
+Coinmine.
+
+0:00:05.8 --> 0:00:09.6
+Now don't skip through this because it's really cool and I'm honestly not just saying that.
+
+0:00:09.6 --> 0:00:12.4
+The Coinmine one is, well, awesome.
+
+0:00:12.4 --> 0:00:16.2
+It's the first plug and play crypto device that turns your electricity into Bitcoin and
+
+0:00:16.2 --> 0:00:19.0
+other cryptocurrencies at the press of a button.
+
+0:00:19.0 --> 0:00:23.1
+All you have to do is plug it in, connect to Wi-Fi, and pick the coin you want to mine.
+
+0:00:23.1 --> 0:00:24.1
+It's that easy.
+
+0:00:24.1 --> 0:00:28.2
+And what I really like about it is that it's got a sleek design and it's really quiet.
+
+0:00:28.2 --> 0:00:30.8
+And if you're worried about electricity costs, don't.
+
+0:00:30.8 --> 0:00:33.0
+It uses less power than a PlayStation.
+
+0:00:33.0 --> 0:00:37.8
+Seriously, these things are really cool and super easy to earn crypto without all the hassle.
+
+0:00:37.8 --> 0:00:42.3
+Oh yeah, it's also a Bitcoin Lightning node, so you can send and receive Bitcoin with anyone
+
+0:00:42.3 --> 0:00:43.9
+anywhere for free.
+
+0:00:43.9 --> 0:00:45.1
+So what are you waiting for?
+
+0:00:45.1 --> 0:00:49.6
+Head over to coinmine.com slash bitmag to get $50 off your coinmine one.
+
+0:00:49.6 --> 0:00:55.5
+Again, that's coinmine.com slash B-I-T-M-A-G.
+
+0:00:55.5 --> 0:01:24.7
+And don't worry, we'll post the link in the show now, it's in case you forget.
+
+0:01:24.7 --> 0:01:27.7
+Graham, we didn't know.
+
+0:01:27.7 --> 0:01:29.7
+Is everything okay?
+
+0:01:29.7 --> 0:01:35.2
+I can't, we can't talk about it here, not on the podcast.
+
+0:01:35.2 --> 0:01:37.2
+Let's just do the normal intro.
+
+0:01:37.2 --> 0:01:38.2
+Okay, okay.
+
+0:01:38.2 --> 0:01:41.2
+You have me a little worried, but you seem to be in one piece.
+
+0:01:41.2 --> 0:01:44.2
+Hopefully everybody else that was with you is also still in one piece.
+
+0:01:44.2 --> 0:01:46.2
+Glad to be back.
+
+0:01:46.2 --> 0:01:47.2
+Okay.
+
+0:01:47.2 --> 0:01:54.2
+While you were gone, I kind of took the reins and reached out to Alex Gladstein and was
+
+0:01:54.2 --> 0:02:01.2
+and was fortunate enough to get him on the phone to talk about an essay that he just wrote on the moral case for lightning
+
+0:02:01.2 --> 0:02:07.2
+which is great by the way and actually Dave you know Alex from the past correct?
+
+0:02:07.2 --> 0:02:13.2
+Yeah he invited Bitcoin Magazine to the Oslo Freedom Forum in New York about a year ago
+
+0:02:13.2 --> 0:02:14.2
+Okay
+
+0:02:14.2 --> 0:02:18.2
+and the Oslo Freedom Forum is an event series they do
+
+0:02:18.2 --> 0:02:28.5
+the Human Rights Foundation to connect technologists, financiers, and civil rights advocates, political
+
+0:02:28.5 --> 0:02:35.8
+dissidents, people who have been in close societies and had some sort of human rights violation happen
+
+0:02:35.8 --> 0:02:42.3
+to them. So it was a way to bring a sort of creative platform for them and bring attention
+
+0:02:42.3 --> 0:02:43.8
+to their causes.
+
+0:02:43.8 --> 0:02:48.1
+And we actually did a, you know, I didn't go to the conference, but I know that you've
+
+0:02:48.1 --> 0:02:52.6
+been in contact with Alex for a while, but we did some shows on another show that we
+
+0:02:52.6 --> 0:02:54.0
+used to do.
+
+0:02:54.0 --> 0:02:56.4
+But there's some really cool stories there.
+
+0:02:56.4 --> 0:02:57.4
+Old dialogues.
+
+0:02:57.4 --> 0:03:02.8
+There's some really cool stories there and Alex is doing really cool work, which sort
+
+0:03:02.8 --> 0:03:08.6
+of, you know, I think you mentioned close societies before we started recording and how
+
+0:03:08.6 --> 0:03:10.8
+he's trying to bring a voice to them.
+
+0:03:10.8 --> 0:03:11.8
+Correct.
+
+0:03:11.8 --> 0:03:12.8
+Yeah.
+
+0:03:12.8 --> 0:03:20.5
+is more focused on first world societies and specifically surveillance and how our information
+
+0:03:20.5 --> 0:03:27.8
+is being sold to the highest bidder more or less in an attempt to sell us just more stuff.
+
+0:03:27.8 --> 0:03:32.7
+It's not exactly nefarious, but he's basically saying it's a slippery slope.
+
+0:03:32.7 --> 0:03:35.8
+And an article is really, really cool.
+
+0:03:35.8 --> 0:03:38.4
+I'm really glad that I had the chance to talk to him.
+
+0:03:38.4 --> 0:03:39.4
+Yeah.
+
+0:03:39.4 --> 0:03:41.8
+And just to give our listeners some background.
+
+0:03:41.8 --> 0:03:45.0
+Alex works for the Human Rights Foundation,
+
+0:03:45.0 --> 0:03:48.3
+which in addition to doing the Oslo Freedom Forum,
+
+0:03:48.3 --> 0:03:50.6
+the Human Rights Foundation or HRF
+
+0:03:50.6 --> 0:03:52.9
+is basically a nonprofit that promotes
+
+0:03:52.9 --> 0:03:55.4
+and protects human rights globally
+
+0:03:55.4 --> 0:03:57.5
+with a special focus on close society.
+
+0:03:57.5 --> 0:03:59.2
+Right, right, right.
+
+0:03:59.2 --> 0:04:01.8
+And of course, cryptocurrencies kind of play
+
+0:04:01.8 --> 0:04:04.8
+into protecting our basic rights
+
+0:04:04.8 --> 0:04:07.5
+and our privacy and things of that nature.
+
+0:04:07.5 --> 0:04:11.2
+So again, really, really glad to have them on the show.
+
+0:04:11.2 --> 0:04:17.3
+super super sharp guy again he's doing amazing work and I'm not gonna waste any
+
+0:04:17.3 --> 0:04:28.6
+more of your time let's jump right into the interview with Alex Gladst. Alex
+
+0:04:28.6 --> 0:04:34.1
+thanks so much for coming on the show. My pleasure happy to be here. How are
+
+0:04:34.1 --> 0:04:38.9
+things going? Well you know they're going well I think we are constantly
+
+0:04:38.9 --> 0:04:40.9
+reminded by the need for
+
+0:04:41.2 --> 0:04:47.6
+Private payments in our lives. Great segue. I love the article
+
+0:04:47.9 --> 0:04:53.7
+I've read it twice I read it when I first reach out to you and I read it again today just to jog my memory again
+
+0:04:53.7 --> 0:04:59.9
+I love the intro story. Can you just kind of summarize, you know, what led you into writing this article?
+
+0:05:00.2 --> 0:05:07.5
+Yeah, sure. I mean it's basically what led me to write the article was a series of interactions with what's called surveillance capitalism
+
+0:05:07.5 --> 0:05:09.5
+And another one happened to me yesterday.
+
+0:05:09.5 --> 0:05:11.5
+I mean, they're pretty constant.
+
+0:05:11.5 --> 0:05:12.5
+Oh, yeah.
+
+0:05:12.5 --> 0:05:18.5
+The one that happened to me yesterday was, again, I used my, you know, Chase Visa card to buy
+
+0:05:18.5 --> 0:05:21.5
+something at a Whole Foods.
+
+0:05:21.5 --> 0:05:29.5
+And, you know, some minutes later, I received an advertisement for a similar product on my
+
+0:05:29.5 --> 0:05:31.5
+Twitter feed.
+
+0:05:31.5 --> 0:05:36.5
+That one is less egregious, though, because I was using the, like, the Whole Foods app.
+
+0:05:36.5 --> 0:05:41.4
+app so I'm sure there's like all kinds of data pulled from that. The one that was really shocking
+
+0:05:41.4 --> 0:05:47.0
+was the one I led my recent essay on the need for something like lightning with which was
+
+0:05:47.6 --> 0:05:54.2
+the fact that I walked into a pet food store and I just had the chase card. There was no like
+
+0:05:54.8 --> 0:06:01.3
+rewards programs or no other way to like that the store knew who I was and I bought a bag of dog
+
+0:06:01.3 --> 0:06:06.3
+food and then like these little treats that were like toothbrush shaped dog treats. And I left
+
+0:06:06.3 --> 0:06:11.2
+the store and you know the geolocation on my phone would not be enough to do what
+
+0:06:11.2 --> 0:06:16.2
+what would happen next which was within 20 minutes or so I got an advertisement on twitter for
+
+0:06:16.2 --> 0:06:21.8
+like toothbrush shaped dog treats and you know again that if we're thinking it was the geolocation
+
+0:06:21.8 --> 0:06:26.2
+on my phone that was giving me away well it was a pet store it sold bird food and cat food and
+
+0:06:26.2 --> 0:06:33.2
+all kinds of different food right so the specificity was was too much so I looked into it and you know
+
+0:06:33.2 --> 0:06:39.4
+lo and behold, Chase does actually when you pry them, they do say that they just close
+
+0:06:40.4 --> 0:06:45.4
+like your payment data to third parties. So what's happening now is that when you use your credit
+
+0:06:45.4 --> 0:06:50.6
+card for anything, which is so dominant for at least Americans but also people around the world,
+
+0:06:50.6 --> 0:06:58.5
+that transaction is then being exposed and shared with and profited from by a whole host of people
+
+0:06:58.5 --> 0:07:02.8
+starting with your payment processor but then extending to all kinds of folks that are trying
+
+0:07:02.8 --> 0:07:06.6
+trying to sell ads so that companies can sell you stuff.
+
+0:07:06.6 --> 0:07:11.3
+And I think that we've kind of come to accept that as like,
+
+0:07:11.3 --> 0:07:12.6
+ooh, that's a little creepy or weird,
+
+0:07:12.6 --> 0:07:15.6
+but it's just sort of how things are.
+
+0:07:15.6 --> 0:07:18.7
+But I think that there's a slippery slope to that,
+
+0:07:18.7 --> 0:07:22.3
+especially in countries where the government is allowed
+
+0:07:22.3 --> 0:07:27.2
+to have more control over payments and social media,
+
+0:07:27.2 --> 0:07:29.4
+like in a place like China.
+
+0:07:29.4 --> 0:07:34.4
+In America, we've got dozens and dozens of banks and card companies.
+
+0:07:34.4 --> 0:07:36.1
+Things are distributed.
+
+0:07:36.1 --> 0:07:40.8
+We do have the Bank Secrecy Act, so banks are obliged to give that information to the
+
+0:07:40.8 --> 0:07:41.8
+government.
+
+0:07:41.8 --> 0:07:46.8
+But in general, you do have a little more protection over your information in certain
+
+0:07:46.8 --> 0:07:53.8
+instances than in a place like China where the government is just harvesting your data directly
+
+0:07:53.8 --> 0:07:59.7
+from this app called WeChat, which is essentially replaced pretty much any sort of third party
+
+0:07:59.7 --> 0:08:03.2
+payment software you'd use instead of just using WeChat.
+
+0:08:03.2 --> 0:08:10.0
+So it replaces both stuff like Venmo and PayPal and things like your credit cards and even
+
+0:08:10.0 --> 0:08:16.0
+like other things like wires and loans, like virtually all of your payments and let's
+
+0:08:16.0 --> 0:08:19.0
+say activities that you do, you do through one app.
+
+0:08:19.0 --> 0:08:22.6
+So it's like super easy for that company and therefore the Chinese government to have
+
+0:08:22.6 --> 0:08:26.5
+a holistic understanding of your economic behavior.
+
+0:08:26.5 --> 0:08:28.2
+And I think what's really important for people
+
+0:08:28.2 --> 0:08:33.7
+to understand is that your spend or your payment habits
+
+0:08:33.7 --> 0:08:35.9
+say more about you than your words.
+
+0:08:35.9 --> 0:08:40.9
+So when people are eavesdropping or spying on us right now
+
+0:08:40.9 --> 0:08:42.7
+and they're listening to this conversation,
+
+0:08:42.7 --> 0:08:46.0
+there's a lot of fluff, there might be a lot of pleasantries.
+
+0:08:46.0 --> 0:08:48.0
+There's a lot of work that goes into picking out
+
+0:08:48.0 --> 0:08:50.7
+the important pieces.
+
+0:08:50.7 --> 0:08:52.7
+Spying on payments is way easier.
+
+0:08:52.7 --> 0:08:54.7
+Everything's important, right?
+
+0:08:54.7 --> 0:08:58.6
+You know, we sort of tell, we give away our hand
+
+0:08:58.6 --> 0:09:01.1
+when we're exposing all of our payments.
+
+0:09:01.1 --> 0:09:04.1
+So whether it's your concern about like growing
+
+0:09:04.1 --> 0:09:06.2
+kind of surveillance capitalism in the West
+
+0:09:06.2 --> 0:09:09.2
+or the more mutant version of that,
+
+0:09:09.2 --> 0:09:11.1
+which takes place under dictatorships
+
+0:09:11.1 --> 0:09:14.6
+where governments are not only spying on your payments
+
+0:09:14.6 --> 0:09:19.4
+but also using your payments to start to shape your behavior.
+
+0:09:19.5 --> 0:09:26.1
+And based on your payments, you know, providing incentives and disincentives for you to become more loyal to the government.
+
+0:09:26.1 --> 0:09:28.9
+So in China, this is done with this idea of social credit.
+
+0:09:28.9 --> 0:09:34.9
+So depending on what you do with your payments, you get certain benefits or you get penalized in different ways.
+
+0:09:34.9 --> 0:09:40.5
+So regardless of whether you're fighting surveillance capitalism or the surveillance state,
+
+0:09:40.5 --> 0:09:49.4
+there is a need, I would say, a moral need and a practical need for us to have like a private payment in our lives.
+
+0:09:49.4 --> 0:10:01.4
+Sure. I mean, you admit that, you know, ads here are relatively harmless. Could you dive in a little bit more into China's process and how they're a little more harmful and like the social credit system?
+
+0:10:01.4 --> 0:10:14.4
+Yeah. What I mean by that is like, when your dad, let's say when, when, when I make a payment to you or when you buy something at a store, using, you know, a payment processor of some kind.
+
+0:10:14.4 --> 0:10:18.8
+serve some kind. And you know what, like I think we need to pause a moment and just appreciate
+
+0:10:18.8 --> 0:10:23.7
+what cash does in our society. Oh yeah. You know, like look, when you withdraw cash from
+
+0:10:23.7 --> 0:10:29.9
+an ATM, okay fine, your bank knows that you know you withdrew X amount on on X day. That's
+
+0:10:29.9 --> 0:10:34.1
+it. They don't know anything else. So there's no way for a government to track what you do
+
+0:10:34.1 --> 0:10:38.0
+with that. And then you can go use that cash and buy various things with it. And you're
+
+0:10:38.0 --> 0:10:42.5
+not being a criminal, not being a bad person, you're just protecting your financial privacy.
+
+0:10:42.5 --> 0:10:49.3
+And I think people are underestimating that kind of value that cash brings.
+
+0:10:49.3 --> 0:10:52.2
+And I would certainly encourage people to use cash while they can.
+
+0:10:52.2 --> 0:10:55.3
+It's just we have to understand that cash is disappearing on our planet.
+
+0:10:55.3 --> 0:11:02.9
+And only 8% it is estimated of all daily financial transactions are done with paper, metal money,
+
+0:11:02.9 --> 0:11:04.7
+almost everything's digital these days.
+
+0:11:04.7 --> 0:11:09.2
+So we're clearly headed in a direction where people who are being born now are not going
+
+0:11:09.2 --> 0:11:13.5
+use paper money meaningfully in their lives. Unfortunately, they're just not going to have that
+
+0:11:13.5 --> 0:11:20.3
+option. Both governments and companies are pushing for a all digital financial system because it's
+
+0:11:20.3 --> 0:11:27.7
+easier for them to make more money and have more control. So that is a good bridge just getting
+
+0:11:27.7 --> 0:11:32.2
+into what's happening in China. So the Chinese government is kind of accelerating the transition
+
+0:11:32.2 --> 0:11:39.2
+to cashlessness. And in major urban cities in China today, in big metropolitan areas,
+
+0:11:41.2 --> 0:11:46.5
+everything is done using, again, this super app called WeChat, which dominates your phone.
+
+0:11:46.5 --> 0:11:52.0
+It's kind of like an operating system. It's more than just an app. It has all the conceivable apps
+
+0:11:52.0 --> 0:11:57.6
+you could have in the West, like everything from Uber to Amazon to Netflix to your banking account,
+
+0:11:57.6 --> 0:12:06.0
+to your maps, to your messaging, to your Snapchat, to your like shopping things like all of it is
+
+0:12:06.0 --> 0:12:12.0
+just like in one. Wow. And it's super convenient, right? Like we always talk about this trade-off
+
+0:12:12.0 --> 0:12:17.6
+between privacy and rights and convenience and this is that taken to the extreme. And because the
+
+0:12:17.6 --> 0:12:23.0
+information environment in China is so heavily censored, dissent against this is not really heard
+
+0:12:23.0 --> 0:12:27.7
+about and people are like, well, of course I want this, this is great. I mean, if we
+
+0:12:27.7 --> 0:12:32.2
+chat like so much more evolved as a software than anything we have, like let's say in the
+
+0:12:32.2 --> 0:12:37.8
+United States, like it's so much more convenient and powerful, right? But what you've done
+
+0:12:37.8 --> 0:12:44.4
+by like allowing all of your activity to be sort of just like vacuumed up by one service
+
+0:12:44.4 --> 0:12:51.5
+provider is help build the most staggering surveillance mechanism in human history.
+
+0:12:51.5 --> 0:12:54.6
+So more than a billion people use this app every day.
+
+0:12:54.6 --> 0:12:59.8
+And there's advanced sort of big data analysis or what some people call AI, which is starting
+
+0:12:59.8 --> 0:13:08.8
+to be used to supplement humans sort of spies and sensors so that there's like real time
+
+0:13:08.8 --> 0:13:10.6
+surveillance and censorship.
+
+0:13:10.6 --> 0:13:17.9
+So for example, like, you know, when a famous Chinese dissident dies or something like that,
+
+0:13:17.9 --> 0:13:21.3
+like their name and any other construct of how you would put their name together is like
+
+0:13:21.3 --> 0:13:26.8
+immediately censored. And in WeChat, you don't even know. So it used to tell you, apparently,
+
+0:13:26.8 --> 0:13:31.0
+several years ago, when you would send a message through, like let's say about Tiananmen Square,
+
+0:13:31.0 --> 0:13:36.2
+some other provocative thing in China. It would basically tell you that, and this goes for people
+
+0:13:36.2 --> 0:13:41.0
+who use it abroad too. There's two kinds of WeChat, right? There's the WeChat you get as a Chinese
+
+0:13:41.0 --> 0:13:46.5
+citizen from Chinese App Stores, and then there's the kind you get from if you're downloading it
+
+0:13:46.5 --> 0:13:47.5
+in a broad, right?
+
+0:13:47.5 --> 0:13:48.5
+Sure, yeah.
+
+0:13:48.5 --> 0:13:53.5
+And either way, it used to have some sort of error message if it didn't go through due
+
+0:13:53.5 --> 0:13:54.5
+to the content.
+
+0:13:54.5 --> 0:13:55.5
+But now it's like-
+
+0:13:55.5 --> 0:13:57.5
+It doesn't even let you know.
+
+0:13:57.5 --> 0:13:59.7
+Yeah, you just don't know.
+
+0:13:59.7 --> 0:14:02.8
+And the craziest part is that the surveillance is not just messaging.
+
+0:14:02.8 --> 0:14:05.2
+It's not just like if you spell out a word.
+
+0:14:05.2 --> 0:14:08.8
+They're now doing real-time image and voice-based.
+
+0:14:08.8 --> 0:14:09.8
+So I'll give you an example.
+
+0:14:09.8 --> 0:14:11.8
+my friend showed me.
+
+0:14:11.2 --> 0:14:16.2
+Chinese friend of mine showed me this image that her uncle sent her and her uncle sent this she has again
+
+0:14:16.2 --> 0:14:19.4
+She has two wee chat apps because she's like back and forth between the u.s
+
+0:14:19.4 --> 0:14:21.0
+And Beijing
+
+0:14:21.0 --> 0:14:26.1
+And it's like a picture of a bunch of flower petals, but they're arranged in a certain way where there's like
+
+0:14:26.6 --> 0:14:30.8
+In China the Tiananmen Square is called 64 the 64 incident
+
+0:14:31.4 --> 0:14:37.5
+So there's like four four petals and six petals and eight petals and nine petals and and if you actually just look at it
+
+0:14:37.5 --> 0:14:41.6
+it symbolizes 6489, it symbolizes the day for Tiananmen.
+
+0:14:41.6 --> 0:14:45.6
+So this was shared to her by her uncle in early June.
+
+0:14:45.6 --> 0:14:47.7
+And because she received that message,
+
+0:14:47.7 --> 0:14:49.2
+she didn't do anything.
+
+0:14:49.2 --> 0:14:51.4
+Her account was disabled.
+
+0:14:51.4 --> 0:14:53.6
+So part of that has to do with the fact
+
+0:14:53.6 --> 0:14:58.3
+that her uncle is being watched and was a student protester
+
+0:14:58.3 --> 0:14:59.5
+back then, et cetera.
+
+0:14:59.5 --> 0:15:02.2
+But still, the fact that it's not just images, it's not
+
+0:15:02.2 --> 0:15:03.3
+just messages.
+
+0:15:03.3 --> 0:15:05.7
+Text, it's also image-based, it's kind of crazy.
+
+0:15:05.7 --> 0:15:07.5
+And then the next level is even crazier.
+
+0:15:07.5 --> 0:15:12.4
+So you can just be like talking to your friends
+
+0:15:12.4 --> 0:15:14.4
+or having a phone conversation.
+
+0:15:14.4 --> 0:15:17.4
+And that's being like live.
+
+0:15:17.4 --> 0:15:19.0
+The monitored, basically.
+
+0:15:19.0 --> 0:15:22.0
+That content is being live monitored and transcribed.
+
+0:15:22.0 --> 0:15:22.9
+Wow.
+
+0:15:22.9 --> 0:15:24.4
+And being live censored.
+
+0:15:24.4 --> 0:15:26.9
+So it's pretty extraordinary.
+
+0:15:26.9 --> 0:15:30.8
+So the Chinese system knows a lot more about you
+
+0:15:30.8 --> 0:15:33.8
+than just the basics.
+
+0:15:33.8 --> 0:15:36.8
+So you can start to understand that they are gaining
+
+0:15:36.8 --> 0:15:40.0
+a real time kind of picture of what all citizens are doing.
+
+0:15:40.0 --> 0:15:43.0
+And with increased, again, with increased capabilities
+
+0:15:43.0 --> 0:15:46.1
+due to big data analysis and increased sort of number
+
+0:15:46.1 --> 0:15:49.5
+crunching technology, increased quote unquote AI technology.
+
+0:15:49.5 --> 0:15:54.0
+They're better able to create this digital footprint of you.
+
+0:15:54.0 --> 0:15:56.2
+And that's really what Big Brother is all about
+
+0:15:56.2 --> 0:16:01.1
+is gaining as good of an understanding about you as possible.
+
+0:16:01.1 --> 0:16:02.8
+And you all know, Harari, the historian,
+
+0:16:02.8 --> 0:16:03.8
+to wrote Sapiens.
+
+0:16:03.8 --> 0:16:07.5
+And he often talks about this, that these algorithms, they know you better than you know
+
+0:16:07.5 --> 0:16:08.5
+yourself.
+
+0:16:08.5 --> 0:16:14.1
+Like even like in the consumerist society here in the West, we sit and we argue about
+
+0:16:14.1 --> 0:16:18.1
+like, you know, with your wife, maybe your husband about like what movie you want to watch.
+
+0:16:18.1 --> 0:16:20.9
+And it's like Netflix already knows, you know, Netflix is already going to tell you, you don't
+
+0:16:20.9 --> 0:16:21.9
+need to argue about it.
+
+0:16:21.9 --> 0:16:23.5
+We're like, what do we want to eat tonight?
+
+0:16:23.5 --> 0:16:25.8
+Well, like I'm pretty sure Forskour already knows that.
+
+0:16:25.8 --> 0:16:31.8
+So he's sort of jokingly, you know, pointing this out, but like, but it has a serious underside
+
+0:16:31.8 --> 0:16:37.9
+to it. And in China, when you're not just distributed across a lot of different companies and
+
+0:16:37.9 --> 0:16:44.9
+a lot of different apps and where in a place like America, companies can get in trouble,
+
+0:16:44.9 --> 0:16:49.7
+they can get sued and they can get shut down and they can get fined for consumer data protection
+
+0:16:49.7 --> 0:16:55.7
+breaches, right? We do have consumer protection laws here, etc. Those don't exist in China
+
+0:16:55.7 --> 0:16:59.6
+in the same way. Companies don't have to be careful about that sort of thing and they
+
+0:16:59.6 --> 0:17:00.6
+they can just run rampant.
+
+0:17:00.6 --> 0:17:02.6
+So what you're seeing in China is like what happens
+
+0:17:02.6 --> 0:17:05.4
+if there's no rules regarding privacy or user data.
+
+0:17:05.4 --> 0:17:07.8
+And that's like these like two or three
+
+0:17:07.8 --> 0:17:09.6
+giant behemoth companies,
+
+0:17:09.6 --> 0:17:12.2
+which you have like this uncanny,
+
+0:17:12.2 --> 0:17:16.1
+like almost like, almost like supernatural ability
+
+0:17:16.1 --> 0:17:19.7
+to like predict what Chinese citizens are gonna do,
+
+0:17:19.7 --> 0:17:20.8
+you know, every day.
+
+0:17:20.8 --> 0:17:24.2
+And what they start to do is now that they know that
+
+0:17:25.2 --> 0:17:28.6
+they start to provide carrots and sticks
+
+0:17:28.6 --> 0:17:34.2
+incentives or disincentives. So for example, if you buy diapers, you get your score, your
+
+0:17:34.2 --> 0:17:39.3
+citizen score or your social credit score, which is kind of like a social, it's sort of like a
+
+0:17:39.3 --> 0:17:44.9
+credit score in America, except it includes your friend's circle and your behavior and your payments
+
+0:17:44.9 --> 0:17:50.6
+and your ethnicity. Oh my god. Your gender and all these different things like it really includes
+
+0:17:50.6 --> 0:17:54.3
+like a whole picture of you, not just whether you're paying your bills back on time and how much debt
+
+0:17:54.3 --> 0:17:55.3
+that you have.
+
+0:17:55.3 --> 0:17:56.4
+They're social credit score.
+
+0:17:56.4 --> 0:17:58.6
+If you buy diapers, actually, in some instances,
+
+0:17:58.6 --> 0:18:01.4
+goes up because they want to encourage family life, right?
+
+0:18:01.4 --> 0:18:02.4
+Procreation.
+
+0:18:02.4 --> 0:18:05.9
+If you buy cigarettes or alcohol, it may go down, right?
+
+0:18:05.9 --> 0:18:09.0
+And that's just like a basic example.
+
+0:18:09.0 --> 0:18:10.5
+Like a moral score.
+
+0:18:10.5 --> 0:18:11.5
+Exactly.
+
+0:18:11.5 --> 0:18:12.3
+A moral score.
+
+0:18:12.3 --> 0:18:13.2
+Exactly.
+
+0:18:13.2 --> 0:18:14.5
+The Chinese Communist Party is trying to impose
+
+0:18:14.5 --> 0:18:15.7
+like a morality score.
+
+0:18:15.7 --> 0:18:17.7
+So if you lead a good life and you never get in trouble
+
+0:18:17.7 --> 0:18:20.2
+and you never send any problematic messages
+
+0:18:20.2 --> 0:18:22.6
+to family or friends, and you essentially self-sensor
+
+0:18:22.6 --> 0:18:30.0
+completely to the point of like not even really thinking about ever challenging the government. That's how totally, you know, controlled and then surveilled you are.
+
+0:18:30.4 --> 0:18:37.4
+Then you might have a good score and you can get good loans and good rates on loans. You can get fast track visas. You can send your kids to good schools, etc.
+
+0:18:37.8 --> 0:18:45.6
+So you'd be like a good citizen. There's so much to be gained there. There's a lot to be locked. Yeah, and there's a lot to be lost if you're a bad citizen.
+
+0:18:45.6 --> 0:18:47.0
+So I was reminded of this.
+
+0:18:47.0 --> 0:18:48.7
+I mean, this is something that dictatorships have always
+
+0:18:48.7 --> 0:18:50.6
+tried to do throughout history.
+
+0:18:50.6 --> 0:18:53.1
+This has roots in what Mao did in China, where
+
+0:18:53.1 --> 0:18:56.0
+he set up like spies in different communities and villages
+
+0:18:56.0 --> 0:18:56.6
+and neighborhoods.
+
+0:18:56.6 --> 0:18:59.9
+And the Castro regime in Cuba did the same thing.
+
+0:18:59.9 --> 0:19:03.0
+And of course, this was really popular during the Soviet Union.
+
+0:19:03.0 --> 0:19:06.2
+There's an incredible film about this.
+
+0:19:06.5 --> 0:19:15.5
+That takes place in Stasi, Germany. I'm just pulling up the name of the film right now because it's an incredible thing for your listeners to check out.
+
+0:19:16.5 --> 0:19:23.5
+It's called The Lives of Others. And it's directed by Florian Thunner-Smark. It's an incredible movie.
+
+0:19:23.5 --> 0:19:32.5
+And there's just one scene where there's this guy in his job is to spy on people. And apparently during like the like early 80s, mid 80s, you know, East German Stasi regime,
+
+0:19:32.5 --> 0:19:39.6
+regime, there's like it was like the most surveilled population per capita in history,
+
+0:19:39.6 --> 0:19:46.2
+like one out of every 50 people was a spy, right? So that's like almost on par with like North Korea
+
+0:19:46.2 --> 0:19:50.8
+today or something like that. So basically there's a sky and you know without getting anything
+
+0:19:50.8 --> 0:19:56.0
+away there's this scene where he's kind of just like watching and listening to this family and
+
+0:19:56.0 --> 0:20:01.9
+you know a decision is made based on their conversation to like you know prevent that person from getting
+
+0:20:01.9 --> 0:20:04.2
+into a particular school, let's say.
+
+0:20:04.2 --> 0:20:05.4
+And this is something that happens
+
+0:20:05.4 --> 0:20:08.5
+in many different dictatorships, and it always will happen,
+
+0:20:08.5 --> 0:20:11.9
+but it's being augmented by technology now, right?
+
+0:20:11.9 --> 0:20:14.1
+So the same kinds of technology
+
+0:20:14.1 --> 0:20:16.5
+that are allowing companies to target you immediately
+
+0:20:16.5 --> 0:20:18.7
+would add that same spooky,
+
+0:20:18.7 --> 0:20:20.8
+like that sort of cross what Eric Schmidt calls
+
+0:20:20.8 --> 0:20:22.5
+the creepy line.
+
+0:20:22.5 --> 0:20:25.7
+That same kind of technology is being used
+
+0:20:25.7 --> 0:20:28.1
+to socially engineer a population of people
+
+0:20:28.1 --> 0:20:30.6
+who will never dissent for criticize their government.
+
+0:20:30.6 --> 0:20:37.2
+And this is like the best fast track way to like steal people's freedoms and sovereignty and cement a dictatorship.
+
+0:20:37.7 --> 0:20:43.8
+And that's as a human rights activist something we need to fight with everything we have, right?
+
+0:20:44.1 --> 0:20:44.6
+Right.
+
+0:20:44.8 --> 0:20:48.0
+So I'm worried about the slippery slope where it takes us.
+
+0:20:48.2 --> 0:20:53.2
+This isn't some Black Mirror episode what I've described is literally what's happening in China today,
+
+0:20:53.2 --> 0:20:57.2
+whereby so much so that a friend of mine, again, another Chinese friend of mine,
+
+0:20:57.2 --> 0:21:03.3
+she was in China recently and one of her friends who's Chinese was connected on
+
+0:21:03.3 --> 0:21:09.3
+WeChat to someone who was arrested for smoking pot, okay, which is certainly a crime in China.
+
+0:21:09.3 --> 0:21:17.3
+And you know, like about it, well, you know, it's, it's, let's just, I'm just using a very
+
+0:21:17.3 --> 0:21:24.4
+harmless example, let's say. So, so a day later, like a bunch of plays, plainclothes, police came
+
+0:21:24.4 --> 0:21:31.5
+to her office and apprehended her actually and and and seized her and disappeared her for like two
+
+0:21:31.5 --> 0:21:38.5
+weeks or something like that. Wow. And when she came back, her she basically told her friends that
+
+0:21:38.5 --> 0:21:44.3
+her her her social credit score had been basically destroyed. She was she was no longer able to take
+
+0:21:44.3 --> 0:21:50.3
+out a loan or travel or by a train ticket and and she was sort of in like financial purgatory.
+
+0:21:50.3 --> 0:21:56.0
+So again, this is what the regime will do to you. If it considers you a miscreant or a
+
+0:21:56.0 --> 0:21:59.1
+troublemaker, right? Wow, over something just so harmless.
+
+0:22:00.2 --> 0:22:05.3
+Yeah, well, and you can imagine what they would do to you if you actually protested against
+
+0:22:05.3 --> 0:22:13.6
+the regime or try to push for reform in any meaningful way. So again, and payments are such
+
+0:22:13.6 --> 0:22:17.5
+a critical part of this, right? The fact that your payments are not private in China, the
+
+0:22:17.5 --> 0:22:22.7
+the fact that your payments are all controlled by one entity essentially, or two entities,
+
+0:22:22.7 --> 0:22:27.6
+and the government has total control and surveillance over those things has led to that
+
+0:22:27.6 --> 0:22:29.1
+kind of society.
+
+0:22:29.1 --> 0:22:32.9
+Wherever you are, if you're not in China, we need to make sure we don't go down that
+
+0:22:32.9 --> 0:22:37.3
+road if you believe in human rights and freedom.
+
+0:22:37.3 --> 0:22:42.7
+That's why even though these things seem harmless today in this surveillance capitalism society,
+
+0:22:42.7 --> 0:22:47.1
+where you go into a store and you buy something and get hit for an ad a few minutes later,
+
+0:22:47.1 --> 0:22:54.2
+a presage of something that we don't want. That's a preliminary symptom of a society that we don't
+
+0:22:54.2 --> 0:23:01.1
+want to go down that road too much further. And really, the only way to be able to do that
+
+0:23:02.0 --> 0:23:07.8
+is to not have a centralized payment processor. Meaning, when you digitally transact with someone
+
+0:23:07.8 --> 0:23:11.8
+assuming we're going to leave the cash society and go to the cashless society,
+
+0:23:11.8 --> 0:23:16.9
+we chat is the ultimate end-game payment processor because it's just so good it's sucking up all
+
+0:23:16.9 --> 0:23:18.6
+all of your data.
+
+0:23:18.6 --> 0:23:21.2
+And it's like the only game in town pretty much.
+
+0:23:21.2 --> 0:23:26.7
+But in the West, we have to understand that all payment
+
+0:23:26.7 --> 0:23:28.6
+processors are security holes.
+
+0:23:28.6 --> 0:23:34.3
+So anytime you do a transaction digitally,
+
+0:23:34.3 --> 0:23:37.5
+your transaction is being, the data on that transaction
+
+0:23:37.5 --> 0:23:40.9
+is being sucked up and held by at least one third party,
+
+0:23:40.9 --> 0:23:42.5
+but usually two, three, or four.
+
+0:23:42.5 --> 0:23:45.4
+If you think about, we'll think about making a payment.
+
+0:23:45.4 --> 0:23:48.0
+I mean, who's involved and you just using a credit card
+
+0:23:48.0 --> 0:23:49.6
+to buy something on the internet?
+
+0:23:49.6 --> 0:23:50.9
+Like at least...
+
+0:23:50.8 --> 0:23:54.7
+Visa or MasterCard, the underlying credit card, right?
+
+0:23:54.7 --> 0:23:58.2
+And then the bank, maybe Chase.
+
+0:23:58.2 --> 0:24:00.7
+And then maybe there's like a stripe
+
+0:24:00.7 --> 0:24:02.9
+or like a PayPal or something like that.
+
+0:24:02.9 --> 0:24:07.0
+And then there's the other person's bank.
+
+0:24:07.0 --> 0:24:11.2
+So oftentimes when you, or a company, right?
+
+0:24:11.2 --> 0:24:13.7
+If you're buying it through like an Amazon.
+
+0:24:13.7 --> 0:24:15.6
+So there could be as many as three to five
+
+0:24:15.6 --> 0:24:17.8
+to six different intermediaries
+
+0:24:17.8 --> 0:24:19.5
+between you and the person you're paying, right?
+
+0:24:19.5 --> 0:24:22.0
+in the digital society, right?
+
+0:24:22.0 --> 0:24:25.0
+And all of those people can, you know,
+
+0:24:25.0 --> 0:24:29.2
+read and learn about your transaction
+
+0:24:29.2 --> 0:24:31.7
+and start to like understand, you know,
+
+0:24:31.7 --> 0:24:33.6
+who you are and what your profile is.
+
+0:24:33.6 --> 0:24:34.6
+And we live in this world today
+
+0:24:34.6 --> 0:24:36.9
+where we all have these like centralized profiles, right?
+
+0:24:36.9 --> 0:24:38.6
+Which are tied together by email addresses
+
+0:24:38.6 --> 0:24:40.1
+and phone numbers and addresses, right?
+
+0:24:40.1 --> 0:24:43.0
+So we're just like sitting ducks here.
+
+0:24:43.0 --> 0:24:44.8
+So obviously when I made that transaction
+
+0:24:44.8 --> 0:24:48.2
+in the dog food store like Chase knew that it was me,
+
+0:24:48.2 --> 0:24:53.3
+not like some other person. And I have this big profile that it's been accumulating on
+
+0:24:53.3 --> 0:25:04.2
+me and it can sell that data to some company which then bought out on Twitter, etc. So
+
+0:25:04.2 --> 0:25:08.6
+there's a lot here and it's not just the social media companies fault. It's the bank's fault
+
+0:25:08.6 --> 0:25:13.4
+and it's the system's fault. So what we need to do is figure out, is there a way to do a
+
+0:25:13.4 --> 0:25:19.0
+digital transaction without a centralized payment processor. And until 2009, there wasn't a way to
+
+0:25:19.0 --> 0:25:24.6
+do that. That was inconceivable. But that was the problem that Satoshi Nakamoto solved.
+
+0:25:24.6 --> 0:25:31.8
+So Bitcoin is the way to send a digital payment without a centralized payment processor. It is a
+
+0:25:31.8 --> 0:25:38.4
+way of decentralizing the payment processing mechanism. And while that was done originally,
+
+0:25:38.4 --> 0:25:41.9
+I think if you read the white paper in whatever way you want to read it,
+
+0:25:41.9 --> 0:25:45.8
+it obviously was to create an alternative to central banking, right?
+
+0:25:45.8 --> 0:25:49.2
+And it's just to remove the power of the government from the,
+
+0:25:49.2 --> 0:25:51.1
+the creation and distribution of money.
+
+0:25:51.3 --> 0:25:55.0
+However, like what, what could be an equally important effect,
+
+0:25:55.8 --> 0:26:00.0
+uh, ripple effect of, of creating decentralized money is,
+
+0:26:00.0 --> 0:26:04.7
+is the fact that there's no longer, uh, at least on, on, on base layer Bitcoin,
+
+0:26:05.2 --> 0:26:09.2
+there's no longer like companies that are in the middle, you know, it disintermediates.
+
+0:26:09.2 --> 0:26:11.6
+So there's no longer like these financial middle men.
+
+0:26:11.6 --> 0:26:13.6
+between you and the person you're paying.
+
+0:26:13.6 --> 0:26:16.2
+So there's like way less opportunity to spy on you.
+
+0:26:16.2 --> 0:26:20.4
+And you add that to the fact that Bitcoin is pseudonymous.
+
+0:26:20.4 --> 0:26:22.5
+It gives you a little bit more privacy
+
+0:26:22.5 --> 0:26:24.2
+than the existing financial system.
+
+0:26:25.1 --> 0:26:27.8
+Certainly, if a government wants to use
+
+0:26:27.8 --> 0:26:30.3
+a lot of resources they can do, a chain analysis
+
+0:26:30.3 --> 0:26:32.4
+and look at the blockchain and figure out
+
+0:26:32.4 --> 0:26:34.2
+based on deduction and a bunch of other things,
+
+0:26:34.2 --> 0:26:35.2
+that kind of who you are,
+
+0:26:35.2 --> 0:26:36.3
+especially if you're not careful
+
+0:26:36.3 --> 0:26:38.4
+with your Bitcoin operational security.
+
+0:26:38.4 --> 0:26:40.7
+But at least it gives us a start, right?
+
+0:26:40.7 --> 0:26:46.0
+So I say my essay that Bitcoin is the substrate for a private money network.
+
+0:26:46.0 --> 0:26:53.4
+Now, the folks who created, there's many, there's dozens of people who've been taking this idea
+
+0:26:53.4 --> 0:26:57.8
+of something like a private payment network on top of Bitcoin.
+
+0:26:57.8 --> 0:27:03.2
+But the folks working on Lightning today kind of take that ability is that further where
+
+0:27:03.2 --> 0:27:10.2
+you can have this settlement network, the Bitcoin-based layer, which ultimately allows
+
+0:27:10.2 --> 0:27:14.9
+people to transact without a middle person, like a third party.
+
+0:27:14.9 --> 0:27:17.1
+And it allows us to have instant payments.
+
+0:27:17.1 --> 0:27:20.1
+It allows us to have voluminous amounts of payments.
+
+0:27:20.1 --> 0:27:22.5
+It allows us to have even more privacy, right?
+
+0:27:22.5 --> 0:27:26.2
+So by nature of its design, the lighting network
+
+0:27:26.2 --> 0:27:30.7
+uses a sort of an onion routing encryption mechanism
+
+0:27:30.7 --> 0:27:34.1
+similar to the Tor network, where your payment
+
+0:27:34.1 --> 0:27:37.9
+is done through a series of hops through third parties that
+
+0:27:37.9 --> 0:27:40.5
+don't know anything about each other.
+
+0:27:40.5 --> 0:27:44.1
+So it's like if I'm sending a lightning payment to you,
+
+0:27:44.1 --> 0:27:45.4
+it doesn't go just to you.
+
+0:27:45.4 --> 0:27:46.8
+It goes through a bunch of other people.
+
+0:27:46.8 --> 0:27:52.1
+And due to the way that the onion routing works,
+
+0:27:52.1 --> 0:27:53.8
+these layers of encryption come off
+
+0:27:53.8 --> 0:27:55.9
+kind of like as layers of an onion,
+
+0:27:55.9 --> 0:27:59.1
+so that the person at the end may know everything
+
+0:27:59.1 --> 0:28:00.7
+about the thing they've received,
+
+0:28:00.7 --> 0:28:03.2
+but the people who helped get it there,
+
+0:28:03.2 --> 0:28:05.4
+they can't see what's in the package.
+
+0:28:05.4 --> 0:28:07.2
+They don't know anything about it.
+
+0:28:07.2 --> 0:28:08.7
+they're just kind of passed throughs.
+
+0:28:08.7 --> 0:28:10.8
+So essentially we're still talking about.
+
+0:28:10.8 --> 0:28:12.1
+Pretty brilliant design.
+
+0:28:12.1 --> 0:28:13.0
+Right.
+
+0:28:13.0 --> 0:28:13.8
+So essentially we're still talking about
+
+0:28:13.8 --> 0:28:15.1
+multiple parties involved,
+
+0:28:15.1 --> 0:28:17.6
+but we're encrypting that relationship
+
+0:28:17.6 --> 0:28:20.0
+to improve the privacy between those parties.
+
+0:28:20.0 --> 0:28:21.4
+Yeah, I mean, I'm still like,
+
+0:28:21.4 --> 0:28:23.8
+think of it this way, let's be practical.
+
+0:28:23.8 --> 0:28:25.5
+I go walk in the dog food store.
+
+0:28:25.5 --> 0:28:29.8
+And I use my phone and I have a lightning wallet on it.
+
+0:28:29.8 --> 0:28:33.3
+Like let's say this is like in a year when some of this tech is like more mainstream,
+
+0:28:33.3 --> 0:28:34.3
+or maybe in two years.
+
+0:28:34.3 --> 0:28:38.6
+I try to, I try to flesh this out in a timeframe in my essay.
+
+0:28:39.0 --> 0:28:46.7
+Like let's say it's 2022 and I can walk into the dog goods store using a non-custodial lightning wallet,
+
+0:28:46.7 --> 0:28:50.3
+meaning like I've sent some Bitcoin to a wallet on my phone.
+
+0:28:50.6 --> 0:28:54.8
+Now, you know, that Bitcoin may be able to be traced to me in some way.
+
+0:28:54.8 --> 0:29:01.8
+But hopefully I'm pretty good at operational security and I'd minimally, I've made it
+
+0:29:01.8 --> 0:29:05.6
+so that the big point is not that traceable to me, right?
+
+0:29:05.6 --> 0:29:07.4
+Like to my best works, right?
+
+0:29:07.4 --> 0:29:08.4
+Yeah, sure.
+
+0:29:08.4 --> 0:29:12.3
+I've maximized privacy on that aspect.
+
+0:29:12.3 --> 0:29:17.1
+But then when I make that lightning transaction, the idea is that hopefully the merchant, Petfood
+
+0:29:17.1 --> 0:29:21.8
+Express or whatever, will have their own lightning wallet and they'll just receive the lightning
+
+0:29:21.8 --> 0:29:23.5
+from me and it'll happen immediately.
+
+0:29:23.5 --> 0:29:25.5
+I like it because it's freaking cheap.
+
+0:29:25.5 --> 0:29:27.0
+Like there's no fees, right?
+
+0:29:27.0 --> 0:29:27.8
+Sure.
+
+0:29:27.8 --> 0:29:31.4
+Essentially no fees and it's immediate and it's final
+
+0:29:31.4 --> 0:29:33.9
+and there's like no returns or any of that stuff.
+
+0:29:33.9 --> 0:29:36.6
+So I think merchants will really like this thing.
+
+0:29:38.5 --> 0:29:41.0
+And I'll just like beep in or whatever.
+
+0:29:41.0 --> 0:29:43.6
+You know, I'll beep in, I'll pay the invoice
+
+0:29:43.6 --> 0:29:44.9
+and I'll leave, right?
+
+0:29:44.9 --> 0:29:49.0
+And like, Head Food Express won't see, you know,
+
+0:29:49.0 --> 0:29:52.7
+anything about me or my home address or my eye color,
+
+0:29:52.7 --> 0:29:57.2
+my weight or whatever, they'll just see the fact that I've paid an invoice, right?
+
+0:29:57.2 --> 0:30:00.0
+It's like literally like using cash, right?
+
+0:30:00.0 --> 0:30:04.6
+And now, you know, and then you can see how this would really help us by big brother in
+
+0:30:04.6 --> 0:30:09.8
+the surveillance state because they no longer, you know, first of all, there is no financial
+
+0:30:09.8 --> 0:30:10.8
+intermediary.
+
+0:30:10.8 --> 0:30:12.7
+There is no payment processor that helps.
+
+0:30:12.7 --> 0:30:16.7
+It's literally just me and the merchant and it's like a bare asset.
+
+0:30:16.7 --> 0:30:18.0
+It's like paying with cash.
+
+0:30:18.0 --> 0:30:22.6
+There's no opportunity for someone to exploit that transaction and then sell advertising.
+
+0:30:22.6 --> 0:30:26.1
+to me. The advertisement industry is not going anywhere, but it's just going to have
+
+0:30:26.1 --> 0:30:32.4
+to adapt to a different kind of digital climate, right? Now, this is obviously for civil liberties,
+
+0:30:32.4 --> 0:30:36.1
+people very, there's a prospect of doing this is pretty exciting. I think there's a couple
+
+0:30:36.1 --> 0:30:40.6
+big obstacles that I try to get at in the piece. And I think the main one being probably,
+
+0:30:40.6 --> 0:30:47.9
+at least in the near term, is like, so what the hell is Petrouxpress going to do with a
+
+0:30:47.9 --> 0:30:52.2
+bunch of stats that it's stacked during the day from lightning transactions, right?
+
+0:30:52.2 --> 0:30:53.8
+So what are they going to do?
+
+0:30:53.8 --> 0:30:56.8
+So there's a couple of things they could do.
+
+0:30:56.8 --> 0:31:01.6
+They could settle from lightning back
+
+0:31:01.6 --> 0:31:04.2
+through Bitcoin into fiat money once a day,
+
+0:31:04.2 --> 0:31:06.5
+once every couple of days to minimize volatility.
+
+0:31:06.5 --> 0:31:08.8
+They could do that.
+
+0:31:08.8 --> 0:31:12.4
+They could also do it even faster, potentially using something
+
+0:31:12.4 --> 0:31:16.1
+like Blockstream's Liquid Network.
+
+0:31:16.1 --> 0:31:18.7
+So you could easily see a future where
+
+0:31:18.7 --> 0:31:23.9
+A lot of merchants are part of some sort of federated side
+
+0:31:23.9 --> 0:31:29.0
+chain that has assets like LBTC, which would allow them
+
+0:31:29.0 --> 0:31:32.0
+to immediately send and receive confidential amounts
+
+0:31:32.0 --> 0:31:33.5
+of money to each other.
+
+0:31:33.5 --> 0:31:35.9
+So I've started to really understand the appeal of this.
+
+0:31:35.9 --> 0:31:41.4
+But basically, Petfood Express is part of this federation.
+
+0:31:41.4 --> 0:31:45.0
+They could take the lightning they've received
+
+0:31:45.0 --> 0:31:50.0
+and they could send that asset in terms of LBTC to a bank,
+
+0:31:50.2 --> 0:31:53.9
+let's say, and then the bank can just wire them
+
+0:31:53.9 --> 0:31:55.9
+a bunch of fiat money if they wanted to.
+
+0:31:55.9 --> 0:31:58.2
+So there's ways that this can work,
+
+0:31:58.2 --> 0:32:00.7
+even today where Bitcoin's quite volatile.
+
+0:32:00.7 --> 0:32:03.2
+And I think like maybe 10, 20, 30 years from now,
+
+0:32:03.2 --> 0:32:05.7
+Bitcoin's volatility reduced, it gets seriously reduced
+
+0:32:05.7 --> 0:32:09.6
+and it's fine to use as this medium of exchange.
+
+0:32:09.6 --> 0:32:12.0
+Right now, if you're worried about the volatility,
+
+0:32:12.0 --> 0:32:13.7
+there's ways to settle out of it, right?
+
+0:32:13.7 --> 0:32:15.8
+like every day, every couple of days, whatever.
+
+0:32:15.8 --> 0:32:20.8
+So that is an obstacle, something we have to consider
+
+0:32:20.8 --> 0:32:22.3
+and I don't know if you want to,
+
+0:32:22.3 --> 0:32:23.2
+you have a comment on that piece.
+
+0:32:23.2 --> 0:32:25.4
+Oh no, speaking of obstacles,
+
+0:32:25.4 --> 0:32:27.9
+you mentioned in your article that for Bitcoin to work,
+
+0:32:27.9 --> 0:32:30.6
+the community would need to make trade-offs.
+
+0:32:30.6 --> 0:32:32.0
+Can you sort of delve in on that?
+
+0:32:32.0 --> 0:32:33.1
+What you mean by those trade-offs
+
+0:32:33.1 --> 0:32:35.0
+and why those are important?
+
+0:32:35.0 --> 0:32:39.4
+What I meant with obstacles was, I think less technical,
+
+0:32:39.4 --> 0:32:41.1
+I mean, obviously there are technical obstacles,
+
+0:32:41.1 --> 0:32:43.1
+but we sort of, we seem to have a roadmap
+
+0:32:43.1 --> 0:32:45.1
+or how a lot of those are gonna get solved.
+
+0:32:45.1 --> 0:32:47.0
+I think the larger ones are with regard
+
+0:32:47.0 --> 0:32:48.8
+to the settlement and liquidity,
+
+0:32:48.8 --> 0:32:50.1
+and like, you know, does it really make sense
+
+0:32:50.1 --> 0:32:51.7
+for merchants to accept lightning from folks?
+
+0:32:51.7 --> 0:32:54.0
+And how can they effectively do business with that?
+
+0:32:54.0 --> 0:32:55.9
+So that's number one, big challenge.
+
+0:32:55.9 --> 0:32:57.6
+Number two would be like the, of course,
+
+0:32:57.6 --> 0:32:59.4
+the legal and regulatory environment.
+
+0:32:59.4 --> 0:33:02.3
+Now, what kind of gives me hope here is that again,
+
+0:33:02.4 --> 0:33:05.8
+It's not that different from a cash-based ecosystem, right?
+
+0:33:05.8 --> 0:33:09.2
+And I know there's this like global war on cash, whatever in governments are trying to
+
+0:33:09.2 --> 0:33:12.7
+get folks to go digital so that they can spy on them more easily, right?
+
+0:33:12.7 --> 0:33:17.3
+But generally speaking, I think especially in a free country and a democracy, we should
+
+0:33:17.3 --> 0:33:23.4
+be able to argue as citizens with consumer protection groups and different activist organizations
+
+0:33:23.4 --> 0:33:28.5
+and even some sympathetic companies and merchants, et cetera, that cash is a good thing.
+
+0:33:28.5 --> 0:33:30.0
+Cash is not a bad thing.
+
+0:33:30.0 --> 0:33:36.8
+And if lightning is the evolution of cash and the digital environment, then we should argue
+
+0:33:36.8 --> 0:33:39.1
+that it stands to reason that it should be accepted.
+
+0:33:39.1 --> 0:33:42.2
+And there's actually, there's an interesting technical reason why it may make sense.
+
+0:33:42.2 --> 0:33:47.0
+So look, I understand regulators are going to be concerned about instant private payments
+
+0:33:47.0 --> 0:33:48.6
+that are untraceable.
+
+0:33:48.6 --> 0:33:50.3
+I'm not an anarchist.
+
+0:33:50.3 --> 0:33:55.8
+I do understand they need to do their job with regard to catching actual bad guys, right?
+
+0:33:55.8 --> 0:34:01.0
+The thing is, the way that lightning works is that it's not super advisable and it doesn't
+
+0:34:01.0 --> 0:34:06.8
+seem to be in the future that you would store a huge amount of money on your lightning wallet.
+
+0:34:06.8 --> 0:34:08.7
+Oh, no.
+
+0:34:08.7 --> 0:34:14.0
+It's not secure, or it's less secure than Bitcoin.
+
+0:34:14.0 --> 0:34:19.1
+So it stands to reason that, at least in the near future, potentially longer than that,
+
+0:34:19.1 --> 0:34:20.9
+lightning payments will be relatively small.
+
+0:34:20.9 --> 0:34:23.4
+They'll be kind of like cash payments.
+
+0:34:23.4 --> 0:34:28.6
+It stands to reason that like lightning payments under a certain amount of money and I think
+
+0:34:28.6 --> 0:34:32.2
+the overwhelming majority of them will be under a certain amount of money just because
+
+0:34:32.2 --> 0:34:37.1
+of the nature of kind of retail transactions and paying back friends and the majority of
+
+0:34:37.1 --> 0:34:40.8
+things you would use lightning for right will be relatively small.
+
+0:34:40.8 --> 0:34:46.7
+Let's say under a number I picked $2,500 essentially based on a couple other ways that
+
+0:34:46.7 --> 0:34:49.8
+number has been used with the artificial conditions etc.
+
+0:34:49.8 --> 0:34:54.2
+I think there could be a social contract where people are like, okay, cool.
+
+0:34:54.2 --> 0:34:57.0
+Lightning transactions under $2,500 are private.
+
+0:34:57.0 --> 0:34:58.6
+They're like cash.
+
+0:34:58.6 --> 0:35:04.4
+Stuff that's over $2,500, whether it's lightning or Bitcoin base layer or like the ad money
+
+0:35:04.4 --> 0:35:10.0
+or whatever, you may have to give up some of your privacy.
+
+0:35:10.0 --> 0:35:14.3
+You may have to prove something with regard to other parts of your identity to get that
+
+0:35:14.3 --> 0:35:15.9
+sort of payment to go through.
+
+0:35:15.9 --> 0:35:19.1
+And I think people may just have to be okay with that.
+
+0:35:19.1 --> 0:35:25.6
+big ask. Yeah, I mean, it might be a big ask, but like, it's, you know, people, you know, you just
+
+0:35:25.6 --> 0:35:29.2
+have to ask yourself like, well, like what would happen if like somebody could just send like $100
+
+0:35:29.2 --> 0:35:34.7
+million instantly to somebody else like without like secretly like, you know, maybe that's a bad
+
+0:35:34.7 --> 0:35:40.6
+idea. I'm not sure. But what I'm describing by the way, no, I saw that. Well, I mean,
+
+0:35:40.6 --> 0:35:46.1
+kind of we can we can tell who meaning the Bitcoin transaction was very hard.
+
+0:35:46.1 --> 0:35:49.5
+Yeah, like $400 million or something like that.
+
+0:35:49.5 --> 0:35:55.4
+Yeah, but like people can figure out what exchange is moving, you know, they're cold storage
+
+0:35:55.4 --> 0:35:56.7
+Bitcoin somewhere else.
+
+0:35:56.7 --> 0:35:59.6
+That could be traced.
+
+0:35:59.6 --> 0:36:03.1
+What I'm basically saying though is that I think it's not just like people are going to
+
+0:36:03.1 --> 0:36:05.8
+be like, oh, I'm willing to give my privacy.
+
+0:36:05.8 --> 0:36:10.0
+It's that the way that people use lightning over the next three, four, five, six, seven,
+
+0:36:10.0 --> 0:36:14.0
+eight years, whatever will trend towards smaller payments.
+
+0:36:14.0 --> 0:36:17.1
+And therefore the regulators may not really see a problem with it.
+
+0:36:17.1 --> 0:36:18.8
+So it just might kind of work out.
+
+0:36:18.8 --> 0:36:22.3
+Like it sounds crazy, but like, but just if you think about the technical architecture
+
+0:36:22.3 --> 0:36:24.0
+that it may, it may work out.
+
+0:36:24.0 --> 0:36:28.3
+Now large Bitcoin payments like home or a car.
+
+0:36:28.3 --> 0:36:29.3
+Yeah.
+
+0:36:29.3 --> 0:36:30.3
+Yeah.
+
+0:36:30.3 --> 0:36:35.0
+I mean, like paying for tuition or buying a car or buying a house.
+
+0:36:35.0 --> 0:36:39.5
+I mean, these are all things where like the people selling the service, the people selling
+
+0:36:39.5 --> 0:36:43.5
+the home, the people selling the college education, the people selling the car could
+
+0:36:43.5 --> 0:36:50.5
+reasonably be expected to demand different kinds of identification from you. They certainly do today.
+
+0:36:50.5 --> 0:36:56.6
+So I mean I wouldn't expect that to change. I'm not proposing like a radical, radically different
+
+0:36:56.6 --> 0:37:04.6
+society. I'm just like basically arguing for the preservation of cash and just like making
+
+0:37:06.0 --> 0:37:10.8
+the equivalent of digital cash widespread so that we can prevent the rise of the surveillance
+
+0:37:10.8 --> 0:37:16.3
+state. I mean, like me having to prove my identity to buy a house or buy a car or
+
+0:37:16.3 --> 0:37:20.2
+semi-kita college or buy like some ludicrously expensive piece of art, that's
+
+0:37:20.2 --> 0:37:24.1
+that's not creating a surveillance state. What creates a surveillance state is the
+
+0:37:24.7 --> 0:37:30.9
+is the micro daily surveillance of all your live activities. Microtray. Yeah, going to buy coffee,
+
+0:37:30.9 --> 0:37:35.8
+dropping your kids off here, paying back a friend here, buying a subscription to the New York Times
+
+0:37:35.8 --> 0:37:37.4
+here buying dog treats.
+
+0:37:37.4 --> 0:37:38.6
+Well, street turtle here.
+
+0:37:38.6 --> 0:37:42.2
+Yeah, but like more than that, like small things like,
+
+0:37:42.2 --> 0:37:45.5
+I don't know, like for women, like maybe getting an abortion,
+
+0:37:45.5 --> 0:37:48.3
+things like that, you know, smaller things like,
+
+0:37:48.3 --> 0:37:51.7
+or you may want, you may want to keep those things private, right?
+
+0:37:51.7 --> 0:37:52.5
+So.
+
+0:37:52.5 --> 0:37:58.0
+Anyway, I think I cigarettes like maybe you don't want everybody to know that and yeah exactly you're buying out
+
+0:37:58.6 --> 0:38:01.4
+Nursing for some people, you know, yeah, whatever
+
+0:38:01.4 --> 0:38:06.8
+Or maybe like your favorite political magazine is embarrassing or like would get you in trouble with your employer
+
+0:38:07.4 --> 0:38:09.4
+Absolutely small payments, you know
+
+0:38:09.4 --> 0:38:14.3
+I just think you can make a good case that not only they should they be private and like from a moral sense
+
+0:38:14.7 --> 0:38:20.5
+Number one number two that that keeping them private helps us fight the surveillance state and helps us
+
+0:38:20.5 --> 0:38:22.8
+keep our digital footprints small.
+
+0:38:22.8 --> 0:38:23.6
+That's the key.
+
+0:38:23.6 --> 0:38:26.2
+We want our digital footprints to be relatively small.
+
+0:38:26.2 --> 0:38:29.3
+We don't want somebody to be able to hack into a database
+
+0:38:29.3 --> 0:38:31.5
+and find everything about us in one second.
+
+0:38:31.5 --> 0:38:34.2
+We want to really distribute our digital identity.
+
+0:38:34.2 --> 0:38:36.2
+And I've tried to paint a picture in the essay
+
+0:38:36.2 --> 0:38:37.5
+of how that might look.
+
+0:38:37.5 --> 0:38:39.4
+But number three, it would be technically
+
+0:38:39.4 --> 0:38:43.4
+and sort of technically feasible from a technical
+
+0:38:43.4 --> 0:38:44.8
+and regulatory perspective.
+
+0:38:44.8 --> 0:38:48.2
+So this is a feasible scenario, I guess,
+
+0:38:48.2 --> 0:38:49.3
+but I'm trying to paint.
+
+0:38:49.3 --> 0:38:52.6
+And it's weird that like all these folks are so concerned
+
+0:38:52.6 --> 0:38:54.8
+about surveillance capitalism, the surveillance state,
+
+0:38:54.8 --> 0:38:57.8
+I think everybody shares concern over this.
+
+0:38:57.8 --> 0:39:01.4
+Yes, so few people see like the clear roadmap
+
+0:39:01.4 --> 0:39:04.2
+is that you basically need decentralized payment processing
+
+0:39:04.2 --> 0:39:05.5
+to get this done.
+
+0:39:05.5 --> 0:39:07.6
+And we have the roadmap for that with Bitcoin and Lightning.
+
+0:39:07.6 --> 0:39:09.8
+And the fact that so few people kind of see
+
+0:39:09.8 --> 0:39:14.1
+that like the popularization of this kind of payment
+
+0:39:14.1 --> 0:39:16.3
+would really help us in this regard
+
+0:39:16.3 --> 0:39:21.0
+and should be advertised and promoted heavily in this area.
+
+0:39:21.0 --> 0:39:24.6
+So that's kind of what I'm trying to get at with the essay.
+
+0:39:24.6 --> 0:39:26.9
+Yeah, and I feel like the other side of this is,
+
+0:39:26.9 --> 0:39:29.3
+you mentioned privacy in the future
+
+0:39:29.3 --> 0:39:31.8
+might be somewhat of a luxury.
+
+0:39:31.8 --> 0:39:35.2
+We interviewed Jameson Lott for our first episode,
+
+0:39:35.2 --> 0:39:36.6
+just about the lengths that he went to
+
+0:39:36.6 --> 0:39:38.0
+a racist digital footprint,
+
+0:39:38.0 --> 0:39:40.2
+which was pretty incredible.
+
+0:39:40.2 --> 0:39:41.0
+Amazing article.
+
+0:39:41.0 --> 0:39:42.9
+Yeah, that was the opposite.
+
+0:39:42.9 --> 0:39:44.5
+Yeah, it cost him like 30 grand.
+
+0:39:44.5 --> 0:39:50.5
+Yeah, so it's already sort of a luxury, but you got to remember he was this is very different from what I'm describing
+
+0:39:50.5 --> 0:39:56.2
+He was like trying to buy a house and a car and they have his entire life completely in the dark
+
+0:39:56.2 --> 0:39:59.5
+That's not what I'm I'm not saying we need to get there. No
+
+0:40:00.0 --> 0:40:06.8
+That may be I was shifting to more of like what are you doing beyond like advocating for lightning?
+
+0:40:07.1 --> 0:40:11.1
+To increase your your privacy right right right but just that's an important point though
+
+0:40:11.1 --> 0:40:13.8
+Like it may have cost him some ridiculous amount of money
+
+0:40:13.8 --> 0:40:17.0
+to be like totally private.
+
+0:40:17.0 --> 0:40:19.9
+But the normal person just can't do that.
+
+0:40:19.9 --> 0:40:21.9
+No, but maybe the normal person can,
+
+0:40:21.9 --> 0:40:23.6
+even if they don't have a lot of money,
+
+0:40:23.6 --> 0:40:27.1
+maybe they can have, like if we can start popularizing
+
+0:40:27.1 --> 0:40:30.6
+the usage of lightning payments instead of credit cards
+
+0:40:30.6 --> 0:40:32.0
+and social media for payments.
+
+0:40:32.0 --> 0:40:33.4
+I mean, because that's really what it's gonna be.
+
+0:40:33.4 --> 0:40:35.0
+Like, are you gonna use credit cards?
+
+0:40:35.0 --> 0:40:36.8
+Well, credit cards are eventually gonna get eaten
+
+0:40:36.8 --> 0:40:38.2
+by social media companies.
+
+0:40:38.2 --> 0:40:40.8
+So it's really gonna be like, are you gonna use social media
+
+0:40:40.8 --> 0:40:43.3
+to buy things in the future in terms of retail payments
+
+0:40:43.3 --> 0:40:46.9
+small points. Or are you going to use something like lightning that's more
+
+0:40:46.9 --> 0:40:50.6
+sovereign and private? And I think there's a good chance that some social
+
+0:40:50.6 --> 0:40:54.6
+media companies actually adopt lightning. Like look obviously if you look at the
+
+0:40:54.6 --> 0:40:59.1
+square Twitter thing like there's some interesting stuff there. You know
+
+0:40:59.1 --> 0:41:02.7
+social media companies like obviously going to try and create their own money
+
+0:41:02.7 --> 0:41:07.0
+so they can like doubly benefit from not only the data surveillance but also the
+
+0:41:07.0 --> 0:41:09.7
+creation of a new currency that can compete with nation state currencies,
+
+0:41:09.7 --> 0:41:15.0
+a la Libra and probably whatever Google and Amazon are going to do. But really, this is
+
+0:41:15.0 --> 0:41:19.5
+what it comes down to is let's just make sure that these really widely available things
+
+0:41:19.5 --> 0:41:24.3
+that the average person can afford can give them some kind of privacy. But when you look
+
+0:41:24.3 --> 0:41:30.8
+at what James is doing, yeah, in addition to private payments, you need two other, we
+
+0:41:30.8 --> 0:41:36.5
+need three kinds of encryption to protect us. First and foremost, payments encryption,
+
+0:41:36.5 --> 0:41:42.2
+I think we at least have a roadmap. We have the technology to do it and it's going to be difficult,
+
+0:41:42.2 --> 0:41:47.7
+but we know what we need to do in that area, but payment encryption I think is so critically
+
+0:41:47.7 --> 0:41:54.3
+important. Communication encryption is also really important. Again, we know what we need to do.
+
+0:41:54.3 --> 0:41:59.9
+We need to popularize stuff like Signal. Even as you're seeing yesterday or today,
+
+0:41:59.9 --> 0:42:04.9
+there's noise about Facebook trying to make,
+
+0:42:05.0 --> 0:42:07.2
+basically trying to exploit more than metadata,
+
+0:42:07.2 --> 0:42:09.8
+I guess, that it can read from WhatsApp transactions.
+
+0:42:09.8 --> 0:42:12.7
+So trying to basically, yeah, I mean,
+
+0:42:12.7 --> 0:42:14.6
+basically trying to learn more about users
+
+0:42:14.6 --> 0:42:16.2
+from their WhatsApp transactions.
+
+0:42:16.2 --> 0:42:19.3
+So I need to be careful about communications encryption,
+
+0:42:19.3 --> 0:42:23.6
+but I think using more stuff like Signal,
+
+0:42:23.6 --> 0:42:25.2
+especially if you can marry these things together,
+
+0:42:25.2 --> 0:42:27.8
+like if Signal and Lightning could have a baby,
+
+0:42:27.8 --> 0:42:28.6
+that would be great.
+
+0:42:28.6 --> 0:42:29.6
+Yeah.
+
+0:42:30.3 --> 0:42:32.9
+But the third area is the most challenging,
+
+0:42:32.9 --> 0:42:34.9
+and that's like personal information.
+
+0:42:34.9 --> 0:42:38.9
+And there's a couple of different ways to address this.
+
+0:42:38.9 --> 0:42:42.0
+The first one is what I hinted in my article is essentially,
+
+0:42:42.0 --> 0:42:45.7
+like if we're just like paying for stuff using lightning
+
+0:42:45.7 --> 0:42:48.0
+and we're not disclosing a lot of our information
+
+0:42:48.0 --> 0:42:49.9
+about us when we're paying people and interacting
+
+0:42:49.9 --> 0:42:51.6
+with people in a financial sense,
+
+0:42:51.6 --> 0:42:55.2
+then the identity thing sort of becomes less important
+
+0:42:56.5 --> 0:42:58.5
+because we're not disclosing it very often.
+
+0:42:58.5 --> 0:42:59.5
+So that's kind of like one way
+
+0:42:59.5 --> 0:43:03.4
+that I think I would sort of seem seems to be reasonable
+
+0:43:03.4 --> 0:43:04.5
+to approach this idea.
+
+0:43:04.5 --> 0:43:07.0
+The second one is something that like people
+
+0:43:07.0 --> 0:43:09.6
+at like Microsoft are trying to push
+
+0:43:09.6 --> 0:43:11.4
+would like the ION platform,
+
+0:43:11.4 --> 0:43:14.7
+which would essentially be a way for you to have
+
+0:43:14.7 --> 0:43:17.7
+like a secure personal identifier that you would,
+
+0:43:17.7 --> 0:43:18.8
+I guess in their case, actually lives
+
+0:43:18.8 --> 0:43:20.3
+on the Bitcoin blockchain,
+
+0:43:20.3 --> 0:43:22.2
+but you would use it essentially as like a private key
+
+0:43:22.2 --> 0:43:25.7
+to gain access to your data and have control over it.
+
+0:43:25.7 --> 0:43:28.9
+And you'd have a choice as to where you store that.
+
+0:43:28.9 --> 0:43:33.7
+The third kind of solution or area would be what folks are trying to do with zero knowledge
+
+0:43:33.7 --> 0:43:38.5
+and encryption and cryptography, which is to me really, really important and fascinating.
+
+0:43:38.5 --> 0:43:44.1
+This idea that I could have control over my data and then choose selectively what to disclose
+
+0:43:44.1 --> 0:43:45.1
+about it to folks.
+
+0:43:45.1 --> 0:43:52.6
+I could prove my age to the bartender or the bouncer at the bar without disclosing my home
+
+0:43:52.6 --> 0:43:54.9
+address using an app, right?
+
+0:43:54.9 --> 0:43:55.9
+And they would accept that.
+
+0:43:55.9 --> 0:43:58.4
+I could like prove to an employer, you know,
+
+0:43:58.4 --> 0:44:00.9
+that I'm totally qualified to work for them
+
+0:44:00.9 --> 0:44:03.2
+or go to school at a particular university
+
+0:44:03.2 --> 0:44:04.7
+without disclosing my home address
+
+0:44:04.7 --> 0:44:07.2
+or like everything about my family.
+
+0:44:07.2 --> 0:44:08.0
+Things that they don't need.
+
+0:44:08.0 --> 0:44:10.5
+The $50 background check, right?
+
+0:44:10.5 --> 0:44:12.6
+Yeah, so this is a way of being like,
+
+0:44:12.6 --> 0:44:15.5
+hey, you know, I have all this stuff in order,
+
+0:44:15.5 --> 0:44:17.9
+I can prove it to you without disclosing it to you.
+
+0:44:17.9 --> 0:44:20.0
+Now, there are several big questions.
+
+0:44:20.0 --> 0:44:21.4
+First of all, there's just like not enough people
+
+0:44:21.4 --> 0:44:23.0
+working in that space.
+
+0:44:23.0 --> 0:44:25.9
+The math and the tech just isn't there.
+
+0:44:25.9 --> 0:44:29.0
+But second of all, it does sort of still,
+
+0:44:29.0 --> 0:44:30.8
+I don't want to say it like,
+
+0:44:30.8 --> 0:44:32.4
+keeps an old problem alive,
+
+0:44:32.4 --> 0:44:33.7
+but like at the end of the day,
+
+0:44:33.7 --> 0:44:35.9
+you're still relying on like,
+
+0:44:35.9 --> 0:44:38.0
+the classic notion of identity, right?
+
+0:44:38.0 --> 0:44:39.2
+You're just obscuring it.
+
+0:44:39.2 --> 0:44:42.8
+So you're still putting your home address
+
+0:44:42.8 --> 0:44:44.6
+and your eye color and your weight and things like that
+
+0:44:44.6 --> 0:44:46.0
+into some sort of database.
+
+0:44:46.0 --> 0:44:49.7
+It's just you're making it less available, right?
+
+0:44:49.7 --> 0:44:53.9
+So it doesn't seem too revolutionary to me.
+
+0:44:53.9 --> 0:44:55.9
+I mean, it might be like an evolution,
+
+0:44:55.9 --> 0:44:59.2
+but that certainly needs to be something we consider.
+
+0:44:59.2 --> 0:45:00.6
+And that's why I think that the lightning thing
+
+0:45:00.6 --> 0:45:02.0
+is so interesting is because it doesn't,
+
+0:45:02.0 --> 0:45:04.5
+it just makes a world where like we're disclosing
+
+0:45:04.5 --> 0:45:06.7
+our identity a lot less often.
+
+0:45:06.7 --> 0:45:10.0
+Yeah, it's not a dramatic upheaval of what we're already doing.
+
+0:45:10.0 --> 0:45:11.3
+We're just kind of like you said,
+
+0:45:11.3 --> 0:45:16.1
+obscuring those relationships, those micro relationships.
+
+0:45:16.1 --> 0:45:18.1
+Yeah, and like again, like, you know,
+
+0:45:18.1 --> 0:45:20.8
+there are gonna be times when you need to reveal
+
+0:45:20.8 --> 0:45:22.5
+certain things about you.
+
+0:45:22.5 --> 0:45:28.5
+Of course, when you go to the hospital, when you, again, buy a house, you buy a car, sure,
+
+0:45:28.5 --> 0:45:29.5
+when you pay tuition.
+
+0:45:29.5 --> 0:45:36.4
+But like 98% of your financial interactions going to the store or buying something online
+
+0:45:36.4 --> 0:45:41.2
+or registering for a service or paying for a subscription to something on the internet
+
+0:45:41.2 --> 0:45:46.7
+or buying a public transit ticket or gas or something like that, all the things that you
+
+0:45:46.7 --> 0:45:50.9
+do on a daily basis, like buying lunch, going out to lunch with friends, getting drinks,
+
+0:45:50.9 --> 0:45:54.2
+All these different things, buying books from the bookstore, all the things that make up
+
+0:45:54.2 --> 0:45:59.7
+like the overwhelming bulk of your payments, these things can be private and they can not
+
+0:45:59.7 --> 0:46:03.8
+disclose anything meaningful about you at all.
+
+0:46:03.8 --> 0:46:08.8
+And that really helps us, again, it really, really helps us fight the surveillance state
+
+0:46:08.8 --> 0:46:15.3
+in a way that I just haven't seen any other construct reasonably proved to do.
+
+0:46:15.3 --> 0:46:20.3
+How do you feel about the opportunity for people to actually disclose their information
+
+0:46:20.3 --> 0:46:22.7
+for a share of the profit.
+
+0:46:22.7 --> 0:46:26.3
+Because I've heard people come across that idea around before and it sounds kind of interesting
+
+0:46:26.3 --> 0:46:28.0
+if you're willing to be a part of it.
+
+0:46:28.0 --> 0:46:33.1
+Well, I don't think it's possible unless we can have more control over our data.
+
+0:46:33.1 --> 0:46:34.1
+Exactly.
+
+0:46:34.1 --> 0:46:35.1
+Right.
+
+0:46:35.1 --> 0:46:40.1
+I can see a situation where I go to Pet Food Express and I walk in and I pay with lightning
+
+0:46:40.1 --> 0:46:44.9
+and then I get a pop up that says something like, hey, do you want to participate in our
+
+0:46:44.9 --> 0:46:46.9
+advertising program?
+
+0:46:46.9 --> 0:46:49.3
+If so, we'll pay you X amount.
+
+0:46:49.3 --> 0:46:53.2
+You hear the details of what will be released in the third part.
+
+0:46:53.2 --> 0:46:54.2
+Yeah, exactly.
+
+0:46:54.2 --> 0:46:56.4
+And then you could be like, okay, fine.
+
+0:46:56.4 --> 0:47:03.6
+And maybe once a month on your phone, you get these messages from all kinds of companies
+
+0:47:03.6 --> 0:47:05.1
+or maybe the government or whatever.
+
+0:47:05.1 --> 0:47:06.9
+You could go back in your lightning wallet.
+
+0:47:06.9 --> 0:47:09.4
+Yeah, and you could get paid in lightning.
+
+0:47:09.4 --> 0:47:13.1
+No, I mean, there are pitfalls there.
+
+0:47:13.1 --> 0:47:18.3
+I mean, you're basically saying that probably people who have a greater need for...
+
+0:47:18.6 --> 0:47:25.4
+Small amounts of money will not live private lives. So that's something that I'm concerned about but generally speaking
+
+0:47:25.4 --> 0:47:31.5
+I think the option for people to have this is way better than the existing way a better than the existing system where everybody
+
+0:47:31.7 --> 0:47:32.8
+You know
+
+0:47:32.8 --> 0:47:39.2
+Unvoluntarily or just like you know without knowing it gives up everything about them. So so what I'm describing is definitely better
+
+0:47:39.2 --> 0:47:43.6
+It may not be ideal and I still have concerns, but it's certainly better than the existing system
+
+0:47:43.6 --> 0:47:48.5
+Yeah, I think at the very least people are looking for some sort of transparency with
+
+0:47:48.5 --> 0:47:51.5
+these relationships I have with large companies.
+
+0:47:51.5 --> 0:47:56.0
+I mean, that was kind of blown up with Zuckerberg, you know, last year with the hearings.
+
+0:47:56.0 --> 0:47:58.5
+It's like, wait, you did what was my information?
+
+0:47:58.5 --> 0:47:59.9
+I didn't know that.
+
+0:47:59.9 --> 0:48:03.7
+And it's all not, you know, the fine print and the agreement that you sign.
+
+0:48:03.7 --> 0:48:07.4
+And it's just kind of snuck under the table, you know, without you knowing.
+
+0:48:07.4 --> 0:48:09.1
+But yeah, I don't know.
+
+0:48:09.1 --> 0:48:13.8
+I could see that being problematic, sharing your information on a voluntary basis.
+
+0:48:13.8 --> 0:48:20.1
+And then people could even change their habits once they know that they're profiting off of their
+
+0:48:20.1 --> 0:48:22.8
+behavior. So that could be an interesting side effect too.
+
+0:48:22.8 --> 0:48:27.3
+There's a good book called Nudge about this thing called Libertarian Paternalism or Choice
+
+0:48:27.3 --> 0:48:33.1
+Architecture in the way that certain public programs and services are offered or even sort of like
+
+0:48:33.1 --> 0:48:38.0
+you even sort of consumer stuff. So the two examples I'll give are, you know, like back in the day
+
+0:48:38.0 --> 0:48:41.6
+when you would install software on your computer and it would be like do you want to do the like
+
+0:48:42.2 --> 0:48:47.5
+do you want to do like the default or like the custom for x-ray install right so this is like
+
+0:48:47.5 --> 0:48:53.3
+the classic choice architecture like 98 percent of people will just do whatever the company wants
+
+0:48:53.3 --> 0:48:58.5
+right which i'm sure at that point included like massive you know infringements on your privacy
+
+0:48:58.5 --> 0:49:03.5
+and then like experts would would opt out and they would choose something else so this is like a
+
+0:49:03.5 --> 0:49:09.7
+popular thing that we could do, where like, again, you'd get like this, maybe you would
+
+0:49:09.7 --> 0:49:14.8
+flip it for lightning and say, hey, we're not going to disclose any, obviously we can't
+
+0:49:14.8 --> 0:49:17.1
+take any of your data unless you give it to us.
+
+0:49:17.1 --> 0:49:21.1
+However, if you do want to give it to us, here's what you would gain.
+
+0:49:21.1 --> 0:49:27.0
+The other interesting option I thought was rather fascinating was in Sweden, I guess, maybe
+
+0:49:27.0 --> 0:49:29.1
+15 plus years ago.
+
+0:49:29.1 --> 0:49:33.9
+The government offered people the option to build their own private pension portfolio
+
+0:49:33.9 --> 0:49:38.5
+versus the default one that the government would build for you.
+
+0:49:38.5 --> 0:49:41.8
+And then it was interesting to see the mixed results from that.
+
+0:49:41.8 --> 0:49:45.7
+But there are these things that we can do with choice architecture where we can have
+
+0:49:45.7 --> 0:49:48.7
+people opt out if they want to.
+
+0:49:48.7 --> 0:49:53.8
+So I guess you want to tilt that towards consumer protection.
+
+0:49:53.8 --> 0:49:57.9
+And obviously, lightning does that natively meaning it doesn't disclose anything about
+
+0:49:57.9 --> 0:50:04.8
+you. If you want to disclose stuff about you, like if you want to disclose what is about
+
+0:50:04.8 --> 0:50:09.7
+to happen that I'm about to buy some dog food to a bunch of third party companies and advertisers,
+
+0:50:09.7 --> 0:50:17.2
+etc. Again, maybe you choose to have that. But this requires a much more robust data market,
+
+0:50:17.2 --> 0:50:23.3
+essentially. Maybe in the near future, there will be like these crazy data markets that
+
+0:50:23.3 --> 0:50:29.5
+do geolocation and medical and food and agra and different kinds of data from different
+
+0:50:29.5 --> 0:50:34.1
+public transit and parking and all kinds of things. Maybe the data markets will get very
+
+0:50:34.1 --> 0:50:39.9
+rich and robust and maybe that's inevitable. But let's just kind of protect our own personal
+
+0:50:39.9 --> 0:50:45.5
+data, let's at least be able to stay private. That'll keep us well insulated against both
+
+0:50:45.5 --> 0:50:52.1
+of these kind of threats of the surveillance state and the sort of like end game of surveillance
+
+0:50:52.1 --> 0:50:56.9
+capitalism. And I think people need to realize that Bitcoin and Lightning are our potential way
+
+0:50:56.9 --> 0:51:03.6
+to get there. Right. So I have to ask, you know, first, is this too good to be true? You even ask
+
+0:51:03.6 --> 0:51:11.2
+that yourself. And if adoption does fail, how does your roadmap differ? Right. Well, like I said,
+
+0:51:11.2 --> 0:51:16.9
+it's almost certainly too good to be true. I mean, the most likely scenario is that this sort of like,
+
+0:51:16.9 --> 0:51:21.3
+if we think about three kinds of money, we have like fiat money or government money,
+
+0:51:21.3 --> 0:51:24.0
+We have corporate money, which could be something like Libra.
+
+0:51:24.8 --> 0:51:29.9
+And then we have Bitcoin, which is like the people's money or just like decentralized money.
+
+0:51:30.5 --> 0:51:36.9
+The most likely scenario is probably that like we see some sort of like evolution of the government and corporate money
+
+0:51:36.9 --> 0:51:43.9
+and they really dominate and we give up all of our privacy and rights and we live as slaves and some sort of dystopic future
+
+0:51:43.9 --> 0:51:49.4
+horrible society. I mean, maybe that's the most likely scenario. But I just I have to
+
+0:51:49.4 --> 0:51:57.6
+have hope based on a couple different factors that that maybe like a mixed future will be possible
+
+0:51:57.6 --> 0:52:02.0
+where people can opt to use something like lightning and preserve some of their privacy and freedom.
+
+0:52:03.0 --> 0:52:10.1
+It does seem to be reasonable for several reasons, including both the fact that this technology is
+
+0:52:10.1 --> 0:52:15.2
+kind of better than centralized technology for a lot of things and that people may actually want
+
+0:52:15.2 --> 0:52:18.3
+to preserve their privacy, which doesn't seem to be the case today.
+
+0:52:18.2 --> 0:52:24.4
+But I really think that we need more conversation and debate and experimentation in this area
+
+0:52:24.4 --> 0:52:27.7
+and not talking about in the Bitcoin community.
+
+0:52:27.7 --> 0:52:30.7
+I'm talking about in the mainstream community.
+
+0:52:30.7 --> 0:52:34.8
+We need people who are reading the financial times in the Wall Street Journal and the Economist
+
+0:52:34.8 --> 0:52:38.9
+to be talking about how can we meaningfully create private payments.
+
+0:52:38.9 --> 0:52:42.4
+This is so, so key.
+
+0:52:42.4 --> 0:52:46.3
+My hope is that we can help break this conversation through the mainstream.
+
+0:52:46.3 --> 0:52:52.7
+else again, we can look at what's happening in China today for a glimpse into our future
+
+0:52:52.7 --> 0:52:54.3
+if we don't do something.
+
+0:52:54.3 --> 0:52:55.3
+Right?
+
+0:52:55.3 --> 0:52:57.7
+Right.
+
+0:52:57.7 --> 0:52:59.4
+It's kind of scary to think about.
+
+0:52:59.4 --> 0:53:01.4
+That's it.
+
+0:53:01.4 --> 0:53:05.8
+That's all the questions I have for your essay, but I did want to ask you if there's anything
+
+0:53:05.8 --> 0:53:11.6
+else going on, not just in the Bitcoin community right now, but at the Human Rights Foundation.
+
+0:53:11.6 --> 0:53:16.9
+Is there anything interesting going on or exciting or scary that's kind of on the front
+
+0:53:16.9 --> 0:53:21.6
+your mind? Well, for your listeners, I mean, the Human Rights Foundation is a nonprofit that
+
+0:53:22.2 --> 0:53:27.1
+focuses on protecting human rights and freedom in authoritarian societies or in dictatorships around
+
+0:53:27.1 --> 0:53:32.0
+the world, where people have a lot less rights and freedoms and accountability, and ability to,
+
+0:53:32.0 --> 0:53:36.3
+you know, hold their government accountable than we do, let's say, in a country like the United
+
+0:53:36.3 --> 0:53:41.6
+States. So we often work with folks in countries like China, North Korea, Saudi Arabia, Cuba, etc.
+
+0:53:41.6 --> 0:53:47.4
+and that really drove my personal interest in learning about Bitcoin and other kinds
+
+0:53:47.4 --> 0:53:49.1
+of technology that can protect people.
+
+0:53:49.1 --> 0:53:54.6
+At the very moment, one of the people that we support is an activist in Hong Kong.
+
+0:53:54.6 --> 0:54:01.0
+His name is Johnson Young, and he was one of the initial student organizers of the umbrella
+
+0:54:01.0 --> 0:54:09.7
+movement half a decade ago that rose up in many ways against China's creeping.
+
+0:54:09.7 --> 0:54:15.5
+at least the Communist Party of China's sort of creeping control over Hong Kong.
+
+0:54:15.5 --> 0:54:20.6
+And that obviously exploded several months ago with these massive million-person protests
+
+0:54:20.6 --> 0:54:26.2
+where something like more than a quarter of Hong Kong's population has gone on the streets to protest.
+
+0:54:26.2 --> 0:54:28.9
+Which is a spectacular...
+
+0:54:28.9 --> 0:54:31.2
+It's totally amazing.
+
+0:54:31.2 --> 0:54:33.0
+And there's lots to be learned from Hong Kong.
+
+0:54:33.0 --> 0:54:36.4
+I mean, people have stood up and basically said, no, we don't want this new law,
+
+0:54:36.4 --> 0:54:38.8
+which would basically allow the Chinese government to extradite.
+
+0:54:39.7 --> 0:54:47.5
+anybody from Hong Kong to Beijing, right, which is a huge, you know, blow against the sovereignty of
+
+0:54:47.5 --> 0:54:53.6
+the Hong Kong court system, etc. So people basically stood up and they've managed to push off this
+
+0:54:53.6 --> 0:54:59.4
+referendum on this, on editing this law, right? So that's kind of like a temporary victory.
+
+0:55:00.6 --> 0:55:05.3
+But what the Chinese government has done is, you know, they've got this
+
+0:55:05.3 --> 0:55:09.0
+this ineffectual leader, Carrie Lam, who, you know, we're not sure if they're going to
+
+0:55:09.0 --> 0:55:13.0
+take her out and put somebody in more, maybe more strong or whatever.
+
+0:55:13.0 --> 0:55:17.9
+But what they have done is they've started to adopt this idea of like, well, if you can't
+
+0:55:17.9 --> 0:55:18.9
+beat them, join them.
+
+0:55:18.9 --> 0:55:24.5
+So, rather than just have this like government try and like pass these laws, they're trying
+
+0:55:24.5 --> 0:55:32.3
+to create like chaos in the society by creating these like, basically these like, paramilitary
+
+0:55:32.3 --> 0:55:33.8
+protesters.
+
+0:55:33.8 --> 0:55:39.5
+So there are these thugs basically, these pro-China thugs that the government is now
+
+0:55:39.5 --> 0:55:43.1
+funding to go around Hong Kong and do counter protests.
+
+0:55:43.1 --> 0:55:44.1
+The white shirts, right?
+
+0:55:44.1 --> 0:55:45.1
+Yeah, be violent.
+
+0:55:45.1 --> 0:55:46.3
+Yeah, exactly.
+
+0:55:46.3 --> 0:55:51.7
+So it's all mysterious and scary, but basically this is certainly one way that the government
+
+0:55:51.7 --> 0:55:55.3
+will react is to do things like this.
+
+0:55:55.3 --> 0:55:59.7
+And in the midst of all this chaos, one of the protesters that we support, one of the
+
+0:55:59.7 --> 0:56:02.1
+students, the democracy leaders, his name's Johnson Young.
+
+0:56:02.1 --> 0:56:05.3
+He was arrested earlier today.
+
+0:56:05.3 --> 0:56:06.7
+So we don't know what's going on with him,
+
+0:56:06.7 --> 0:56:08.4
+so we're trying to push for his freedom.
+
+0:56:08.4 --> 0:56:12.0
+But Hong Kong offers like, it's very important for all of us.
+
+0:56:12.0 --> 0:56:14.8
+I mean, if we can like stand up to China
+
+0:56:14.8 --> 0:56:17.5
+and keep Hong Kong free, I mean, that says a lot
+
+0:56:17.5 --> 0:56:20.0
+for the global outlook for democracy.
+
+0:56:20.0 --> 0:56:22.4
+If we can't do it, it says a lot for the global outlook
+
+0:56:22.4 --> 0:56:24.0
+of dictatorship, right?
+
+0:56:24.0 --> 0:56:26.0
+I think what you're watching is people struggling
+
+0:56:26.0 --> 0:56:29.4
+in Hong Kong with some of the things that are relevant
+
+0:56:29.4 --> 0:56:30.7
+to the conversation we had today.
+
+0:56:30.7 --> 0:56:35.2
+like people like Johnson in Hong Kong, when they were protesting, they would like use cash
+
+0:56:35.2 --> 0:56:38.8
+to buy their public transit cards that the government couldn't spy on them. They would
+
+0:56:38.8 --> 0:56:43.3
+use cash to buy burner SIM cards for their cell phones. They could use Telegram without
+
+0:56:43.3 --> 0:56:47.7
+giving away their identity, right? So cash has been like an important part of organizing
+
+0:56:47.7 --> 0:56:51.6
+to protest in Hong Kong. And Hong Kongers are like the smartest protesters. They've got like
+
+0:56:51.6 --> 0:56:57.0
+all kinds of cool sign language for like, you know, how to communicate with big groups of people.
+
+0:56:57.0 --> 0:57:03.2
+They are immediately able to disable smoke grenades using all kinds of street.
+
+0:57:03.5 --> 0:57:05.5
+just things that are lying out on the street.
+
+0:57:05.5 --> 0:57:06.9
+It's kind of amazing if you watch them.
+
+0:57:06.9 --> 0:57:09.5
+They're like, they evolve so fast.
+
+0:57:09.5 --> 0:57:11.6
+Yeah, so we're looking at like a future of protest, right?
+
+0:57:11.6 --> 0:57:14.3
+In the age of surveillance and they use face masks
+
+0:57:14.3 --> 0:57:16.0
+to fool facial recognition cameras.
+
+0:57:16.0 --> 0:57:17.8
+I mean, it's super, super cool stuff.
+
+0:57:17.8 --> 0:57:19.3
+And they're very, very inspiring
+
+0:57:19.3 --> 0:57:20.4
+and it's some amazing things.
+
+0:57:20.4 --> 0:57:21.5
+But at the end of the day,
+
+0:57:21.5 --> 0:57:23.7
+the government still has the monopoly of violence, right?
+
+0:57:23.7 --> 0:57:24.6
+Sure.
+
+0:57:24.6 --> 0:57:27.4
+So this is something important to note about protest is
+
+0:57:27.4 --> 0:57:29.5
+armed protest is not a good idea.
+
+0:57:29.5 --> 0:57:30.6
+I mean, cause you're gonna lose.
+
+0:57:30.6 --> 0:57:31.4
+If you're gonna,
+
+0:57:31.4 --> 0:57:34.1
+It's like the idea of fighting Mike Tyson in the boxing ring.
+
+0:57:34.1 --> 0:57:36.6
+Like it's just not gonna work out so well.
+
+0:57:36.6 --> 0:57:39.5
+Or you want to play a different game.
+
+0:57:39.5 --> 0:57:43.1
+So that's why peaceful protest is always so effective.
+
+0:57:43.1 --> 0:57:45.7
+I think in a study of 300 social movements
+
+0:57:45.7 --> 0:57:50.5
+in the last 100 years, peaceful protest movements
+
+0:57:50.5 --> 0:57:53.2
+are like 30% successful, whereas violent ones
+
+0:57:53.2 --> 0:57:56.8
+are only like 5% successful or something like that.
+
+0:57:56.8 --> 0:57:57.7
+Right.
+
+0:57:57.7 --> 0:57:58.8
+And it feels to be a protest.
+
+0:57:58.8 --> 0:58:01.3
+It becomes warfare or a revolution.
+
+0:58:01.3 --> 0:58:05.5
+And you're going to lose, because the government has monopoly of violence.
+
+0:58:05.5 --> 0:58:08.4
+So you need to find other ways and other tactics.
+
+0:58:08.4 --> 0:58:13.3
+And the Hong Kongers seem to be doing that, but it is scary and they're risking a lot.
+
+0:58:13.3 --> 0:58:20.5
+And again, they're kind of on the front line of freedom in that that may be coming to you
+
+0:58:20.5 --> 0:58:21.5
+sometimes soon.
+
+0:58:21.5 --> 0:58:30.1
+So pay attention to what's happening there.
+
+0:58:30.1 --> 0:58:34.0
+Special thanks to Alex Gladstein for coming on the show.
+
+0:58:34.0 --> 0:58:39.4
+The Bitcoin Magazine Podcast is a BTC media produced podcast on the Let's Talk Bitcoin
+
+0:58:39.4 --> 0:58:40.4
+Network.
+
+0:58:40.4 --> 0:58:44.2
+Theme music provided by Billy Sly from the crypto cantina.
+
+0:58:44.2 --> 0:58:49.9
+Visit bitcoinmagazine.com for more in-depth news, analysis, and resources about the most
+
+0:58:49.9 --> 0:58:52.2
+successful peer-to-peer currency.
+
+0:58:52.2 --> 0:58:55.8
+And make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:58:55.8 --> 0:59:00.0
+Find and subscribe to the show wherever else you get your podcasts, and don't forget to
+
+0:59:00.0 --> 0:59:01.0
+rate us.
+
+0:59:01.0 --> 0:59:03.7
+Remember, it really helps us improve the show.
+
+0:59:03.7 --> 0:59:06.3
+Thanks again for tuning in, we'll see you guys next time.

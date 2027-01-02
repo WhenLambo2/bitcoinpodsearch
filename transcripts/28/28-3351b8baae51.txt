@@ -1,0 +1,3494 @@
+0:00:00.0 --> 0:00:04.6
+The following content is for informational purposes only.
+
+0:00:04.6 --> 0:00:09.0
+You should not construe any such information or other material as legal, tax, investment,
+
+0:00:09.0 --> 0:00:11.2
+financial or other advice.
+
+0:00:11.2 --> 0:00:15.7
+Nothing contained in this presentation constitutes a solicitation, recommendation, endorsement
+
+0:00:15.7 --> 0:00:20.4
+or offer by BTC Media, the Let's Talk Bitcoin Network or any third-party service provider
+
+0:00:20.4 --> 0:00:24.3
+to buy or sell any securities or other financial instruments.
+
+0:00:24.3 --> 0:00:32.7
+What's up guys?
+
+0:00:32.7 --> 0:00:33.7
+And gals.
+
+0:00:33.7 --> 0:00:35.8
+Welcome to the Bitcoin Magazine Podcast.
+
+0:00:35.8 --> 0:00:38.9
+I'm Graham or at least that's what my RFID tag tells me.
+
+0:00:38.9 --> 0:00:41.9
+And I'm Dave. That's what my birth certificate says.
+
+0:00:41.9 --> 0:00:48.0
+Great. Well, guys, we got a fun episode for you all today featuring a little round table discussion we had with one of our coworkers.
+
+0:00:48.0 --> 0:00:55.9
+That's right. Brandon Green, he read a recent op-ed for Bitcoin magazine on why electrical companies should be scrambling to get on Bitcoin mining.
+
+0:00:55.9 --> 0:01:03.5
+And considering the fact that Bitcoin mining in total uses the electrical power equivalent to the size of New Zealand,
+
+0:01:03.5 --> 0:01:07.6
+Wow. You would think that'd be a pretty penny for those energy companies.
+
+0:01:08.1 --> 0:01:11.3
+Yep, it's sitting there waiting. But of course our conversation
+
+0:01:11.3 --> 0:01:16.5
+derails into several different topics like universal basic income, Trump, education.
+
+0:01:16.5 --> 0:01:20.8
+And of course the great debate on what candy bar equivalents would be the most popular
+
+0:01:20.8 --> 0:01:25.0
+crypticker. That was a fun one. But before we get into all that guys, we'd like to take a
+
+0:01:25.0 --> 0:01:29.6
+quick moment to tell you about the Coinmine One. The Coinmine One is the first all-in-one crypto
+
+0:01:29.6 --> 0:01:34.8
+device that's made for everyone. No expertise required. Just plug it in, connect to Wi-Fi,
+
+0:01:34.8 --> 0:01:39.8
+and pick the coin you want to mine via the Coinmine mobile app, compatible with all iOS and Android
+
+0:01:39.8 --> 0:01:44.8
+devices. It can mine your favorite cryptocurrencies which are then immediately stored in your in-app
+
+0:01:44.8 --> 0:01:50.5
+digital wallet. Coinmine even adds new cryptocurrencies when they first launch, like Grind and Handshake,
+
+0:01:50.5 --> 0:01:55.6
+and sometimes before they even make it to the exchanges. It's lightning fast. And speaking of
+
+0:01:55.6 --> 0:02:00.2
+lightning. It's also a Bitcoin lightning node, so you can send and receive Bitcoin with anyone,
+
+0:02:00.2 --> 0:02:04.9
+anywhere, instantly for near zero cost. With Bitcoin mode, all your earnings are automatically
+
+0:02:04.9 --> 0:02:09.2
+converted into Bitcoin, and eventually they'll be able to go directly to your lightning channels.
+
+0:02:09.2 --> 0:02:14.4
+On top of all that, the coin mine is automatically upgraded over the air, so you don't have to waste
+
+0:02:14.4 --> 0:02:18.6
+time keeping the software up to date or adding new cryptocurrencies when they launch.
+
+0:02:18.6 --> 0:02:23.2
+This is a great device for anyone who's ever been interested remotely about mining, but didn't really
+
+0:02:23.2 --> 0:02:26.2
+really want to go down the technical rabbit hole like me.
+
+0:02:26.2 --> 0:02:27.5
+So what are you waiting for?
+
+0:02:27.5 --> 0:02:30.0
+Go to coinmine.com slash bit mag
+
+0:02:30.0 --> 0:02:33.6
+and get $50 off your next cryptocurrency miner.
+
+0:02:33.6 --> 0:02:38.6
+Again, that's coinmine.com slash B-I-T-M-A-G for $50 off.
+
+0:02:49.9 --> 0:02:52.6
+I mean, I'm a fan of all candies.
+
+0:02:52.6 --> 0:02:54.5
+I would say, not all candies.
+
+0:02:54.5 --> 0:02:55.7
+I'm not, I'm not a candy guy.
+
+0:02:55.7 --> 0:02:57.1
+I'm not a candy guy.
+
+0:02:57.1 --> 0:02:58.0
+You're right though.
+
+0:02:58.0 --> 0:02:59.7
+It says there's a Reese's take five.
+
+0:02:59.7 --> 0:03:01.1
+Oh, cool.
+
+0:03:01.1 --> 0:03:03.1
+might have just spun off into its own thing.
+
+0:03:03.1 --> 0:03:04.8
+Yeah, I guess it could have.
+
+0:03:04.8 --> 0:03:09.6
+But one of the only chocolate candies that I don't like
+
+0:03:09.6 --> 0:03:11.7
+would be like the Butterfinger,
+
+0:03:11.7 --> 0:03:13.7
+which I know there are people in this office
+
+0:03:13.7 --> 0:03:15.5
+who are big Butterfingers fans.
+
+0:03:15.5 --> 0:03:16.6
+David, this isn't it?
+
+0:03:16.6 --> 0:03:19.7
+David Bailey being one of the primary Butterfinger guys,
+
+0:03:19.7 --> 0:03:22.8
+but they just don't do it for me.
+
+0:03:22.8 --> 0:03:23.8
+You know?
+
+0:03:23.8 --> 0:03:25.9
+It's like it's so buttery in the middle.
+
+0:03:25.9 --> 0:03:28.3
+And then it clumps into your teeth.
+
+0:03:28.3 --> 0:03:29.8
+Oh man, like cakes your teeth.
+
+0:03:29.8 --> 0:03:32.6
+Yeah, it's almost, the eating experience
+
+0:03:32.6 --> 0:03:34.3
+isn't the 10 out of 10.
+
+0:03:35.6 --> 0:03:38.5
+Yeah, it's, I don't know,
+
+0:03:38.5 --> 0:03:40.6
+Butterfinger's one of those weird things that like,
+
+0:03:40.6 --> 0:03:43.4
+I'll enjoy it, like really, really enjoy it,
+
+0:03:43.4 --> 0:03:45.2
+but very sporadically.
+
+0:03:45.2 --> 0:03:47.4
+Like, oh, I haven't had a Butterfinger in like a year.
+
+0:03:47.4 --> 0:03:49.4
+Yeah, and it's like sitting right here.
+
+0:03:49.4 --> 0:03:50.3
+And then I don't ever want,
+
+0:03:50.3 --> 0:03:51.6
+I don't want it again for a long time.
+
+0:03:51.6 --> 0:03:53.3
+Right, exactly.
+
+0:03:53.3 --> 0:03:57.4
+I like a sn, I can enjoy Snickers like more regularly,
+
+0:03:57.4 --> 0:04:01.5
+but that's sort of like the standard bar, right?
+
+0:04:01.5 --> 0:04:02.4
+Yeah.
+
+0:04:02.4 --> 0:04:05.5
+I mean, the one that I like really enjoyed a lot
+
+0:04:05.5 --> 0:04:08.1
+until I kind of ate myself out of it, you know,
+
+0:04:08.1 --> 0:04:11.4
+was the almond joy.
+
+0:04:11.4 --> 0:04:13.6
+Dude, I almond joys are so good.
+
+0:04:13.6 --> 0:04:17.2
+I feel like the cryptocurrency crowd would like almond joys.
+
+0:04:17.2 --> 0:04:18.5
+I don't know why, because it seems like
+
+0:04:18.5 --> 0:04:20.4
+the alternative candy bar.
+
+0:04:20.4 --> 0:04:21.3
+You know what I mean?
+
+0:04:21.3 --> 0:04:22.1
+That's fair.
+
+0:04:22.1 --> 0:04:23.7
+Like your normal person would probably just like
+
+0:04:23.7 --> 0:04:25.5
+stick to Snickers or whatever,
+
+0:04:25.5 --> 0:04:29.0
+but like cryptocurrency people, like they're on the fringe,
+
+0:04:29.0 --> 0:04:31.1
+you know, so you're like, I'm gonna go to the bottom
+
+0:04:31.1 --> 0:04:33.0
+of the shelf and that's where the almond joys are.
+
+0:04:33.0 --> 0:04:33.9
+It'd be a great-
+
+0:04:33.9 --> 0:04:35.0
+Like a what you would call it.
+
+0:04:35.0 --> 0:04:37.1
+Yeah, it'd be like a great branding exercise for them
+
+0:04:37.1 --> 0:04:39.7
+to be like trying to claim that they're the official
+
+0:04:40.8 --> 0:04:43.3
+chocolate bar of Bitcoiners, you know?
+
+0:04:43.3 --> 0:04:44.1
+Yeah.
+
+0:04:44.1 --> 0:04:44.9
+Ooh.
+
+0:04:44.9 --> 0:04:46.8
+There is no official chocolate bar of Bitcoiners.
+
+0:04:46.8 --> 0:04:50.1
+Also I was gonna ask you if, let's take the top five
+
+0:04:50.1 --> 0:04:51.9
+crypto currencies.
+
+0:04:51.9 --> 0:04:54.7
+What's their candy bar equivalent?
+
+0:04:54.7 --> 0:04:57.1
+That's a good question.
+
+0:04:57.1 --> 0:04:58.1
+I would say...
+
+0:04:58.4 --> 0:05:03.8
+And so you see so I would actually say though like Bitcoin would be the Hershey's bar, right?
+
+0:05:03.8 --> 0:05:08.9
+You know, it's like it's tried and true. It's the original you don't need to fuss with it exactly
+
+0:05:08.9 --> 0:05:12.5
+Yeah, and then you got a theorem and that would be like your Snickers, right?
+
+0:05:12.5 --> 0:05:17.2
+Because it's like oh look at us, you know, we're chocolate and we're caramel and we're peanuts and we're like all this kind of stuff going together
+
+0:05:17.2 --> 0:05:22.8
+They're trying to do everything. Yeah, and we're like they're trying to I think it was you that said it but like they're trying to like be the
+
+0:05:24.2 --> 0:05:26.6
+standard candy bar that everyone thinks about maybe you said that
+
+0:05:26.6 --> 0:05:28.8
+that, Graham, but.
+
+0:05:28.8 --> 0:05:31.2
+Yes, Snickers is just kind of like the standard.
+
+0:05:31.2 --> 0:05:33.4
+Yeah, so I feel like that's what Ethereum is.
+
+0:05:33.4 --> 0:05:36.5
+And then like Ripple, Ripple would be like,
+
+0:05:36.5 --> 0:05:37.3
+dude.
+
+0:05:37.3 --> 0:05:38.4
+Butterfinger, I think.
+
+0:05:38.4 --> 0:05:40.5
+Ripple could probably be a Butterfinger.
+
+0:05:41.6 --> 0:05:44.3
+It could also be, I could see it being like an M&M,
+
+0:05:44.3 --> 0:05:48.2
+because everyone's like, oh, it counts as a candy bar,
+
+0:05:48.2 --> 0:05:49.0
+but it's not a candy bar.
+
+0:05:49.0 --> 0:05:50.1
+No.
+
+0:05:50.1 --> 0:05:53.3
+I hate when they take M&Ms and put them in candy bars.
+
+0:05:53.3 --> 0:05:54.1
+Oh yeah.
+
+0:05:54.1 --> 0:05:55.0
+I don't get the point.
+
+0:05:55.0 --> 0:05:55.8
+It's not a good eating experience either.
+
+0:05:55.8 --> 0:05:58.0
+Cause it's like, oh, this is nice and like creamy chocolate.
+
+0:05:58.0 --> 0:06:00.3
+And oh, there's a hard.
+
+0:06:00.3 --> 0:06:02.6
+Just like candy shell inside.
+
+0:06:02.6 --> 0:06:05.3
+Like someone just crunched up glass
+
+0:06:05.3 --> 0:06:06.5
+and threw it in your candy bar.
+
+0:06:06.5 --> 0:06:07.3
+Yeah.
+
+0:06:07.3 --> 0:06:10.9
+So what, I mean, the next one down is, you know,
+
+0:06:10.9 --> 0:06:14.4
+we got to like, there's light coin and then like be cash.
+
+0:06:14.4 --> 0:06:15.2
+What's be cash?
+
+0:06:15.2 --> 0:06:17.4
+Is that a Hershey's almond bar?
+
+0:06:18.9 --> 0:06:20.4
+Like they took the tried and true
+
+0:06:20.4 --> 0:06:23.2
+and threw a bunch of quill,
+
+0:06:23.2 --> 0:06:24.8
+I'm doing air quotes, improvements.
+
+0:06:24.8 --> 0:06:26.2
+So I would say first of all,
+
+0:06:26.2 --> 0:06:29.2
+the light coin would be like a Hershey's Kiss, right?
+
+0:06:29.2 --> 0:06:30.0
+Okay.
+
+0:06:30.0 --> 0:06:31.6
+Because you know, it's still that Hershey's bar,
+
+0:06:31.6 --> 0:06:32.5
+just in a different form.
+
+0:06:32.5 --> 0:06:34.9
+And like everyone, if you have the choice
+
+0:06:34.9 --> 0:06:36.7
+between a Hershey's bar and a Hershey's Kiss,
+
+0:06:36.7 --> 0:06:38.4
+you're gonna have to take the Hershey's bar.
+
+0:06:38.4 --> 0:06:40.6
+But like, a lot of people love to give out kisses
+
+0:06:40.6 --> 0:06:42.0
+for Halloween and stuff.
+
+0:06:42.0 --> 0:06:44.7
+So, especially my neighbor.
+
+0:06:44.7 --> 0:06:46.2
+It's got its niche kind of,
+
+0:06:47.3 --> 0:06:48.5
+I'm sorry, you know?
+
+0:06:48.5 --> 0:06:51.2
+No one is excited about getting Hershey's Kisses for Halloween.
+
+0:06:51.2 --> 0:06:53.6
+But, I don't know, wait, actually.
+
+0:06:53.6 --> 0:06:56.6
+We don't want to run over my head.
+
+0:06:56.6 --> 0:07:01.4
+Well, if you're still with us, obviously we're joined by our coworker Brandon.
+
+0:07:01.4 --> 0:07:02.4
+Hey guys.
+
+0:07:02.4 --> 0:07:04.2
+We don't give away last names on the show.
+
+0:07:04.2 --> 0:07:08.9
+We don't do last names, although people probably know by now.
+
+0:07:08.9 --> 0:07:15.5
+Brandon, you recently wrote an opinion piece that we'd like to talk to you about today.
+
+0:07:15.5 --> 0:07:17.7
+I did, yes.
+
+0:07:17.7 --> 0:07:20.8
+And not the one on Taylor Swift's contract dispute.
+
+0:07:20.8 --> 0:07:21.8
+Yeah.
+
+0:07:21.8 --> 0:07:23.8
+Yeah, I'm very opinionated on that, but I
+
+0:07:23.8 --> 0:07:25.8
+don't say those opinions for myself.
+
+0:07:25.8 --> 0:07:27.9
+Nor the one on Trump's immigration policy,
+
+0:07:27.9 --> 0:07:29.6
+which I thoroughly enjoyed.
+
+0:07:29.6 --> 0:07:32.7
+It's a few pages long, actually about 60.
+
+0:07:32.7 --> 0:07:34.0
+And you can find it on Bloomberg,
+
+0:07:34.0 --> 0:07:35.6
+but we're not talking about that one.
+
+0:07:35.6 --> 0:07:37.4
+I thought, Dave, I thought you were going to say,
+
+0:07:37.4 --> 0:07:39.4
+I thoroughly enjoyed Trump's immigration policy.
+
+0:07:39.4 --> 0:07:40.9
+No.
+
+0:07:40.9 --> 0:07:44.2
+Children in cages, it's a real, oh, God.
+
+0:07:44.2 --> 0:07:46.0
+Great new idea.
+
+0:07:46.0 --> 0:07:48.0
+It's really catching on.
+
+0:07:48.0 --> 0:07:48.4
+Oh, God.
+
+0:07:48.4 --> 0:07:49.0
+Sarcastan.
+
+0:07:49.0 --> 0:07:50.2
+Hashtag, sarcasm.
+
+0:07:50.2 --> 0:07:55.5
+In all seriousness, the article you wrote is called Bitcoin uses a lot of energy, so where
+
+0:07:55.5 --> 0:07:58.8
+are the energy companies?
+
+0:07:58.8 --> 0:08:03.0
+Can you just sort of break down why you wrote this?
+
+0:08:03.0 --> 0:08:07.1
+How you kind of got around to even approaching this topic?
+
+0:08:07.1 --> 0:08:14.8
+Yeah, so first starters, I'm coming from, you know, I work here at BTC, we run Bitcoin
+
+0:08:14.8 --> 0:08:16.6
+magazine.
+
+0:08:16.6 --> 0:08:22.3
+You're definitely one of the bigger kind of microphones for Bitcoin.
+
+0:08:22.3 --> 0:08:31.7
+But being, you know, so involved in the space and seeing all the story lines, I kind of
+
+0:08:31.7 --> 0:08:35.2
+got the sense that we're starting to repeat ourselves, you know.
+
+0:08:35.2 --> 0:08:40.3
+There's a lot of trendy things everyone now has written their own opinion piece about,
+
+0:08:40.3 --> 0:08:41.3
+you know.
+
+0:08:41.3 --> 0:08:45.7
+For instance, mining uses a lot of energy, but it's all renewables, you know?
+
+0:08:45.7 --> 0:08:47.0
+So good for us.
+
+0:08:47.0 --> 0:08:53.0
+And like, you know, the havenings coming and institutions are coming and, you know, fill
+
+0:08:53.0 --> 0:08:54.1
+in the blank.
+
+0:08:54.1 --> 0:08:55.1
+It's all been said before.
+
+0:08:55.1 --> 0:08:57.1
+Kind of the repetition of narratives.
+
+0:08:57.1 --> 0:08:58.1
+Yeah.
+
+0:08:58.1 --> 0:08:59.1
+And that's effective.
+
+0:08:59.1 --> 0:09:03.5
+But, you know, for someone who's in Bitcoin and who already knows all those narratives,
+
+0:09:03.5 --> 0:09:08.3
+I wanted to kind of talk about something that maybe people haven't really discussed as much.
+
+0:09:08.3 --> 0:09:12.2
+And I'm sure there's, you know, tons of pieces out there on this, but not something that
+
+0:09:12.2 --> 0:09:15.8
+I've seen as concisely put, and so that was kind of my goal.
+
+0:09:15.8 --> 0:09:22.6
+Yeah, and first I just think like, you do a lot of op-ed, right?
+
+0:09:22.6 --> 0:09:27.3
+Op-ed articles for Bitcoin Magazine, and I always think that's interesting why you take
+
+0:09:27.3 --> 0:09:32.3
+the op-ed approach as opposed to trying to cover a topic.
+
+0:09:32.3 --> 0:09:38.0
+I think it's because I'm not a writer for Bitcoin Magazine, so I really only put together these
+
+0:09:38.0 --> 0:09:43.8
+long form pieces when something really catches my attention or you know, piques my interest.
+
+0:09:43.8 --> 0:09:46.1
+And so I kind of want to sink my teeth into it.
+
+0:09:46.1 --> 0:09:50.8
+And a lot of times it doesn't come in the form of a news story or you know something too relevant
+
+0:09:50.8 --> 0:09:52.3
+to what's going on today.
+
+0:09:52.3 --> 0:09:55.1
+So it tends to just kind of take shape of an op-ed more so.
+
+0:09:55.6 --> 0:10:01.9
+That's cool that you get to go at your own at your own rhythm as opposed to like reacting. Yeah, absolutely. Yeah
+
+0:10:02.4 --> 0:10:08.1
+Yeah, yeah, I feel like a lot of the stuff out there like you said it's sort of an echo chamber a lot of knee-jerk reaction stuff
+
+0:10:08.5 --> 0:10:14.6
+That's news in general to I mean that is true and even more so in crypto because it's I
+
+0:10:15.3 --> 0:10:17.8
+Personally think it's a lot of just like sitting around waiting
+
+0:10:18.0 --> 0:10:20.6
+But I mean that's just what it's an experiment right now
+
+0:10:20.6 --> 0:10:24.0
+So I was kind of like waiting for the next thing to happen and then we all jump on it like
+
+0:10:24.0 --> 0:10:27.2
+Remember the Libra month?
+
+0:10:27.2 --> 0:10:28.2
+Yeah, Libra month.
+
+0:10:28.2 --> 0:10:30.0
+Yeah, everything was Libra that.
+
+0:10:30.0 --> 0:10:31.3
+It was just like, okay.
+
+0:10:31.3 --> 0:10:32.4
+Everybody had their opinion.
+
+0:10:32.4 --> 0:10:35.0
+Everybody was coming to say that they could talk about it.
+
+0:10:35.0 --> 0:10:37.2
+Libra's so big, this is huge.
+
+0:10:37.2 --> 0:10:39.8
+I mean, it was pretty big, but I'm glad we're not all talking
+
+0:10:39.8 --> 0:10:41.5
+about it every stinking day.
+
+0:10:41.5 --> 0:10:43.7
+Well, and you know, my real quick,
+
+0:10:43.7 --> 0:10:46.3
+my hot take two cents on this too,
+
+0:10:46.3 --> 0:10:48.9
+is that one thing that Bitcoin Magazine does well
+
+0:10:48.9 --> 0:10:52.2
+is it tends to be a little bit slower on the gun
+
+0:10:52.2 --> 0:10:56.4
+on a lot of these kind of hot button news topics,
+
+0:10:56.4 --> 0:10:59.1
+because, well, there's a lot of reasons,
+
+0:10:59.1 --> 0:11:01.9
+but I think one of the more interesting ones is that,
+
+0:11:03.8 --> 0:11:06.7
+in this space, trust is so important
+
+0:11:06.7 --> 0:11:08.6
+and it's so hard to come by, right?
+
+0:11:08.6 --> 0:11:09.9
+Like this is the space that's probably
+
+0:11:09.9 --> 0:11:12.9
+the most full of scammers anywhere out there.
+
+0:11:12.9 --> 0:11:16.0
+But that means that if you kind of
+
+0:11:16.0 --> 0:11:18.0
+mishandle someone's trust,
+
+0:11:18.0 --> 0:11:20.0
+even like maybe not on purpose,
+
+0:11:20.0 --> 0:11:24.2
+Maybe you just didn't get a story right the first time
+
+0:11:24.2 --> 0:11:26.9
+around because not all the facts were gathered,
+
+0:11:26.9 --> 0:11:29.6
+but you still wanted to put something out.
+
+0:11:29.6 --> 0:11:33.3
+All of a sudden, you can very quickly harm your trust
+
+0:11:33.3 --> 0:11:34.6
+with the community.
+
+0:11:34.6 --> 0:11:37.9
+And fortunately, because we've taken this kind of
+
+0:11:37.9 --> 0:11:41.7
+metered approach and more thought out, more thoughtful
+
+0:11:41.7 --> 0:11:45.1
+narrative pieces, we've managed to do, I think,
+
+0:11:45.1 --> 0:11:48.3
+a pretty good job of getting the story right the first time.
+
+0:11:48.3 --> 0:11:53.3
+And that really helps kind of maintain us as the,
+
+0:11:53.6 --> 0:11:55.6
+I believe the most trusted voice in Bitcoin.
+
+0:11:55.6 --> 0:11:58.1
+So, you know, there's my two cents
+
+0:11:58.1 --> 0:11:59.7
+and totally unbiased opinion on that,
+
+0:11:59.7 --> 0:12:02.0
+but what it is what it is.
+
+0:12:02.0 --> 0:12:04.3
+We're the best source, we're the best voice,
+
+0:12:04.3 --> 0:12:05.6
+we have the best writers.
+
+0:12:05.6 --> 0:12:06.4
+Everybody loves us.
+
+0:12:06.4 --> 0:12:08.7
+Everybody loves us, they're just the best.
+
+0:12:08.7 --> 0:12:12.6
+I think we do a Trump impersonation literally,
+
+0:12:12.6 --> 0:12:14.2
+at least every other episode.
+
+0:12:14.2 --> 0:12:16.0
+Yes, yeah, I'm still not good at it.
+
+0:12:16.0 --> 0:12:17.7
+I do.
+
+0:12:17.7 --> 0:12:21.8
+Dave, your Trump impersonation kind of sounds a little like a robot.
+
+0:12:21.8 --> 0:12:24.6
+But he is sort of, he kind of does talk robotically.
+
+0:12:24.6 --> 0:12:25.8
+You really think that?
+
+0:12:25.8 --> 0:12:27.0
+Big lips.
+
+0:12:27.0 --> 0:12:30.6
+And Dave is leaving.
+
+0:12:30.6 --> 0:12:32.8
+Walking out.
+
+0:12:32.8 --> 0:12:35.8
+Yeah, so energy consumption.
+
+0:12:35.8 --> 0:12:36.8
+Yes.
+
+0:12:36.8 --> 0:12:43.4
+How long have you been thinking about like the Bitcoin energy consumption problem?
+
+0:12:43.4 --> 0:12:50.9
+Yeah, so I mean, I would say probably about as long as everyone else has, right?
+
+0:12:50.9 --> 0:12:57.4
+I mean, it's been a pretty big forefront kind of story, especially in the mainstream, especially
+
+0:12:57.4 --> 0:13:00.6
+as a criticism of Bitcoin for a long time now.
+
+0:13:00.6 --> 0:13:04.0
+And so everyone's kind of been ruminating on this.
+
+0:13:04.0 --> 0:13:09.2
+And there are some really good counter arguments to Bitcoin's energy consumption, kind of like
+
+0:13:09.2 --> 0:13:11.2
+what we already touched on earlier.
+
+0:13:11.2 --> 0:13:19.9
+But what kind of hit me is we're also kind of running Bitcoin 2019, Bitcoin 2020 now that
+
+0:13:19.9 --> 0:13:23.4
+we just announced a couple of days ago.
+
+0:13:23.4 --> 0:13:27.6
+And one of the kind of exercises that we have to do is we have to look around at all
+
+0:13:27.6 --> 0:13:32.4
+the companies that are in the Bitcoin space and then look around at all the companies that
+
+0:13:32.4 --> 0:13:40.2
+aren't in the Bitcoin space, but that we strongly believe should be and just haven't
+
+0:13:40.2 --> 0:13:46.6
+manifest themselves anywhere around the public facing kind of face of Bitcoin.
+
+0:13:46.6 --> 0:13:53.4
+And one of the spaces that just really jumps off the page at you is energy companies.
+
+0:13:53.4 --> 0:13:59.4
+I mean, they probably make more off Bitcoin than any other industry in the world.
+
+0:14:00.4 --> 0:14:05.4
+There's a bold statement, but I mean, I crunch the numbers right here in the article, and I think
+
+0:14:05.4 --> 0:14:16.3
+I think you get to somewhere around $7 or $8 million a day spent on electricity by miners.
+
+0:14:16.3 --> 0:14:18.7
+So we're talking times that by $365.
+
+0:14:18.7 --> 0:14:20.4
+You're using powering miners.
+
+0:14:20.4 --> 0:14:21.4
+Powering miners.
+
+0:14:21.4 --> 0:14:22.4
+Yes.
+
+0:14:22.4 --> 0:14:23.4
+Yes.
+
+0:14:23.4 --> 0:14:27.2
+So what do miners spend on electricity on average?
+
+0:14:27.2 --> 0:14:29.8
+If okay, if they were going to, I have the number for if they were going to do in the
+
+0:14:29.8 --> 0:14:34.5
+US, which is a little bit higher price than what the average cost of a miner is, but I
+
+0:14:34.5 --> 0:14:39.0
+I think is like point, or like five cents per kilowatt hour-ish.
+
+0:14:39.0 --> 0:14:41.1
+So doing the math there would probably maybe round out
+
+0:14:41.1 --> 0:14:44.2
+like 6.5 million per day, but still, I mean,
+
+0:14:44.2 --> 0:14:48.4
+6.5 million dollars a day being spent by miners.
+
+0:14:48.8 --> 0:14:54.3
+I don't think there's maybe Bitmex has more in trading volume that they get in fees, but I don't know.
+
+0:14:54.3 --> 0:14:59.4
+I mean, that is a huge industry that is making tons of money off Bitcoin, and it's just like,
+
+0:14:59.4 --> 0:15:05.3
+where are you guys? You should be fighting tooth and nail to get as much Bitcoin mining
+
+0:15:05.3 --> 0:15:11.0
+business as you possibly can, kind of for the reasons outlined, but this is predictable,
+
+0:15:11.0 --> 0:15:18.3
+steady stream of money. It's like someone shooting nickels into a jar, and them just collecting the
+
+0:15:18.3 --> 0:15:21.8
+the jar every day and it's just a constant stream. I mean, every single company should
+
+0:15:21.8 --> 0:15:24.1
+want this. This is the ideal customer.
+
+0:15:24.1 --> 0:15:31.1
+And like one of the reasons you lay out for why that is is that Bitcoin mining is it's
+
+0:15:31.1 --> 0:15:37.3
+a plateau basically. It's always Bitcoin miners are always consuming energy. Where is
+
+0:15:37.3 --> 0:15:42.7
+like humans, for instance, are going to be turning their electricity on and off constantly.
+
+0:15:42.7 --> 0:15:48.2
+Right. Exactly. Yeah. I mean, so it's a steady draw. Like you said, one of the big
+
+0:15:48.2 --> 0:15:52.7
+biggest places that energy companies will lose money, like power suppliers will lose money,
+
+0:15:52.7 --> 0:15:56.1
+is the unpredictableness of the power grid.
+
+0:15:56.1 --> 0:16:00.4
+Now they have a lot of different ways that they've optimized for this, and they have
+
+0:16:00.4 --> 0:16:03.6
+a pretty good predictive kind of technology to tell when there's going to be a sudden
+
+0:16:03.6 --> 0:16:07.4
+surge and people turning lights on as the sun goes down.
+
+0:16:07.4 --> 0:16:12.9
+Or prime time television comes on, and they can kind of bake that into the way that they're
+
+0:16:12.9 --> 0:16:15.5
+firing off their coal plants or what have you.
+
+0:16:15.5 --> 0:16:21.5
+But it still is an ultimately an optimization problem.
+
+0:16:21.5 --> 0:16:24.8
+And there's still going to be minimized profits
+
+0:16:24.8 --> 0:16:28.8
+in those kind of inflection points in energy draw.
+
+0:16:28.8 --> 0:16:32.0
+And so what Bitcoin doesn't have is that.
+
+0:16:32.0 --> 0:16:33.2
+It's so steady.
+
+0:16:33.2 --> 0:16:34.4
+It's so predictable.
+
+0:16:34.4 --> 0:16:35.9
+And it's literally just printing money
+
+0:16:35.9 --> 0:16:37.8
+for these energy providers.
+
+0:16:37.8 --> 0:16:40.9
+But you also said that a lot of energy is wasted, right?
+
+0:16:40.9 --> 0:16:44.6
+And that's just because these other areas are unpredictable.
+
+0:16:44.6 --> 0:16:47.8
+Well, yeah, so flip the problem on its head, right?
+
+0:16:47.8 --> 0:16:50.8
+If you're producing a whole bunch of energy, a whole bunch
+
+0:16:50.8 --> 0:16:53.3
+of electricity, and then you find that the power grid isn't
+
+0:16:53.3 --> 0:16:54.6
+using all of it, right?
+
+0:16:54.6 --> 0:16:57.2
+Now you've got to figure out a way to store that excess
+
+0:16:57.2 --> 0:16:58.5
+capacity.
+
+0:16:58.5 --> 0:17:01.3
+And there are some ways that they do it.
+
+0:17:01.3 --> 0:17:05.6
+You can create a system where you pump water up a hill.
+
+0:17:05.6 --> 0:17:08.0
+And then that potential energy is stored in the water.
+
+0:17:08.0 --> 0:17:09.6
+You can let it out later on.
+
+0:17:09.6 --> 0:17:13.2
+and it flows down and it basically like runs a little turbine
+
+0:17:13.2 --> 0:17:15.8
+and produces electricity later, you can put it all in a battery.
+
+0:17:15.8 --> 0:17:19.7
+But like all these things are added on ways
+
+0:17:19.7 --> 0:17:22.5
+to kind of store electricity and ultimately all of them
+
+0:17:22.5 --> 0:17:24.4
+introduce inefficiencies into the system.
+
+0:17:24.4 --> 0:17:27.8
+It probably takes resources just to do that, just to save it.
+
+0:17:27.8 --> 0:17:30.6
+So it takes more work and you're potentially not even
+
+0:17:30.6 --> 0:17:31.4
+going to use it.
+
+0:17:31.4 --> 0:17:32.0
+Exactly.
+
+0:17:32.0 --> 0:17:35.0
+And batteries have a capacity, so does pumping up a water.
+
+0:17:35.0 --> 0:17:36.4
+Water up hills.
+
+0:17:36.4 --> 0:17:37.6
+Batteries are expensive.
+
+0:17:37.6 --> 0:17:39.0
+We're getting better at these things.
+
+0:17:39.0 --> 0:17:42.4
+But the Bitcoin solution just kind of like,
+
+0:17:42.4 --> 0:17:44.0
+it raises that problem altogether.
+
+0:17:44.0 --> 0:17:45.6
+And that's what everyone would kind of prefer
+
+0:17:45.6 --> 0:17:47.2
+if given the opportunity, right?
+
+0:17:47.2 --> 0:17:51.0
+Yeah, and even if you had Bitcoin mining,
+
+0:17:51.0 --> 0:17:53.1
+it's not like they still,
+
+0:17:53.1 --> 0:17:56.4
+like power companies could still use the battery technique
+
+0:17:56.4 --> 0:17:59.3
+to like save more energy if they needed to.
+
+0:17:59.3 --> 0:18:02.9
+This is just like the best case they could have for clients.
+
+0:18:02.9 --> 0:18:04.0
+Totally, totally.
+
+0:18:04.0 --> 0:18:05.5
+So let me ask you this.
+
+0:18:05.5 --> 0:18:08.2
+What does this scenario look like?
+
+0:18:08.2 --> 0:18:10.4
+as far as like getting to these miners.
+
+0:18:10.4 --> 0:18:13.3
+Are we talking about an energy company saying,
+
+0:18:13.3 --> 0:18:18.3
+hey, come set up mining facilities near us or like with us?
+
+0:18:18.5 --> 0:18:20.6
+Like how do you, how would you see that working?
+
+0:18:20.6 --> 0:18:24.4
+Yeah, so I mean, I couldn't tell you
+
+0:18:24.4 --> 0:18:27.3
+what happens behind closed doors kind of things,
+
+0:18:27.3 --> 0:18:28.9
+how those negotiations go about.
+
+0:18:28.9 --> 0:18:30.6
+What I can point out though,
+
+0:18:30.6 --> 0:18:33.8
+is that if you look at mining today,
+
+0:18:33.8 --> 0:18:35.9
+it is almost entirely done,
+
+0:18:35.9 --> 0:18:38.7
+or at least a vast majority is done in China.
+
+0:18:38.7 --> 0:18:39.9
+And why is that?
+
+0:18:39.9 --> 0:18:43.3
+Well, it's because China, as part of their deal,
+
+0:18:43.3 --> 0:18:48.0
+to bring their country to a more renewable energy
+
+0:18:48.0 --> 0:18:48.9
+forefront.
+
+0:18:48.9 --> 0:18:49.7
+World domination.
+
+0:18:49.7 --> 0:18:51.8
+World domination, yeah, all of that.
+
+0:18:51.8 --> 0:18:54.3
+This is actually, I think, gosh, I'm not
+
+0:18:54.3 --> 0:18:56.3
+going to say exactly where it was because I can't remember
+
+0:18:56.3 --> 0:18:57.8
+off the top of my head and I don't want to misquote.
+
+0:18:57.8 --> 0:19:01.6
+But one of these kind of international agreements
+
+0:19:01.6 --> 0:19:06.1
+to make your country go to X amount of renewable energy.
+
+0:19:06.1 --> 0:19:07.8
+China did it by basically building
+
+0:19:07.8 --> 0:19:09.6
+a whole bunch of hydroelectric power
+
+0:19:09.6 --> 0:19:11.3
+in a bunch of areas of China
+
+0:19:11.3 --> 0:19:13.5
+where it's totally rural and like no one lives there.
+
+0:19:13.5 --> 0:19:15.6
+And therefore no one actually uses this power they're doing.
+
+0:19:15.6 --> 0:19:18.4
+But on paper, they're now going towards,
+
+0:19:18.4 --> 0:19:20.0
+you know, 20% renewables.
+
+0:19:20.0 --> 0:19:22.0
+Uh
+
+0:19:21.0 --> 0:19:27.0
+So they have this huge amount of excess capacity of energy production and literally nothing to use it on.
+
+0:19:27.0 --> 0:19:36.4
+And so these mining companies have somehow or another contacted these companies that are running these hydroelectric plants and basically said,
+
+0:19:36.4 --> 0:19:39.5
+hey, you're not using all this electricity, but it's all here.
+
+0:19:39.5 --> 0:19:42.6
+Can we use it to mine for X amount of dollars?
+
+0:19:42.6 --> 0:19:49.4
+And it's like, either we just let this all go to waste or we say yes and make a whole bunch of money and it kind of becomes a no-brainer for them.
+
+0:19:49.4 --> 0:19:53.1
+I would see very similar conversations happening in the US.
+
+0:19:53.1 --> 0:19:58.4
+I mean, there's tons of areas that have maybe not the extent of a full-on electric, you know,
+
+0:19:58.4 --> 0:20:02.6
+hydroelectric power grid that is just waiting to have a customer.
+
+0:20:03.0 --> 0:20:07.8
+But there's excess capacity all the time in all sorts of different areas.
+
+0:20:08.2 --> 0:20:15.5
+And mining is so plug and play, pardon the pun, that you can, like, it doesn't take a ton in order
+
+0:20:15.5 --> 0:20:18.5
+for you to start actually mining somewhere and start making money.
+
+0:20:18.5 --> 0:20:21.3
+And so it's just, it's such a no-brainer.
+
+0:20:21.3 --> 0:20:22.6
+I keep coming back to that.
+
+0:20:22.6 --> 0:20:28.2
+It is such a no-brainer for these power companies to start talking to these big mining farms
+
+0:20:28.2 --> 0:20:30.3
+and figure out ways to work together.
+
+0:20:30.3 --> 0:20:36.2
+Yeah, I mean, I imagine the other side of that too is them just not understanding Bitcoin
+
+0:20:36.2 --> 0:20:37.2
+yet, right?
+
+0:20:37.2 --> 0:20:41.9
+So it's just, it's still, everything kind of falls back in that adoption cycle.
+
+0:20:41.9 --> 0:20:42.9
+Absolutely.
+
+0:20:42.9 --> 0:20:45.1
+That is a cycle, but problem, I guess.
+
+0:20:45.1 --> 0:20:50.3
+But you know what that means though is that this isn't a question of aligned incentives, it's a question of time.
+
+0:20:50.3 --> 0:20:50.8
+Right.
+
+0:20:50.8 --> 0:20:56.8
+So eventually the answer is going to be here we are, here are the mining companies, or here are the power companies, they're here, they're talking to the miners.
+
+0:20:56.8 --> 0:20:58.4
+We just haven't gotten there yet.
+
+0:20:58.4 --> 0:21:05.4
+And so this is supposed to, you know, it's not like I would be surprised if a whole bunch of power companies were reading Bitcoin magazine.
+
+0:21:05.4 --> 0:21:11.1
+But you know, maybe someone who knows someone eventually sees this and passes it along.
+
+0:21:11.1 --> 0:21:17.4
+And it could be just like a little marble and a jar of boulders that can start getting this ball rolling.
+
+0:21:17.4 --> 0:21:18.6
+Yeah, interesting.
+
+0:21:18.6 --> 0:21:24.8
+And Brandon, I know like we talked earlier like the hall and you'd kind of also brought up the fact that
+
+0:21:25.4 --> 0:21:31.3
+really they don't need to even know that much about what Bitcoin does or how it works or anything
+
+0:21:31.3 --> 0:21:35.8
+like that. They just need to know their return on their investment basically.
+
+0:21:35.8 --> 0:21:39.3
+Right. It's a, can you sign this contract that, uh,
+
+0:21:39.6 --> 0:21:43.4
+agrees to, you know, five cents per kilowatt hour and, uh,
+
+0:21:43.7 --> 0:21:47.7
+draw, you know, one gigawatt a day. Uh,
+
+0:21:47.7 --> 0:21:52.6
+and if the answer is yes, then like we have a deal and mining companies can figure out all the rest.
+
+0:21:52.6 --> 0:21:57.2
+You know, they can build the stuff. It's just the power company agreeing to this set price for their power.
+
+0:21:57.6 --> 0:21:59.8
+And, uh, they, yeah, you know, it's a good point.
+
+0:21:59.8 --> 0:22:03.4
+They don't need to know exactly how Bitcoin works to know a good deal when they see one.
+
+0:22:03.7 --> 0:22:04.2
+Yeah.
+
+0:22:04.2 --> 0:22:11.0
+I've heard you talk a lot about the future of solar and wind and renewable resources too.
+
+0:22:11.0 --> 0:22:12.8
+Where do you think that fits into the equation?
+
+0:22:12.8 --> 0:22:13.8
+It's a great question.
+
+0:22:13.8 --> 0:22:14.8
+It's a great question.
+
+0:22:14.8 --> 0:22:15.8
+It's a great question.
+
+0:22:15.8 --> 0:22:16.8
+It's a great question.
+
+0:22:16.8 --> 0:22:21.1
+So first of all, one of the most interesting stories I think is the story of Bitmain.
+
+0:22:21.1 --> 0:22:23.1
+And you'll see where I'm going in a second.
+
+0:22:23.1 --> 0:22:29.2
+But Bitmain came onto the scene in, I don't know what year, maybe like 2012, 2011, something
+
+0:22:29.2 --> 0:22:31.2
+like that.
+
+0:22:31.2 --> 0:22:33.6
+Started democratizing mining.
+
+0:22:33.6 --> 0:22:39.9
+They created these rigs, they could sell them in somewhat of a manufacturing capacity to
+
+0:22:39.9 --> 0:22:42.8
+customers and customers could run them.
+
+0:22:42.8 --> 0:22:44.7
+It democratized mining.
+
+0:22:44.7 --> 0:22:48.0
+The chips in the miners started out being consumer-grade.
+
+0:22:48.0 --> 0:22:53.4
+A consumer could basically go out to Radio Shack or whatever.
+
+0:22:53.4 --> 0:22:57.7
+Definitely not Radio Shack, but Amazon and buy these chips.
+
+0:22:57.7 --> 0:22:59.4
+They were not cutting edge.
+
+0:22:59.4 --> 0:23:07.6
+But because Bitmain had aligned incentives where the more they optimized their chips, the
+
+0:23:07.6 --> 0:23:11.6
+more they got to the cutting edge, the more money they would make off their miners, and
+
+0:23:11.6 --> 0:23:16.4
+therefore the more money they can pour onto research and development to create even better
+
+0:23:16.4 --> 0:23:17.4
+chips.
+
+0:23:17.4 --> 0:23:21.8
+And so it's this positive feedback loop where if you can make more money doing research and
+
+0:23:21.8 --> 0:23:25.3
+implementing that research into your product, you're going to continue to do that and you're
+
+0:23:25.3 --> 0:23:28.0
+going to continue to get to the cutting edge.
+
+0:23:28.0 --> 0:23:37.0
+And nowadays, Bitmain is pushing Intel and Samsung on the cutting edge of chip manufacturing
+
+0:23:37.0 --> 0:23:38.0
+technology.
+
+0:23:38.0 --> 0:23:44.0
+And it took less than a decade from the go from consumer grade to high, high, high-end
+
+0:23:44.0 --> 0:23:45.3
+chips.
+
+0:23:45.3 --> 0:23:50.6
+The same thing, the same positive feedback mechanism exists absolutely for something like
+
+0:23:50.6 --> 0:23:55.6
+solar energy, where if you've got a miner attached to a solar panel and that miner is
+
+0:23:55.6 --> 0:24:00.3
+now just printing free money because solar energy going straight to a solar panel, going
+
+0:24:00.3 --> 0:24:05.2
+straight to a miner, there's no draw right there in terms of fixed.
+
+0:24:05.2 --> 0:24:11.2
+electricity cost. You can basically just take that miner and the money that it makes and put it into
+
+0:24:11.2 --> 0:24:17.3
+research and development to create even better solar panels. That's super interesting. And it works
+
+0:24:18.3 --> 0:24:23.0
+it's not like this is some theory. You can just look at it and say, oh yeah, this totally makes
+
+0:24:23.0 --> 0:24:29.1
+sense that this kind of feedback mechanism would work. So I think Bitcoin mining should be one of
+
+0:24:29.1 --> 0:24:36.0
+of the biggest catalysts of research and development in solar energy and in some of
+
+0:24:36.0 --> 0:24:37.6
+these renewable energy sectors.
+
+0:24:37.6 --> 0:24:43.7
+Well, you're talking about these like power grids and like obviously my like one track
+
+0:24:43.7 --> 0:24:49.8
+mine goes to Chernobyl just because that's like the last I've like really looked into
+
+0:24:49.8 --> 0:24:54.1
+like nuclear, you know, like any sort of energy things nuclear reactors.
+
+0:24:54.1 --> 0:24:58.4
+And I was thinking about how they explained how the nuclear reactor works and
+
+0:24:58.8 --> 0:25:00.8
+Are you talking about the in scene where you
+
+0:25:02.3 --> 0:25:04.3
+Blue in the red
+
+0:25:04.4 --> 0:25:10.4
+Yeah, yeah cards and they're like trying to control power levels. Yeah, and then I was thinking about how funny
+
+0:25:10.8 --> 0:25:13.4
+Like that's exactly like what the Fed does
+
+0:25:14.0 --> 0:25:19.5
+Yeah, like verbatim is there like trying to control like inflation and interest rates and exchange rates, right?
+
+0:25:19.8 --> 0:25:21.8
+It's like kind of crazy. Have you ever seen
+
+0:25:21.8 --> 0:25:26.8
+in National Lampoon's Vegas vacation with Chepy Chase.
+
+0:25:28.0 --> 0:25:31.0
+There's a part, I'm connecting a lot of dots here
+
+0:25:31.0 --> 0:25:33.2
+because there's a part where he's at the Hoover Dam.
+
+0:25:33.2 --> 0:25:34.0
+Yeah.
+
+0:25:34.0 --> 0:25:36.8
+So we're talking about hydroelectric power, Hoover Dam.
+
+0:25:36.8 --> 0:25:40.2
+You're talking about controlling resources and power.
+
+0:25:40.2 --> 0:25:42.3
+Well, there's a scene where he's in the dam
+
+0:25:42.3 --> 0:25:45.6
+and he touches the wall
+
+0:25:45.6 --> 0:25:47.8
+like a bunch of water starts spraying out
+
+0:25:47.8 --> 0:25:50.7
+and then he takes his gum and he tries to plug it up
+
+0:25:50.7 --> 0:25:52.7
+and then another like spout comes out.
+
+0:25:52.7 --> 0:25:55.0
+It's like a like classic like, you know,
+
+0:25:55.0 --> 0:25:57.0
+having Costello gag,
+
+0:25:57.0 --> 0:25:59.3
+but that's how I imagine the Federal Reserve is working
+
+0:25:59.3 --> 0:26:01.2
+and there's like all these leaks and there's like,
+
+0:26:01.2 --> 0:26:03.4
+okay, like let's move resources over here.
+
+0:26:03.4 --> 0:26:04.2
+Yeah.
+
+0:26:04.2 --> 0:26:05.4
+Let's raise interest rates over here.
+
+0:26:05.4 --> 0:26:06.2
+But we'll let her.
+
+0:26:06.2 --> 0:26:09.2
+Just all this stuff is like just constantly like firing off.
+
+0:26:09.2 --> 0:26:11.2
+Well, so what's actually really interesting is,
+
+0:26:11.2 --> 0:26:12.7
+you remember Paris?
+
+0:26:12.7 --> 0:26:15.4
+So Paris got his masters in process controls
+
+0:26:15.4 --> 0:26:19.8
+and process controls is like one of the most difficult
+
+0:26:20.7 --> 0:26:24.7
+kind of areas for engineering because it's basically,
+
+0:26:24.7 --> 0:26:26.5
+you know, kind of the intro to process controls,
+
+0:26:26.5 --> 0:26:29.4
+at least for chemical engineers, which is my background,
+
+0:26:29.4 --> 0:26:31.6
+is the two bucket experiment.
+
+0:26:31.6 --> 0:26:35.4
+Where basically you have one bucket with a little hole in it
+
+0:26:35.4 --> 0:26:37.3
+and then another bucket below,
+
+0:26:37.3 --> 0:26:39.7
+and then you have like maybe a drain on the second bucket.
+
+0:26:39.7 --> 0:26:41.6
+And this hole doesn't allow you,
+
+0:26:41.6 --> 0:26:46.0
+and basically you have a hose going into the top bucket, right?
+
+0:26:46.0 --> 0:26:49.0
+And the hole isn't big enough for all the water
+
+0:26:49.0 --> 0:26:51.0
+from the hose to go straight to the second bucket, right?
+
+0:26:51.0 --> 0:26:53.4
+So some of it starts accumulating in the first bucket.
+
+0:26:53.4 --> 0:26:55.7
+And then as it accumulates, that changes the speed
+
+0:26:55.7 --> 0:26:57.2
+through which it flows through that hole
+
+0:26:57.2 --> 0:26:58.7
+and into the second bucket.
+
+0:26:58.7 --> 0:27:03.7
+And basically, you create, you can put a little volume meter
+
+0:27:05.0 --> 0:27:08.5
+on the second bucket to see when it reaches a certain level.
+
+0:27:08.5 --> 0:27:12.7
+And your goal is basically to change the rate of the hose,
+
+0:27:13.8 --> 0:27:15.5
+like the water flowing through the hose
+
+0:27:15.5 --> 0:27:20.0
+so that you get steady state flow through both buckets.
+
+0:27:20.0 --> 0:27:22.8
+Basically, whatever is coming through the hose
+
+0:27:22.8 --> 0:27:25.9
+equals the amount that's going out of the second bucket.
+
+0:27:25.9 --> 0:27:29.8
+And if you're only doing it by measuring
+
+0:27:29.8 --> 0:27:32.0
+the volume of the second bucket,
+
+0:27:32.0 --> 0:27:34.4
+then you have this variability in the first bucket
+
+0:27:34.4 --> 0:27:36.8
+that basically makes it so that first
+
+0:27:36.8 --> 0:27:39.8
+it'll cut the hose amount,
+
+0:27:39.8 --> 0:27:42.4
+and then you'll still have a lot of drainage
+
+0:27:42.4 --> 0:27:43.5
+from that first bucket,
+
+0:27:43.5 --> 0:27:47.4
+but now the bucket one starts decreasing in volume,
+
+0:27:47.4 --> 0:27:50.0
+and then bucket two will be increasing in volume
+
+0:27:50.0 --> 0:27:52.4
+after it does this change on the hose.
+
+0:27:52.4 --> 0:27:54.6
+And so you see these delayed effects,
+
+0:27:54.6 --> 0:27:56.4
+basically is what I'm getting to,
+
+0:27:56.4 --> 0:28:01.0
+of whatever kind of variable you're actually controlling.
+
+0:28:01.0 --> 0:28:03.2
+And you have to figure out how to account
+
+0:28:03.2 --> 0:28:04.8
+for those delayed effects,
+
+0:28:04.8 --> 0:28:09.8
+and be able to predict what those effects will look like
+
+0:28:10.0 --> 0:28:12.3
+before everything happens,
+
+0:28:12.3 --> 0:28:16.2
+so that you can ultimately get the desired result, right?
+
+0:28:16.2 --> 0:28:17.2
+So put another way.
+
+0:28:17.2 --> 0:28:21.0
+Basically, it's like, if I am the Fed,
+
+0:28:21.0 --> 0:28:22.7
+and I'm controlling the economy,
+
+0:28:22.7 --> 0:28:25.5
+and I know that if I lower interest rates,
+
+0:28:25.5 --> 0:28:27.2
+it's gonna print more money,
+
+0:28:27.2 --> 0:28:30.6
+which then allows for more investment into banks,
+
+0:28:30.6 --> 0:28:34.2
+which then allows for more people getting mortgages,
+
+0:28:34.2 --> 0:28:38.5
+which allows for more people to be saving or investing
+
+0:28:38.5 --> 0:28:39.9
+and select all these different,
+
+0:28:39.9 --> 0:28:41.4
+because they don't wanna keep all their money in a bank,
+
+0:28:41.4 --> 0:28:42.6
+because the interest rates are too low,
+
+0:28:42.6 --> 0:28:44.2
+they can put in the stock market, right?
+
+0:28:44.2 --> 0:28:47.0
+So if their goal is to prop up the stock market.
+
+0:28:47.0 --> 0:28:50.4
+they have to, if all they can change is the interest rate,
+
+0:28:50.4 --> 0:28:55.3
+they have to basically have these really accurate, predictive kind of mechanisms to see
+
+0:28:55.3 --> 0:29:01.2
+the process through which that money flows from lowered interest rates to people buying more stocks.
+
+0:29:01.2 --> 0:29:03.1
+And it's just, it's not a direct thing.
+
+0:29:03.1 --> 0:29:07.1
+And so all these other things are kind of like happening on the sideline.
+
+0:29:07.1 --> 0:29:10.6
+And it's, you know, if economies were efficient,
+
+0:29:10.6 --> 0:29:14.0
+Keynesian economics could make sense, right?
+
+0:29:14.0 --> 0:29:20.2
+But the fundamental assumption of it is that all humans will behave rationally in a rational
+
+0:29:20.2 --> 0:29:24.6
+market and that right there is the fundamental flaw of Keynesian economics.
+
+0:29:24.6 --> 0:29:26.4
+I mean, it just is.
+
+0:29:26.4 --> 0:29:30.9
+Humans are irrational and you cannot predict all the other external extenuating circumstances
+
+0:29:30.9 --> 0:29:33.0
+that are going to affect what you're doing.
+
+0:29:33.0 --> 0:29:38.3
+And so you're saying most people buy high and sell low.
+
+0:29:38.3 --> 0:29:43.0
+Well, being in the Bitcoin space, I can tell you for a fact most people buy high and sell
+
+0:29:43.0 --> 0:29:50.2
+Wait, so how would you compare Austrian economics as being like if Keynesian is how did you explain it?
+
+0:29:50.2 --> 0:29:58.0
+Yeah, so I would say everyone acting rationally. What's Austrian economics? I would say if you want to kind of compare nuts to nuts
+
+0:29:59.2 --> 0:30:00.1
+the
+
+0:30:00.1 --> 0:30:06.2
+fundamental tenant of Keynesian economics is humans will behave rationally in a rational market, right?
+
+0:30:06.2 --> 0:30:09.6
+And then they kind of build it's like the I think therefore I am of Keynesian
+
+0:30:09.6 --> 0:30:16.8
+The I think therefore I am of Austrian economics is that the market will outcompete any one
+
+0:30:16.8 --> 0:30:18.2
+central entity.
+
+0:30:18.2 --> 0:30:24.4
+I think that is actually a very provable fundamental tenant.
+
+0:30:24.4 --> 0:30:30.3
+I mean because you can't point to a single entity ever that has outcompeted a market
+
+0:30:30.3 --> 0:30:34.2
+if you change the time scale to long enough.
+
+0:30:34.2 --> 0:30:37.4
+Every single empire that's ever existed has fallen.
+
+0:30:37.4 --> 0:30:41.3
+single currency that's ever existed has debased in value.
+
+0:30:41.3 --> 0:30:47.3
+Every single company that has ever existed either has failed or will fail.
+
+0:30:47.3 --> 0:30:50.3
+I mean, it's kind of the fundamental truth.
+
+0:30:50.3 --> 0:30:57.5
+Even some of the big stalwart kind of companies of the US think you're retailers, think Macy's,
+
+0:30:57.5 --> 0:31:04.0
+Sears, JCPenney, who's now below $1 in stock price.
+
+0:31:04.0 --> 0:31:09.0
+Ultimately, they're going to get out competed by someone who's nimble or like an Amazon.
+
+0:31:09.0 --> 0:31:11.3
+It's just the way the market works.
+
+0:31:11.3 --> 0:31:17.8
+And so when you start by that fundamental thesis, you can now build much more accurate
+
+0:31:17.8 --> 0:31:20.1
+economic models.
+
+0:31:20.1 --> 0:31:24.7
+And maybe the best economic model you can possibly build is something like Bitcoin,
+
+0:31:24.7 --> 0:31:28.3
+where you have no single entity controlling it.
+
+0:31:28.3 --> 0:31:32.5
+There's no single person who's going to end up getting out competed by everyone because
+
+0:31:32.5 --> 0:31:36.1
+everyone controls it, it is the market controlling the currency.
+
+0:31:36.1 --> 0:31:42.1
+And that is, Bitcoin is Keynesian economics in practice.
+
+0:31:42.2 --> 0:31:43.1
+You mean Austrian economics?
+
+0:31:43.1 --> 0:31:44.7
+I mean, yeah, sorry, Austrian economics.
+
+0:31:44.7 --> 0:31:51.9
+I was asking Dave this the other day, like in this moon, you know, to the moon scenario
+
+0:31:52.1 --> 0:31:58.2
+where Bitcoin is adopted and everybody's using it, what does the inequality look like
+
+0:31:58.2 --> 0:32:03.8
+between the people who have a bunch of Bitcoin, who are buying a lot of it right now, as opposed
+
+0:32:03.8 --> 0:32:09.5
+to the people who got in way too late and are now forced to adopt this new method.
+
+0:32:09.5 --> 0:32:10.5
+What does that look like?
+
+0:32:10.5 --> 0:32:12.8
+I mean, people are like filthy rich right now.
+
+0:32:12.8 --> 0:32:13.8
+Totally.
+
+0:32:13.8 --> 0:32:15.9
+What happens in 20, 30 years?
+
+0:32:15.9 --> 0:32:20.5
+So, if you want, I'd kind of had written out a while back some bold predictions for the
+
+0:32:20.5 --> 0:32:22.7
+next bull market.
+
+0:32:22.7 --> 0:32:27.0
+One of those bold predictions is going to be that Satoshi will be the richest person
+
+0:32:27.0 --> 0:32:33.1
+the world in the next bull market. If he's still alive. Yeah, well, whoever he is, they
+
+0:32:33.1 --> 0:32:41.8
+are. Yeah. She says Satoshi, right? Whoever it is will be the richest entity person in
+
+0:32:41.8 --> 0:32:46.0
+the world in this next bull market. It can totally happen. Right now, I think Satoshi
+
+0:32:46.0 --> 0:32:52.1
+is a billionaire, right? I'm sure. Yeah, I was going to ask him what happens.
+
+0:32:52.1 --> 0:32:57.1
+$10,000 a coin, that's $10 billion, right?
+
+0:32:57.8 --> 0:33:01.2
+Let's do a quick calculation on my smart machine.
+
+0:33:01.2 --> 0:33:03.8
+Crunching the numbers in my head, I think that's right.
+
+0:33:03.8 --> 0:33:05.4
+What'd you say, 10 million coins?
+
+0:33:05.4 --> 0:33:07.0
+If you have a million coins at 10K,
+
+0:33:07.0 --> 0:33:09.5
+the coin prices that should be 10 billion.
+
+0:33:09.5 --> 0:33:14.5
+So, if you wanna do, say the next bull market goes
+
+0:33:15.1 --> 0:33:20.1
+to 350K, times that basically by 3.5,
+
+0:33:20.1 --> 0:33:22.9
+3.5 or 35.
+
+0:33:23.2 --> 0:33:32.0
+And you've got Satoshi sitting at, you know, $350 billion, and not worth just from, you
+
+0:33:32.0 --> 0:33:35.6
+know, these few wallets that we know he mined to.
+
+0:33:35.6 --> 0:33:36.6
+Yeah.
+
+0:33:36.6 --> 0:33:47.5
+So when Bitcoin was at 20,000 back in December, 2017, Satoshi was worth $19.6 billion.
+
+0:33:47.5 --> 0:33:52.6
+And that made him the 56th richest person alive.
+
+0:33:52.6 --> 0:33:53.6
+That's crazy.
+
+0:33:53.6 --> 0:33:54.6
+Yeah.
+
+0:33:54.6 --> 0:33:57.3
+So, I mean, just wait till the next bull market.
+
+0:33:57.3 --> 0:34:04.4
+But back to your actual question, which is the disparity between the top and the bottom.
+
+0:34:04.4 --> 0:34:05.4
+Yes.
+
+0:34:05.4 --> 0:34:06.9
+It is going to happen.
+
+0:34:06.9 --> 0:34:09.7
+I mean, it's just, it's a fact.
+
+0:34:09.7 --> 0:34:15.2
+There's no way to redistribute the wealth of Bitcoin from the people who own a lot of
+
+0:34:15.2 --> 0:34:16.8
+it to the people who own a little of it.
+
+0:34:16.8 --> 0:34:19.4
+Without them actually just without using guns.
+
+0:34:19.4 --> 0:34:21.2
+which has been done before.
+
+0:34:21.2 --> 0:34:27.0
+The caveat though is that you're creating a deflationary system
+
+0:34:27.0 --> 0:34:29.9
+so that the people who own a little bit of Bitcoin,
+
+0:34:29.9 --> 0:34:33.1
+that little bit of Bitcoin, will always grow in value
+
+0:34:33.1 --> 0:34:36.1
+in regards to the rest of the world.
+
+0:34:36.1 --> 0:34:39.5
+This is in hyper-Bitcoinization, which we're assuming here.
+
+0:34:39.5 --> 0:34:43.3
+But there's never gonna be more Bitcoin printed
+
+0:34:43.3 --> 0:34:45.2
+than the 21 million, and even that,
+
+0:34:45.2 --> 0:34:47.2
+you've got four million that's lost,
+
+0:34:47.2 --> 0:34:52.9
+and more and more will be lost or will be trapped as dust and wallets for the rest of time.
+
+0:34:52.9 --> 0:35:01.2
+Right? And so even though maybe today I'm sitting on 0.001 Bitcoins a year from today,
+
+0:35:01.2 --> 0:35:12.6
+that may be worth the equivalent of 0.002 Bitcoins today. Right? So you do have the disparity of wealth,
+
+0:35:12.6 --> 0:35:15.8
+but you also have the rising tide lifting all boats.
+
+0:35:15.8 --> 0:35:17.9
+And that's what we don't have today, right?
+
+0:35:17.9 --> 0:35:21.6
+The people who make, you know, $10,000 a year in salary,
+
+0:35:21.6 --> 0:35:24.0
+don't get to sit on those $10,000
+
+0:35:24.0 --> 0:35:25.5
+or whatever amount they don't have to immediately
+
+0:35:25.5 --> 0:35:28.2
+turn into consumption and have that grow in value.
+
+0:35:28.2 --> 0:35:30.0
+No, they're actually being inflated out of the system
+
+0:35:30.0 --> 0:35:33.2
+even more and now they're $10,000 worth $9,000.
+
+0:35:33.2 --> 0:35:35.6
+And like they're trapped in a vicious cycle
+
+0:35:35.6 --> 0:35:38.8
+that literally beats down our lowest people
+
+0:35:38.8 --> 0:35:40.6
+because they don't have access to the financial tools
+
+0:35:40.6 --> 0:35:41.5
+that the rest of us have.
+
+0:35:41.5 --> 0:35:43.6
+Yeah, that's what Bitcoin's about.
+
+0:35:43.6 --> 0:35:48.8
+You're never going to be able to produce equity of outcomes, right?
+
+0:35:48.8 --> 0:35:53.1
+You're never going to have the top equal the bottom.
+
+0:35:53.1 --> 0:35:59.0
+That's a utopia, that socialism, and it's just it's not going to happen in a way that
+
+0:35:59.0 --> 0:36:00.4
+people don't get killed, right?
+
+0:36:00.4 --> 0:36:02.4
+It never has, it never will.
+
+0:36:02.4 --> 0:36:09.6
+What you can optimize for though is to create a system where the bottom 10% aren't priced
+
+0:36:09.6 --> 0:36:17.5
+out of the ability to interact in a society, in a value adding and value deriving way.
+
+0:36:17.5 --> 0:36:19.5
+And that's what we're creating.
+
+0:36:19.5 --> 0:36:21.0
+Guys, should we take a quick break?
+
+0:36:21.0 --> 0:36:22.5
+Yeah, let's take a break.
+
+0:36:22.5 --> 0:36:30.7
+Okay, we'll be right back.
+
+0:36:30.7 --> 0:36:33.3
+So Dave, what have you been working on lately?
+
+0:36:33.3 --> 0:36:34.3
+Not too much, dude.
+
+0:36:34.3 --> 0:36:36.4
+Just surfing the dark net.
+
+0:36:36.4 --> 0:36:39.3
+Um, a little scared to ask, but why?
+
+0:36:39.3 --> 0:36:40.3
+Privacy, bro.
+
+0:36:40.3 --> 0:36:43.9
+A wise man once said, Prudence Council's prevention.
+
+0:36:43.9 --> 0:36:44.9
+Huh?
+
+0:36:44.9 --> 0:36:47.4
+I was getting a bunch of spammy meals.
+
+0:36:47.4 --> 0:36:49.4
+It was driving me nuts.
+
+0:36:49.4 --> 0:36:53.2
+So I figured I'd move to a private browser that doesn't collect all my data.
+
+0:36:53.2 --> 0:36:57.9
+Well Dave, now that you mention it, our newest sponsor, Haven, is a privacy focused app
+
+0:36:57.9 --> 0:36:59.9
+that is made for someone just like you.
+
+0:36:59.9 --> 0:37:00.9
+Ooh, Haven!
+
+0:37:00.9 --> 0:37:03.4
+It's for buying and selling things online, right?
+
+0:37:03.4 --> 0:37:04.8
+Yeah, not just that.
+
+0:37:04.8 --> 0:37:08.9
+It's actually the world's first privacy focused shopping and chatting app for iOS and Android.
+
+0:37:08.9 --> 0:37:12.5
+You can shop and chat with other users under the security of end-to-end encryption.
+
+0:37:12.5 --> 0:37:17.6
+It says here that Haven also lets you buy and sell with cryptocurrencies like Litecoin,
+
+0:37:17.6 --> 0:37:23.8
+Zcash, and of course the much more proportionally greater by market capitalization, Bitcoin.
+
+0:37:23.8 --> 0:37:24.8
+BitCoin?
+
+0:37:24.8 --> 0:37:26.9
+Hmm, I'll have to look into that.
+
+0:37:26.9 --> 0:37:30.0
+Well, Haven sounds like Craigslist for the modern-day cypherpunk.
+
+0:37:30.0 --> 0:37:31.7
+How does its privacy work?
+
+0:37:31.7 --> 0:37:36.0
+Haven uses several advanced technologies to keep your information private while being
+
+0:37:36.0 --> 0:37:37.3
+simple to use.
+
+0:37:37.3 --> 0:37:42.4
+You don't need to know how decentralization, cryptocurrency, or into encryption work.
+
+0:37:42.4 --> 0:37:44.3
+They just work for you on Haven.
+
+0:37:44.3 --> 0:37:48.9
+The keys to your cryptocurrency, the data about your transactions, all your chat messages,
+
+0:37:48.9 --> 0:37:52.8
+all that sensitive information is stored on your device locally and is completely in
+
+0:37:52.8 --> 0:37:53.8
+your control.
+
+0:37:53.8 --> 0:37:58.7
+Right, and all communication with other nodes is peer to peer and into in encrypted.
+
+0:37:58.7 --> 0:38:00.9
+There's no middlemen involved in transactions.
+
+0:38:00.9 --> 0:38:05.2
+Well Dave, there's one thing I hate above all things, it's middlemen.
+
+0:38:05.2 --> 0:38:06.2
+Middlemen can die.
+
+0:38:06.2 --> 0:38:08.2
+they can die a coward's death.
+
+0:38:08.5 --> 0:38:20.7
+Check out Haven today. It's available on iOS and Android app stores. I was reading something today about
+
+0:38:21.5 --> 0:38:25.4
+the problem with minimum wage and just how the US hasn't
+
+0:38:26.4 --> 0:38:33.1
+factored for inflation ever. Like every other country does. Yeah, so it like it rises like automatically with inflation
+
+0:38:33.1 --> 0:38:39.1
+so people can actually like live on a minimum wage. Uh-huh. And I just thought it was fascinating that
+
+0:38:39.8 --> 0:38:43.4
+the country that can just do whatever they want because they're so rich can't even
+
+0:38:43.4 --> 0:38:47.0
+provide the basic needs for its people.
+
+0:38:47.0 --> 0:38:48.2
+Right, and then the flip side.
+
+0:38:48.2 --> 0:38:49.2
+It's really troubling.
+
+0:38:49.2 --> 0:38:52.6
+The flip side too is yes, we have not index minimum wage
+
+0:38:52.6 --> 0:38:54.0
+at all with inflation.
+
+0:38:54.0 --> 0:38:55.7
+And then a few places are like,
+
+0:38:55.7 --> 0:38:57.3
+you know what, we're gonna do it right now.
+
+0:38:57.3 --> 0:39:00.6
+And then you have like Seattle jumping from a 750 minimum wage
+
+0:39:00.6 --> 0:39:05.6
+to a $15 minimum wage, like in the span of a year or so.
+
+0:39:06.0 --> 0:39:07.8
+And it's like, what kind of shock does that add to this?
+
+0:39:07.8 --> 0:39:10.0
+I think Washington is one of the only states
+
+0:39:10.0 --> 0:39:14.8
+that actually at a state level change their minimum wage system
+
+0:39:14.8 --> 0:39:16.6
+to actually account for inflation.
+
+0:39:16.6 --> 0:39:18.8
+So I think that's why it caught up really fast
+
+0:39:18.8 --> 0:39:22.6
+and it's gonna keep going up incrementally with inflation.
+
+0:39:22.6 --> 0:39:24.3
+Right, but it's just like,
+
+0:39:24.3 --> 0:39:28.1
+that's a dangerous thing to try to all of a sudden have like
+
+0:39:29.1 --> 0:39:31.0
+inflation in general, like at what point
+
+0:39:31.0 --> 0:39:33.2
+does it just bottom out, you know?
+
+0:39:33.2 --> 0:39:34.5
+Well, yeah.
+
+0:39:34.5 --> 0:39:36.3
+Another thing about minimum wage too,
+
+0:39:36.3 --> 0:39:37.6
+and I don't know if this is valid
+
+0:39:37.6 --> 0:39:39.3
+because I think accounting for inflation
+
+0:39:39.3 --> 0:39:41.5
+I think that's just basically what like
+
+0:39:42.1 --> 0:39:47.2
+Should be done so that everybody can you know keep the same level of means they have
+
+0:39:47.4 --> 0:39:51.4
+But the other argument is if you increase minimum wage too high
+
+0:39:51.8 --> 0:39:57.8
+It'll just lead to automation. It'll just be like that might be what like the market demands
+
+0:39:58.0 --> 0:40:02.3
+So like people companies will try to automate things
+
+0:40:02.7 --> 0:40:08.0
+More readily if they have to pay workers higher. It's just kind of push us towards automation. Yeah, dude
+
+0:40:08.0 --> 0:40:13.6
+we could have a two and a half three hour conversation on just that topic right there.
+
+0:40:13.6 --> 0:40:20.4
+Yeah, for sure. Some of the most interesting thought in politics right now is happening around
+
+0:40:20.9 --> 0:40:28.9
+that problem of automation and challenges to solutions. Andrew Yang's problem or Andrew Yang's
+
+0:40:28.9 --> 0:40:36.8
+solution is a really interesting one, in my opinion. It is very much deserving of real thought and
+
+0:40:36.8 --> 0:40:39.4
+critique around because talking about the $1,000 a month.
+
+0:40:39.4 --> 0:40:40.5
+Yeah, the UBI.
+
+0:40:40.5 --> 0:40:44.2
+I mean, it is, in a lot of ways, it's brilliant.
+
+0:40:44.2 --> 0:40:45.9
+In a lot of ways, it's dangerous.
+
+0:40:45.9 --> 0:40:46.5
+Yeah.
+
+0:40:46.5 --> 0:40:51.8
+And it's like, it's so interesting to kind of fully formulate.
+
+0:40:51.8 --> 0:40:53.3
+In a lot of ways, it's good for Bitcoin, right?
+
+0:40:53.3 --> 0:40:56.1
+But it's funny I asked that question on Twitter.
+
+0:40:56.1 --> 0:40:58.1
+I was like, what would you do with an extra thousand a day?
+
+0:40:58.1 --> 0:41:00.7
+And not a single person said, buy Bitcoin.
+
+0:41:00.7 --> 0:41:02.3
+But I don't have a lot of Bitcoin followers.
+
+0:41:02.3 --> 0:41:03.8
+So follow me on Twitter.
+
+0:41:03.8 --> 0:41:04.7
+Yeah, where are you guys?
+
+0:41:04.7 --> 0:41:08.1
+At Granbow First Blood, obviously a big Rambo fan.
+
+0:41:08.1 --> 0:41:10.0
+So I'm gonna cut that out.
+
+0:41:11.4 --> 0:41:12.8
+I'm not saying that.
+
+0:41:12.8 --> 0:41:13.6
+I'm not saying that.
+
+0:41:13.6 --> 0:41:16.9
+But yeah guys, if you wanna look at a really interesting,
+
+0:41:16.9 --> 0:41:21.9
+like three pronged look at Automation,
+
+0:41:23.0 --> 0:41:28.0
+look at Andreiang and Jo Rogan, that podcast,
+
+0:41:28.0 --> 0:41:31.1
+look at Nval and Jo Rogan,
+
+0:41:31.1 --> 0:41:36.7
+because in that podcast he actually talks kind of and speaks to Andrew Yang's kind
+
+0:41:36.7 --> 0:41:41.1
+of UBI and has some very valid critiques for it. I've heard that one the Naval
+
+0:41:41.1 --> 0:41:45.1
+one it's really good. Yeah it is really for a lot of reasons. It's John Oliver did
+
+0:41:45.1 --> 0:41:48.8
+a good piece on automation. Oh yeah yeah because there's a lot of argument that
+
+0:41:48.8 --> 0:41:53.5
+it would create more jobs. Let me double check that real quick. I've heard that
+
+0:41:53.5 --> 0:41:56.2
+though I don't know about John Oliver but like I've definitely heard that
+
+0:41:56.2 --> 0:42:03.1
+But then the third one that I would look at too is the Portal podcast with Eric Weinstein
+
+0:42:03.1 --> 0:42:05.6
+and his first episode with Peter Teal.
+
+0:42:05.6 --> 0:42:12.0
+And they come from a totally different perspective, which is, well, where is the automation, right?
+
+0:42:12.0 --> 0:42:15.4
+Where is all this progress we keep talking about that's coming?
+
+0:42:15.4 --> 0:42:22.4
+Which I think is also an incredibly jolting and jarring kind of take.
+
+0:42:22.4 --> 0:42:26.8
+is they have a really interesting kind of thesis in general
+
+0:42:26.8 --> 0:42:29.8
+about the total progress of the society.
+
+0:42:29.8 --> 0:42:32.4
+And are we actually progressing at the right we think we are?
+
+0:42:32.4 --> 0:42:35.7
+Are we all saying we are and nodding and agreeing?
+
+0:42:35.7 --> 0:42:37.1
+Because none of us want to be like,
+
+0:42:37.1 --> 0:42:38.7
+well, I'm not progressing and then look like
+
+0:42:38.7 --> 0:42:40.4
+we're being left behind.
+
+0:42:40.4 --> 0:42:45.2
+Yeah, it's a lot of like birds of paradise types.
+
+0:42:45.2 --> 0:42:47.9
+Like everybody's just like flashing their feathers.
+
+0:42:47.9 --> 0:42:50.4
+But that's what you have to do to be successful.
+
+0:42:50.4 --> 0:42:52.7
+Yeah, anything really, you have to like,
+
+0:42:52.7 --> 0:42:55.2
+portray this image of success and progress.
+
+0:42:55.2 --> 0:42:56.1
+Yeah.
+
+0:42:56.1 --> 0:42:56.9
+That's interesting.
+
+0:42:56.8 --> 0:42:58.8
+Is it actually happening?
+
+0:42:58.8 --> 0:43:03.5
+Back in the 60s and 70s, they were making cars that could go,
+
+0:43:03.5 --> 0:43:05.3
+they got like 40 miles a gallon.
+
+0:43:05.3 --> 0:43:10.2
+And now the Prius, the big energy efficient car
+
+0:43:10.2 --> 0:43:13.8
+gets like 45 on the highway or in town,
+
+0:43:13.8 --> 0:43:14.8
+by one or the other.
+
+0:43:14.8 --> 0:43:18.0
+But it's been 40 years, almost 50 years,
+
+0:43:18.0 --> 0:43:20.2
+and we haven't figured that out yet.
+
+0:43:20.2 --> 0:43:23.4
+Now the things that we have kind of optimized for
+
+0:43:23.4 --> 0:43:26.4
+and that make it harder is now the cars are safer.
+
+0:43:26.4 --> 0:43:28.5
+So they're heavier, which makes them less fuel efficient.
+
+0:43:28.5 --> 0:43:33.4
+And now they have different gizmos and gadgets that add computer space to it and weigh the
+
+0:43:33.4 --> 0:43:34.4
+car down more.
+
+0:43:34.4 --> 0:43:37.9
+So I don't know, man, those cars were heavy as hell back in the same.
+
+0:43:37.9 --> 0:43:38.9
+They made out of steel.
+
+0:43:38.9 --> 0:43:39.9
+It's true.
+
+0:43:39.9 --> 0:43:41.5
+But another made out of plastic.
+
+0:43:41.5 --> 0:43:45.3
+Now we need them to collapse better for impact and safety and that kind of stuff.
+
+0:43:45.3 --> 0:43:47.4
+So it's a, yeah, I don't know.
+
+0:43:47.4 --> 0:43:48.9
+I think it's oil companies.
+
+0:43:48.9 --> 0:43:50.6
+I think it's a lot of things.
+
+0:43:50.6 --> 0:43:55.0
+You know, there are a few systems today that incentives just aren't aligned across the
+
+0:43:55.0 --> 0:44:01.7
+a system. And not for the sake of, you know, it's not malice. It's just when you let too
+
+0:44:01.7 --> 0:44:07.8
+many people have voices in, you know, regulation, they end up optimizing for themselves. Surprise,
+
+0:44:07.8 --> 0:44:14.0
+surprise. And so, you know, some of those systems are like healthcare today and how
+
+0:44:14.0 --> 0:44:19.5
+Obamacare was created and the fact that, you know, the insurance companies got to see
+
+0:44:19.5 --> 0:44:22.8
+that the table when they were crafting Obamacare. And now all of a sudden thing that's supposed
+
+0:44:22.8 --> 0:44:26.5
+to kind of supplant in healthcare insurance companies,
+
+0:44:26.5 --> 0:44:28.2
+ended up optimizing to make sure
+
+0:44:28.2 --> 0:44:29.5
+that they were protected in the system.
+
+0:44:29.5 --> 0:44:31.1
+It's like, well, what did that do to everyone?
+
+0:44:31.1 --> 0:44:34.2
+Well, it didn't, you know, it wasn't good for the consumer.
+
+0:44:34.2 --> 0:44:37.4
+Education's another one that I could go into for hours.
+
+0:44:37.4 --> 0:44:39.1
+Yeah, my parents were teachers.
+
+0:44:39.1 --> 0:44:40.5
+So I could do.
+
+0:44:40.5 --> 0:44:43.7
+The entire education system is optimized
+
+0:44:43.7 --> 0:44:48.5
+to birds of paradise it, literally to everyone pretending
+
+0:44:48.5 --> 0:44:52.4
+like what they're doing is really good and really smart.
+
+0:44:52.4 --> 0:44:55.1
+and everyone's getting A's because everyone's
+
+0:44:55.1 --> 0:44:56.1
+an A player kind of thing.
+
+0:44:56.1 --> 0:45:01.1
+And it's just like, it's creating this bubble of success
+
+0:45:01.2 --> 0:45:05.4
+that like, it couldn't ripple way across our society.
+
+0:45:05.4 --> 0:45:08.7
+I mean, why do you think people, one of the reasons anyways,
+
+0:45:08.7 --> 0:45:11.2
+why is there so much mental, you know,
+
+0:45:11.2 --> 0:45:13.3
+kind of stress on people these days?
+
+0:45:13.3 --> 0:45:15.2
+Well, what if it's because we grew up,
+
+0:45:15.2 --> 0:45:18.1
+everyone succeeding so much and everything they do,
+
+0:45:18.1 --> 0:45:20.0
+and then kind of like life hits you in the face,
+
+0:45:20.0 --> 0:45:21.3
+and you don't know how to cope with that
+
+0:45:21.3 --> 0:45:22.7
+because you didn't build those mechanisms.
+
+0:45:22.7 --> 0:45:24.0
+Wait, I'm not the best.
+
+0:45:24.0 --> 0:45:25.0
+Yeah, I know.
+
+0:45:25.0 --> 0:45:28.0
+It just, gosh, so many tangents and radicals.
+
+0:45:28.0 --> 0:45:28.5
+Yeah.
+
+0:45:28.5 --> 0:45:32.4
+There was something recently where I think it was
+
+0:45:32.4 --> 0:45:35.5
+like a school board or like a district where
+
+0:45:35.5 --> 0:45:37.9
+like they got caught like basically,
+
+0:45:37.9 --> 0:45:39.7
+not like cheating the test, but they were like
+
+0:45:39.7 --> 0:45:40.9
+just making it easier.
+
+0:45:40.9 --> 0:45:41.8
+Yeah, it happens.
+
+0:45:41.8 --> 0:45:43.7
+Yeah, and just like make their school like,
+
+0:45:43.7 --> 0:45:45.5
+oh, look at all of our grades are going up.
+
+0:45:45.5 --> 0:45:46.5
+Like progress, right?
+
+0:45:46.5 --> 0:45:48.7
+So this is what I'm talking about with the aligned incentives,
+
+0:45:48.7 --> 0:45:49.2
+right?
+
+0:45:49.2 --> 0:45:53.4
+As a school, your goal is for everyone to get really good grades and everyone to graduate
+
+0:45:53.4 --> 0:45:55.0
+because that's what you kind of-
+
+0:45:55.0 --> 0:45:56.4
+Tell you measure your success.
+
+0:45:56.4 --> 0:45:57.4
+Exactly.
+
+0:45:57.4 --> 0:46:01.7
+You measure it on graduation rate and you measure it on school like college placement.
+
+0:46:01.7 --> 0:46:04.3
+And in order for kids to go to good colleges, they need good grades.
+
+0:46:04.3 --> 0:46:06.2
+In order for them to graduate, they need to pass.
+
+0:46:06.2 --> 0:46:12.1
+And like the incentives are not there to actually measure and test students and really even teach
+
+0:46:12.1 --> 0:46:13.1
+them.
+
+0:46:13.1 --> 0:46:15.8
+You know, like you're teaching them now for tests and being able to do well on standardized
+
+0:46:15.8 --> 0:46:18.4
+tests instead of actually grasp complex topics.
+
+0:46:18.4 --> 0:46:18.9
+Right.
+
+0:46:19.4 --> 0:46:22.7
+There's so much issue with the way that this incentives
+
+0:46:22.7 --> 0:46:23.4
+are aligned there.
+
+0:46:23.4 --> 0:46:24.3
+I mean, it's wild.
+
+0:46:24.3 --> 0:46:25.6
+Did you guys go to public school?
+
+0:46:26.2 --> 0:46:26.5
+I did.
+
+0:46:26.8 --> 0:46:28.0
+I went to public school.
+
+0:46:28.8 --> 0:46:29.3
+No, I didn't.
+
+0:46:29.3 --> 0:46:30.1
+Knives and all.
+
+0:46:30.5 --> 0:46:30.7
+Yeah.
+
+0:46:31.6 --> 0:46:33.0
+And group on the school bus, man.
+
+0:46:33.0 --> 0:46:34.3
+It was no, it was great.
+
+0:46:36.1 --> 0:46:36.5
+Yeah.
+
+0:46:36.5 --> 0:46:39.4
+I we could go on and on about education.
+
+0:46:40.4 --> 0:46:42.1
+It was pretty piss poor, my opinion.
+
+0:46:42.4 --> 0:46:45.7
+I honestly, I thought my college education was kind of a joke to agree.
+
+0:46:45.8 --> 0:46:50.6
+I, uh, and in all honesty, I didn't really like study that hard.
+
+0:46:50.6 --> 0:46:55.2
+I just studied the nights before test and I was still on the honor roll like my last two
+
+0:46:55.2 --> 0:46:56.2
+years of school.
+
+0:46:56.2 --> 0:47:00.8
+Yeah, I mean, I don't know how that happened, but it's like, so I was in challenge that much.
+
+0:47:00.8 --> 0:47:05.1
+I was in a really great program at the University of Alabama, uh, the fellows program there that
+
+0:47:05.1 --> 0:47:06.8
+is probably the exception to the rule.
+
+0:47:06.8 --> 0:47:10.1
+Uh, that was a very, very good program.
+
+0:47:10.1 --> 0:47:17.8
+But my other parts of my education, by no specific fault of their own, because they're
+
+0:47:17.8 --> 0:47:22.4
+all operating in the same system that every other college is doing, made it so that I was
+
+0:47:22.4 --> 0:47:24.3
+learning everything for the test.
+
+0:47:24.3 --> 0:47:31.9
+I was doing way more memorizing than grasping complex topics.
+
+0:47:31.9 --> 0:47:36.1
+It was all about, can you figure out what questions are going to be asked on the test
+
+0:47:36.1 --> 0:47:40.1
+and how they're going to be worded, and then just develop that schema to plug and play
+
+0:47:40.1 --> 0:47:41.2
+and go.
+
+0:47:41.2 --> 0:47:42.0
+Study games.
+
+0:47:42.0 --> 0:47:47.5
+And it's just, it is not how you actually teach anyone at all.
+
+0:47:47.5 --> 0:47:48.5
+Yeah.
+
+0:47:48.0 --> 0:47:52.2
+I respect the hell out of Pat. Pat's one of our co-workers.
+
+0:47:52.2 --> 0:47:56.4
+He left school to go study under Mike Gregg or Greg Mike.
+
+0:47:56.4 --> 0:47:58.4
+Is it Mike Gregg or Greg Mike? I've seen it both.
+
+0:47:58.4 --> 0:47:59.0
+Mike Gregg.
+
+0:47:59.0 --> 0:48:00.6
+I think it's Mike Gregg.
+
+0:48:00.6 --> 0:48:05.7
+It's just like, yeah, he just applied it and just went and lived it and learned it.
+
+0:48:05.7 --> 0:48:09.1
+He's one of the most talented artists I've ever met.
+
+0:48:09.1 --> 0:48:09.6
+Yeah.
+
+0:48:09.6 --> 0:48:13.6
+School, you're right. It's just like they're going to narrow it down for you and say,
+
+0:48:13.6 --> 0:48:15.4
+just follow these steps and you'll pass.
+
+0:48:15.4 --> 0:48:21.8
+Really don't learn anything until five years later when you're out in the real world and you get hit in the fucking face with reality
+
+0:48:21.8 --> 0:48:25.3
+Yeah, right shit. I got to start all over again. Yeah, and it's like
+
+0:48:26.2 --> 0:48:29.4
+You know everyone now has to go to college in order to get a good job, right?
+
+0:48:29.4 --> 0:48:33.9
+But then everyone can also with the same hand say yeah, I didn't really learn that much in college
+
+0:48:33.9 --> 0:48:37.3
+You know, it's like it's crazy. What kind of system are you making? So watered down?
+
+0:48:37.3 --> 0:48:40.4
+Yeah, it's great like I know this is not benefit from me
+
+0:48:40.4 --> 0:48:44.3
+I'm gonna be in debt for the majority of the rest of my life because of it
+
+0:48:44.3 --> 0:48:48.7
+But I have to do it in order to get you know a job that pays more than you know
+
+0:48:49.1 --> 0:48:55.2
+40k a year kind of thing and it's just like why did we make this the way things work and it's about in line incentives
+
+0:48:55.2 --> 0:48:56.7
+Yeah, no, I you know
+
+0:48:56.7 --> 0:49:01.3
+we're talking about renewable resources earlier and I have a cousin that went to trade school and
+
+0:49:01.6 --> 0:49:07.4
+I think it took him like you know a year or two and he works in the energy sector and like he's
+
+0:49:07.4 --> 0:49:13.2
+making bank. Like he does really well. And he just didn't go to college.
+
+0:49:13.2 --> 0:49:22.0
+Yeah. It blows my mind. I feel like we're getting obviously off topic, but it does all
+
+0:49:22.0 --> 0:49:33.4
+kind of come back to the irrationality of education, of our energy system, of our cars, transportation,
+
+0:49:33.4 --> 0:49:35.4
+how we live and money.
+
+0:49:35.4 --> 0:49:38.0
+It's just, I don't know.
+
+0:49:38.0 --> 0:49:40.1
+It's been a heck of a day, Dave.
+
+0:49:40.1 --> 0:49:42.8
+Yeah, going back to irrationality.
+
+0:49:42.8 --> 0:49:45.6
+Right. Oh my God, I'm gonna tie it back in.
+
+0:49:45.6 --> 0:49:47.8
+Like, okay, so. Here we go.
+
+0:49:47.8 --> 0:49:50.0
+Yeah. So like,
+
+0:49:50.0 --> 0:49:51.2
+50 minutes later.
+
+0:49:52.3 --> 0:49:57.3
+Proof of work is irrationally high in energy consumption.
+
+0:49:58.0 --> 0:50:00.6
+It's just a completely complicated,
+
+0:50:00.6 --> 0:50:03.2
+like set of calculations.
+
+0:50:03.2 --> 0:50:07.6
+And in your article, you say, it's not a bug, it's a feature.
+
+0:50:07.6 --> 0:50:09.0
+Can you explain that?
+
+0:50:09.0 --> 0:50:09.8
+Totally.
+
+0:50:09.8 --> 0:50:14.0
+So, you know, it's the fact that, you know,
+
+0:50:14.0 --> 0:50:16.3
+if we created a system where money can be created
+
+0:50:16.3 --> 0:50:18.6
+out of thin air, then we have that right now.
+
+0:50:18.6 --> 0:50:19.8
+Yeah, we would already have that.
+
+0:50:19.8 --> 0:50:21.0
+Well, yeah, we do have that.
+
+0:50:21.0 --> 0:50:25.0
+But like, that system wouldn't be an efficient system
+
+0:50:25.0 --> 0:50:26.3
+of value creation.
+
+0:50:26.3 --> 0:50:30.0
+If you can just create value out of thin air with no cost,
+
+0:50:30.0 --> 0:50:31.9
+then you're just gonna keep on creating value.
+
+0:50:31.9 --> 0:50:34.8
+and eventually you're gonna inflate the heck out of the value,
+
+0:50:34.8 --> 0:50:37.4
+and it's not gonna be valuable, right?
+
+0:50:37.4 --> 0:50:39.7
+Proof of work is a beautiful system
+
+0:50:39.7 --> 0:50:42.9
+where you have to expend a crap ton of energy
+
+0:50:42.9 --> 0:50:46.3
+and a crap ton of computational resources
+
+0:50:46.3 --> 0:50:49.6
+in order to be able to produce these 12.5 bitcoins
+
+0:50:49.6 --> 0:50:52.4
+in a 10 minute period that we have today.
+
+0:50:52.4 --> 0:50:57.4
+And it's like that should be seen as a necessity
+
+0:50:58.2 --> 0:51:00.9
+to make something that's truly valuable.
+
+0:51:00.9 --> 0:51:05.5
+you need to have a cost to create the bitcoins.
+
+0:51:05.5 --> 0:51:09.1
+And that cost should be just about the equivalent
+
+0:51:09.1 --> 0:51:12.0
+of how much the bitcoins are worth, right?
+
+0:51:12.0 --> 0:51:13.2
+That's just logical.
+
+0:51:13.2 --> 0:51:18.0
+If you're gonna create something that's worth 12.5,
+
+0:51:18.0 --> 0:51:19.6
+you know, bitcoins times 10K,
+
+0:51:19.6 --> 0:51:24.6
+which is, you know, 1.25 million, that's not right.
+
+0:51:25.3 --> 0:51:27.5
+125,000 dollars?
+
+0:51:27.5 --> 0:51:28.4
+Right, yeah.
+
+0:51:28.4 --> 0:51:29.4
+Every 10 minutes.
+
+0:51:29.4 --> 0:51:33.1
+you're gonna have to, sorry, let me put this another way.
+
+0:51:33.1 --> 0:51:36.0
+If you start from a fundamental belief of,
+
+0:51:36.0 --> 0:51:39.6
+you know, the second law of thermodynamics,
+
+0:51:39.6 --> 0:51:41.5
+or the first law of thermodynamics,
+
+0:51:41.5 --> 0:51:44.1
+which is energy cannot be created or destroyed.
+
+0:51:44.1 --> 0:51:48.4
+Value is energy in a box.
+
+0:51:48.4 --> 0:51:50.1
+It's energy that you can store.
+
+0:51:50.1 --> 0:51:54.6
+And one of the most effective ways to be able to store it
+
+0:51:54.6 --> 0:51:57.0
+and make it continue to retain its value
+
+0:51:57.0 --> 0:51:58.2
+or even grow in value,
+
+0:51:58.2 --> 0:52:00.5
+is to make it transportable.
+
+0:52:00.5 --> 0:52:05.3
+So if you have a mechanism by which you can convert energy
+
+0:52:05.3 --> 0:52:10.3
+into a long-term store of value that you can transact,
+
+0:52:10.5 --> 0:52:13.2
+that is nearing a perfect system.
+
+0:52:13.2 --> 0:52:17.9
+And so you can't just create these bitcoins in a thin air.
+
+0:52:17.9 --> 0:52:21.4
+You have to transfer the value of the energy it takes
+
+0:52:21.4 --> 0:52:25.5
+to create them and kind of imbue that into the bitcoins
+
+0:52:25.5 --> 0:52:28.0
+in order for them to actually be the value
+
+0:52:28.0 --> 0:52:36.6
+they are. Otherwise, it's just pure speculation. And that's really the heart of, and in my opinion,
+
+0:52:36.6 --> 0:52:43.2
+the brand and thesis, what makes Bitcoin valuable. It's that it is so cost-intensive to create new ones.
+
+0:52:43.2 --> 0:52:50.4
+And then, you know, I also make the argument in the article that because it's so energy intensive, that makes it that much more secure.
+
+0:52:50.4 --> 0:53:03.0
+Now, not only do you have to find a whole bunch of miners to attack this Bitcoin blockchain, but you also have to get the energy to power all of those miners.
+
+0:53:03.0 --> 0:53:06.8
+And that would drive up the cost of energy.
+
+0:53:06.8 --> 0:53:10.8
+It's so difficult to be able to do all of that.
+
+0:53:10.8 --> 0:53:12.9
+Not to mention, I think I also go into this in the article,
+
+0:53:12.9 --> 0:53:16.9
+but say you have 51% hash power now.
+
+0:53:16.9 --> 0:53:21.1
+Well, in order to get an attack that's economically secure,
+
+0:53:21.1 --> 0:53:23.7
+we generally use the rule of thumb of six confirmations
+
+0:53:23.7 --> 0:53:26.3
+because that's what makes it economically hard
+
+0:53:26.3 --> 0:53:29.6
+to go ahead and reverse because it's like six block rewards
+
+0:53:29.6 --> 0:53:32.0
+and six amounts of transactions confirmed
+
+0:53:32.0 --> 0:53:33.3
+and all this kind of thing.
+
+0:53:33.3 --> 0:53:36.1
+But if you only have 51% and you're trying to attack,
+
+0:53:36.1 --> 0:53:39.3
+That means that you need to mine six blocks in a row
+
+0:53:39.3 --> 0:53:42.8
+in order for your attack to be actually viable.
+
+0:53:42.8 --> 0:53:47.0
+And how long does it take if 51% is basically a coin flip?
+
+0:53:47.0 --> 0:53:48.7
+How many times you have to flip a coin
+
+0:53:48.7 --> 0:53:51.2
+in order to get heads six times?
+
+0:53:51.2 --> 0:53:52.6
+It's not easy.
+
+0:53:52.6 --> 0:53:54.0
+And while that's happening,
+
+0:53:54.0 --> 0:53:56.2
+the rest of the Bitcoin mining space
+
+0:53:56.2 --> 0:53:57.6
+is adding on more miners,
+
+0:53:57.6 --> 0:53:59.2
+is adding on more hash power,
+
+0:53:59.2 --> 0:54:01.5
+it's getting more and more difficult to attack.
+
+0:54:01.5 --> 0:54:05.3
+It is such a difficult system to attack already.
+
+0:54:05.3 --> 0:54:12.6
+I'm never going to put something out there that's going to make me have, you know, a dunce written on my face, but it is so difficult to tack already.
+
+0:54:13.3 --> 0:54:16.9
+You would be hard pressed to convince me that it would ever be physically possible.
+
+0:54:17.1 --> 0:54:21.8
+Right. Cool. Cool. That's pretty cool.
+
+0:54:22.0 --> 0:54:26.8
+The equivalent amount of the energy consumed by New Zealand today.
+
+0:54:27.2 --> 0:54:29.4
+How big is New Zealand? Big?
+
+0:54:30.0 --> 0:54:31.2
+I don't know if it's country.
+
+0:54:31.5 --> 0:54:33.0
+Did you do any research Brandon?
+
+0:54:33.1 --> 0:54:33.8
+Here, I'll look it up.
+
+0:54:33.8 --> 0:54:37.2
+Several square kilometers.
+
+0:54:37.2 --> 0:54:40.3
+If I can tell you the square kilometers of New Zealand,
+
+0:54:40.3 --> 0:54:41.7
+it's not my head.
+
+0:54:41.7 --> 0:54:42.7
+I've never heard of it.
+
+0:54:42.7 --> 0:54:43.6
+You'd be afraid.
+
+0:54:43.6 --> 0:54:44.4
+I don't know what a kilometer is.
+
+0:54:44.4 --> 0:54:45.4
+Better you just put it in your article
+
+0:54:45.4 --> 0:54:46.2
+that you just read.
+
+0:54:46.2 --> 0:54:47.1
+I'm an American.
+
+0:54:47.1 --> 0:54:47.9
+I'm an American.
+
+0:54:47.9 --> 0:54:48.8
+You know, do a good job.
+
+0:54:48.8 --> 0:54:51.0
+But I talk miles.
+
+0:54:51.0 --> 0:54:51.6
+Talking.
+
+0:54:51.6 --> 0:54:52.9
+I talk in miles.
+
+0:54:52.9 --> 0:54:54.2
+Talking miles.
+
+0:54:54.2 --> 0:54:55.9
+Talking diameters.
+
+0:54:55.9 --> 0:54:57.0
+I talk in three things.
+
+0:54:57.0 --> 0:54:58.4
+I talk miles.
+
+0:54:58.4 --> 0:54:59.1
+I talk feet.
+
+0:54:59.1 --> 0:55:00.1
+And I talk beef.
+
+0:55:00.1 --> 0:55:00.6
+All right.
+
+0:55:00.6 --> 0:55:03.8
+And sometimes when I'm the boss and weiler, I talk knots.
+
+0:55:03.8 --> 0:55:10.4
+Oh man, this episode's all over the place.
+
+0:55:10.4 --> 0:55:15.5
+Now Brandon, when you're talking about the energy, that's what a Bitcoin could, should
+
+0:55:15.5 --> 0:55:18.1
+cost the energy and energy out.
+
+0:55:18.1 --> 0:55:19.1
+Like that's the value of it.
+
+0:55:19.1 --> 0:55:20.3
+And it makes sense, right?
+
+0:55:20.3 --> 0:55:21.3
+It makes sense.
+
+0:55:21.3 --> 0:55:24.9
+It makes me think of how much the US Mint loses making pennies.
+
+0:55:24.9 --> 0:55:25.9
+Yeah.
+
+0:55:25.9 --> 0:55:26.9
+Like it's silly.
+
+0:55:26.9 --> 0:55:29.7
+Like wasting copper to make pennies.
+
+0:55:29.7 --> 0:55:35.6
+I'm looking at it right here. It says they lost $69 million last year making pennies
+
+0:55:35.6 --> 0:55:40.2
+between the loss of copper and shipping cost.
+
+0:55:40.2 --> 0:55:44.4
+I felt like 97% of pennies were zinc.
+
+0:55:44.4 --> 0:55:47.4
+I think they have a little bit of copper in them.
+
+0:55:47.4 --> 0:55:48.4
+Okay.
+
+0:55:48.4 --> 0:55:50.0
+I might be wrong.
+
+0:55:50.0 --> 0:55:53.2
+It is what's interesting though, and this is like another thing that I've said before,
+
+0:55:53.2 --> 0:56:00.1
+But when a country, it costs more money for them to print the value of the money they're
+
+0:56:00.1 --> 0:56:02.1
+printing, right?
+
+0:56:02.1 --> 0:56:06.8
+Like, they're printing, you'd say, a billion dollars and it costs them two billion dollars
+
+0:56:06.8 --> 0:56:07.8
+to print it.
+
+0:56:07.8 --> 0:56:08.8
+In product, yeah.
+
+0:56:08.8 --> 0:56:12.2
+You have literally just destroyed your economy.
+
+0:56:12.2 --> 0:56:16.1
+Like, I said this, I think, in terms of Venezuela.
+
+0:56:16.1 --> 0:56:21.7
+But, you know, Venezuela, I think, now basically prints, like, it costs them more to print,
+
+0:56:21.7 --> 0:56:25.9
+The paper itself is more valuable than the number printed on it.
+
+0:56:25.9 --> 0:56:28.2
+Well, we have that stack of boulevards here.
+
+0:56:28.2 --> 0:56:31.2
+And that's really nice money.
+
+0:56:31.2 --> 0:56:32.6
+It's like a new 100.
+
+0:56:32.6 --> 0:56:36.5
+There's that holographic type print on it.
+
+0:56:36.5 --> 0:56:39.4
+And it feels like it's thick money.
+
+0:56:39.4 --> 0:56:40.7
+It's not crappy.
+
+0:56:40.7 --> 0:56:42.6
+It costs the money to make that.
+
+0:56:42.6 --> 0:56:45.0
+They don't want you to counterfeit the money.
+
+0:56:45.0 --> 0:56:46.0
+Did not work.
+
+0:56:46.0 --> 0:56:49.0
+Yeah, exactly with anything.
+
+0:56:49.0 --> 0:56:53.9
+But yes, when you don't even have a mechanism by which you can inflate your currency in
+
+0:56:53.9 --> 0:57:00.2
+order to keep up with the cost of printing the money, where do you go from there?
+
+0:57:00.2 --> 0:57:02.6
+You have to just press the reset button and start over.
+
+0:57:02.6 --> 0:57:04.2
+Just blow it all up.
+
+0:57:04.2 --> 0:57:05.2
+Start a war.
+
+0:57:05.2 --> 0:57:08.9
+Maybe you've been something called the Petro and force people to use it.
+
+0:57:08.9 --> 0:57:12.4
+So there's been a lot of talk about an impending recession.
+
+0:57:12.4 --> 0:57:16.4
+And I'm just curious, do you think it's going to happen again?
+
+0:57:16.4 --> 0:57:19.0
+And do you think it's going to be, if it does, do you think it's going to be as bad as
+
+0:57:19.0 --> 0:57:20.7
+bad as it was in 2008.
+
+0:57:21.0 --> 0:57:22.4
+That's a good question.
+
+0:57:22.4 --> 0:57:25.2
+The housing bubble was unprecedented.
+
+0:57:25.2 --> 0:57:27.2
+That's crazy.
+
+0:57:27.2 --> 0:57:29.3
+It's the reason why this last recession was so bad.
+
+0:57:29.3 --> 0:57:33.9
+I'm not going to downplay the effects of a recession, but the last one we had was awful.
+
+0:57:33.9 --> 0:57:37.1
+Well, the housing market is way more stable now.
+
+0:57:37.1 --> 0:57:38.1
+Right.
+
+0:57:38.1 --> 0:57:41.5
+What a recession is on its face, isn't that?
+
+0:57:41.5 --> 0:57:44.4
+That was almost a depression.
+
+0:57:44.4 --> 0:57:48.8
+There were a lot of economic measures by which you could actually call that a depression.
+
+0:57:48.8 --> 0:57:56.9
+a recession is when you just have like, I think it's three quarters of GDP decline or maybe
+
+0:57:56.9 --> 0:58:00.8
+it's stock market decline. I don't remember exactly what it is, but like it's an actual
+
+0:58:00.8 --> 0:58:05.1
+thing and it doesn't have to be that bad to be considered a recession. So when we talk
+
+0:58:05.1 --> 0:58:13.0
+about recession, yes, it's bad, but it's not crazy 2008 kind of bad necessarily, right?
+
+0:58:13.0 --> 0:58:18.6
+I think that a recession is probably inevitable just from the standpoint of the fact that we're
+
+0:58:18.6 --> 0:58:21.9
+We've been in the longest bull market in the history of the United States, right?
+
+0:58:21.9 --> 0:58:23.9
+Like the past what?
+
+0:58:23.9 --> 0:58:25.9
+15, 17 years?
+
+0:58:26.5 --> 0:58:28.1
+No, well, sorry.
+
+0:58:28.8 --> 0:58:29.2
+The past...
+
+0:58:29.2 --> 0:58:30.8
+We'll see what it started.
+
+0:58:30.8 --> 0:58:32.1
+I'd say about 100 years.
+
+0:58:32.1 --> 0:58:33.0
+The past 10 years.
+
+0:58:33.0 --> 0:58:34.0
+Well, yeah, 100 years, right?
+
+0:58:36.0 --> 0:58:38.1
+The past 10 years, basically, we've been in a bull market.
+
+0:58:38.1 --> 0:58:41.2
+That makes sense, because, yeah, that makes sense.
+
+0:58:41.2 --> 0:58:42.9
+Because I think it started with Obama.
+
+0:58:42.9 --> 0:58:43.4
+Yeah.
+
+0:58:43.4 --> 0:58:45.0
+They're like, that was kind of like the upward tick there.
+
+0:58:45.0 --> 0:58:51.6
+Basically, when you measure the bottom of the sell-off of the stock market to now, which
+
+0:58:51.6 --> 0:58:55.1
+I think the bottom happens somewhere in 2008, 2009.
+
+0:58:55.1 --> 0:58:58.6
+So that's a really long growth cycle.
+
+0:58:58.6 --> 0:59:01.6
+And we went really high in the growth cycle too.
+
+0:59:01.6 --> 0:59:07.8
+You deserve, like the markets all would say that you are due for some cooling off and some
+
+0:59:07.8 --> 0:59:10.2
+downward trends for a little while.
+
+0:59:10.2 --> 0:59:14.6
+And that's just a part of a healthy market.
+
+0:59:14.6 --> 0:59:17.9
+But the caveat to all of that is kind of two things.
+
+0:59:17.9 --> 0:59:21.7
+And the first one is the classic question of if everyone expects it to be a recession,
+
+0:59:21.7 --> 0:59:22.7
+will there be a recession?
+
+0:59:22.7 --> 0:59:23.7
+I don't know.
+
+0:59:23.7 --> 0:59:25.7
+Like self-fulfilling prophecy, basically.
+
+0:59:25.7 --> 0:59:26.7
+Right.
+
+0:59:26.7 --> 0:59:27.7
+Will it make it more likely?
+
+0:59:27.7 --> 0:59:28.7
+Will it make it less likely?
+
+0:59:28.7 --> 0:59:29.7
+Will people trade against it?
+
+0:59:29.7 --> 0:59:32.9
+Will people end up making it happen just because the thing is going to happen, right?
+
+0:59:32.9 --> 0:59:33.9
+Who knows?
+
+0:59:33.9 --> 0:59:38.2
+That's one of those economic questions that you can't really answer with any sort of 100
+
+0:59:38.2 --> 0:59:39.2
+percent certainty.
+
+0:59:39.2 --> 0:59:44.4
+And the second thing is that we have been all trending towards these negative interest
+
+0:59:44.4 --> 0:59:45.4
+rates.
+
+0:59:45.4 --> 0:59:50.6
+So if the government's willing to go negative on their interest rates, presumably they can
+
+0:59:50.6 --> 0:59:57.6
+continue to just prop up and prop up and prop up the economy to where by no metrics are
+
+0:59:57.6 --> 1:00:03.6
+we actually technically in a recession, except for the fact that everyone just doesn't seem
+
+1:00:03.6 --> 1:00:09.3
+to be progressing in our society just seems like it's falling in quicksand and yet they
+
+1:00:09.3 --> 1:00:13.3
+have this never ending rope that they keep pulling down to kind of keep themselves from
+
+1:00:13.3 --> 1:00:14.3
+going under.
+
+1:00:14.3 --> 1:00:18.4
+You know, it's like the rope is falling too, but they can keep kind of pulling up as it's
+
+1:00:18.4 --> 1:00:19.4
+falling.
+
+1:00:19.4 --> 1:00:23.0
+We're almost trying to create like a little perpetual motion machine.
+
+1:00:23.0 --> 1:00:26.1
+It means that when you finally actually do fall and you run out of rope, you know, the
+
+1:00:26.1 --> 1:00:27.5
+crash is that much worse.
+
+1:00:27.5 --> 1:00:36.0
+But it is possible that we've created some sort of way by which you can basically suspend
+
+1:00:36.0 --> 1:00:44.4
+the downward movement at the trade off of probably a lot longer sideways movement.
+
+1:00:44.4 --> 1:00:47.8
+It's all hypothesis and conjecture.
+
+1:00:47.8 --> 1:00:51.5
+Matthew McConaughey would say it's all very dust.
+
+1:00:51.5 --> 1:00:52.5
+It is.
+
+1:00:52.5 --> 1:00:54.6
+It's a flat circle, man.
+
+1:00:54.6 --> 1:00:55.6
+You know what I do?
+
+1:00:55.6 --> 1:00:56.6
+Sure.
+
+1:00:56.6 --> 1:01:02.5
+I don't worry about it and I know that not investments advice right not financial advice
+
+1:01:02.5 --> 1:01:08.4
+I'm talking about what I what I do and the system that we're creating with bitcoin is just by all measures
+
+1:01:08.8 --> 1:01:10.8
+comparably a better system and
+
+1:01:11.0 --> 1:01:23.7
+And so that's what I focus on and then you just kind of let the rest kind of inevitably play out the bitcoin magazine
+
+1:01:23.8 --> 1:01:28.7
+Podcasts is a BTC media produced podcasts on the let's talk bitcoin network
+
+1:01:28.7 --> 1:01:32.7
+Theme music provided by Billy Sly from the Crypto cantina.
+
+1:01:32.7 --> 1:01:38.8
+Visit bitcoinmagazine.com for more in-depth news, analysis, and resources about the most
+
+1:01:38.8 --> 1:01:41.1
+successful peer-to-peer currency.
+
+1:01:41.1 --> 1:01:44.8
+And make sure to follow us on Twitter at bitcoinmagazine.
+
+1:01:44.8 --> 1:01:48.8
+Find and subscribe to the show wherever else you get your podcasts, and don't forget
+
+1:01:48.8 --> 1:01:49.8
+to rate us.
+
+1:01:49.8 --> 1:01:52.7
+Remember, it really helps us improve the show.
+
+1:01:52.7 --> 1:01:53.7
+Thanks again for tuning in.
+
+1:01:53.7 --> 1:01:55.1
+We'll see you guys next time.

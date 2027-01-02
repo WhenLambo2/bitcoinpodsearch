@@ -1,0 +1,2780 @@
+0:00:00.0 --> 0:00:04.0
+The Bitcoin 2019 conference is next week in San Francisco.
+
+0:00:04.0 --> 0:00:06.0
+And we're gonna be there!
+
+0:00:06.0 --> 0:00:13.5
+We really hope everyone can make it and to prove that, we're offering $100 tickets with the promo code BMag100.
+
+0:00:13.5 --> 0:00:18.5
+That's right, go to Bitcoin2019conference.com now to get your tickets.
+
+0:00:18.5 --> 0:00:21.0
+Again, the code is BMag100.
+
+0:00:21.0 --> 0:00:23.0
+Make sure you stop and say hi to Graham and I.
+
+0:00:23.0 --> 0:00:26.0
+We'll be hanging out at Podcast Road next to the entrance.
+
+0:00:26.0 --> 0:00:27.0
+Hope to see you there.
+
+0:00:27.0 --> 0:00:35.6
+What's up? This is Dave.
+
+0:00:35.6 --> 0:00:40.8
+And Graham you're listening to the Bitcoin magazine podcast. We're hanging out here with con Harper
+
+0:00:41.0 --> 0:00:42.2
+What's up y'all?
+
+0:00:42.2 --> 0:00:49.4
+Associate editor and staff writer for Bitcoin magazine. Just general badass. Thanks guys too much credit too much credit
+
+0:00:49.7 --> 0:00:52.5
+We've been waiting to talk to con for a while, but
+
+0:00:53.4 --> 0:00:57.8
+Incidentally he does work on the other side of the office. So it is hard to get a hold of them
+
+0:01:00.0 --> 0:01:02.0
+So long walk anyway
+
+0:01:02.0 --> 0:01:08.2
+We decided we would get on this media hype train that's going on right now to bring
+
+0:01:08.2 --> 0:01:14.0
+Colin in to talk about Facebook's coin, global coin, now titled Libra coin.
+
+0:01:14.0 --> 0:01:18.3
+Yeah, so if you guys haven't already been sufficiently slapped in the face by all the
+
+0:01:18.3 --> 0:01:23.1
+hot takes on Twitter, you're about to get a few more here. Hot takes incoming.
+
+0:01:23.1 --> 0:01:31.3
+Yeah, we're just the 50th group to talk about Libra. So we're a little behind schedule, I think.
+
+0:01:31.3 --> 0:01:36.2
+And what's the crazy thing is like the news just dropped yesterday like it hasn't even been 48 hours yet.
+
+0:01:36.3 --> 0:01:37.8
+Yeah, and we're like late right now.
+
+0:01:37.8 --> 0:01:41.8
+Yeah, like we're a little late to the party, but you know, better late than never, I guess.
+
+0:01:41.8 --> 0:01:46.4
+Honey, go get my microphone. Facebook's launching a cryptocurrency.
+
+0:01:46.6 --> 0:01:48.6
+This is really this is really important.
+
+0:01:50.1 --> 0:01:55.8
+So Colin, I guess it dropped this morning your article about Libra coin.
+
+0:01:56.1 --> 0:01:59.2
+And basically you're just analyzing the white paper.
+
+0:01:59.2 --> 0:02:04.0
+Can you explain sort of what you put in the article and all yeah for sure so
+
+0:02:04.9 --> 0:02:08.4
+Yeah, so I hunkered down yesterday and just like basically read the white paper
+
+0:02:08.4 --> 0:02:12.8
+I mean the thing is the the technical documentation and just
+
+0:02:13.5 --> 0:02:19.0
+Documentation on all the working parts is really thorough like there's like the basically the like the TLDR
+
+0:02:19.0 --> 0:02:24.8
+White paper and then within that there are links embedded to white papers to describe all the working parts
+
+0:02:24.8 --> 0:02:28.1
+So it's a really dense document. There's a lot going on.
+
+0:02:28.6 --> 0:02:32.0
+But I think the main takeaways are this.
+
+0:02:32.6 --> 0:02:37.9
+I saw someone on Twitter describe it as kind of a half baked project at this point.
+
+0:02:37.9 --> 0:02:42.7
+And I think that might be giving Facebook and all of its partners a little less
+
+0:02:42.7 --> 0:02:43.4
+credit than they deserve.
+
+0:02:43.4 --> 0:02:47.6
+But there are still a lot of unanswered questions that I'm sure will get more
+
+0:02:47.6 --> 0:02:52.0
+clarity on as we see this project move towards an actual launch in full
+
+0:02:52.0 --> 0:02:58.4
+fruition. And that was the big takeaway that I had. And I think the other big takeaways are the fact
+
+0:02:58.4 --> 0:03:05.4
+that it's going to be something of a stable coin with a more free floating market rate. Facebook
+
+0:03:05.4 --> 0:03:10.4
+and the white paper basically says, you know, we're backing this thing with government securities and
+
+0:03:10.4 --> 0:03:16.2
+with a basket of other like currencies and assets. And because those things can fluctuate in price
+
+0:03:16.2 --> 0:03:21.7
+more than just a stable fiat currency, then the price of Libra on the free market will also have
+
+0:03:21.7 --> 0:03:23.6
+of a somewhat of a free-floating rate,
+
+0:03:23.6 --> 0:03:26.6
+might be a good chance for some arbitrage opportunities.
+
+0:03:26.6 --> 0:03:28.8
+And the other big thing that I took away from it,
+
+0:03:28.8 --> 0:03:31.0
+and other people have made this take,
+
+0:03:31.0 --> 0:03:33.0
+but I think this really is like the hot take
+
+0:03:33.0 --> 0:03:34.2
+to take away from it,
+
+0:03:34.2 --> 0:03:37.8
+is what Facebook is basically introducing with this,
+
+0:03:37.8 --> 0:03:41.0
+is a private consortium,
+
+0:03:41.0 --> 0:03:45.1
+basically an oligarchy for a corporate and private sector,
+
+0:03:45.1 --> 0:03:47.8
+basically central banking monetary system,
+
+0:03:47.8 --> 0:03:49.4
+which I think is really interesting.
+
+0:03:49.4 --> 0:03:52.0
+Yeah, you call it a corporate cartel.
+
+0:03:52.0 --> 0:03:52.9
+Yeah, it is.
+
+0:03:52.9 --> 0:03:54.2
+It's like a corporate banking cartel
+
+0:03:54.2 --> 0:03:58.9
+because so Facebook's got 27 members so far
+
+0:03:58.9 --> 0:04:00.7
+in what's called the Libra Association
+
+0:04:00.7 --> 0:04:02.0
+and the Libra Association.
+
+0:04:02.0 --> 0:04:04.2
+You can think of it if any of you listening
+
+0:04:04.2 --> 0:04:06.7
+are familiar with EOS is super node structure.
+
+0:04:06.7 --> 0:04:07.8
+It's a lot like that.
+
+0:04:07.8 --> 0:04:10.0
+And you have to bid a lot of money,
+
+0:04:10.0 --> 0:04:12.2
+the down payment for being a founding member
+
+0:04:12.2 --> 0:04:14.5
+was $10 million to run a node.
+
+0:04:14.5 --> 0:04:17.0
+And these nodes will route all the transactions
+
+0:04:17.0 --> 0:04:20.8
+And they will also be charged with redeeming,
+
+0:04:22.0 --> 0:04:24.6
+redeeming Libra for fiat currency
+
+0:04:24.6 --> 0:04:28.1
+through verified resellers
+
+0:04:28.1 --> 0:04:31.0
+and also issuing the Libra currency
+
+0:04:31.0 --> 0:04:31.8
+through these resellers.
+
+0:04:31.8 --> 0:04:33.5
+So what this would look like as an exchange
+
+0:04:33.5 --> 0:04:35.3
+would go to say like Facebook
+
+0:04:35.3 --> 0:04:36.9
+and they say, hey, we would like to buy
+
+0:04:36.9 --> 0:04:38.4
+a million Libra tokens.
+
+0:04:38.4 --> 0:04:42.6
+They would then basically wire the funds to the bank
+
+0:04:42.6 --> 0:04:44.6
+that are holding the accounts for Facebook.
+
+0:04:44.6 --> 0:04:46.4
+Facebook would then issue the currency
+
+0:04:46.4 --> 0:04:49.2
+to that exchange to be exchanged on the open market.
+
+0:04:49.2 --> 0:04:53.8
+So it's very, it's a very like guarded
+
+0:04:53.8 --> 0:04:55.3
+and kind of gate-keeped.
+
+0:04:55.2 --> 0:05:02.5
+system. And this is another big contradiction in the white paper is they say, you know, it is obviously
+
+0:05:02.5 --> 0:05:08.4
+permissioned. It is not permissionless like Bitcoin. And they want to down the road, make it permissionless.
+
+0:05:08.8 --> 0:05:14.2
+But I don't see how you could do that. If basically the only way to run a node is to have kind of the like
+
+0:05:14.5 --> 0:05:21.5
+corporate networking and also the basically, you know, just the funding to be able to put money into the system so that you
+
+0:05:21.5 --> 0:05:23.4
+You can run a node and reap the benefits.
+
+0:05:23.4 --> 0:05:28.7
+Do you see any sort of similarity, like how Ethereum was created?
+
+0:05:28.7 --> 0:05:33.6
+Some people, some regulators considered it as starting off as a sort of a security and
+
+0:05:33.6 --> 0:05:37.3
+now it's not a security that's sort of been one of the narratives.
+
+0:05:37.3 --> 0:05:38.8
+So do you think it's anything like that?
+
+0:05:38.8 --> 0:05:43.0
+It could be permissioned and then become permissionless?
+
+0:05:43.0 --> 0:05:44.0
+Maybe.
+
+0:05:44.0 --> 0:05:48.5
+I think that's entirely dependent on how it decentralizes if it ever does.
+
+0:05:48.5 --> 0:05:50.1
+I'm of the mindset that it won't,
+
+0:05:50.1 --> 0:05:51.8
+because with Ethereum's launch,
+
+0:05:51.8 --> 0:05:54.6
+yeah, that the token issuance was completely centralized
+
+0:05:54.6 --> 0:05:56.4
+and it had to be like most ICOs,
+
+0:05:56.4 --> 0:05:58.2
+or all ICOs really are.
+
+0:05:58.2 --> 0:06:00.6
+It's not like Bitcoin, where Satoshi just went on,
+
+0:06:00.6 --> 0:06:03.0
+the cryptography mailing list was like,
+
+0:06:03.0 --> 0:06:04.0
+hey, I made this thing,
+
+0:06:04.0 --> 0:06:06.8
+and then open source the software and said run a node.
+
+0:06:06.8 --> 0:06:08.2
+Ethereum also did that,
+
+0:06:08.2 --> 0:06:11.4
+because anyone can run a node, anyone can mine it.
+
+0:06:11.4 --> 0:06:13.6
+And what it's looking like so far with this
+
+0:06:13.6 --> 0:06:15.8
+is that that's not the case,
+
+0:06:15.8 --> 0:06:18.6
+unless you are embedded with Facebook
+
+0:06:18.6 --> 0:06:21.6
+and unless you have the connections to say,
+
+0:06:21.6 --> 0:06:24.7
+here's the money to put into the ecosystem.
+
+0:06:24.7 --> 0:06:26.2
+Here's our commitment to the project.
+
+0:06:26.2 --> 0:06:28.4
+We wanna run a node, let us be a part of this.
+
+0:06:28.4 --> 0:06:31.1
+Like, you know, your average Joe's not gonna be able to do this.
+
+0:06:31.1 --> 0:06:32.8
+Now companies might be able to do this.
+
+0:06:32.8 --> 0:06:34.7
+Like for instance, like if we had the funding,
+
+0:06:34.7 --> 0:06:37.8
+BTC Inc down the road might be able to get on this.
+
+0:06:37.8 --> 0:06:40.3
+But I don't really see it being as open and permissionless
+
+0:06:40.3 --> 0:06:43.0
+as some of the more public blockchains out there.
+
+0:06:43.0 --> 0:06:49.6
+So Colin Graham and I once upon a time had a very profitable shell company.
+
+0:06:50.5 --> 0:06:51.0
+That's right.
+
+0:06:51.1 --> 0:06:57.2
+We won't name it on the show, but let's say, you know, we were thinking about buying
+
+0:06:57.2 --> 0:06:59.6
+into this new Libra deal.
+
+0:06:59.7 --> 0:07:01.4
+You know, we wanted to join the foundation.
+
+0:07:01.4 --> 0:07:02.9
+We wanted to see the table.
+
+0:07:03.6 --> 0:07:06.9
+What's that $10 million purchase?
+
+0:07:06.9 --> 0:07:08.9
+What does that, what's the buy in give us?
+
+0:07:08.9 --> 0:07:14.2
+Yeah, so basically what the buy-in gives you is it gives you obviously the right to run
+
+0:07:14.2 --> 0:07:19.1
+a node, which is attractive in the sense that you know you are one of the gatekeepers to
+
+0:07:19.1 --> 0:07:22.4
+the system and you're going to be routing transactions.
+
+0:07:22.4 --> 0:07:26.2
+But what that gives you is let's say that you were to purchase a $10 million stake and that's
+
+0:07:26.2 --> 0:07:27.2
+the minimum, right?
+
+0:07:27.2 --> 0:07:30.9
+So we don't actually know how much some of these other companies might have put up.
+
+0:07:30.9 --> 0:07:35.9
+But if you were a founding member, you would give Facebook or I should say you would give
+
+0:07:35.9 --> 0:07:41.1
+the Libra Association $10 million, that would then go into the Libra Association's budget
+
+0:07:41.1 --> 0:07:44.8
+and its operating coffers.
+
+0:07:44.8 --> 0:07:49.7
+And based on your stake, you would then get these things called Libra Investment Tokens.
+
+0:07:49.7 --> 0:07:52.8
+Yes, the ticker is lit.
+
+0:07:52.8 --> 0:07:55.7
+You would get these lit tokens.
+
+0:07:55.7 --> 0:08:03.3
+And those would entitle you to dividends based on proportionally to how much of those investment
+
+0:08:03.3 --> 0:08:04.3
+tokens you hold.
+
+0:08:04.3 --> 0:08:11.6
+And those dividends come from the securities that the bank accounts and the corporate bank
+
+0:08:11.6 --> 0:08:13.0
+accounts for Libra are holding.
+
+0:08:13.0 --> 0:08:18.2
+So dividends on government securities, bonds, things like that.
+
+0:08:18.2 --> 0:08:21.4
+And what it also entitles you to is transaction fees.
+
+0:08:21.4 --> 0:08:28.7
+So all of these nodes will crew transaction fees just like any other minor might in a
+
+0:08:28.7 --> 0:08:33.4
+public blockchain, except with this, again, not public.
+
+0:08:33.4 --> 0:08:35.7
+unless you're running one of those nodes, you can't get those.
+
+0:08:35.7 --> 0:08:38.5
+So basically that was the long-winded explanation.
+
+0:08:38.5 --> 0:08:39.6
+Too long didn't read.
+
+0:08:39.6 --> 0:08:41.6
+You'd get dividends from the securities
+
+0:08:41.6 --> 0:08:44.5
+and you'd also get transaction fees.
+
+0:08:44.5 --> 0:08:47.5
+So who is Libra?
+
+0:08:47.5 --> 0:08:48.9
+Who is this organization?
+
+0:08:48.9 --> 0:08:53.6
+Because it sounds like a villainous bond organization
+
+0:08:53.6 --> 0:08:55.0
+sort of thing, you'd see a movie.
+
+0:08:55.0 --> 0:08:56.3
+Yeah, that's a good question.
+
+0:08:56.3 --> 0:08:57.1
+And you know, it's funny
+
+0:08:57.1 --> 0:08:58.7
+because all the most of the mainstream
+
+0:08:58.7 --> 0:09:00.1
+and the crypto press too,
+
+0:09:00.1 --> 0:09:02.0
+it's like this is still very much Facebook's baby.
+
+0:09:02.0 --> 0:09:05.3
+Like Facebook has been like planning this for a long time.
+
+0:09:05.6 --> 0:09:07.6
+They've been the ones driving the development.
+
+0:09:07.6 --> 0:09:11.4
+They're the ones developing the wallet, um, the team that is building it out is
+
+0:09:11.4 --> 0:09:13.0
+endogenous to Facebook.
+
+0:09:13.6 --> 0:09:19.1
+Um, so Libra in itself, like Facebook is definitely the figurehead, but
+
+0:09:19.6 --> 0:09:25.4
+Libra as a consortium of sorts is this Libra association, which is made up of
+
+0:09:25.6 --> 0:09:30.0
+think some of the partners are Visa, MasterCard, Coinbase, Sappho, uh,
+
+0:09:30.0 --> 0:09:31.5
+Andrew C. and Horowitz.
+
+0:09:31.5 --> 0:09:40.6
+VC firm, Uber, Lyft, Stripe, Spotify's on it, eBay, all these different big tech, even
+
+0:09:40.6 --> 0:09:43.3
+some non-profit players.
+
+0:09:43.3 --> 0:09:45.4
+They make up the Libra Association.
+
+0:09:45.4 --> 0:09:48.3
+I think that's the bulk of what Libra is.
+
+0:09:48.3 --> 0:09:52.9
+The plan for making it more decentralized, if you can call this more decentralized, is they
+
+0:09:52.9 --> 0:09:58.2
+want to expand that association to at least 100 members by the time Libra launches, and that's
+
+0:09:58.2 --> 0:10:01.3
+going to be sometime in 2020.
+
+0:10:01.3 --> 0:10:06.3
+the investment token lit, do you think that's ever going to be available on crypto currency
+
+0:10:06.3 --> 0:10:07.3
+exchanges?
+
+0:10:07.3 --> 0:10:10.5
+I don't think so. I think that's going to be kind of in the same way that private shares
+
+0:10:10.5 --> 0:10:15.1
+in a company. When you get equity in a company, that's how it's traded internally within them
+
+0:10:15.1 --> 0:10:19.5
+within the company. I also wasn't clear about this reading the white paper, but I think
+
+0:10:19.5 --> 0:10:25.5
+those investment tokens right now, while they may be traded within the consortium between
+
+0:10:25.5 --> 0:10:32.1
+members. I think those are reserved to founding members. And what Libra plans to do in the future
+
+0:10:32.1 --> 0:10:37.4
+is if you want to run a node, then you'll just buy a shit ton of Libra and you'll stake that.
+
+0:10:37.4 --> 0:10:42.3
+And that'll basically be your commitment to the platform. It'll be you saying, we're in this for
+
+0:10:42.3 --> 0:10:46.9
+the long haul, we're going to stake this Libra, we want to run a node, we want to get some dividends,
+
+0:10:46.9 --> 0:10:52.2
+and we also want to get some of the transaction fees. So basically, I think the investment token
+
+0:10:52.2 --> 0:10:58.2
+was like a way to bootstrap the network kind of. And I've seen it compared to the same way that
+
+0:10:58.2 --> 0:11:03.0
+maker works with the maker dao system where you have to have maker to do the collateralized debt
+
+0:11:03.0 --> 0:11:08.9
+positions to produce die seems very similar. And I think going forward it seems to me that
+
+0:11:08.9 --> 0:11:15.0
+Libra is just going to be the main token or coin that represents ownership represents a stake within
+
+0:11:15.0 --> 0:11:20.1
+the association if that makes sense. Yeah. And also in your article you said that the white paper was
+
+0:11:20.1 --> 0:11:24.7
+a lot of what we expected and a little bit of what we didn't expect.
+
+0:11:24.7 --> 0:11:30.0
+Can you elaborate more on what wasn't as expected that you found in the white paper?
+
+0:11:30.0 --> 0:11:35.1
+I think for me personally, when everyone hears that Facebook's putting out a coin, we look
+
+0:11:35.1 --> 0:11:40.1
+at Facebook as this monolithic social network, this big tech entity.
+
+0:11:40.1 --> 0:11:46.0
+And, you know, it's been described almost even by some politicians, it's too big to fail.
+
+0:11:46.0 --> 0:11:50.4
+So for me, I expected Libra to be holy Facebook's baby that they were going to have complete
+
+0:11:50.4 --> 0:11:51.6
+control over.
+
+0:11:51.6 --> 0:11:55.6
+So the thing that surprised me the most and you'll hear me come back to this a lot in
+
+0:11:55.6 --> 0:12:00.5
+this conversation is you already have and are like briefing before the podcast was this idea
+
+0:12:00.5 --> 0:12:04.7
+of this consortium is very much like the way the Federal Reserve works.
+
+0:12:04.7 --> 0:12:09.0
+You have a central reserve and then you have a network of reserve banks surrounding it.
+
+0:12:09.0 --> 0:12:13.8
+And they're the ones who coordinate monetary supply, moving of debt, you know, issuing
+
+0:12:13.8 --> 0:12:20.0
+new issuing new currencies, all that kind of stuff or issuing new US dollars, all that stuff.
+
+0:12:20.0 --> 0:12:23.6
+So that's the thing that really surprised me about it was that Facebook is making a very
+
+0:12:23.6 --> 0:12:30.2
+concerted effort here to to signal to the world. It's like we are creating Libra like it was
+
+0:12:30.2 --> 0:12:35.3
+born out of us, but we are trying to make it we're trying to make sure that we don't dominate
+
+0:12:35.3 --> 0:12:39.8
+its development and its progression, right? Like for instance, the Libra Association
+
+0:12:39.8 --> 0:12:43.6
+It's going to have a council where they vote on protocol upgrades.
+
+0:12:43.6 --> 0:12:47.7
+They vote on monetary, uh, I'm sorry, the Libra Council.
+
+0:12:47.7 --> 0:12:48.7
+Yeah, right.
+
+0:12:48.7 --> 0:12:52.0
+It seems, yeah, it seems very, it seems very daunting in a way, right?
+
+0:12:52.0 --> 0:12:57.1
+And it is very like, it does seem very governmental on a lot of regards.
+
+0:12:57.1 --> 0:13:00.6
+And so that Libra Association is going to be in charge of everything.
+
+0:13:00.6 --> 0:13:05.1
+And that's the other thing that surprises me is that Facebook wallet is driving the development
+
+0:13:05.1 --> 0:13:06.2
+of this thing.
+
+0:13:06.2 --> 0:13:11.9
+It's also structuring it in such a way where it's federated and where Facebook is like,
+
+0:13:11.9 --> 0:13:14.9
+no, we don't have any more control or say over anyone else.
+
+0:13:14.9 --> 0:13:17.5
+They actually make that very specific in the white paper.
+
+0:13:17.5 --> 0:13:25.2
+And it also says that no member on the council will have more than a 1% voting right over
+
+0:13:25.2 --> 0:13:29.8
+anyone else, which I think, again, that's the thing that surprised me the most.
+
+0:13:29.8 --> 0:13:33.6
+And I think there's a lot of negative things that you could say about a structure like
+
+0:13:33.6 --> 0:13:53.6
+like there's very exclusionary, it's very corporate, you know. I mean, the thing that comes to mind is the idea of, you know, that the kind of concept of like big techs oligarchy and the fact that big tech is becoming almost like this entity that is on par with the state itself in the way that it manages user lives.
+
+0:13:53.6 --> 0:13:58.5
+But I think the positive thing to take away from this is even though these companies aren't gatekeeping it
+
+0:13:58.6 --> 0:14:00.2
+there is an
+
+0:14:00.2 --> 0:14:03.0
+Assemblance of decentralization within the structure itself and
+
+0:14:04.0 --> 0:14:10.6
+So long is no entity has more voting rights over any other entity in the consortium. I think that's going to be a very
+
+0:14:11.2 --> 0:14:16.7
+Very important feature to make sure that this thing just does not become super monopolistic
+
+0:14:17.4 --> 0:14:21.2
+What are the negatives because I know a lot of people are freaking the fuck out right now
+
+0:14:21.5 --> 0:14:25.6
+Yeah, so I think the biggest negative is the fact that it is
+
+0:14:26.2 --> 0:14:28.0
+Permissioned and that it is very much
+
+0:14:29.0 --> 0:14:32.0
+It is very much gate-keeped by this
+
+0:14:33.0 --> 0:14:37.7
+This kind of a lead us organization in the Libra Association and with its council
+
+0:14:37.7 --> 0:14:44.2
+I think that is the biggest drawback in terms of what we're looking at, like, you know,
+
+0:14:44.2 --> 0:14:46.5
+what is this for cryptocurrency?
+
+0:14:46.5 --> 0:14:51.5
+Because if we look at the way it's structured, you know, calling it a cryptocurrency is very generous.
+
+0:14:51.5 --> 0:14:56.1
+I've been calling it a digital currency because for thinking about the kind of cryptographic security
+
+0:14:56.1 --> 0:15:01.2
+and permissionlessness and censorship resistance that Bitcoin or Ethereum gives us, you know,
+
+0:15:01.2 --> 0:15:03.0
+this does not give us the same thing.
+
+0:15:03.0 --> 0:15:08.6
+we don't know what kind of controls the Libra Council and the Libra Association will have over transactions.
+
+0:15:08.6 --> 0:15:13.0
+I would imagine much like EOS or Ripple where they can basically go back and re-write any
+
+0:15:13.0 --> 0:15:20.4
+transaction they want without any sort of consensus outside of that hub of elite node operators.
+
+0:15:20.4 --> 0:15:26.2
+I think Libra will be able to do something similar. So I think that's probably the biggest drawback.
+
+0:15:26.2 --> 0:15:30.0
+Yeah, coming back to what you're saying from a different angle,
+
+0:15:30.0 --> 0:15:33.6
+what kind of competition do you think this creates?
+
+0:15:33.6 --> 0:15:40.0
+Yeah, so I think, let's just go ahead and get this out of the way.
+
+0:15:40.0 --> 0:15:42.0
+I do not think, and a lot of people have said this,
+
+0:15:42.0 --> 0:15:44.0
+this is not competing with Bitcoin.
+
+0:15:44.0 --> 0:15:46.0
+I don't even think it's competing with Ethereum,
+
+0:15:46.0 --> 0:15:48.0
+even though it does have smart contract capabilities.
+
+0:15:48.0 --> 0:15:50.0
+And the reason I say that, for the same reason I say
+
+0:15:50.0 --> 0:15:53.0
+it's not competing with Bitcoin, because Bitcoin is an open system.
+
+0:15:53.0 --> 0:15:58.0
+Anyone can use very censorship resistant and does exist outside
+
+0:15:58.0 --> 0:16:00.9
+of the realm of surveillance by a mass organization.
+
+0:16:00.9 --> 0:16:02.7
+It's the same thing with Ethereum.
+
+0:16:02.7 --> 0:16:05.4
+If you can create smart contracts on Libra, that's great.
+
+0:16:05.4 --> 0:16:09.1
+But it's not going to give you the same kind of, I created the smart contract and no one
+
+0:16:09.1 --> 0:16:10.9
+including myself can control this.
+
+0:16:10.9 --> 0:16:14.8
+It is now up to the network to decide how it evolves, how people use it.
+
+0:16:14.8 --> 0:16:17.1
+No one can stop people from using it.
+
+0:16:17.1 --> 0:16:22.6
+Libra probably will have some sort of vetting system for what smart contracts get built and
+
+0:16:22.6 --> 0:16:24.6
+approved on the platform.
+
+0:16:24.6 --> 0:16:30.2
+I wouldn't be able to, I don't know if you guys remember the, like the, um, what was it called?
+
+0:16:30.2 --> 0:16:34.8
+A proof of weak hands, like all of this Ethereum Ponzi schemes back during the bull market.
+
+0:16:34.8 --> 0:16:39.0
+Like all of these like weird smart contracts showed up where people were pouring money into
+
+0:16:39.0 --> 0:16:42.7
+Ethereum and they were basically faucets and Ponzi schemes where you'd get like these crazy
+
+0:16:42.7 --> 0:16:47.1
+returns and half the time the smart contract got drained by whoever created it, right?
+
+0:16:47.1 --> 0:16:50.1
+Because they put a backdoor in, but you know, you're not going to see that kind of, that
+
+0:16:50.1 --> 0:16:55.1
+kind of junk being created on this because Libra is going to very much be guarding, you
+
+0:16:55.1 --> 0:17:00.8
+know, what gets built the development. And like for instance, they say that it's open
+
+0:17:00.8 --> 0:17:05.8
+sourced, but Jamison Lop went on the Libra open source GitHub. And basically what he
+
+0:17:05.8 --> 0:17:11.0
+said is it amounts to an API where you can make pull requests to the Libra Association.
+
+0:17:11.0 --> 0:17:15.5
+But you know, with Bitcoin, someone makes a pull request, people in the development community
+
+0:17:15.5 --> 0:17:19.2
+are like, Hey, that's a good pull request. And there's consensus about implementing it.
+
+0:17:19.2 --> 0:17:20.8
+there won't be anything like that there.
+
+0:17:20.8 --> 0:17:23.4
+The smartest suggestion box.
+
+0:17:23.4 --> 0:17:24.2
+Exactly.
+
+0:17:24.2 --> 0:17:25.4
+That's exactly what it is.
+
+0:17:25.4 --> 0:17:26.7
+That's a great comparison.
+
+0:17:26.7 --> 0:17:31.4
+And Libra will be in charge of taking the suggestion seriously
+
+0:17:31.4 --> 0:17:33.0
+or just saying, no, that's crap.
+
+0:17:33.0 --> 0:17:34.5
+We don't want that in here.
+
+0:17:34.5 --> 0:17:35.0
+Yeah.
+
+0:17:35.0 --> 0:17:40.0
+And so we're talking a lot about different cryptocurrencies.
+
+0:17:40.0 --> 0:17:42.8
+But you also mentioned the fact that it has the Libra
+
+0:17:42.8 --> 0:17:45.7
+Reserve, which sounds a lot like the federal reserve.
+
+0:17:45.7 --> 0:17:48.0
+I mean, they're essentially modeling it off of that,
+
+0:17:48.0 --> 0:17:48.8
+it sounds like.
+
+0:17:48.8 --> 0:17:54.8
+So how do you feel about the competition that might take place between the Libra foundation
+
+0:17:54.8 --> 0:17:58.4
+or Libra and other currencies and other governments?
+
+0:17:58.4 --> 0:17:59.4
+Right.
+
+0:17:59.4 --> 0:18:02.6
+And so I'm glad you actually circled back to that because that's the main competitor that
+
+0:18:02.6 --> 0:18:06.8
+I think Libra is positioning themselves against is the legacy financial system in a different
+
+0:18:06.8 --> 0:18:08.0
+way than Bitcoin, right?
+
+0:18:08.0 --> 0:18:12.2
+Because Bitcoin is positioning itself against the monetary mode and that's what Satoshi
+
+0:18:12.2 --> 0:18:13.9
+intended.
+
+0:18:13.9 --> 0:18:16.2
+But it's very much, it's more anarchic.
+
+0:18:16.2 --> 0:18:19.6
+And obviously it's completely divorced from it.
+
+0:18:19.6 --> 0:18:21.4
+Bitcoin's more like it.
+
+0:18:21.4 --> 0:18:22.4
+Yeah.
+
+0:18:22.4 --> 0:18:28.4
+And you know, and the Libra white paper Libra says, unlike other cryptocurrencies, we back
+
+0:18:28.4 --> 0:18:32.9
+Libra, Libra has intrinsic value because it holds these government securities and it holds
+
+0:18:32.9 --> 0:18:34.9
+these basket of assets.
+
+0:18:34.9 --> 0:18:39.1
+And obviously, you know, for us, Bitcoiners, intrinsic value is completely subjective because
+
+0:18:39.1 --> 0:18:43.8
+like what gives those things value except people within those jurisdictions saying, this
+
+0:18:43.8 --> 0:18:48.2
+is legal tender, I can trade this for good in services. So I think
+
+0:18:49.1 --> 0:18:55.9
+What that does in having that Libra reserve is Facebook and Libra is basically saying, you know
+
+0:18:55.9 --> 0:18:58.5
+We're holding these assets. We're creating a token out of it
+
+0:18:58.8 --> 0:19:05.1
+But this token wallet is built on the backbone of the previous financial system. It doesn't have the same
+
+0:19:06.2 --> 0:19:08.4
+friction and it doesn't have the same
+
+0:19:09.8 --> 0:19:13.0
+It doesn't have the same processes that make that
+
+0:19:13.0 --> 0:19:15.5
+that current financial system,
+
+0:19:15.5 --> 0:19:17.9
+so cumbersome for so many people that they're targeting,
+
+0:19:17.9 --> 0:19:21.4
+Libra's making waxing poetic about banking,
+
+0:19:21.4 --> 0:19:22.5
+the unbanked and all that stuff.
+
+0:19:22.5 --> 0:19:23.5
+And I think it will do that.
+
+0:19:23.5 --> 0:19:25.4
+I mean, this will be easier to use
+
+0:19:25.4 --> 0:19:27.3
+than traditional bank wires.
+
+0:19:27.3 --> 0:19:29.8
+Little payments will clear a lot faster.
+
+0:19:29.8 --> 0:19:31.8
+And I think in that way,
+
+0:19:31.8 --> 0:19:34.4
+central private banks first,
+
+0:19:34.4 --> 0:19:35.7
+and then central banks,
+
+0:19:35.7 --> 0:19:38.4
+if this thing takes off, we'll be feeling heat.
+
+0:19:38.4 --> 0:19:40.6
+I mean, why at that point,
+
+0:19:40.6 --> 0:19:42.3
+if the currency is stable,
+
+0:19:42.3 --> 0:19:45.4
+And I know I can trade it for US dollars
+
+0:19:45.4 --> 0:19:47.9
+and everyone accepts this and it's as easy as going
+
+0:19:47.9 --> 0:19:49.8
+through Facebook Messenger to pay my buddy
+
+0:19:49.8 --> 0:19:53.6
+and halfway across the world for something.
+
+0:19:53.6 --> 0:19:55.6
+It's going to be so much easier
+
+0:19:55.6 --> 0:19:57.9
+than even using something I think like Venmo,
+
+0:19:57.9 --> 0:20:00.1
+which is already easy to use because it's endogenous
+
+0:20:00.1 --> 0:20:02.7
+to things that we use to communicate every day.
+
+0:20:02.7 --> 0:20:05.0
+If I have the opportunity to send my buddy 20 bucks
+
+0:20:05.0 --> 0:20:08.5
+for a burger on Messenger as opposed to Venmo,
+
+0:20:08.5 --> 0:20:11.4
+there's one less app that I have to go through.
+
+0:20:11.4 --> 0:20:14.3
+So yeah, I think banks, and this has been probably the hottest
+
+0:20:14.3 --> 0:20:18.4
+stake out of all of the things that have been thrown around
+
+0:20:18.4 --> 0:20:21.5
+Twitter and on media, is that this thing is, and I can't
+
+0:20:21.5 --> 0:20:25.1
+emphasize this enough, I mean, this is, we are seeing the rise
+
+0:20:25.1 --> 0:20:31.1
+of private corporate banking that exists partly in tandem
+
+0:20:31.1 --> 0:20:33.6
+with the banking system, but is also trying to separate itself
+
+0:20:33.6 --> 0:20:34.4
+from it.
+
+0:20:34.4 --> 0:20:37.4
+And I think that also raises interesting questions for,
+
+0:20:37.4 --> 0:20:45.0
+say cryptocurrencies and Bitcoin do affect a kind of hyper-Bitcoinization scenario where, you know,
+
+0:20:45.0 --> 0:20:49.2
+fiat currencies start to falter. Well, where does that leave Libra? And I think that's another
+
+0:20:49.2 --> 0:20:53.5
+interesting kind of line of inquiry because a lot of people have said, well, if that happens,
+
+0:20:53.5 --> 0:20:59.6
+then the only logical, the only logical move at that point is to back Libra with other cryptocurrencies.
+
+0:21:00.7 --> 0:21:03.9
+Yes. So do you think big governments can allow something like this?
+
+0:21:03.9 --> 0:21:10.7
+Well, we're already kind of seeing some pushback. It's funny how quickly regulators, because Facebook
+
+0:21:10.7 --> 0:21:14.9
+has such a tainted reputation for managing user privacy. I mean, in the United States, people are
+
+0:21:15.5 --> 0:21:20.6
+still not getting over the Cambridge Analytica thing. And that's just compounded by the fact that
+
+0:21:20.6 --> 0:21:29.6
+Facebook, you know, basically let an army of Russian intelligence agents, you know, run these massive
+
+0:21:29.6 --> 0:21:35.4
+operations where they were basically catfishing people into joining these groups to radicalize
+
+0:21:35.4 --> 0:21:41.7
+them towards either nationalist sentiment or far-right sentiment. And I think that because of all of
+
+0:21:41.7 --> 0:21:49.1
+those things, Facebook is in a very tenuous situation with regulators and with governments.
+
+0:21:49.1 --> 0:21:53.6
+They don't trust them. And the thing that I've seen, I have an article coming out on this
+
+0:21:53.6 --> 0:22:01.5
+actually later today. The thing that I've seen is that Bruno Lemaire, France's Minister
+
+0:22:01.5 --> 0:22:06.7
+of Finance, basically came out immediately. I think he was the first one to really say something
+
+0:22:06.7 --> 0:22:10.5
+about it. The French. Yeah, the French. Hey, man, the first, the French
+
+0:22:10.5 --> 0:22:15.2
+do not want this. They said he said is out of the question that Libra can be adopted as
+
+0:22:15.2 --> 0:22:19.0
+a sovereign currency. It cannot, it must not happen. And one of the main problems was
+
+0:22:19.0 --> 0:22:23.4
+this privacy question, right, which I think is what a lot of people have to. And Marcus
+
+0:22:23.4 --> 0:22:27.5
+David Marcus, which is the project lead for Libra and Facebook and the white paper makes
+
+0:22:27.5 --> 0:22:33.7
+it very clear that Calibra, the wallet that will manage all the transactions is a completely
+
+0:22:33.7 --> 0:22:39.0
+divorced subsidiary from Facebook and they will not co-mingle private user data with financial
+
+0:22:39.0 --> 0:22:45.3
+user data and they even say that through your Libra, you'll be able to manage multiple synonymous
+
+0:22:45.3 --> 0:22:47.0
+wallets and accounts.
+
+0:22:47.0 --> 0:22:48.7
+We'll see if that holds up.
+
+0:22:48.7 --> 0:22:53.7
+And I think the main problem with regulators, like I said with a lot of us, is this issue
+
+0:22:53.7 --> 0:22:54.7
+of privacy.
+
+0:22:54.7 --> 0:23:00.8
+You know, Maxine Waters, Democratic House Representative out of California basically
+
+0:23:00.8 --> 0:23:07.8
+came out yesterday and said Facebook needs to halt all development on Libra so that regulators
+
+0:23:07.8 --> 0:23:12.8
+and officials and politicians can digest this, see what this is about.
+
+0:23:12.8 --> 0:23:17.0
+She's gotten support for some other congressmen and women basically saying we need another
+
+0:23:17.0 --> 0:23:21.6
+hearing, you know, brings Zuckerberg back in for round two kind of grill him over it.
+
+0:23:21.6 --> 0:23:23.4
+Yeah, he's looking over us right here in the podcast.
+
+0:23:23.4 --> 0:23:25.4
+There's our flag.
+
+0:23:25.4 --> 0:23:31.0
+But for those who can't see, it's a flag of Zuckerberg drinking a glass of water at his
+
+0:23:31.0 --> 0:23:32.0
+hearing.
+
+0:23:32.0 --> 0:23:33.5
+What was that six months ago?
+
+0:23:33.5 --> 0:23:34.6
+Yeah, for sure.
+
+0:23:34.6 --> 0:23:37.2
+Over all the Russia stuff.
+
+0:23:37.2 --> 0:23:38.2
+Yeah.
+
+0:23:38.2 --> 0:23:41.0
+He's definitely, he's pounding that water
+
+0:23:41.0 --> 0:23:42.7
+because he does not like what he's being asked.
+
+0:23:42.7 --> 0:23:44.8
+And I think, you know, I think for this,
+
+0:23:44.8 --> 0:23:47.5
+I think Facebook probably had to know what they were doing
+
+0:23:47.5 --> 0:23:48.3
+when they did this.
+
+0:23:48.3 --> 0:23:50.4
+Like they knew it was gonna be a regulatory battle
+
+0:23:50.4 --> 0:23:52.4
+and they knew it was gonna be an uphill climb.
+
+0:23:52.4 --> 0:23:53.3
+And I've seen-
+
+0:23:53.3 --> 0:23:54.1
+Yeah, like why now?
+
+0:23:54.1 --> 0:23:55.7
+Like, especially after all the privacy stuff.
+
+0:23:55.7 --> 0:23:56.9
+Like why right now?
+
+0:23:56.9 --> 0:23:58.8
+And right before the 2020 campaign.
+
+0:23:58.8 --> 0:23:59.6
+Yeah, for sure.
+
+0:23:59.6 --> 0:24:00.9
+I saw Nick Carter say that.
+
+0:24:00.9 --> 0:24:02.2
+He was basically saying on Twitter,
+
+0:24:02.2 --> 0:24:04.7
+it's like they couldn't have picked a worse time to launch this.
+
+0:24:04.7 --> 0:24:05.6
+Totally.
+
+0:24:05.6 --> 0:24:08.2
+But in some ways, couldn't it be the best time to do it?
+
+0:24:08.2 --> 0:24:12.4
+I mean, I'm thinking about Justin Sun with the Warren Buffett
+
+0:24:12.4 --> 0:24:13.0
+lunch.
+
+0:24:13.0 --> 0:24:13.5
+Right.
+
+0:24:13.5 --> 0:24:16.8
+It's like, you know, he's probably aware that a lot of people
+
+0:24:16.8 --> 0:24:19.9
+in the community don't like him and don't like his project.
+
+0:24:19.9 --> 0:24:21.2
+How do you change that?
+
+0:24:21.2 --> 0:24:24.8
+You do some larger, big move that'll make you look like your.
+
+0:24:24.8 --> 0:24:27.3
+So you're saying it's like a PR move?
+
+0:24:27.3 --> 0:24:28.4
+I mean, not just that.
+
+0:24:28.4 --> 0:24:31.8
+But I think in some ways, doing it right now.
+
+0:24:31.8 --> 0:24:34.2
+Because I mean, this is something we haven't talked about
+
+0:24:34.2 --> 0:24:38.4
+is the potential for what what Libra coin could do.
+
+0:24:38.4 --> 0:24:39.0
+Yeah, right.
+
+0:24:39.0 --> 0:24:42.6
+And I think, but I do think that that's like a good point.
+
+0:24:42.6 --> 0:24:46.4
+Right now, Bitcoin's potentially starting
+
+0:24:46.4 --> 0:24:48.5
+the accumulation phase of a new bull market.
+
+0:24:48.5 --> 0:24:52.2
+Justin Sun's doing that dinner with Warren Buffett.
+
+0:24:52.2 --> 0:24:55.8
+You have all of these exciting news bits
+
+0:24:55.8 --> 0:24:58.2
+that the mainstream media is now picking up
+
+0:24:58.2 --> 0:24:59.5
+and putting back out.
+
+0:24:59.5 --> 0:25:01.2
+They didn't really touch Bitcoin for a long time,
+
+0:25:01.2 --> 0:25:03.4
+except to say like, hot's dead, told you so.
+
+0:25:04.2 --> 0:25:09.2
+And so I think that it is a pretty opportune time to do something like this in terms of like, you know
+
+0:25:09.2 --> 0:25:16.2
+they are riding on the waves of a lot of excitement in the industry a lot of people really bullish right now and to Graham's point, you know
+
+0:25:16.2 --> 0:25:22.2
+it kind of is a PR move in the sense that you know now Facebook and this consortium
+
+0:25:23.2 --> 0:25:26.2
+basically I mean Maxine Waters said in her statement
+
+0:25:26.8 --> 0:25:32.4
+Regulators have been quiet for too long on the subject of cryptocurrencies and this is kind of I mean
+
+0:25:32.4 --> 0:25:34.7
+And Libra is brandishing a hot poker
+
+0:25:34.7 --> 0:25:37.4
+and just sticking it in their assets and saying,
+
+0:25:37.4 --> 0:25:40.1
+yeah, and they're saying, hey, we're doing this thing.
+
+0:25:40.1 --> 0:25:44.9
+And if you're gonna address it, cool, let's talk about it.
+
+0:25:44.9 --> 0:25:47.1
+And they're gonna have to because it's the biggest
+
+0:25:47.1 --> 0:25:48.9
+social media network in the world.
+
+0:25:48.9 --> 0:25:49.8
+What is it?
+
+0:25:49.8 --> 0:25:51.7
+They have like one point, it's like one point
+
+0:25:51.7 --> 0:25:53.9
+something Facebook accounts, I can't remember.
+
+0:25:53.9 --> 0:25:55.2
+1.7 million.
+
+0:25:55.2 --> 0:25:56.0
+It's like near.
+
+0:25:56.0 --> 0:25:56.9
+7 billion, right?
+
+0:25:56.9 --> 0:25:57.7
+Yeah, billion.
+
+0:25:57.7 --> 0:26:00.0
+It's like nearing 2 billion.
+
+0:26:00.0 --> 0:26:01.0
+And that's insane.
+
+0:26:01.0 --> 0:26:04.6
+Yeah. And that's just too big to ignore.
+
+0:26:04.6 --> 0:26:06.8
+The largest social media network in the world
+
+0:26:06.8 --> 0:26:09.7
+and partnerships with some of the largest companies
+
+0:26:09.7 --> 0:26:10.9
+in the world are now saying,
+
+0:26:10.9 --> 0:26:12.8
+we're gonna issue our own currency.
+
+0:26:12.8 --> 0:26:16.0
+And I think that in terms of getting regulators
+
+0:26:16.0 --> 0:26:18.6
+to finally start thinking about how to regulate,
+
+0:26:18.6 --> 0:26:20.4
+how to protect investors,
+
+0:26:20.4 --> 0:26:22.1
+I think that that's a very good thing
+
+0:26:22.1 --> 0:26:23.4
+that Facebook's gonna do.
+
+0:26:23.4 --> 0:26:25.6
+Now, whether or not we want Facebook
+
+0:26:25.6 --> 0:26:27.7
+to be the face of the industry,
+
+0:26:27.7 --> 0:26:29.3
+that's another question entirely.
+
+0:26:29.3 --> 0:26:31.6
+And I think that that's very much up for debate.
+
+0:26:31.6 --> 0:26:33.8
+Like is Zuckerberg a good, like he's,
+
+0:26:33.8 --> 0:26:35.8
+whether or not we like it,
+
+0:26:35.8 --> 0:26:38.1
+he's become the new poster child
+
+0:26:38.1 --> 0:26:41.3
+for cryptocurrency representation within the mainstream.
+
+0:26:41.3 --> 0:26:43.2
+Well, and you know what's scary is you know
+
+0:26:43.2 --> 0:26:47.0
+that Facebook is going to incentivize people to do it.
+
+0:26:47.0 --> 0:26:50.8
+And it's like, hey, like get grandma to buy 100 Libra
+
+0:26:50.8 --> 0:26:52.2
+and we'll give you like 100 free.
+
+0:26:52.2 --> 0:26:54.7
+It's like, oh cool, like let's everybody just like jump in
+
+0:26:54.7 --> 0:26:56.9
+and you know, people don't give a shit
+
+0:26:56.9 --> 0:26:57.7
+about their privacy.
+
+0:26:57.7 --> 0:27:01.0
+They don't really give a shit about their money either.
+
+0:27:01.0 --> 0:27:02.0
+That's a good point.
+
+0:27:02.0 --> 0:27:05.1
+It's going to be crazy if billions of people are just like,
+
+0:27:05.1 --> 0:27:07.3
+ah screw it, fine, let's all just jump in.
+
+0:27:07.3 --> 0:27:08.3
+Yeah, exactly.
+
+0:27:08.3 --> 0:27:12.0
+Once it's in, obviously there's issues with privacy online
+
+0:27:12.0 --> 0:27:14.8
+and our identities and our activity online.
+
+0:27:14.8 --> 0:27:18.0
+What happens when all that financial information is open?
+
+0:27:18.0 --> 0:27:20.8
+Yeah, and I think that's the other really scary thing,
+
+0:27:20.8 --> 0:27:24.4
+especially when you consider, I saw Udi,
+
+0:27:24.4 --> 0:27:27.0
+whether Mayor, I can't know his last name is.
+
+0:27:27.0 --> 0:27:28.1
+But a day might know.
+
+0:27:28.1 --> 0:27:32.0
+So he's a Udi weather, what's his last name?
+
+0:27:32.0 --> 0:27:34.1
+Is it like JT Weatherman?
+
+0:27:34.1 --> 0:27:35.1
+No, I don't.
+
+0:27:35.1 --> 0:27:37.0
+Anyway, I don't know what his last name,
+
+0:27:37.0 --> 0:27:39.3
+but you guys know who I'm talking about probably.
+
+0:27:39.3 --> 0:27:40.3
+He went on Facebook.
+
+0:27:40.3 --> 0:27:42.8
+He went on Twitter and basically said, you know,
+
+0:27:42.8 --> 0:27:45.2
+like, and I didn't see anything about this
+
+0:27:45.2 --> 0:27:46.6
+in the technical documentation, so I don't know
+
+0:27:46.6 --> 0:27:48.4
+if he's right, but basically saying that like,
+
+0:27:48.4 --> 0:27:51.2
+there's not going to be like a traditional block explorer
+
+0:27:51.2 --> 0:27:52.2
+for this.
+
+0:27:52.2 --> 0:27:55.6
+So like, you can't really like only the Libra nodes
+
+0:27:55.6 --> 0:28:00.8
+from what he would seem, he was insinuating that only the Libra nodes will be able to actually
+
+0:28:00.8 --> 0:28:06.9
+like have a like coherent list of transactions and be able to verify them. And so like none
+
+0:28:06.9 --> 0:28:10.2
+of it. And they'll for sure share it with everybody else in their foundation.
+
+0:28:10.2 --> 0:28:14.5
+Yeah. And see, that's that's the big fear too, is it's like, you know, you're basically
+
+0:28:14.5 --> 0:28:20.3
+sacrificing, you could be sacrificing your own ability to publicly verify transactions
+
+0:28:20.3 --> 0:28:27.4
+for yourself and the entire network, you're sacrificing that to a consortium of gatekeepers
+
+0:28:27.4 --> 0:28:29.0
+who will know everything.
+
+0:28:29.0 --> 0:28:31.4
+And like you were saying, what are they going to do with that information?
+
+0:28:31.4 --> 0:28:35.2
+Now Libra has made it very clear that they're not going to co-mingle private.
+
+0:28:35.5 --> 0:28:38.1
+data on Facebook and this financial information.
+
+0:28:38.1 --> 0:28:39.8
+But does that really even matter?
+
+0:28:39.8 --> 0:28:43.9
+Like if these companies know what you're spending your money on,
+
+0:28:43.9 --> 0:28:46.0
+if they know how you're spending your money,
+
+0:28:46.0 --> 0:28:47.4
+what services you like,
+
+0:28:47.4 --> 0:28:51.1
+this could open up a Pandora's box for financial transactions,
+
+0:28:51.1 --> 0:28:53.6
+or for like analyzing financial transactions
+
+0:28:53.6 --> 0:28:56.1
+and targeting ads in a way that, you know,
+
+0:28:56.1 --> 0:28:58.0
+the microphone were on your phone
+
+0:28:58.0 --> 0:28:59.7
+where you're talking about like a new pair of shoes
+
+0:28:59.7 --> 0:29:00.9
+and you see an ad about vans.
+
+0:29:00.9 --> 0:29:04.0
+It's like, you know, that's a different animal than,
+
+0:29:04.0 --> 0:29:06.8
+Oh, we saw that you went to the van outlet in Opera Mill
+
+0:29:06.8 --> 0:29:08.1
+and spin it.
+
+0:29:08.1 --> 0:29:09.0
+Yeah.
+
+0:29:09.0 --> 0:29:09.8
+And so you're going to start seeing,
+
+0:29:09.8 --> 0:29:12.3
+you could potentially see completely different ad targeting.
+
+0:29:12.3 --> 0:29:15.0
+And like you said, Graham, like most people don't give a fuck
+
+0:29:15.0 --> 0:29:17.3
+about privacy, they don't care about it.
+
+0:29:17.3 --> 0:29:19.5
+And they're not going to really think about that
+
+0:29:19.5 --> 0:29:22.2
+when they're transacting because right now
+
+0:29:22.2 --> 0:29:26.5
+with our current system, it's not perfect,
+
+0:29:26.5 --> 0:29:30.1
+but really only you and your bank know
+
+0:29:30.1 --> 0:29:31.4
+where your money's going.
+
+0:29:31.4 --> 0:29:34.5
+And your bank is not selling or sharing that information
+
+0:29:34.5 --> 0:29:36.0
+with anyone they've no incentive to,
+
+0:29:36.0 --> 0:29:37.2
+they have no reason to.
+
+0:29:37.2 --> 0:29:38.4
+They want to keep you at their bank.
+
+0:29:38.4 --> 0:29:40.4
+Exactly, they don't want to piss you off
+
+0:29:40.4 --> 0:29:43.2
+and screw you over, but in a realm of,
+
+0:29:43.2 --> 0:29:45.6
+and you know, the modern digital panopticon
+
+0:29:45.6 --> 0:29:48.6
+that we find ourselves in, with something like this,
+
+0:29:48.6 --> 0:29:52.9
+this consortium, this Libra Association,
+
+0:29:52.9 --> 0:29:54.8
+will have all of this information.
+
+0:29:54.8 --> 0:29:56.5
+It's all out there, it's digitized,
+
+0:29:56.5 --> 0:29:58.1
+they're going to be able to see it
+
+0:29:58.1 --> 0:30:00.8
+and they're going to be able to find ways to monetize it
+
+0:30:00.8 --> 0:30:02.2
+that the current system doesn't allow,
+
+0:30:02.2 --> 0:30:04.1
+because it's just so hyper connected.
+
+0:30:04.1 --> 0:30:06.0
+Moditized, they're gonna make a bunch of lever
+
+0:30:06.0 --> 0:30:07.3
+and go buy Bitcoin.
+
+0:30:07.3 --> 0:30:08.2
+And not to mention it's-
+
+0:30:08.2 --> 0:30:09.6
+That's Zuckerberg's big move.
+
+0:30:09.6 --> 0:30:11.0
+Everybody's money and it's like-
+
+0:30:11.0 --> 0:30:11.8
+I'm gonna buy all the Bitcoin.
+
+0:30:11.8 --> 0:30:15.0
+Oh man, the Winklevide bought like 100k back in 2013.
+
+0:30:15.0 --> 0:30:16.1
+I'm missing the boat.
+
+0:30:16.1 --> 0:30:17.9
+Oh, he's he, yeah.
+
+0:30:17.9 --> 0:30:19.6
+But then he's gonna do the 51% attack.
+
+0:30:19.6 --> 0:30:20.9
+That's his whole plan.
+
+0:30:20.9 --> 0:30:22.2
+See?
+
+0:30:22.2 --> 0:30:23.5
+Not to mention just like,
+
+0:30:23.5 --> 0:30:27.2
+it opens the potential for back doors upon back doors.
+
+0:30:27.2 --> 0:30:29.4
+But another thing that's been talked about a little bit,
+
+0:30:29.4 --> 0:30:32.4
+If you go to the leaver.org website,
+
+0:30:32.4 --> 0:30:35.9
+there's a picture of, I believe, a Nigerian woman.
+
+0:30:37.4 --> 0:30:40.4
+And it looks to me like Africa
+
+0:30:40.4 --> 0:30:42.3
+and a lot of people are speculating
+
+0:30:42.3 --> 0:30:44.8
+over whether or not this is an Africa play.
+
+0:30:44.8 --> 0:30:49.8
+Now Facebook is pretty much censored out of Russia, China.
+
+0:30:50.5 --> 0:30:52.5
+Everyone in the US who's aware of them
+
+0:30:52.5 --> 0:30:53.3
+does not like them.
+
+0:30:53.3 --> 0:30:54.2
+I think they're tainted
+
+0:30:54.2 --> 0:30:57.3
+for the kind of privacy things they've done.
+
+0:30:57.3 --> 0:30:59.8
+privacy rights that they violated.
+
+0:30:59.8 --> 0:31:02.5
+A lot of people see Libra as an attempt for Facebook
+
+0:31:02.5 --> 0:31:05.5
+to grow and develop in Africa.
+
+0:31:05.5 --> 0:31:06.9
+Yeah, so I think-
+
+0:31:06.9 --> 0:31:09.0
+I need to buy Africa.
+
+0:31:09.0 --> 0:31:10.0
+Is that what you mean?
+
+0:31:10.0 --> 0:31:12.0
+Yeah, getting there, getting there.
+
+0:31:12.0 --> 0:31:17.0
+So like, yeah, that is very much the kind of like,
+
+0:31:19.0 --> 0:31:21.9
+if the Libra white paper has a hook, Dave,
+
+0:31:21.9 --> 0:31:24.0
+that's kind of what they're going for, you know?
+
+0:31:24.0 --> 0:31:25.7
+Like I said earlier, waxing poetic
+
+0:31:25.7 --> 0:31:27.1
+about banking the unbanked.
+
+0:31:28.9 --> 0:31:32.3
+In the coverage that I've done over the cryptocurrency industry,
+
+0:31:32.3 --> 0:31:34.2
+I always come across this idea
+
+0:31:34.2 --> 0:31:36.4
+that there are lots of people in Africa
+
+0:31:36.4 --> 0:31:38.5
+that bank using their cell phones.
+
+0:31:38.5 --> 0:31:40.8
+There are some cryptocurrency solutions like Mcoin
+
+0:31:40.8 --> 0:31:42.4
+that are trying to do this for them,
+
+0:31:42.4 --> 0:31:45.1
+help them send Mcoin and Bitcoin and stuff
+
+0:31:45.1 --> 0:31:46.9
+over these text messages.
+
+0:31:46.9 --> 0:31:48.2
+And so it's a place.
+
+0:31:48.2 --> 0:31:49.8
+BitPesa or Mpesa.
+
+0:31:49.8 --> 0:31:50.8
+Yeah, exactly.
+
+0:31:50.8 --> 0:31:51.7
+It's a Bitcoin company,
+
+0:31:51.7 --> 0:31:55.8
+in PACE is the, they're sort of like non-crypto digital currency
+
+0:31:55.8 --> 0:31:58.6
+that's used a lot in parts of Eastern Africa.
+
+0:31:58.6 --> 0:32:01.2
+Yeah, and like, so I think that is a place
+
+0:32:01.2 --> 0:32:03.2
+that's ripe for disruption for something like this.
+
+0:32:03.2 --> 0:32:04.6
+And I'd have to imagine that, you know,
+
+0:32:04.6 --> 0:32:05.9
+a lot of these people in Africa,
+
+0:32:05.9 --> 0:32:06.8
+if they don't have a smartphone,
+
+0:32:06.8 --> 0:32:08.2
+they have a phone with some capabilities
+
+0:32:08.2 --> 0:32:09.2
+towards that, a lot of them, you know,
+
+0:32:09.2 --> 0:32:10.8
+smartphones are cheap in the labor white paper.
+
+0:32:10.8 --> 0:32:13.3
+It says, you know, you can buy a smartphone
+
+0:32:13.3 --> 0:32:15.1
+with the capabilities that you need it for,
+
+0:32:15.1 --> 0:32:17.1
+for something like this for $40.
+
+0:32:17.1 --> 0:32:20.8
+And to your point, I think that they really are
+
+0:32:20.8 --> 0:32:25.8
+targeting some of those underdeveloped countries for making banking a lot easier for them.
+
+0:32:25.8 --> 0:32:30.8
+And I think this is where some of the positives do come in. We can talk about how it's highly
+
+0:32:30.8 --> 0:32:38.5
+centralized, it's permissioned, it's a completely elitist and very oligarchic system. But
+
+0:32:39.3 --> 0:32:44.1
+if it provides on rails to a financial system that is more efficient than the one that we have
+
+0:32:44.1 --> 0:32:48.6
+right now and bank some of these people, I think that is a net positive. And ultimately,
+
+0:32:48.6 --> 0:32:54.8
+if we're looking at it from the libertarian sentiment of providing monetary instruments
+
+0:32:54.8 --> 0:32:59.0
+that are divorced from state power, this is a pretty cool thing.
+
+0:32:59.0 --> 0:33:00.4
+Like I'm still on the fence of it.
+
+0:33:00.4 --> 0:33:01.6
+Like I think this is amazing.
+
+0:33:01.6 --> 0:33:06.8
+I think this is like, you know, this might be hyperbolic, but I think in the 21st century,
+
+0:33:06.8 --> 0:33:11.1
+this is one of, this is going to be written in the history books is one of the most important
+
+0:33:11.1 --> 0:33:15.6
+developments for the evolution of monetary policy as we know it.
+
+0:33:15.6 --> 0:33:16.6
+Sure.
+
+0:33:16.6 --> 0:33:17.6
+Sure.
+
+0:33:17.6 --> 0:33:18.9
+I mean, it's alien to us.
+
+0:33:18.9 --> 0:33:22.6
+And again, at this point, we're just speculating about all this.
+
+0:33:22.6 --> 0:33:27.4
+But let's say Facebook's plan is Libra's plan is to.
+
+0:33:27.8 --> 0:33:33.3
+Go into Africa and bank the unbanked to I would aside now. I just want to ask a quick question
+
+0:33:34.0 --> 0:33:39.1
+So did do you need a bank to use Libra or can you use Libra as your bank?
+
+0:33:39.1 --> 0:33:41.6
+You can use Libra as your bank and that's kind of like the whole peel
+
+0:33:41.6 --> 0:33:47.6
+You know, I think we were talking earlier and need someone to verify this so finny you out there listening and you're like no
+
+0:33:47.6 --> 0:33:49.6
+Colin you got that wrong. Let me know
+
+0:33:49.6 --> 0:33:52.6
+But yes, yeah tweet at us at me, please
+
+0:33:52.6 --> 0:33:57.4
+is for things like PayPal and Venmo,
+
+0:33:57.4 --> 0:33:59.8
+I've heard people say that you don't actually need
+
+0:33:59.8 --> 0:34:02.3
+a bank account to receive payments on the platform
+
+0:34:02.3 --> 0:34:03.2
+and to send them.
+
+0:34:03.2 --> 0:34:05.3
+Obviously you need it to withdraw those payments
+
+0:34:05.3 --> 0:34:06.7
+if you get them.
+
+0:34:06.7 --> 0:34:08.6
+I don't know how true that is though.
+
+0:34:08.6 --> 0:34:10.9
+And those things are still tethered in some way
+
+0:34:10.9 --> 0:34:12.5
+to the legacy financial system.
+
+0:34:12.5 --> 0:34:14.3
+But for something like Libra,
+
+0:34:14.3 --> 0:34:16.4
+I mean, you're basically, you're gonna be using Calibra,
+
+0:34:16.4 --> 0:34:18.3
+the wallet to hold all of your currency
+
+0:34:18.3 --> 0:34:20.2
+and you're gonna be using it to transfer.
+
+0:34:20.2 --> 0:34:22.0
+I don't know what kind of custody solutions they have.
+
+0:34:22.0 --> 0:34:24.9
+like, you know, people might be a little scared to hold all their money.
+
+0:34:24.9 --> 0:34:28.0
+They might have something where there's like kind of like a Calibra bank where you can
+
+0:34:28.0 --> 0:34:31.1
+put your money into and then have like some funds like a kind of like a saving.
+
+0:34:31.4 --> 0:34:31.6
+Yeah.
+
+0:34:31.6 --> 0:34:34.0
+Like a vault and then you know, like you have your checking's account on your phone,
+
+0:34:34.0 --> 0:34:35.1
+have your savings somewhere else.
+
+0:34:35.5 --> 0:34:42.5
+But no, I think from what I understand is that to like redeem Libra for, for cash,
+
+0:34:42.7 --> 0:34:44.4
+you're just going to go to one of the resellers,
+
+0:34:44.4 --> 0:34:49.3
+which are licensed exchanges and OTC desks that have signed up with the Libra
+
+0:34:49.3 --> 0:34:52.8
+association and are completely vetted by the association.
+
+0:34:53.1 --> 0:34:57.2
+So all of this is going to be done through the Calibra app and through those exchanges.
+
+0:34:57.5 --> 0:35:01.7
+So, you know, besides the fact that obviously the entire financial system is
+
+0:35:01.7 --> 0:35:07.5
+underpinned by, you know, assets in a bank account somewhere and in an account that
+
+0:35:07.5 --> 0:35:10.8
+is attached to the Libra Association, your average users never going to interact
+
+0:35:10.8 --> 0:35:12.0
+with a bank if they're using this.
+
+0:35:12.1 --> 0:35:12.4
+Right.
+
+0:35:12.6 --> 0:35:16.8
+And that makes me think too, if they're trying to bank the unbanked, there's
+
+0:35:16.8 --> 0:35:24.1
+going to be billions of people who are going to suddenly be having access to their, all
+
+0:35:24.1 --> 0:35:29.8
+of their financials on their phone, which just the implications of remembering your password
+
+0:35:29.8 --> 0:35:32.7
+is crazy and the opportunities for hackers.
+
+0:35:32.7 --> 0:35:34.3
+Everybody needs phones first.
+
+0:35:34.3 --> 0:35:41.5
+I mean, we're talking about some really bad parts of the world that are terribly in debt
+
+0:35:41.5 --> 0:35:42.5
+and in poverty.
+
+0:35:42.5 --> 0:35:43.5
+Yeah, for sure.
+
+0:35:43.5 --> 0:35:48.4
+It's like the most of the text message based digital currencies in Africa, they work on
+
+0:35:48.4 --> 0:35:49.4
+Nokia's.
+
+0:35:49.4 --> 0:35:52.3
+They're working on flip phones.
+
+0:35:52.3 --> 0:35:54.2
+Colibri will not do that.
+
+0:35:54.2 --> 0:35:56.1
+By design, it can't.
+
+0:35:56.1 --> 0:35:58.1
+That is a good point, Graham.
+
+0:35:58.1 --> 0:36:00.6
+That would be an adoption hurdle.
+
+0:36:00.6 --> 0:36:03.8
+I think that if you have enough people with smartphones, the interesting thing about this
+
+0:36:03.8 --> 0:36:07.3
+is the network effect for this is crazy.
+
+0:36:07.3 --> 0:36:12.0
+Like we were saying earlier, nearly 2 billion people with Facebook accounts, all it takes
+
+0:36:12.0 --> 0:36:16.3
+is a few employers in some of these countries to be like, hey, we use like we're putting our
+
+0:36:16.3 --> 0:36:22.1
+payroll on Libra now. And so, you know, you're now getting your paycheck deposited to your phone
+
+0:36:22.7 --> 0:36:28.9
+every week on your Calibra. Okay. Or what about the idea of I mean, the way most crypto currencies
+
+0:36:28.9 --> 0:36:35.5
+onboard people in the beginning is they try and you know, the they'll airdrop money. So what happens
+
+0:36:35.5 --> 0:36:40.8
+then when suddenly everybody has two Libra coins? Yeah, I think that you'll probably see something
+
+0:36:40.8 --> 0:36:45.3
+like that, you mentioned that earlier, Graham. Like, I could, like, I think a referral system is very,
+
+0:36:45.3 --> 0:36:53.2
+like, I mean, that's very common. Like, Lolly has one to give a mainstream example, like Instacart
+
+0:36:53.2 --> 0:36:58.5
+for Publix and Kroger, like, they have referrals, like Lyft has referrals, everything's got referrals.
+
+0:36:58.5 --> 0:37:03.2
+And I also, like, you were saying, Dave, you could see an air drop, like Libra is going to have
+
+0:37:03.2 --> 0:37:08.7
+millions of dollars in their, you know, potentially billion dollars in their coffers by the time this
+
+0:37:08.7 --> 0:37:13.0
+this thing launches and you know, what's it to them if they just say, oh yeah. Hey, like,
+
+0:37:13.0 --> 0:37:16.8
+if you install the labor, Calibra wallet, you know, we're going to send you $10 worth of
+
+0:37:16.8 --> 0:37:17.8
+Libra.
+
+0:37:17.8 --> 0:37:24.6
+And again, it's heard of the house money effect. It's basically just says like people, people
+
+0:37:24.6 --> 0:37:29.7
+are more likely to spend more if they don't have like a connection with the money. So it's
+
+0:37:29.7 --> 0:37:34.2
+like, it's the casino thing of like, Oh, you're, this is house money. Feel free to go bet.
+
+0:37:34.2 --> 0:37:36.0
+You're gonna go live with it.
+
+0:37:36.0 --> 0:37:41.0
+And it's similar with like digital platforms.
+
+0:37:42.5 --> 0:37:44.5
+Like you're more likely to be like,
+
+0:37:44.5 --> 0:37:46.4
+ah screw it, I only have a hundred bucks in there.
+
+0:37:46.4 --> 0:37:48.9
+I might as well buy my tennis shoes or whatever.
+
+0:37:48.9 --> 0:37:50.3
+Like, but that's real money.
+
+0:37:50.3 --> 0:37:52.2
+But like there's this disconnection with.
+
+0:37:52.2 --> 0:37:53.8
+Because you didn't do anything to earn it.
+
+0:37:53.8 --> 0:37:56.0
+Exactly. It was given to you as like lift credit.
+
+0:37:56.0 --> 0:37:57.4
+Like, oh wow, I just got like before
+
+0:37:57.4 --> 0:37:58.5
+lifting Uber to their IPOs,
+
+0:37:58.5 --> 0:38:00.4
+they were giving everyone like $20 credits.
+
+0:38:00.4 --> 0:38:02.0
+And like, I got that and like you were saying,
+
+0:38:02.0 --> 0:38:04.8
+I was incentivized one day where I wouldn't usually take a lift.
+
+0:38:04.8 --> 0:38:06.0
+I was like, I got the three money.
+
+0:38:06.0 --> 0:38:07.0
+I'm just taking a lift.
+
+0:38:07.0 --> 0:38:07.4
+20 bucks on the lift.
+
+0:38:07.4 --> 0:38:09.8
+I don't take a long way.
+
+0:38:09.8 --> 0:38:12.6
+I mean, I can't remember last time I spent $20 on a lift.
+
+0:38:12.6 --> 0:38:13.4
+So yeah.
+
+0:38:14.0 --> 0:38:14.8
+I don't know.
+
+0:38:14.8 --> 0:38:19.5
+I just, this whole Africa thing to me seems like smoke and mirrors.
+
+0:38:19.5 --> 0:38:22.5
+And it's like, oh, look how good we are.
+
+0:38:22.5 --> 0:38:23.0
+Yeah, it's.
+
+0:38:23.0 --> 0:38:25.5
+Look at this awesome thing that we're thinking of.
+
+0:38:25.5 --> 0:38:28.3
+And really, it's like, how do we get people to spend more money?
+
+0:38:28.3 --> 0:38:31.6
+Yeah, it's very much a virtue signaling thing.
+
+0:38:31.6 --> 0:38:34.3
+I mean, they want to cloak this as a philanthropic thing
+
+0:38:34.3 --> 0:38:35.4
+because it makes them look good.
+
+0:38:35.4 --> 0:38:39.4
+And that's why partly why they have a few nonprofits on there.
+
+0:38:39.4 --> 0:38:43.6
+And like to kind of round out the discussion of,
+
+0:38:43.6 --> 0:38:45.9
+you know, the adoption in Africa,
+
+0:38:45.9 --> 0:38:48.1
+I think it ultimately probably could help
+
+0:38:48.1 --> 0:38:51.0
+those unbanked populations around the world.
+
+0:38:51.0 --> 0:38:51.8
+Like you were saying, Graham,
+
+0:38:51.8 --> 0:38:53.9
+though there are still very significant hurdles.
+
+0:38:53.9 --> 0:38:56.4
+If Facebook's smart, they'll get project teams
+
+0:38:56.4 --> 0:38:59.0
+from those countries who understand the problems
+
+0:38:59.0 --> 0:39:02.1
+and or like can relate to the local populations
+
+0:39:02.1 --> 0:39:04.5
+who, you know, aren't just sitting in their ivory towers
+
+0:39:04.5 --> 0:39:06.0
+in Silicon Valley and can say,
+
+0:39:06.0 --> 0:39:07.9
+this is a good thing for these countries.
+
+0:39:07.9 --> 0:39:11.3
+But I think immediately the people who are going to benefit
+
+0:39:11.3 --> 0:39:13.3
+from this most, like most technical advancements,
+
+0:39:13.3 --> 0:39:14.5
+is going to be the first world.
+
+0:39:14.5 --> 0:39:16.5
+It's going to be the Western world.
+
+0:39:16.5 --> 0:39:19.2
+It's going to be your bros going out for drinks.
+
+0:39:19.2 --> 0:39:21.7
+People are going to send each other Libra.
+
+0:39:21.7 --> 0:39:23.4
+I don't have my phone with me.
+
+0:39:23.4 --> 0:39:24.3
+Can I get you back later?
+
+0:39:24.3 --> 0:39:25.9
+I don't have my visa with me.
+
+0:39:25.9 --> 0:39:28.2
+Can I get you back on Libra?
+
+0:39:28.2 --> 0:39:31.6
+And I think that you're going to start seeing people in America,
+
+0:39:31.6 --> 0:39:33.6
+in Europe, and in the Westernized world
+
+0:39:33.6 --> 0:39:36.9
+start using this more and before some of the African countries
+
+0:39:36.9 --> 0:39:38.9
+and some of the other un-made populations,
+
+0:39:38.9 --> 0:39:40.5
+I could be completely wrong about that,
+
+0:39:40.5 --> 0:39:43.9
+but that's kind of my gut reaction,
+
+0:39:43.9 --> 0:39:45.5
+just thinking about what it's gonna look like
+
+0:39:45.5 --> 0:39:47.0
+when this thing starts,
+
+0:39:47.0 --> 0:39:50.6
+when this thing is launched and getting off the ground.
+
+0:39:50.6 --> 0:39:54.0
+And I actually heard this on another podcast, CoinTalk,
+
+0:39:54.0 --> 0:39:56.2
+but if you imagine this world too,
+
+0:39:56.2 --> 0:39:58.6
+where does that put Bitcoiners in this world?
+
+0:39:58.6 --> 0:39:59.4
+Yeah, I think-
+
+0:39:59.4 --> 0:40:02.3
+It's very interesting because Bitcoin's obviously going to be
+
+0:40:02.3 --> 0:40:06.3
+that thing that's going to allow for more human rights
+
+0:40:06.3 --> 0:40:07.8
+in like transacting.
+
+0:40:07.8 --> 0:40:09.6
+Bitcoin already had that message of like,
+
+0:40:09.6 --> 0:40:11.4
+oh, this can bank the unbanked.
+
+0:40:11.4 --> 0:40:14.1
+And now Libra is like swooping in and like they have,
+
+0:40:14.1 --> 0:40:16.8
+like this team, like this elite team that's like,
+
+0:40:16.8 --> 0:40:18.4
+no, we're actually gonna fucking do it.
+
+0:40:18.4 --> 0:40:19.2
+Yeah, exactly.
+
+0:40:19.2 --> 0:40:21.0
+And that's the thing is like, you know,
+
+0:40:21.0 --> 0:40:23.8
+like they're definitely hijacking the narrative.
+
+0:40:23.8 --> 0:40:28.8
+And Dan Held actually had a sound bit about this on block TV.
+
+0:40:29.6 --> 0:40:31.8
+You know, he said, this doesn't interfere
+
+0:40:31.8 --> 0:40:33.8
+with Bitcoin's use case at all,
+
+0:40:33.8 --> 0:40:38.0
+because he's very much on the mindset of Bitcoin is gold 2.0.
+
+0:40:38.0 --> 0:40:45.4
+You know, it's a it is a stateless store of value that is censorship resistant.
+
+0:40:45.4 --> 0:40:46.4
+Everyone can hold it.
+
+0:40:46.4 --> 0:40:49.0
+Everyone no one can tell you what you can or can't do with it.
+
+0:40:49.7 --> 0:40:52.7
+I'm of the mindset that as we start seeing more adoption,
+
+0:40:53.3 --> 0:40:56.7
+you know, you're going to start seeing things like lightning network become feasible to actually
+
+0:40:56.7 --> 0:41:00.6
+use payments. People sometimes call me like a heretic for this because like,
+
+0:41:00.6 --> 0:41:02.2
+like, oh, why would you spend your Bitcoin in?
+
+0:41:02.2 --> 0:41:04.0
+It's like, oh, don't tell me how to spend my Bitcoin.
+
+0:41:04.0 --> 0:41:05.6
+I'll do whatever I want with it.
+
+0:41:05.6 --> 0:41:08.9
+But I think this leaves Bitcoin still where it is.
+
+0:41:08.9 --> 0:41:12.0
+Because Bitcoin right now, the narrative really
+
+0:41:12.0 --> 0:41:15.3
+has changed from digital cash that you can spend anywhere
+
+0:41:15.3 --> 0:41:19.3
+to digital cash that you can maybe spend if everyone is
+
+0:41:19.3 --> 0:41:20.7
+on board in the transaction.
+
+0:41:20.7 --> 0:41:22.2
+You can find a place to spend it.
+
+0:41:22.2 --> 0:41:25.3
+But really, it's better just as a deflationary asset
+
+0:41:25.3 --> 0:41:28.4
+as a hedge against volatility in other markets
+
+0:41:28.4 --> 0:41:31.3
+and also ironically of all-toting other markets
+
+0:41:31.3 --> 0:41:33.0
+and also currency debasement.
+
+0:41:34.8 --> 0:41:37.8
+I could see something like this threatening Bitcoin's
+
+0:41:37.8 --> 0:41:40.7
+long-term viability as a payment option
+
+0:41:40.7 --> 0:41:42.0
+because with something like this,
+
+0:41:42.0 --> 0:41:43.7
+it's just gonna be so seamless.
+
+0:41:43.7 --> 0:41:47.1
+The network effect, the fact that the largest companies
+
+0:41:47.1 --> 0:41:51.3
+in the international scene are helping boots strap this,
+
+0:41:51.3 --> 0:41:53.4
+it's just gonna be so much easier for people
+
+0:41:53.4 --> 0:41:57.0
+to use something like this than it is for them to use Bitcoin.
+
+0:41:57.0 --> 0:42:00.4
+And that's part of the, but that's also part of where the trade offs come in.
+
+0:42:00.6 --> 0:42:03.6
+It's easier to use because it's going to be faster because it's centralized.
+
+0:42:03.6 --> 0:42:08.9
+They're going to use a proof of stake model probably for definitely for confirming
+
+0:42:08.9 --> 0:42:09.8
+transactions.
+
+0:42:10.4 --> 0:42:13.5
+It's going to be really easily integrated with things that you already have in
+
+0:42:13.5 --> 0:42:16.0
+your daily life, like your Facebook messenger, things like that.
+
+0:42:16.0 --> 0:42:17.4
+They're going to integrate it with WhatsApp.
+
+0:42:17.7 --> 0:42:19.7
+So user experience is huge.
+
+0:42:19.8 --> 0:42:23.2
+Yeah, usually it's going to be, it's going to be a better user experience than
+
+0:42:23.2 --> 0:42:31.3
+Bitcoin, but you know, and this is the kind of like cypherpunk, dystopian view, you know,
+
+0:42:31.3 --> 0:42:36.5
+when governments come knocking to tear this thing down, which they could, it's going to
+
+0:42:36.5 --> 0:42:38.2
+be very easy to dismantle.
+
+0:42:38.2 --> 0:42:42.0
+You know, for them to dismantle Bitcoin, it would take billions of dollars of resources
+
+0:42:42.0 --> 0:42:43.8
+and a coordinated effort to try to destroy it.
+
+0:42:43.8 --> 0:42:50.7
+And even then, you're only taking down the network for a few minutes, maybe 30 minutes,
+
+0:42:50.7 --> 0:42:52.2
+but that would cost a lot of money.
+
+0:42:52.2 --> 0:42:54.2
+You know, Bitcoin is extremely resilient.
+
+0:42:54.2 --> 0:42:57.3
+Something like this is going to be extremely fragile.
+
+0:42:57.3 --> 0:43:00.8
+Yeah, and that's what I think it seems interesting
+
+0:43:00.8 --> 0:43:03.4
+for what leverage done and could do.
+
+0:43:03.4 --> 0:43:06.3
+It positions Bitcoin in an interesting place
+
+0:43:06.3 --> 0:43:09.4
+where, you know, the people who are holding on to Bitcoin
+
+0:43:09.4 --> 0:43:13.2
+are mostly at this point, first world people who...
+
+0:43:13.2 --> 0:43:14.0
+who...
+
+0:43:14.0 --> 0:43:20.6
+You know have access to everything they need and sort of the privilege to take advantage of you know something
+
+0:43:20.9 --> 0:43:28.4
+Like privacy rights to risk their money. Yeah. Yeah, so it's like it's a very interesting thing because suddenly Bitcoiners
+
+0:43:28.5 --> 0:43:30.5
+You know might be sort of like
+
+0:43:30.6 --> 0:43:35.0
+Putting in another place like they might become the elites. I don't know right
+
+0:43:35.2 --> 0:43:41.3
+What's exciting and I think I might have overheard you call and actually talking about this is that it's just a big onboarding ramp
+
+0:43:41.3 --> 0:43:45.9
+Yeah, for people to get into Bitcoin when they realize how fragile labor is and they're like, you know
+
+0:43:45.9 --> 0:43:47.7
+I really don't like Facebook
+
+0:43:47.7 --> 0:43:53.6
+But I think this Bitcoin thing I kind of feel more comfortable with it now that I've like sorted like tests of the waters with this other thing
+
+0:43:53.6 --> 0:43:55.6
+Yeah, and I think that it will be I
+
+0:43:56.3 --> 0:43:58.3
+Think that it will be good for
+
+0:43:58.8 --> 0:44:02.0
+greasing the kind of entryway into the cryptocurrency
+
+0:44:02.6 --> 0:44:10.0
+Industry because you know a lot of people still see Bitcoin if at worst they see it as a scam and at best they see it as a
+
+0:44:10.0 --> 0:44:15.0
+as a like very risky, very volatile asset that is just,
+
+0:44:16.8 --> 0:44:18.9
+it's outside of the risk appetite for a lot of people.
+
+0:44:18.9 --> 0:44:21.6
+But once you start seeing these big companies say,
+
+0:44:21.6 --> 0:44:23.6
+oh, we're behind this crypto thing too.
+
+0:44:23.6 --> 0:44:24.7
+It's pretty cool.
+
+0:44:24.7 --> 0:44:26.8
+They're gonna start researching Bitcoin
+
+0:44:26.8 --> 0:44:29.0
+and they're gonna start hopefully seeing the differences
+
+0:44:29.0 --> 0:44:30.2
+between Libra and Bitcoin,
+
+0:44:30.2 --> 0:44:32.6
+see why they are completely on the opposite
+
+0:44:32.6 --> 0:44:34.6
+of the spectrum for what they provide
+
+0:44:34.6 --> 0:44:36.5
+and start digging into some of those features
+
+0:44:36.5 --> 0:44:39.6
+that make Bitcoin so palatable and so attractive
+
+0:44:39.6 --> 0:44:43.7
+to a lot of the people like us, to a lot of the coiners who hold it.
+
+0:44:43.7 --> 0:44:51.1
+The other thing that I think could be interesting is this idea that once they start seeing those
+
+0:44:51.1 --> 0:44:58.0
+benefits, they're going to start seeing, you know, someone I think Michael Tiber, and this
+
+0:44:58.0 --> 0:45:02.1
+for us listeners, one of our co-workers said, one of his buddies texted him and was like,
+
+0:45:02.1 --> 0:45:04.2
+hey, so I know you talk about that Bitcoin thing all the time.
+
+0:45:04.2 --> 0:45:05.2
+I just saw this Libra thing.
+
+0:45:05.2 --> 0:45:06.7
+I think I'm going to invest in it.
+
+0:45:06.7 --> 0:45:09.2
+Well, that's funny to us because it's a stable coin.
+
+0:45:09.2 --> 0:45:12.2
+You know, unless you're day trading and going to go arbitrage.
+
+0:45:12.2 --> 0:45:15.7
+Yeah, unless you're like doing something like that, you're not going to make any money off
+
+0:45:15.7 --> 0:45:16.7
+of this.
+
+0:45:16.7 --> 0:45:20.8
+People could look at Bitcoin as opposed to Libra and say, okay, I use Libra for my payments,
+
+0:45:20.8 --> 0:45:27.1
+but if I want to invest in something and hold my wealth, you know, Bitcoin is a great vessel
+
+0:45:27.1 --> 0:45:31.7
+for that, especially if it continues, you know, continues these bull runs and these kind of
+
+0:45:31.7 --> 0:45:37.0
+parabolic, these parabolic rises and these slumps and things like that.
+
+0:45:37.0 --> 0:45:42.4
+And the last thing I think that would be interesting going back to something I said earlier, was
+
+0:45:42.4 --> 0:45:47.2
+if we do start seeing fiat economies faltering, if all the stuff that Ron Paul has been preaching
+
+0:45:47.2 --> 0:45:53.4
+about since the 70s ends up coming to fruition where rapid debasement happens and states lose
+
+0:45:53.4 --> 0:46:00.4
+control over their monetary policy, I think that the only logical explanation for Libra
+
+0:46:00.4 --> 0:46:05.2
+to survive in that scenario is to use cryptocurrencies to back its reserve.
+
+0:46:05.2 --> 0:46:08.6
+So I think that ultimately Libra can coexist with Bitcoin.
+
+0:46:08.6 --> 0:46:12.5
+It's just going to offer a completely different user experience.
+
+0:46:12.5 --> 0:46:18.2
+Yeah, that's certainly the interesting thing about Libra too, is the fact that it's a basket of currencies.
+
+0:46:18.2 --> 0:46:28.0
+So ultimately, right now at least, it's relying on the value and volatility of all these government issued currencies.
+
+0:46:28.0 --> 0:46:30.0
+Yeah, and it's hilarious. I mean, we're going back to the...
+
+0:46:30.0 --> 0:46:33.0
+It's not the gold standard, but it's what the gold standard was.
+
+0:46:33.0 --> 0:46:35.4
+You know, you have something backing the currency that you issue
+
+0:46:36.0 --> 0:46:40.3
+And like you were saying with that basket the interesting thing about that is right now
+
+0:46:40.3 --> 0:46:43.1
+They're backing it with fiat assets in the future
+
+0:46:43.2 --> 0:46:49.7
+You know they could back it with anything they wanted to and that's the beautiful thing about tokenization is it gives us the opportunity to
+
+0:46:49.7 --> 0:46:53.8
+Create things that represent value elsewhere, you know, I don't think you'll see something like this
+
+0:46:53.8 --> 0:46:59.4
+But I mean you could theoretically have a basket of assets like gold real estate
+
+0:47:00.2 --> 0:47:01.9
+Bitcoin, you know
+
+0:47:01.9 --> 0:47:06.2
+stocks if you wanted to and that could all collateralize the
+
+0:47:06.8 --> 0:47:10.0
+Issuing of the actual token, you know, I don't think they'll ever get that
+
+0:47:10.5 --> 0:47:13.3
+I don't think they'll ever get to that point with like things like stocks and stuff
+
+0:47:13.3 --> 0:47:17.5
+But I think there's a very conceivable future where they do return to some harder assets
+
+0:47:17.9 --> 0:47:22.0
+Crypto assets like bitcoin to make sure that this thing actually has some price stability
+
+0:47:22.5 --> 0:47:24.5
+because you know people think that
+
+0:47:24.9 --> 0:47:29.0
+people think that their fiat currencies and that their government issue currencies
+
+0:47:29.0 --> 0:47:33.1
+are very trustworthy, they're very stable.
+
+0:47:33.1 --> 0:47:35.8
+And in a lot of regards, compared to other assets,
+
+0:47:35.8 --> 0:47:38.9
+they are, but the kind of slow debasement
+
+0:47:38.9 --> 0:47:41.9
+that inflation afflicts on these types of things,
+
+0:47:43.5 --> 0:47:46.0
+it can get to the point where
+
+0:47:46.5 --> 0:47:48.3
+It just spirals out of control.
+
+0:47:48.3 --> 0:47:49.9
+I mean, we've seen it time and time again.
+
+0:47:49.9 --> 0:47:50.9
+We've seen it in Venezuela.
+
+0:47:50.9 --> 0:47:52.5
+Venezuela used to have the healthiest economy
+
+0:47:52.5 --> 0:47:53.6
+of any Latin American country.
+
+0:47:53.6 --> 0:47:55.4
+Now it's the worst.
+
+0:47:55.4 --> 0:47:59.9
+In following World War I, the Reichsmark lost value upwards
+
+0:47:59.9 --> 0:48:02.1
+of 300% every day.
+
+0:48:02.1 --> 0:48:04.3
+People were using it to wall-pay for their walls.
+
+0:48:04.3 --> 0:48:06.4
+People don't think that can happen to their currency,
+
+0:48:06.4 --> 0:48:08.3
+but it's very possible.
+
+0:48:08.3 --> 0:48:09.6
+Those are all the questions I have.
+
+0:48:09.6 --> 0:48:11.2
+Colin, thanks for coming on the show.
+
+0:48:11.2 --> 0:48:12.0
+I appreciate it.
+
+0:48:12.0 --> 0:48:12.9
+Thanks for having me, y'all.
+
+0:48:12.9 --> 0:48:13.9
+Yeah, thanks, Colin.
+
+0:48:13.9 --> 0:48:17.5
+I can find Collins article on Bitcoin Magazine.com and
+
+0:48:17.9 --> 0:48:19.5
+Colin, when's your next one come out? Was that today?
+
+0:48:20.1 --> 0:48:23.1
+Yeah. So I have, I might actually be,
+
+0:48:23.7 --> 0:48:25.2
+it's probably going through editorial right now.
+
+0:48:25.2 --> 0:48:29.1
+Probably publish later today, just like regular regulatory and political
+
+0:48:29.1 --> 0:48:31.7
+reactions to it. People kind of clamoring,
+
+0:48:32.1 --> 0:48:35.5
+world governments and officials clamoring for it to be kind of curtailed and stuff
+
+0:48:35.5 --> 0:48:38.2
+like that. Also not related to Libra.
+
+0:48:38.4 --> 0:48:42.6
+Also got something coming out on lightning networks, or sorry,
+
+0:48:42.6 --> 0:48:47.0
+lightning labs, new mobile wallet for Android and iOS, noncustodial.
+
+0:48:47.3 --> 0:48:50.2
+Very definitely recommend you all to check it out if you want a payment
+
+0:48:50.2 --> 0:48:54.0
+system that is completely censorship resistant and not like Libra.
+
+0:48:54.4 --> 0:48:54.9
+Very cool.
+
+0:48:55.8 --> 0:48:56.1
+Cool.
+
+0:48:56.2 --> 0:48:56.7
+Awesome.
+
+0:48:56.7 --> 0:49:00.4
+Well, if you have any comments on Libra or anything we've talked about today,
+
+0:49:00.7 --> 0:49:05.0
+tweet us at Bitcoin magazine and we'll tweet you back until then.
+
+0:49:05.0 --> 0:49:05.6
+We'll see you next time.

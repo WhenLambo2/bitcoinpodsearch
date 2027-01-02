@@ -1,0 +1,2276 @@
+0:00:00.0 --> 0:00:04.6
+The following content is for informational purposes only.
+
+0:00:04.6 --> 0:00:09.0
+You should not construe any such information or other material as legal, tax, investment,
+
+0:00:09.0 --> 0:00:11.2
+financial, or other advice.
+
+0:00:11.2 --> 0:00:15.8
+Nothing contained in this presentation constitutes a solicitation, recommendation, endorsement,
+
+0:00:15.8 --> 0:00:20.4
+or offer by BTC Media, the Let's Talk Bitcoin Network or any third-party service provider
+
+0:00:20.4 --> 0:00:24.3
+to buy or sell any securities or other financial instruments.
+
+0:00:24.3 --> 0:00:33.3
+Well, hey there.
+
+0:00:33.3 --> 0:00:34.3
+Welcome to the show.
+
+0:00:34.3 --> 0:00:36.3
+Hey everybody, welcome back.
+
+0:00:36.3 --> 0:00:42.5
+So Dave, back in June, our company put on the Bitcoin 2019 conference and I thought
+
+0:00:42.5 --> 0:00:44.1
+it was a smashing success.
+
+0:00:44.1 --> 0:00:45.3
+It was awesome.
+
+0:00:45.3 --> 0:00:46.3
+It really was.
+
+0:00:46.3 --> 0:00:51.7
+I think the coolest thing was just getting to see all the really great people there and
+
+0:00:51.7 --> 0:00:54.2
+just sort of see the community come together like that.
+
+0:00:54.2 --> 0:00:55.6
+People were incredible.
+
+0:00:55.6 --> 0:00:58.6
+Speakers were incredible.
+
+0:00:58.6 --> 0:01:00.5
+There really were some great speakers.
+
+0:01:00.5 --> 0:01:02.5
+The crowd was awesome.
+
+0:01:02.5 --> 0:01:05.3
+But we had some really awesome sponsors too.
+
+0:01:05.3 --> 0:01:07.5
+And I really can't stress this enough.
+
+0:01:07.5 --> 0:01:11.1
+They were hugely instrumental in making the conference possible.
+
+0:01:11.1 --> 0:01:12.1
+Indeed.
+
+0:01:12.1 --> 0:01:17.2
+Those are the kind of companies that are really helping push the decentralized movement to giving
+
+0:01:17.2 --> 0:01:20.5
+more people power over their financial situation.
+
+0:01:20.5 --> 0:01:21.5
+Yeah, really.
+
+0:01:21.5 --> 0:01:28.5
+And we had the opportunity to snag a few of them and do quick interviews at the conference.
+
+0:01:28.5 --> 0:01:31.5
+And we're going to be featuring a couple of those today on the show.
+
+0:01:31.5 --> 0:01:37.9
+Right, we'll be hearing from Sean Rock, CMO of crypto.com and Jenny Schaver, COO at Salt
+
+0:01:37.9 --> 0:01:38.9
+Lending.
+
+0:01:38.9 --> 0:01:40.5
+Yeah, these were just short little fun interviews.
+
+0:01:40.5 --> 0:01:45.1
+We'd just talked a little bit about their companies, how they got into crypto, and we
+
+0:01:45.1 --> 0:01:48.1
+had a little bit of fun with end of the year Bitcoin price predictions.
+
+0:01:48.1 --> 0:01:52.7
+Right, but I will say some of those were pretty high.
+
+0:01:52.7 --> 0:01:57.3
+I would agree with you Dave, but at the time Bitcoin was sort of on the uptick and
+
+0:01:57.3 --> 0:01:59.0
+there was a buzz in the air.
+
+0:01:59.0 --> 0:02:01.0
+Had nothing to do with the conference
+
+0:02:01.9 --> 0:02:04.3
+Yeah, even during that buzz though. I
+
+0:02:05.4 --> 0:02:09.6
+Made a prediction and I'm still pretty confident in it Graham. What was that again Dave?
+
+0:02:10.2 --> 0:02:12.2
+25k in a year
+
+0:02:12.9 --> 0:02:19.3
+Yeah, I mean I hope I hope you're right. I think I'm gonna change mine. I initially said 18 5
+
+0:02:20.1 --> 0:02:22.1
+I think I'm gonna go with
+
+0:02:22.5 --> 0:02:24.5
+13 5
+
+0:02:24.5 --> 0:02:25.9
+pessimistic
+
+0:02:25.9 --> 0:02:28.4
+i i i don't agree with that word it's still
+
+0:02:28.4 --> 0:02:30.2
+you know it's that's
+
+0:02:30.2 --> 0:02:33.9
+three and a half came more uh... words out now so i mean
+
+0:02:33.9 --> 0:02:35.0
+it's improvement
+
+0:02:35.0 --> 0:02:35.9
+well
+
+0:02:35.9 --> 0:02:37.7
+buddy if we
+
+0:02:37.7 --> 0:02:41.9
+we're saying that we knew it was going on we would be lying so anything can happen
+
+0:02:41.9 --> 0:02:45.2
+anything could happen uh... we'll just have to wait and see dave
+
+0:02:45.2 --> 0:02:47.7
+surely nothing else we can do
+
+0:02:47.7 --> 0:02:52.0
+that is true but that's kind of just with anything in life really
+
+0:02:52.0 --> 0:02:54.1
+Before we get into the news and our interviews,
+
+0:02:54.1 --> 0:02:57.8
+we'd like to take a quick moment to talk about the Coinmine 1.
+
+0:02:57.8 --> 0:03:01.1
+Yes, the Coinmine 1.
+
+0:03:01.1 --> 0:03:05.3
+In our last ad, I said that I was mining Bitcoin.
+
+0:03:05.3 --> 0:03:07.0
+That's not exactly true.
+
+0:03:07.0 --> 0:03:09.9
+It's coming to my attention that the Coinmine 1 does not actually
+
+0:03:09.9 --> 0:03:11.4
+mine Bitcoin.
+
+0:03:11.4 --> 0:03:13.2
+Whoa.
+
+0:03:13.2 --> 0:03:16.4
+Yes, but it does convert the altcoins that it does mine.
+
+0:03:16.4 --> 0:03:21.0
+That's Monero, Dash, Zcash, and Ethereum into Bitcoin automatically.
+
+0:03:21.0 --> 0:03:25.8
+So it's still plug in and play and I chose Bitcoin and I'm still getting Bitcoin.
+
+0:03:26.2 --> 0:03:27.6
+Okay, so I get it.
+
+0:03:28.2 --> 0:03:30.2
+Technically, it's not the same thing.
+
+0:03:30.3 --> 0:03:35.7
+You're not actually mining Bitcoin, but the end result is the user still can get Bitcoin.
+
+0:03:35.8 --> 0:03:37.4
+Yeah, exactly.
+
+0:03:37.4 --> 0:03:39.3
+And you know, I've said it before, I'll say it again.
+
+0:03:39.3 --> 0:03:40.6
+I love the design of it.
+
+0:03:40.6 --> 0:03:42.6
+It's super stylish and cool.
+
+0:03:43.0 --> 0:03:46.0
+And it's really quiet unlike other GPU miners.
+
+0:03:46.6 --> 0:03:49.7
+Yeah, seriously, we plugged that thing in like a week ago.
+
+0:03:49.7 --> 0:03:51.5
+And it's like three feet away.
+
+0:03:51.5 --> 0:03:53.2
+I've not heard it at all.
+
+0:03:53.2 --> 0:03:55.0
+I didn't even know it was plugged in, actually.
+
+0:03:55.0 --> 0:03:57.0
+I forgot it was down there.
+
+0:03:57.0 --> 0:03:59.8
+I didn't even hear it.
+
+0:03:59.8 --> 0:04:00.8
+And you know what, Dave?
+
+0:04:00.8 --> 0:04:02.6
+It pulls less power than a PlayStation,
+
+0:04:02.6 --> 0:04:05.2
+so we're not sitting here worrying about our electricity
+
+0:04:05.2 --> 0:04:07.4
+bill, even though we don't pay it.
+
+0:04:07.4 --> 0:04:10.5
+Also a great way to stack, stack.
+
+0:04:10.5 --> 0:04:12.5
+Stack, those sats, indeed.
+
+0:04:12.5 --> 0:04:15.7
+Shout out to Marty Benton, Mau Del, for coming up with that.
+
+0:04:15.7 --> 0:04:18.3
+Awesome little phrase that we're all getting behind.
+
+0:04:18.3 --> 0:04:19.9
+I'm pretty sure they came up with it.
+
+0:04:19.9 --> 0:04:21.1
+For real?
+
+0:04:21.1 --> 0:04:24.6
+Yeah, but Coin Mine 1, it's also a Bitcoin Lightning note,
+
+0:04:24.6 --> 0:04:27.1
+and you can send or receive Bitcoin to anyone,
+
+0:04:27.1 --> 0:04:29.8
+anywhere in the world, for free.
+
+0:04:29.8 --> 0:04:30.6
+That's pretty cool.
+
+0:04:30.6 --> 0:04:31.6
+It's super cool.
+
+0:04:31.6 --> 0:04:35.2
+And on top of that, it's just, it's a perfect device
+
+0:04:35.2 --> 0:04:38.3
+if you've ever had a remote interest in mining,
+
+0:04:38.3 --> 0:04:40.3
+but you didn't want to go through all the technical hassle
+
+0:04:40.3 --> 0:04:41.2
+like myself.
+
+0:04:41.2 --> 0:04:44.6
+Yeah, I'm not exactly technically gifted.
+
+0:04:44.6 --> 0:04:45.8
+Yeah, me either.
+
+0:04:45.8 --> 0:04:48.3
+But that's why I like the Coinmine 1.
+
+0:04:48.3 --> 0:04:50.1
+Plugged it in, set up the app on my phone,
+
+0:04:50.1 --> 0:04:52.6
+and I said I want Bitcoin, so it's pretty cool.
+
+0:04:52.6 --> 0:04:54.4
+If you're interested in checking these out
+
+0:04:54.4 --> 0:04:55.8
+and maybe getting one for yourself,
+
+0:04:55.8 --> 0:04:58.5
+visit coinmine.com slash bitmag,
+
+0:04:58.5 --> 0:05:00.8
+and you'll get $50 off.
+
+0:05:00.8 --> 0:05:05.8
+Again, that's coinmine.com slash B-I-T-M-A-G for $50 off.
+
+0:05:06.9 --> 0:05:08.5
+Don't worry, we'll post a link in the show notes
+
+0:05:08.5 --> 0:05:09.3
+in case you forget,
+
+0:05:09.3 --> 0:05:11.5
+or you want to come back to it some other time.
+
+0:05:11.5 --> 0:05:14.5
+And we'll also be doing a coin mine giveaway this Thursday,
+
+0:05:14.5 --> 0:05:17.4
+the 29th at 2 p.m. Eastern time.
+
+0:05:17.4 --> 0:05:19.2
+Make sure to follow Bitcoin Magazine
+
+0:05:19.2 --> 0:05:21.7
+at Bitcoin Magazine on Twitter.
+
+0:05:21.7 --> 0:05:23.4
+Keep an eye out for that post,
+
+0:05:23.4 --> 0:05:25.5
+which will include giveaway details.
+
+0:05:25.5 --> 0:05:26.9
+Yeah, he don't want to miss that.
+
+0:05:26.9 --> 0:05:28.8
+It'll be pretty general like,
+
+0:05:28.8 --> 0:05:31.2
+like retweet, follow a coin mine, something simple,
+
+0:05:31.2 --> 0:05:33.6
+but just keep an eye out for that.
+
+0:05:33.6 --> 0:05:36.5
+And if you want to take a closer look at the coin mine,
+
+0:05:36.5 --> 0:05:39.3
+check out another link in the show notes
+
+0:05:39.3 --> 0:05:41.5
+to the coin mine unboxing video.
+
+0:05:41.5 --> 0:05:42.9
+That's pretty cool.
+
+0:05:42.9 --> 0:05:51.7
+Now, time for the news.
+
+0:05:51.7 --> 0:05:53.6
+In a bid to make Bitcoin programming
+
+0:05:53.6 --> 0:05:56.6
+a little bit easier, three engineers from Blockstream
+
+0:05:56.6 --> 0:05:59.7
+have developed MiniScript, a simpler version of Script,
+
+0:05:59.7 --> 0:06:02.1
+which is the current programming language used
+
+0:06:02.1 --> 0:06:04.1
+in Bitcoin transactions.
+
+0:06:04.1 --> 0:06:06.9
+MiniScript is meant to serve as a curated collection
+
+0:06:06.9 --> 0:06:08.9
+of tools from the full script toolkit
+
+0:06:08.9 --> 0:06:11.1
+and making it easier to use and verify
+
+0:06:11.1 --> 0:06:12.7
+for human programmers.
+
+0:06:12.7 --> 0:06:14.9
+Though MiniScript is still a work in progress,
+
+0:06:14.9 --> 0:06:17.9
+earlier versions have been released and used.
+
+0:06:17.9 --> 0:06:22.0
+And speaking of smart people writing things for Bitcoin, an academic paper was recently
+
+0:06:22.0 --> 0:06:24.5
+released with some bullish implications.
+
+0:06:24.5 --> 0:06:29.4
+The paper, called How Do Private Currencies Affect Government Policy, was written by professors
+
+0:06:29.4 --> 0:06:32.3
+from New York University and McGill University.
+
+0:06:32.3 --> 0:06:36.2
+It concluded that non-Fiat currencies like Bitcoin can generate welfare for citizens
+
+0:06:36.2 --> 0:06:39.8
+and play a significant role in economies with high volatility.
+
+0:06:39.8 --> 0:06:44.5
+In short, it was another testament to Bitcoin as a global hedge against state-controlled economies,
+
+0:06:44.5 --> 0:06:46.7
+exciting Venezuela as an example.
+
+0:06:46.7 --> 0:06:51.4
+Of course, despite Bitcoin's success as free money in Venezuela, regulators in the U.S.
+
+0:06:51.4 --> 0:06:54.3
+are grappling with how to potentially oversee it.
+
+0:06:54.3 --> 0:06:59.8
+To that end, U.S. Secretary of State Mike Pompeo voiced his opinion that cryptocurrency transactions
+
+0:06:59.8 --> 0:07:03.2
+should be regulated as standard electronic transactions.
+
+0:07:03.2 --> 0:07:08.5
+We should use the same framework that we use to regulate all financial transactions today.
+
+0:07:08.5 --> 0:07:13.4
+Pompeo told CNBC, that's essentially what these are.
+
+0:07:13.4 --> 0:07:17.6
+Pompeo did acknowledge the inherent difficulty in applying traditional regulations to new
+
+0:07:17.6 --> 0:07:22.2
+technology like Bitcoin, but he stood firm on his idea.
+
+0:07:22.2 --> 0:07:26.5
+Meanwhile, halfway across the world, major flooding has been disrupting the Global Center
+
+0:07:26.5 --> 0:07:28.1
+for Bitcoin Mining.
+
+0:07:28.1 --> 0:07:32.1
+China's Sichuan Province has experienced waves of flooding, leading to substantial damage
+
+0:07:32.1 --> 0:07:34.7
+at significant Bitcoin mining facilities.
+
+0:07:34.7 --> 0:07:39.3
+Cryptocurrency mining pool pool in, for instance, posted footage of the damage on Twitter.
+
+0:07:39.3 --> 0:07:43.1
+Some estimates hold that more than 70% of Bitcoin mining takes place in China.
+
+0:07:43.1 --> 0:07:47.8
+And Sichuan is a particularly attractive area as it offers an abundance of hydroelectric
+
+0:07:47.8 --> 0:07:48.8
+power.
+
+0:07:48.8 --> 0:07:52.6
+As some of the world's largest mining operations recover from the damage, the Bitcoin network's
+
+0:07:52.6 --> 0:07:54.7
+hash rate should too.
+
+0:07:54.7 --> 0:07:59.0
+Throughout the end of August, Bavarian entrepreneur Videszeller and a group of Bitcoiners known
+
+0:07:59.0 --> 0:08:03.3
+as Team Satoshi will be running the Satoshi Free Athlon.
+
+0:08:03.3 --> 0:08:07.9
+The triathletes will swim, run, and bike from Zug, Switzerland to Munich, Germany all to
+
+0:08:07.9 --> 0:08:10.2
+raise awareness for Bitcoin.
+
+0:08:10.2 --> 0:08:13.7
+the journey they will be passing a lightning network torch to each other.
+
+0:08:13.7 --> 0:08:15.2
+Zeller told Bitcoin Magazine,
+
+0:08:15.2 --> 0:08:20.6
+I believe Bitcoin needs more voices from within the ecosystem that show openly that they stand
+
+0:08:20.6 --> 0:08:21.6
+for this.
+
+0:08:21.6 --> 0:08:33.2
+And sports is a great way of doing that.
+
+0:08:33.2 --> 0:08:36.9
+Our first interview is with Sean Rock, CMO of Crypto.com.
+
+0:08:36.9 --> 0:08:40.9
+Crypto.com is one of those brave companies trying to accelerate cryptocurrency adoption
+
+0:08:40.9 --> 0:08:46.3
+by offering a full range of financial services blended with crypto.
+
+0:08:46.3 --> 0:08:48.2
+Could you tell me a little bit about Crypto.com?
+
+0:08:48.2 --> 0:08:49.2
+You bet.
+
+0:08:49.2 --> 0:08:53.1
+So we're a company that started in 2016.
+
+0:08:53.1 --> 0:08:55.5
+Crypto with a name like that, you would expect.
+
+0:08:55.5 --> 0:08:56.9
+We do something in crypto.
+
+0:08:56.9 --> 0:09:00.1
+But crypto trading and payments company,
+
+0:09:00.1 --> 0:09:03.4
+we've got a Visa credit card that
+
+0:09:03.4 --> 0:09:05.7
+allows you to spend your crypto where
+
+0:09:05.7 --> 0:09:07.0
+a Visa is accepted.
+
+0:09:07.0 --> 0:09:11.3
+With that comes a Visa, sorry, a crypto wallet
+
+0:09:11.3 --> 0:09:14.1
+with a range of not only the coins and tokens,
+
+0:09:14.1 --> 0:09:15.7
+but then a range of other services,
+
+0:09:15.7 --> 0:09:19.1
+such as our crypto earn, crypto invest, and crypto credit.
+
+0:09:19.1 --> 0:09:23.1
+So really a full range of financial services
+
+0:09:23.1 --> 0:09:24.9
+all infused with crypto.
+
+0:09:25.0 --> 0:09:30.4
+Yeah, and you told me that you're based in Hong Kong. Yeah, and you live in Hong Kong, too
+
+0:09:30.4 --> 0:09:34.0
+Yeah, well so yeah, I also want to know how your jet lag is
+
+0:09:34.3 --> 0:09:40.3
+You actually seem like you're doing alright. Yeah. Well, we've had a busy last couple days
+
+0:09:41.3 --> 0:09:45.4
+Just before the the conference kicked off we announced our US card launch
+
+0:09:45.6 --> 0:09:51.1
+Something we've been working on for quite a while and so that's been announced to be next month in July 14th
+
+0:09:51.1 --> 0:09:57.7
+714 as some people would know but really looking forward to that something we've been working on for quite a while
+
+0:09:58.1 --> 0:10:01.6
+Getting through all the various hoops and yo-yos that we have to do
+
+0:10:01.6 --> 0:10:06.1
+But we're really looking forward to bring it to the United States. Can you tell me more about that?
+
+0:10:06.1 --> 0:10:08.1
+Yeah, I think the
+
+0:10:08.3 --> 0:10:15.1
+Proposition what we've been doing is we've thought as you said we're based in Hong Kong. We used Singapore as really a test market
+
+0:10:15.5 --> 0:10:17.1
+got all the
+
+0:10:17.1 --> 0:10:21.2
+operational kinks out of the system and now we're ready to bring it to the United States
+
+0:10:22.4 --> 0:10:29.2
+With that has come a range of you know regulatory and filings and all of those things that we need to do to be able to bring our
+
+0:10:29.3 --> 0:10:31.3
+services to customers here and
+
+0:10:32.6 --> 0:10:34.6
+basically 7 7 14
+
+0:10:34.7 --> 0:10:43.6
+Is the time to kick it off and it basically becomes available to everyone right now. It's a reservation standpoint you use our MCO token to
+
+0:10:43.6 --> 0:10:48.3
+depending on the tier that you reserve, reserve a card.
+
+0:10:48.3 --> 0:10:51.5
+You also use the token for a range of utility,
+
+0:10:51.5 --> 0:10:55.2
+getting benefits on the platform,
+
+0:10:55.2 --> 0:10:58.2
+whether it's fees being waived or discounts
+
+0:10:58.2 --> 0:10:59.3
+and stuff like that.
+
+0:10:59.3 --> 0:11:01.2
+And this is a specific question.
+
+0:11:01.2 --> 0:11:03.8
+And if you can't answer, it's perfectly fine.
+
+0:11:03.8 --> 0:11:06.6
+I'm just curious, what were more of the difficult
+
+0:11:06.6 --> 0:11:09.9
+regulatory hurdles you had to overcome
+
+0:11:09.9 --> 0:11:13.0
+to look into launching a product in the US?
+
+0:11:13.0 --> 0:11:15.9
+I think for us, I wouldn't say it's necessarily difficulty.
+
+0:11:15.9 --> 0:11:18.2
+For us, it's not new.
+
+0:11:18.2 --> 0:11:20.7
+All the things that aren't necessarily
+
+0:11:20.7 --> 0:11:23.2
+what a Bitcoin maximalist would want,
+
+0:11:23.2 --> 0:11:27.9
+things like KYC, and then how we actually are managing our data
+
+0:11:27.9 --> 0:11:32.0
+to not only from a customer data and privacy perspective,
+
+0:11:32.0 --> 0:11:34.1
+but on the other side, we've also got
+
+0:11:34.1 --> 0:11:38.3
+all the information security and then crypto security,
+
+0:11:38.3 --> 0:11:40.0
+making sure that all of those things
+
+0:11:40.0 --> 0:11:41.9
+are fitting together properly.
+
+0:11:41.9 --> 0:11:46.4
+Probably I wouldn't call them challenges or things that we didn't know, but things that
+
+0:11:46.4 --> 0:11:48.4
+we've been working on very hard.
+
+0:11:48.4 --> 0:11:49.4
+Yeah.
+
+0:11:49.4 --> 0:11:57.1
+And yes, so I was just curious between the US and Hong Kong, the difference in regulations.
+
+0:11:57.1 --> 0:11:59.8
+I think maybe not necessarily Hong Kong.
+
+0:11:59.8 --> 0:12:06.2
+I think why we had started off for taking customers initially in Singapore is that the
+
+0:12:06.2 --> 0:12:11.2
+regulatory framework there was in particular friendly or unfriendly it was
+
+0:12:11.2 --> 0:12:15.3
+just clear they were very clear about what they would want to do if you go back in
+
+0:12:15.3 --> 0:12:23.1
+time in 2017 the US because it's regulated primarily by states it's been a little
+
+0:12:23.1 --> 0:12:27.3
+bit more difficult because you have to meet certain requirements per state and so
+
+0:12:27.3 --> 0:12:31.8
+that process has just taken you know longer than we would have hoped but it's
+
+0:12:31.8 --> 0:12:35.8
+something to do right and do well and then we're ready to take it forward.
+
+0:12:35.8 --> 0:12:37.6
+Yeah, that's interesting.
+
+0:12:37.6 --> 0:12:44.0
+You're making a good point where it's not necessarily hard, tough regulations or easy
+
+0:12:44.0 --> 0:12:45.0
+regulations.
+
+0:12:45.0 --> 0:12:48.0
+A lot of times it can just be a lack of clarity or clarity.
+
+0:12:48.0 --> 0:12:49.0
+Yeah, exactly.
+
+0:12:49.0 --> 0:12:54.8
+I think for any business, not just crypto related, but any business just needs to know
+
+0:12:54.8 --> 0:12:57.4
+what the lay of the land is.
+
+0:12:57.4 --> 0:13:02.1
+then if you are in business and want to be in business, then you play by those rules.
+
+0:13:02.1 --> 0:13:06.8
+And for us, that's never been a negotiable or something that we've ever tried to go
+
+0:13:06.8 --> 0:13:07.8
+in the gray area.
+
+0:13:07.8 --> 0:13:10.2
+Just play it straight down the line.
+
+0:13:10.2 --> 0:13:16.8
+So cryptid.com, I'm looking at your website right now and I see a few different parts
+
+0:13:16.8 --> 0:13:19.4
+of your business.
+
+0:13:19.4 --> 0:13:21.6
+And the new ones are credit and earned.
+
+0:13:21.6 --> 0:13:22.6
+Yes.
+
+0:13:22.6 --> 0:13:23.6
+Can you explain credit and then earn?
+
+0:13:23.6 --> 0:13:24.6
+Yeah, definitely.
+
+0:13:24.6 --> 0:13:29.8
+So maybe I'll use urn as probably the easiest one that people can understand is the opportunity
+
+0:13:29.8 --> 0:13:34.9
+to deposit a range of cryptos, BTC, LTC, XRP, ETH, MCO.
+
+0:13:34.9 --> 0:13:37.1
+Do I get full credit?
+
+0:13:37.1 --> 0:13:38.8
+I think those are all of them.
+
+0:13:38.8 --> 0:13:46.6
+But if you deposit those, we'll pay you interest in those currencies back, whether at a three
+
+0:13:46.6 --> 0:13:49.6
+month, a one month, or a flexible term.
+
+0:13:49.6 --> 0:13:59.0
+So from that perspective, anyone who's a holder of a currency can hold on to them and
+
+0:13:59.0 --> 0:14:03.3
+actually get a guaranteed 8% at the maximum.
+
+0:14:03.8 --> 0:14:09.2
+which is, again, with our token, if you hold some of the MCO token and stake it, you get
+
+0:14:09.2 --> 0:14:10.3
+that benefit.
+
+0:14:10.3 --> 0:14:16.8
+On the other side, it is not exactly how banks work, but it's a similar type of thing.
+
+0:14:16.8 --> 0:14:19.4
+If you take deposits in, then you lend deposits out.
+
+0:14:19.4 --> 0:14:23.8
+And in the case of our credit product, it's a collateralized loan.
+
+0:14:23.8 --> 0:14:28.5
+So you deposit your crypto in, and then you have the ability to go spend it.
+
+0:14:28.5 --> 0:14:34.8
+So we give you kind of a credit line based on, in this case, BTC is about 40% LTV so that
+
+0:14:34.8 --> 0:14:40.2
+you can then take it out in a stable coin and you're able to spend it.
+
+0:14:40.2 --> 0:14:44.7
+And so that's kind of the balance that we're looking at is that people want those services.
+
+0:14:44.7 --> 0:14:51.5
+If you believe in your crypto and you say, hey, I think I have old some Bitcoin, I will
+
+0:14:51.5 --> 0:14:55.3
+need to spend it, but I don't want to lose those coins because I think they're going
+
+0:14:55.3 --> 0:14:56.5
+and I appreciate it in value.
+
+0:14:56.5 --> 0:14:58.7
+Here's a credit line that allows you to go ahead
+
+0:14:58.7 --> 0:15:00.6
+and spend it and then pay it back.
+
+0:15:00.6 --> 0:15:01.7
+And once you pay it back,
+
+0:15:01.7 --> 0:15:04.5
+you get all your crypto back as well.
+
+0:15:04.5 --> 0:15:07.4
+Okay, and Sean, how big is crypto.com
+
+0:15:07.4 --> 0:15:08.7
+as far as a company, guys?
+
+0:15:08.7 --> 0:15:11.2
+Yeah, we've grown pretty rapidly.
+
+0:15:11.2 --> 0:15:14.9
+We're now about 130 people and we've got offices,
+
+0:15:14.9 --> 0:15:18.4
+small offices in Singapore and the United States
+
+0:15:18.4 --> 0:15:20.6
+and our biggest offices in Hong Kong.
+
+0:15:20.6 --> 0:15:23.7
+We also have a back office in Eastern Europe.
+
+0:15:23.7 --> 0:15:30.7
+Okay. And so a lot with a lot of people we've talked to you today, we've sort of asked them
+
+0:15:30.7 --> 0:15:36.5
+about their experiences in the bear market. Sure. Primarily we're thinking about Bitcoin,
+
+0:15:36.5 --> 0:15:42.5
+but I'm not sure how much it applies to your business. Definitely. But we're always curious to hear
+
+0:15:43.1 --> 0:15:49.0
+what's something interesting that you as an individual or your company has learned through
+
+0:15:49.0 --> 0:15:52.8
+going through the bear market. Yeah, I think for us, just as I kind of made the
+
+0:15:52.8 --> 0:15:56.5
+joke with the word hold, the other one is the word build.
+
+0:15:56.5 --> 0:15:59.7
+And whenever time there's a bear market, it's a time to build.
+
+0:15:59.7 --> 0:16:03.9
+And our team, probably if we go back to the beginning of the bear market, we probably were
+
+0:16:03.9 --> 0:16:05.4
+around 50 people.
+
+0:16:05.4 --> 0:16:10.7
+And so we've grown to 130, arranged a new products launched, all of those been built
+
+0:16:10.7 --> 0:16:12.9
+during the bear market.
+
+0:16:12.9 --> 0:16:18.5
+And the intention is that while people are on the sidelines, we need to make our products
+
+0:16:18.5 --> 0:16:21.0
+even better and then be able to bring them out.
+
+0:16:21.0 --> 0:16:26.2
+And then if the bear market happens to die out and move into bull, which of course we're
+
+0:16:26.2 --> 0:16:28.9
+hoping is the case, then we're ready for that.
+
+0:16:28.9 --> 0:16:34.8
+And we can get the benefit of coming out of the bear market into the bull market.
+
+0:16:34.8 --> 0:16:35.8
+Yeah.
+
+0:16:35.8 --> 0:16:36.8
+That's interesting.
+
+0:16:36.8 --> 0:16:41.8
+I like that you sort of, you're not jumping on the fact that we're in a bull market now.
+
+0:16:41.8 --> 0:16:47.4
+I think many people including myself have sort of like caught ourselves in saying, you
+
+0:16:47.4 --> 0:16:50.8
+know, now that we're out of the bear market, I don't know if that's true.
+
+0:16:50.8 --> 0:16:55.4
+Yeah, touch wood. Yeah, well, that's that's very interesting
+
+0:16:56.7 --> 0:17:03.1
+As far as the next year goes, I know you have this launch of your products in July. Yeah, but I'm just curious
+
+0:17:04.1 --> 0:17:07.4
+What are you excited for looking forward to?
+
+0:17:09.5 --> 0:17:11.5
+Thinking about
+
+0:17:11.8 --> 0:17:17.3
+Opportunities wise for crypto.com. Yeah, I think for us if you put it in one word, it's the word adoption
+
+0:17:17.3 --> 0:17:26.3
+And if you try to think through, okay, if you've built, you know, ability to buy and sell a range of tokens,
+
+0:17:26.3 --> 0:17:31.8
+you then have a range of services that you can then provide off of that.
+
+0:17:31.8 --> 0:17:36.3
+Those are all kind of setting up, but then we have the other side, which the Visa card is part of it.
+
+0:17:36.3 --> 0:17:43.0
+The MCO Visa card provides one method of payment, but we spend a lot of time during the bear market,
+
+0:17:43.0 --> 0:17:48.6
+actually starting up our own blockchain to provide cryptocurrency transaction settlement.
+
+0:17:48.6 --> 0:17:57.2
+So the ability to directly transact in crypto. So several different variants of those. One is
+
+0:17:57.2 --> 0:18:04.0
+kind of like a crypto.com pay button on a website that would spawn a QR code, one of those two
+
+0:18:04.0 --> 0:18:11.2
+dimensional barcodes that you scan with the phone. It spawns your crypto wallet, you select the payment,
+
+0:18:11.2 --> 0:18:13.0
+and you can pay directly.
+
+0:18:13.0 --> 0:18:15.9
+So we've demoed that, you can go to shop.crypto.com
+
+0:18:15.9 --> 0:18:17.3
+to try it out for yourself.
+
+0:18:18.5 --> 0:18:22.0
+That, and then the other one is probably even more difficult,
+
+0:18:22.0 --> 0:18:25.6
+which is actually how do we do crypto transactions
+
+0:18:25.6 --> 0:18:29.5
+at retail point of sale without changing the point of sale?
+
+0:18:29.5 --> 0:18:31.3
+And so we've been working on some things.
+
+0:18:31.3 --> 0:18:33.2
+We just recently demoed that,
+
+0:18:33.2 --> 0:18:34.7
+which shows the ability now,
+
+0:18:34.7 --> 0:18:37.7
+not a 2D barcode, but a regular barcode,
+
+0:18:37.7 --> 0:18:41.1
+that a point of sale in many retailers,
+
+0:18:41.1 --> 0:18:43.0
+they can scan that barcode.
+
+0:18:43.0 --> 0:18:44.9
+Again, it goes through the same process
+
+0:18:44.9 --> 0:18:47.2
+of pulling into your app.
+
+0:18:47.2 --> 0:18:49.8
+You select the crypto and you make the payment.
+
+0:18:49.8 --> 0:18:52.6
+The merchant didn't change anything.
+
+0:18:52.6 --> 0:18:54.6
+The merchant still gets paid in fiat.
+
+0:18:54.5 --> 0:18:57.3
+but you are paying out in crypto.
+
+0:18:57.3 --> 0:19:02.3
+And so the ability to do that will really start to bring that barrier that we've had
+
+0:19:02.3 --> 0:19:05.3
+of crypto transactions to a close.
+
+0:19:05.3 --> 0:19:10.6
+It's not requiring someone to have a Bitcoin point of sale or a Ethereum point of sale
+
+0:19:10.6 --> 0:19:17.2
+having a wallet that then can provide those QR codes or the bar codes
+
+0:19:17.2 --> 0:19:19.9
+seems to be the way forward and that's what we're working on right now.
+
+0:19:19.9 --> 0:19:23.1
+So, you know, over the next six, maybe 12 months,
+
+0:19:23.1 --> 0:19:26.1
+We really hope to see that and help to drive the adoption.
+
+0:19:26.1 --> 0:19:27.6
+That's very interesting.
+
+0:19:27.6 --> 0:19:29.1
+Yeah.
+
+0:19:29.1 --> 0:19:35.1
+And then this thing externally about like the cryptocurrency industry in general,
+
+0:19:35.1 --> 0:19:41.1
+what do you see as a major hurdle for the next year?
+
+0:19:41.1 --> 0:19:44.1
+Or obstacle, however you want to look at it?
+
+0:19:44.1 --> 0:19:47.1
+Well, that's maybe the same answer.
+
+0:19:47.1 --> 0:19:50.1
+Gosh, I'm not trying to get out of it, but it is of the adoption story.
+
+0:19:50.1 --> 0:19:55.1
+is that while you've seen a number of projects come online,
+
+0:19:55.2 --> 0:20:00.2
+you've seen a massive amounts of money being put into,
+
+0:20:00.9 --> 0:20:02.9
+invested into projects,
+
+0:20:02.9 --> 0:20:05.3
+we should start to actually see that come to fruition
+
+0:20:05.3 --> 0:20:08.2
+where you're gonna have the harvest of,
+
+0:20:08.2 --> 0:20:11.6
+hey, someone put some money in an ICO or an IEO
+
+0:20:11.6 --> 0:20:12.9
+or whatever the case is,
+
+0:20:12.9 --> 0:20:15.3
+and now we're gonna start to see that come to life.
+
+0:20:15.3 --> 0:20:17.2
+I think that's great.
+
+0:20:17.2 --> 0:20:19.7
+What will those problems that will be solved
+
+0:20:19.7 --> 0:20:24.2
+those solutions, you know, there's a whole range of those going on.
+
+0:20:24.2 --> 0:20:30.3
+The question I think still comes back to how do we go beyond being either speculative
+
+0:20:30.3 --> 0:20:36.7
+or just being a method of payment which is simply a transfer money to you.
+
+0:20:36.7 --> 0:20:41.2
+If it now becomes something that can be used at retail, then I think it opens up the whole
+
+0:20:41.2 --> 0:20:43.1
+financial services sector.
+
+0:20:43.1 --> 0:20:48.3
+And that's really what I think a whole bunch of us ourselves and we wouldn't really call
+
+0:20:48.3 --> 0:20:53.6
+them competitors, but people in the same space are raising up loud and clear that there's
+
+0:20:53.6 --> 0:21:00.4
+an opportunity here that customers are not being served. You and I going to a bank, it's
+
+0:21:00.4 --> 0:21:05.2
+not a hundred year problem. It's not a 200 year problem. It's a thousand year problem.
+
+0:21:05.2 --> 0:21:09.7
+The whole way that money has been managed in the past has not been to the benefit of the
+
+0:21:09.7 --> 0:21:12.2
+customer and we'd like to change that.
+
+0:21:12.2 --> 0:21:15.7
+Sean, where do you think Bitcoin's going to be at at the end of the year?
+
+0:21:15.7 --> 0:21:17.0
+You knew it, you checked the price before.
+
+0:21:17.0 --> 0:21:18.4
+You went finity in beyond.
+
+0:21:18.4 --> 0:21:19.4
+Yeah, no.
+
+0:21:19.4 --> 0:21:22.7
+You checked the price before we started before we started before we started before we started.
+
+0:21:22.7 --> 0:21:24.5
+So I said 25,000.
+
+0:21:24.5 --> 0:21:25.5
+All right.
+
+0:21:25.5 --> 0:21:32.4
+So for full disclosure, the number currently as we taped this was 11,700.
+
+0:21:32.4 --> 0:21:36.4
+So clearly the answer has to be at least double that.
+
+0:21:36.4 --> 0:21:37.4
+No.
+
+0:21:37.4 --> 0:21:38.8
+Let's say double that.
+
+0:21:38.8 --> 0:21:41.7
+Let's say 22K just to make it nice and easy.
+
+0:21:41.7 --> 0:21:42.7
+Okay.
+
+0:21:42.7 --> 0:21:49.8
+I think the opportunity there really starts to come into looking at some of the technical
+
+0:21:49.8 --> 0:21:55.7
+fundamentals in the case of Bitcoin as a coin itself, but also that adoption.
+
+0:21:55.7 --> 0:21:58.6
+If the demand increases, the supply is fixed.
+
+0:21:58.6 --> 0:22:02.5
+Well, we'll see how it goes.
+
+0:22:02.5 --> 0:22:05.0
+I give you a corollary to that.
+
+0:22:05.0 --> 0:22:09.7
+Christmas dinner was being asked because I'm the guy who's in crypto.
+
+0:22:09.7 --> 0:22:12.4
+I was being asked by a whole bunch of stock people.
+
+0:22:12.4 --> 0:22:14.4
+all that person in a different way.
+
+0:22:14.4 --> 0:22:15.4
+Exactly.
+
+0:22:15.4 --> 0:22:18.1
+I think you probably, everybody's listening to this, probably it's heard of that one, right?
+
+0:22:18.1 --> 0:22:20.4
+So what's the S&P 500 going to be?
+
+0:22:20.4 --> 0:22:24.4
+And this is right when the S&P was taking a header and I was like, oh, it's going to
+
+0:22:24.4 --> 0:22:25.4
+be down 20%.
+
+0:22:25.4 --> 0:22:28.1
+And I was the only guy who said up 5%.
+
+0:22:28.1 --> 0:22:30.1
+And now I'm looking like the real genius here.
+
+0:22:30.1 --> 0:22:32.5
+So at that point, Bitcoin was down.
+
+0:22:32.5 --> 0:22:33.5
+I don't know.
+
+0:22:33.5 --> 0:22:34.5
+We were down pretty bad.
+
+0:22:34.5 --> 0:22:37.8
+It's not 60% or 50% or whatever it was.
+
+0:22:37.8 --> 0:22:46.0
+And obviously the shoot up from 3,000 range to 11,700 has been great.
+
+0:22:46.0 --> 0:22:50.6
+The question is, what will be the factors that drive that?
+
+0:22:50.6 --> 0:22:54.3
+As I said, adoption is going to be key.
+
+0:22:54.3 --> 0:22:57.5
+Are there other factors that play a part?
+
+0:22:57.5 --> 0:23:00.4
+What will be some of the barriers getting out of the way?
+
+0:23:00.4 --> 0:23:05.5
+But I think if you were to say 20,022, it's all within realm.
+
+0:23:05.5 --> 0:23:07.9
+that goes above the last high,
+
+0:23:07.9 --> 0:23:10.0
+it puts us in a space where people,
+
+0:23:11.2 --> 0:23:13.7
+again, if people are starting to talk about it,
+
+0:23:13.7 --> 0:23:15.1
+it's plausible.
+
+0:23:15.1 --> 0:23:17.8
+So might as well say something good like that.
+
+0:23:17.8 --> 0:23:21.6
+I won't say 100,000 and go to a Caribbean boat
+
+0:23:21.6 --> 0:23:23.7
+and cause trouble, but it's all good.
+
+0:23:23.7 --> 0:23:24.6
+Why are we talking about that?
+
+0:23:24.6 --> 0:23:25.4
+I don't know.
+
+0:23:25.4 --> 0:23:28.6
+Like if it was like 75 or 100,000,
+
+0:23:28.6 --> 0:23:30.3
+I think we would have problems.
+
+0:23:30.3 --> 0:23:33.6
+I think genuinely everyone in this conference
+
+0:23:33.6 --> 0:23:37.4
+would be flooded in one way or another.
+
+0:23:37.4 --> 0:23:38.4
+It would be crazy.
+
+0:23:38.4 --> 0:23:43.0
+Yeah, so here's being optimistic but realistic.
+
+0:23:43.0 --> 0:23:45.6
+Well, yeah, I think the other thing is is.
+
+0:23:46.5 --> 0:23:55.5
+I think if you actually want to see the ecosystem grow, the overblown speculation is probably not the best thing.
+
+0:23:55.5 --> 0:24:01.5
+But if there's a rational reason that we can begin to ratchet towards that, I think that's fair.
+
+0:24:01.5 --> 0:24:11.5
+I think where, I guess for us, we have felt a bit of a challenge is that the market, especially, let's say the mass media,
+
+0:24:11.5 --> 0:24:16.4
+They did a great job to make sure that everyone knew what Bitcoin was, but not what Bitcoin
+
+0:24:16.4 --> 0:24:17.8
+was or what it was about.
+
+0:24:17.8 --> 0:24:22.5
+So then it's all been about the train wrecks or the ambulance chasing.
+
+0:24:22.5 --> 0:24:29.0
+This got hacked or this didn't work or whatever the case is versus real use cases.
+
+0:24:29.0 --> 0:24:35.2
+And I think as those come to fore, hopefully the tone will change dramatically.
+
+0:24:35.2 --> 0:24:48.5
+And that will give people something else to think about besides just the speculative bubble.
+
+0:24:48.5 --> 0:24:53.1
+Our second interview is with Jenny Shaver, COO of Salt Lending.
+
+0:24:53.1 --> 0:24:57.1
+Salt has gotten a lot of attention lately for being a part of the burgeoning industry
+
+0:24:57.1 --> 0:25:00.8
+of crypto-backed lending.
+
+0:25:00.8 --> 0:25:01.8
+Hey, Jenny.
+
+0:25:01.8 --> 0:25:08.3
+So earlier we were talking about getting into crypto and from what I understand, you came
+
+0:25:08.3 --> 0:25:09.8
+from American Express.
+
+0:25:09.8 --> 0:25:10.8
+Yeah.
+
+0:25:10.8 --> 0:25:11.8
+Could you just tell me more about that story?
+
+0:25:11.8 --> 0:25:15.4
+Yeah, it's about as stodgy and traditional finances it gets.
+
+0:25:15.4 --> 0:25:19.4
+No, I mean, I've been in, I started off as a coder.
+
+0:25:19.4 --> 0:25:24.1
+I was a full stack web developer, really got more interested in the strategy behind those
+
+0:25:24.1 --> 0:25:29.5
+kinds of projects and, while my way through advertising and then into financial services
+
+0:25:29.5 --> 0:25:36.2
+in American Express, doing process engineering around digital transformation, agile at scale,
+
+0:25:36.2 --> 0:25:40.6
+and then digital product management for financial services products, which is really a fun
+
+0:25:40.6 --> 0:25:46.0
+tension of how you create an easy, intuitive user experience with something that's very
+
+0:25:46.0 --> 0:25:51.3
+complicated and regulatory, heavy and compliance driven.
+
+0:25:51.3 --> 0:25:54.8
+And then really, like American Express and a lot of traditional finance started whispering
+
+0:25:54.8 --> 0:25:55.8
+about blockchain, right?
+
+0:25:55.8 --> 0:26:01.9
+And it became this sort of like FOMO, like, okay, we know what blockchain is, we think,
+
+0:26:01.9 --> 0:26:02.9
+right?
+
+0:26:02.9 --> 0:26:04.4
+But we think we need it, right?
+
+0:26:04.4 --> 0:26:05.4
+Because everybody's talking about it.
+
+0:26:05.4 --> 0:26:07.5
+We don't want to get left behind.
+
+0:26:07.5 --> 0:26:08.8
+So we're going to do this hackathon.
+
+0:26:08.8 --> 0:26:12.4
+We would do like internal hackathons, which is very cool.
+
+0:26:12.4 --> 0:26:14.2
+But they're like, okay, we're going to do the hackathon.
+
+0:26:14.2 --> 0:26:16.9
+But make sure blockchains incorporated it some way.
+
+0:26:16.9 --> 0:26:20.1
+And so we're like, what?
+
+0:26:20.1 --> 0:26:21.8
+But that's when I first started hearing about it.
+
+0:26:21.8 --> 0:26:23.5
+And I knew that this was something that
+
+0:26:23.5 --> 0:26:24.6
+was going to just be a wave, right?
+
+0:26:24.6 --> 0:26:26.6
+That was going to hit big.
+
+0:26:26.6 --> 0:26:29.0
+And then when I moved from New York to Denver,
+
+0:26:29.0 --> 0:26:31.1
+I was looking for an opportunity here.
+
+0:26:31.1 --> 0:26:35.0
+And just by luck, by like fate and circumstance, found salt.
+
+0:26:35.0 --> 0:26:37.1
+And then, you know, didn't really know anything about crypto.
+
+0:26:37.1 --> 0:26:39.4
+I was really more interested in sort of blockchain application
+
+0:26:39.4 --> 0:26:41.3
+for financial services.
+
+0:26:41.3 --> 0:26:42.9
+And then just got hooked, right?
+
+0:26:42.9 --> 0:26:45.1
+The project was very cool.
+
+0:26:45.1 --> 0:26:46.9
+The caliber of people there were just like,
+
+0:26:46.9 --> 0:26:49.3
+it blew me away impressive.
+
+0:26:49.3 --> 0:26:51.3
+And yeah, I've been there over a year
+
+0:26:51.3 --> 0:26:53.4
+and just like, you know, completely obsessed now
+
+0:26:53.4 --> 0:26:55.1
+with the project.
+
+0:26:55.1 --> 0:26:56.3
+And now you're actually starting to see
+
+0:26:56.3 --> 0:26:58.3
+more mass adoption of blockchain
+
+0:26:58.3 --> 0:27:01.2
+in different sort of ways in traditional finance.
+
+0:27:01.2 --> 0:27:05.0
+And then projects like Salt and others are like going strong.
+
+0:27:05.0 --> 0:27:08.8
+Yeah, and can you sort of break down what Salt does?
+
+0:27:08.8 --> 0:27:11.6
+I mean, obviously, lending is the big product.
+
+0:27:11.6 --> 0:27:13.6
+just all parts of the business?
+
+0:27:13.6 --> 0:27:15.3
+Yeah, so I mean, you know,
+
+0:27:15.3 --> 0:27:17.6
+summary is like we're a crypto back lender, right?
+
+0:27:17.6 --> 0:27:19.0
+We were one of the first ones,
+
+0:27:19.0 --> 0:27:21.1
+the first one in the space.
+
+0:27:21.1 --> 0:27:24.7
+We've been live on our platform since December 2017.
+
+0:27:24.7 --> 0:27:28.2
+And then sort of revamped the platform last August,
+
+0:27:28.2 --> 0:27:31.0
+which is right in the middle of sort of the crash
+
+0:27:31.0 --> 0:27:32.7
+and sort of the bear market,
+
+0:27:32.7 --> 0:27:35.6
+which actually was I think a blessing in a way.
+
+0:27:35.6 --> 0:27:37.2
+You know, we weathered that
+
+0:27:37.2 --> 0:27:39.5
+and we were able to sort of really focus
+
+0:27:39.5 --> 0:27:40.9
+on the infrastructure of our platform.
+
+0:27:40.9 --> 0:27:43.2
+It builds like an incredibly performant platform
+
+0:27:43.2 --> 0:27:46.5
+for monitoring people's loans, building out
+
+0:27:46.5 --> 0:27:49.5
+a bespoke custody solution that is like as performance
+
+0:27:49.5 --> 0:27:52.8
+as any of the big custody competitors out there.
+
+0:27:52.8 --> 0:27:55.8
+And really offer a product now, a full service experience
+
+0:27:55.8 --> 0:27:57.9
+where somebody that wants to take a long position
+
+0:27:57.9 --> 0:28:00.4
+on their crypto, whether it's just an individual that
+
+0:28:00.4 --> 0:28:04.0
+has gotten in earlier, has a significant amount of crypto,
+
+0:28:04.0 --> 0:28:07.5
+or it's a business like a miner who has a lot of their revenue
+
+0:28:07.5 --> 0:28:10.6
+in crypto and wants to hold it, or an ICO.
+
+0:28:10.6 --> 0:28:12.2
+that has a significant amount of Bitcoin
+
+0:28:12.2 --> 0:28:13.9
+and wants to hold it on their balance sheet.
+
+0:28:13.9 --> 0:28:17.6
+And we can provide liquidity solutions through term loans.
+
+0:28:17.6 --> 0:28:19.9
+We pay out in fiat, stablecoin,
+
+0:28:19.9 --> 0:28:22.7
+and again, working to increase the amount of chains
+
+0:28:22.7 --> 0:28:26.1
+we support, and then more convenient funding options
+
+0:28:26.1 --> 0:28:27.7
+like stablecoins and things like that.
+
+0:28:27.7 --> 0:28:30.9
+And can you sort of explain some of the interest rate,
+
+0:28:30.9 --> 0:28:33.4
+versus return rates that you offer?
+
+0:28:33.4 --> 0:28:35.3
+Yeah, because we offer, you know,
+
+0:28:35.3 --> 0:28:36.3
+we're working on both sides.
+
+0:28:36.3 --> 0:28:38.8
+So for capital providers, it's great
+
+0:28:38.8 --> 0:28:40.6
+because it's sort of the sort of indirect exposure
+
+0:28:40.6 --> 0:28:41.4
+to crypto.
+
+0:28:41.4 --> 0:28:42.9
+So we manage all the risk.
+
+0:28:42.9 --> 0:28:44.9
+You don't have to actually invest directly in crypto
+
+0:28:44.9 --> 0:28:45.9
+if you're not quite ready for that.
+
+0:28:45.9 --> 0:28:47.4
+So if like you're a hedge fund
+
+0:28:47.4 --> 0:28:49.0
+and are just looking for just some kind
+
+0:28:49.0 --> 0:28:50.9
+of indirect investment in a crypto,
+
+0:28:50.9 --> 0:28:53.3
+you know, our returns for our investors
+
+0:28:53.3 --> 0:28:56.7
+are going to be somewhere in like the 6% to 8% range.
+
+0:28:56.7 --> 0:28:59.1
+we're operating on a really slim margin to be competitive
+
+0:28:59.1 --> 0:29:00.3
+for consumers.
+
+0:29:00.3 --> 0:29:02.7
+So on the lending and the borrowing side,
+
+0:29:02.7 --> 0:29:05.7
+we're gonna offer anything between, you know,
+
+0:29:05.7 --> 0:29:09.2
+five, nine to 12, nine, right, percent,
+
+0:29:09.2 --> 0:29:11.1
+depending on sort of the riskiness of the loan
+
+0:29:11.1 --> 0:29:13.3
+of your loan-to-value position.
+
+0:29:13.3 --> 0:29:14.1
+Yeah.
+
+0:29:14.1 --> 0:29:16.3
+And you're talking about the bear market earlier.
+
+0:29:16.3 --> 0:29:18.7
+Could you just explain, what do you think
+
+0:29:20.1 --> 0:29:23.9
+you could go with the route of you as an individually
+
+0:29:23.9 --> 0:29:26.1
+or the salt team in general?
+
+0:29:26.1 --> 0:29:31.1
+What do you think you've learned from going through the bear market?
+
+0:29:31.1 --> 0:29:32.1
+Oh.
+
+0:29:32.1 --> 0:29:35.1
+Or how about this?
+
+0:29:35.1 --> 0:29:36.3
+Let me rephrase it a different way.
+
+0:29:36.3 --> 0:29:39.7
+What's the most interesting thing you've learned through the bear market?
+
+0:29:39.7 --> 0:29:40.7
+Yeah.
+
+0:29:40.7 --> 0:29:44.3
+I mean, to me, it's that things are cyclical.
+
+0:29:44.3 --> 0:29:47.5
+We're seeing the bounce back with every bounce back to.
+
+0:29:47.5 --> 0:29:53.1
+I think over the time of Bitcoin actually being a substantial asset class going back
+
+0:29:53.1 --> 0:29:55.8
+five years with sort of the ebbs and the flows.
+
+0:29:55.8 --> 0:29:58.3
+You see more and more sophisticated investors
+
+0:29:58.3 --> 0:30:02.2
+enter the market and the more volume, the more scale we have,
+
+0:30:02.2 --> 0:30:05.1
+the less volatile things will become.
+
+0:30:05.1 --> 0:30:08.3
+I mean, you're still seeing with the market cap so small,
+
+0:30:08.3 --> 0:30:11.9
+you're seeing one major trade move the market.
+
+0:30:11.9 --> 0:30:14.5
+And then with all of the now automated trading bots,
+
+0:30:14.5 --> 0:30:16.8
+they're sort of like you can get a very cascading slide
+
+0:30:16.8 --> 0:30:19.2
+effect pretty quickly.
+
+0:30:19.2 --> 0:30:23.5
+So trying to create more confidence in the marketplace,
+
+0:30:23.5 --> 0:30:24.9
+getting people to weather those storms,
+
+0:30:24.9 --> 0:30:26.9
+I think has been really important.
+
+0:30:26.9 --> 0:30:31.8
+And that just comes with just more maturity and more time.
+
+0:30:31.8 --> 0:30:36.2
+And so for me, what I've learned is that when
+
+0:30:36.2 --> 0:30:39.1
+we have these sort of upswings, if you can provide
+
+0:30:39.1 --> 0:30:41.3
+a great customer experience, if you can provide services,
+
+0:30:41.3 --> 0:30:43.6
+even in times when market conditions are bad,
+
+0:30:43.6 --> 0:30:45.0
+people will come back.
+
+0:30:45.0 --> 0:30:46.7
+Yeah.
+
+0:30:46.7 --> 0:30:50.4
+And how big is salt?
+
+0:30:50.4 --> 0:30:52.9
+We're about 60 employees based out of Denver.
+
+0:30:52.9 --> 0:30:55.3
+And we also have a presence of Mauritius.
+
+0:30:55.3 --> 0:30:56.2
+Okay.
+
+0:30:57.2 --> 0:30:58.1
+Yeah.
+
+0:30:58.1 --> 0:31:02.9
+So what, what for salt are you really excited about
+
+0:31:02.9 --> 0:31:04.2
+in the next year?
+
+0:31:04.2 --> 0:31:05.0
+Yeah.
+
+0:31:05.0 --> 0:31:07.7
+You know, I know we're at a Bitcoin conference,
+
+0:31:07.7 --> 0:31:10.7
+but expansion of supportive different chains.
+
+0:31:10.7 --> 0:31:12.3
+You know, there's a lot of other projects
+
+0:31:12.3 --> 0:31:15.3
+that I think are really valid in terms of an asset class,
+
+0:31:15.3 --> 0:31:18.8
+either through utility or, you know, just a store of value.
+
+0:31:18.8 --> 0:31:22.2
+So expanding those, you know, real world assets organization
+
+0:31:22.2 --> 0:31:23.3
+is also really exciting.
+
+0:31:23.3 --> 0:31:24.6
+And that's something that we've been,
+
+0:31:24.6 --> 0:31:26.7
+it's always been sort of a promise of salt
+
+0:31:26.7 --> 0:31:30.6
+is to be able to borrow against any kind of tokenized asset,
+
+0:31:30.6 --> 0:31:35.1
+whether it's gold or diamonds or real estate or arts
+
+0:31:35.1 --> 0:31:39.6
+or whatever, whatever you can tokenize and securitize.
+
+0:31:39.6 --> 0:31:41.0
+And those kinds of interesting projects
+
+0:31:41.0 --> 0:31:44.9
+that we'll be able to offer is collateral and support.
+
+0:31:44.9 --> 0:31:46.2
+As long as there's liquidity for it
+
+0:31:46.2 --> 0:31:49.3
+and it's on a chain that we can support, we'll do it.
+
+0:31:49.3 --> 0:31:50.5
+And so those are the kinds of things
+
+0:31:50.5 --> 0:31:51.9
+that we're really excited about.
+
+0:31:51.9 --> 0:31:54.0
+And then just like listening to our customers
+
+0:31:54.0 --> 0:31:55.8
+and providing services that they want.
+
+0:31:55.8 --> 0:31:59.9
+And that's how the Dash Master Note project came about.
+
+0:31:59.9 --> 0:32:02.1
+We had people that were Dash Master Note holders,
+
+0:32:02.1 --> 0:32:03.6
+for example, come to us and say,
+
+0:32:03.6 --> 0:32:06.6
+I'd really love to put up my Dash as collateral,
+
+0:32:06.6 --> 0:32:09.8
+but I don't want to lose my Master Note's voting rights
+
+0:32:09.8 --> 0:32:11.5
+or passive income that I'm making off
+
+0:32:11.5 --> 0:32:13.5
+of operating this Master Note.
+
+0:32:13.5 --> 0:32:15.5
+And our engineering team was able to figure it out
+
+0:32:15.5 --> 0:32:16.4
+and find a way to do it.
+
+0:32:16.4 --> 0:32:18.5
+And we're, I think the only one in the space
+
+0:32:18.5 --> 0:32:23.3
+that allows you to maintain your own bespoke master node
+
+0:32:23.3 --> 0:32:25.2
+and be able to leverage that against the loan.
+
+0:32:25.2 --> 0:32:26.8
+Oh, wow, that's really interesting.
+
+0:32:26.8 --> 0:32:27.6
+Yeah.
+
+0:32:29.0 --> 0:32:31.6
+Yeah, some of those other projects,
+
+0:32:31.6 --> 0:32:33.4
+do you want to mention any,
+
+0:32:33.4 --> 0:32:35.3
+in particular you're excited of?
+
+0:32:35.3 --> 0:32:36.7
+I would love to.
+
+0:32:36.7 --> 0:32:38.7
+We're in the middle of actually signing an agreement
+
+0:32:38.7 --> 0:32:41.0
+with a Goldback token,
+
+0:32:41.0 --> 0:32:42.7
+so I can't say which one,
+
+0:32:42.7 --> 0:32:45.3
+but being a sort of preferred partner
+
+0:32:45.3 --> 0:32:47.4
+is part of in supporting their launch.
+
+0:32:47.4 --> 0:32:49.3
+But yeah, I mean, you know,
+
+0:32:49.3 --> 0:32:51.3
+gold back loans is coming.
+
+0:32:51.3 --> 0:32:52.4
+Yeah. Yeah.
+
+0:32:52.4 --> 0:32:54.2
+Okay, and this is a larger question,
+
+0:32:54.2 --> 0:32:55.8
+but outside of salt,
+
+0:32:55.8 --> 0:32:58.9
+just the externally, like crypto industry in general,
+
+0:33:00.4 --> 0:33:02.7
+what are you excited about for the next year?
+
+0:33:02.8 --> 0:33:05.1
+To me, it's just breadth, right?
+
+0:33:05.1 --> 0:33:06.0
+Reach, right?
+
+0:33:06.0 --> 0:33:08.1
+So like what you're seeing at this conference here
+
+0:33:08.1 --> 0:33:10.2
+is you're seeing a lot of application layer development
+
+0:33:10.2 --> 0:33:12.9
+around sort of access and, you know,
+
+0:33:12.9 --> 0:33:16.0
+on and off rails with payment systems, you know,
+
+0:33:16.0 --> 0:33:18.1
+making this the broader, like I said,
+
+0:33:18.1 --> 0:33:19.7
+the broader the better, right?
+
+0:33:19.7 --> 0:33:21.9
+In terms of weathering market volatility,
+
+0:33:21.9 --> 0:33:25.6
+getting people excited about the product, you know,
+
+0:33:25.6 --> 0:33:28.4
+creating user experiences are head of product
+
+0:33:28.4 --> 0:33:31.0
+and marketing just to talk on, you know,
+
+0:33:31.0 --> 0:33:35.0
+designing the killer app, right, and making things beautiful and invisible so that they're
+
+0:33:35.0 --> 0:33:37.0
+easy and seamless for people to interact with.
+
+0:33:37.0 --> 0:33:39.0
+We need like a lot more of that.
+
+0:33:39.0 --> 0:33:43.8
+So one of my colleagues, Rob Odell was just giving a talk here on designing the killer
+
+0:33:43.8 --> 0:33:51.2
+app and the need for having beautiful and invisible user experience design in a way that is going
+
+0:33:51.2 --> 0:33:53.5
+to be critical for adoption.
+
+0:33:53.5 --> 0:33:57.7
+It's got to be easy and we're starting to see that with a lot of projects.
+
+0:33:57.7 --> 0:33:58.7
+So I think that's great.
+
+0:33:58.7 --> 0:34:02.0
+You're seeing things like accounting software, right?
+
+0:34:02.0 --> 0:34:06.8
+So if a company really wants to accept Bitcoin as payments,
+
+0:34:06.8 --> 0:34:08.7
+they need to do their books in Bitcoin, right?
+
+0:34:08.7 --> 0:34:12.4
+They need to have these sorts of infrastructure tools, right?
+
+0:34:12.4 --> 0:34:14.0
+And you're starting to see those.
+
+0:34:14.0 --> 0:34:16.0
+So you'll see a lot more movement
+
+0:34:16.0 --> 0:34:17.9
+once companies can operate the way
+
+0:34:17.9 --> 0:34:20.0
+that they traditionally operate with fiat.
+
+0:34:21.0 --> 0:34:24.1
+Yeah, so I feel like I see your career
+
+0:34:24.1 --> 0:34:28.8
+and I see you move from a job at a big bank
+
+0:34:29.9 --> 0:34:31.1
+to something like this.
+
+0:34:31.1 --> 0:34:34.5
+And while you made the joke that it's like,
+
+0:34:34.5 --> 0:34:36.7
+oh, you're working for the big banks.
+
+0:34:36.7 --> 0:34:39.0
+In a lot of ways I see is working in a
+
+0:34:39.0 --> 0:34:44.0
+in an established institution to one that's not as established.
+
+0:34:44.1 --> 0:34:47.4
+And I was just interested, what drew you to crypto?
+
+0:34:48.4 --> 0:34:49.4
+Nothing, right?
+
+0:34:49.4 --> 0:34:52.8
+Like, I mean, really what I'm a complete like accidental fool
+
+0:34:52.8 --> 0:34:53.6
+about this.
+
+0:34:53.6 --> 0:34:55.0
+No, I'm serious.
+
+0:34:55.0 --> 0:34:57.1
+I was really interested in just like,
+
+0:34:57.1 --> 0:35:00.1
+how can I understand blockchain better
+
+0:35:00.1 --> 0:35:02.3
+to take that information back to big finance?
+
+0:35:02.3 --> 0:35:04.9
+Because that was where my sort of my comfort zone.
+
+0:35:04.9 --> 0:35:07.0
+I was not a crypto enthusiast at all.
+
+0:35:07.0 --> 0:35:08.4
+I didn't get it, didn't understand it,
+
+0:35:08.4 --> 0:35:10.7
+didn't, you know, it wasn't even on my radar.
+
+0:35:10.7 --> 0:35:13.8
+Complete accident landed me in this position.
+
+0:35:13.8 --> 0:35:16.3
+And I'm grateful for it.
+
+0:35:16.3 --> 0:35:19.3
+You know, I really love the sort of disruptive nature,
+
+0:35:19.3 --> 0:35:22.9
+not just of the technology, but also what it represents.
+
+0:35:22.9 --> 0:35:25.5
+And so I bought it.
+
+0:35:25.5 --> 0:35:26.0
+Right on.
+
+0:35:26.0 --> 0:35:26.4
+Yeah.
+
+0:35:26.4 --> 0:35:30.2
+So yeah, you converted believer.
+
+0:35:30.2 --> 0:35:34.0
+So that's been really exciting just to grow as a person
+
+0:35:34.0 --> 0:35:37.6
+and professionally in my career of just having this opportunity.
+
+0:35:37.6 --> 0:35:38.0
+Yeah.
+
+0:35:38.0 --> 0:35:41.1
+There's tons of weirdas in this space.
+
+0:35:41.1 --> 0:35:42.2
+I always think it's interesting.
+
+0:35:42.2 --> 0:35:43.3
+I would never say that.
+
+0:35:43.3 --> 0:35:47.9
+I always think it's interesting when someone comes
+
+0:35:47.9 --> 0:35:50.6
+from a different industry and it's like, how did you get into?
+
+0:35:50.6 --> 0:35:53.1
+So I guess my last question would be like,
+
+0:35:53.1 --> 0:35:57.1
+what do you think is important for somebody
+
+0:35:57.1 --> 0:35:59.9
+who works in the cryptocurrency industry
+
+0:35:59.9 --> 0:36:02.3
+was a quality they need to have?
+
+0:36:02.3 --> 0:36:04.6
+Oh man, you know, I mean,
+
+0:36:04.6 --> 0:36:06.1
+grit is the first thing that comes to mind.
+
+0:36:06.1 --> 0:36:07.6
+I mean, what we've been able to weather
+
+0:36:07.6 --> 0:36:09.2
+over the last year has been hard.
+
+0:36:10.5 --> 0:36:12.3
+Open-mindedness too, it's like,
+
+0:36:12.3 --> 0:36:15.8
+you know, there's this really interesting tension
+
+0:36:15.8 --> 0:36:17.6
+of spectrum of like, you know,
+
+0:36:17.6 --> 0:36:20.1
+anarchist to sort of conformist, right?
+
+0:36:20.1 --> 0:36:23.8
+everywhere in between of like, do we play with the banks or do we destroy the banks?
+
+0:36:23.8 --> 0:36:28.2
+That's sort of like this, you know, break room talk that we will have, right?
+
+0:36:28.2 --> 0:36:31.2
+And my answer is, you know, both, right?
+
+0:36:31.2 --> 0:36:34.2
+I mean, you have to have that tension, but you also have to have a sort of open mind is
+
+0:36:34.2 --> 0:36:37.0
+to know like, what is your end goal, right?
+
+0:36:37.0 --> 0:36:40.0
+Is it to truly disrupt the financial system?
+
+0:36:40.0 --> 0:36:44.7
+There's going to have to be some level of outreach and adoption across the spectrum.
+
+0:36:44.7 --> 0:36:48.9
+I think there's a lot of opinion about Libra,
+
+0:36:48.9 --> 0:36:53.8
+but I think that is potentially a great use case example
+
+0:36:53.8 --> 0:36:56.9
+of just that, a potential bridge.
+
+0:36:56.9 --> 0:36:59.9
+Yeah, and yeah, well, thanks.
+
+0:36:59.9 --> 0:37:02.4
+I think that's a good, pretty good net to end it on.
+
+0:37:02.4 --> 0:37:03.5
+Thanks for taking the time to talk to us.
+
+0:37:03.5 --> 0:37:04.4
+Yeah, this is great.
+
+0:37:04.4 --> 0:37:07.2
+I do wanna know what's your Bitcoin price prediction
+
+0:37:07.2 --> 0:37:08.1
+for the end of the year?
+
+0:37:08.1 --> 0:37:08.9
+Oh shit.
+
+0:37:08.9 --> 0:37:11.0
+Did we for some while?
+
+0:37:11.0 --> 0:37:13.4
+We've heard some dumb answers already, so don't worry.
+
+0:37:13.4 --> 0:37:18.3
+Okay, I mean, if we look at like just market trends
+
+0:37:18.3 --> 0:37:20.4
+of the sort of up and down, and it seems like
+
+0:37:20.4 --> 0:37:23.8
+as you go into the end of the year, things get bleaker.
+
+0:37:25.7 --> 0:37:27.8
+I'm sorry, I'm laughing because everybody does the same
+
+0:37:27.8 --> 0:37:29.2
+exact thing.
+
+0:37:29.2 --> 0:37:31.2
+Yeah, if we look at the market.
+
+0:37:31.2 --> 0:37:36.2
+I would say it's gonna be 30% less of the top price
+
+0:37:37.8 --> 0:37:39.0
+that we see this year.
+
+0:37:39.0 --> 0:37:40.1
+Okay.
+
+0:37:40.1 --> 0:37:46.6
+So let's say we can get up to like push 15k, you know, we're gonna be back down to 12
+
+0:37:47.6 --> 0:37:51.6
+Okay, that's it's pretty conservative. That's my prediction
+
+0:37:52.5 --> 0:38:00.3
+Alright, alright, okay. We're gonna go up and back down. Yeah. Wow. See that's the very pragmatic. Yeah
+
+0:38:00.3 --> 0:38:06.9
+I'm an operator. I'm not that's a rational thing. I heard in this room today. I'm supposed to be pragmatic
+
+0:38:07.5 --> 0:38:14.5
+Yeah, we were like 75,000 that's absurd. Yeah, that was a that would actually would scare me. Yeah
+
+0:38:15.0 --> 0:38:17.0
+Yeah, yeah, I can't really
+
+0:38:17.0 --> 0:38:19.0
+the heart sink for some reason.
+
+0:38:19.0 --> 0:38:20.0
+What?
+
+0:38:20.0 --> 0:38:23.0
+Yeah, that's a scary amount of like...
+
+0:38:23.0 --> 0:38:24.0
+You guys get a million dollars.
+
+0:38:24.0 --> 0:38:30.0
+That's a scary amount of wealth out of thin air and unchecked just crazy, right?
+
+0:38:30.0 --> 0:38:31.0
+I don't want that.
+
+0:38:31.0 --> 0:38:34.0
+I want a nice steady, steady go.
+
+0:38:34.0 --> 0:38:37.0
+Yes, you're going to scare everybody.
+
+0:38:37.0 --> 0:38:42.0
+Well, let's talk at the end of the year and we can figure out what happened.
+
+0:38:42.0 --> 0:38:53.3
+The Bitcoin Magazine Podcast is a BTC media produced podcast on the Let's Talk Bitcoin
+
+0:38:53.3 --> 0:38:54.3
+Network.
+
+0:38:54.3 --> 0:38:58.7
+Special thanks to our guests, Sean Rock and Ginny Schaver.
+
+0:38:58.7 --> 0:39:03.1
+Theme music provided by Billy Sly from the Crypto cantina.
+
+0:39:03.1 --> 0:39:07.7
+Stories in this episode were written by Bitcoin Magazine writers including Peter Twaga, Colin
+
+0:39:07.7 --> 0:39:12.8
+Harper, Aaron Van Wierdom, Landon Manning and Vlad Kostia.
+
+0:39:12.8 --> 0:39:18.2
+at bitcoinmagazine.com for more in-depth news, analysis, and resources about the most successful
+
+0:39:18.2 --> 0:39:23.5
+peer-to-peer currency, and make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:39:23.5 --> 0:39:26.9
+Find and subscribe to the show wherever else you get your podcast.
+
+0:39:26.9 --> 0:39:27.9
+Thanks for tuning in.
+
+0:39:27.9 --> 0:39:28.9
+We'll see you next time.

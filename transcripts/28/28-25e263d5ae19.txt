@@ -1,0 +1,1511 @@
+0:00:00.2 --> 0:00:04.6
+Disclaimer, the following content is for informational purposes only.
+
+0:00:04.6 --> 0:00:09.5
+You should not construe any such information or other material as legal, tax, investment,
+
+0:00:09.5 --> 0:00:12.0
+financial, or other advice.
+
+0:00:12.0 --> 0:00:16.7
+Nothing contained in this presentation constitutes a solicitation, recommendation, endorsement,
+
+0:00:16.7 --> 0:00:18.8
+or offer by BTC Media.
+
+0:00:18.8 --> 0:00:23.2
+The let's talk Bitcoin Network or any such third-party service provider to buy or sell
+
+0:00:23.2 --> 0:00:26.2
+any securities or other financial instruments.
+
+0:00:26.2 --> 0:00:36.6
+Hey Graham, what's that Xbox looking thing over there in the corner?
+
+0:00:36.6 --> 0:00:38.6
+Dave, that's my new coin mine.
+
+0:00:38.6 --> 0:00:40.6
+A coin mine? What the hell is that?
+
+0:00:40.6 --> 0:00:42.6
+It's a crypto miner, bro.
+
+0:00:42.6 --> 0:00:44.6
+It's the first plug-and-play crypto mining device.
+
+0:00:44.6 --> 0:00:49.6
+All you gotta do is plug it in, download the app on your phone, and you start mining Bitcoin.
+
+0:00:49.6 --> 0:00:52.6
+Well, it says here on the box you can mine Dash.
+
+0:00:52.6 --> 0:00:54.6
+Yeah, I don't know what that is, but it does mine Bitcoin.
+
+0:00:54.6 --> 0:00:59.6
+And it's also a Bitcoin Lightning node, so I can send or receive Bitcoin to anyone, anywhere in the world for free.
+
+0:00:59.6 --> 0:01:02.6
+Wait, cryptocurrency mining can be kind of expensive.
+
+0:01:02.6 --> 0:01:04.6
+How much electricity does it use?
+
+0:01:04.6 --> 0:01:07.7
+Well, the coin mine actually uses less power than a PlayStation.
+
+0:01:07.7 --> 0:01:11.1
+You know, Graham, now that you mention it, that's pretty cool.
+
+0:01:11.1 --> 0:01:12.5
+It is pretty cool.
+
+0:01:12.5 --> 0:01:18.2
+You can head over to coinmine.com slash bitmag to get $50 off your very own coin mine, Dave.
+
+0:01:18.2 --> 0:01:20.1
+I'll post a link in the show notes for you.
+
+0:01:20.1 --> 0:01:23.8
+What else is pretty cool about that coin mine is the zero transaction fees?
+
+0:01:23.8 --> 0:01:26.2
+Yeah, man. Zero. How cool is that?
+
+0:01:26.2 --> 0:01:28.6
+Yeah, it's awesome. I hate transaction fees.
+
+0:01:28.6 --> 0:01:29.3
+Me too.
+
+0:01:29.3 --> 0:01:34.0
+Another cool thing is the operating system actually updates over the air, like a Tesla.
+
+0:01:34.0 --> 0:01:37.5
+So you don't have to spend any time keeping up the software or adding new cryptocurrencies
+
+0:01:37.5 --> 0:01:38.5
+when they launch.
+
+0:01:38.5 --> 0:01:39.5
+It just does it automatically.
+
+0:01:39.5 --> 0:01:43.1
+Well, yeah, so it sounds like it really is just plugging in Go.
+
+0:01:43.1 --> 0:01:45.3
+It's also pretty sleek and quiet.
+
+0:01:45.3 --> 0:01:46.3
+Yeah, man.
+
+0:01:46.3 --> 0:01:48.8
+And you have the option between black and white.
+
+0:01:48.8 --> 0:01:52.1
+So go check it out today and grab one, or maybe two for yourself.
+
+0:01:52.1 --> 0:01:55.6
+So Graham, how many coin mines would it take you to stop working?
+
+0:01:55.6 --> 0:01:58.6
+Well, Dave, I don't need a coin mine to not work.
+
+0:01:58.6 --> 0:01:59.9
+You know that.
+
+0:01:59.9 --> 0:02:03.4
+But I need to do some further calculations before I give you a solid answer.
+
+0:02:03.4 --> 0:02:09.9
+Interesting that you say that because I'm on the website right now and they have this nifty calculator that helps you project your profits from mining.
+
+0:02:09.9 --> 0:02:12.2
+Ooh, okay, I'm gonna go check it out.
+
+0:02:12.2 --> 0:02:17.0
+Get yours today by visiting coinmine.com slash bitmag for $50 off.
+
+0:02:17.0 --> 0:02:21.4
+Again, that's coinmine.com slash B-I-T-M-A-G.
+
+0:02:21.4 --> 0:02:35.6
+There's an argument to be made that mining is the most important function any Bitcoin advocate can perform as it's critical to the decentralization of the network.
+
+0:02:35.6 --> 0:02:40.7
+That's a point that Samson Mao of Blockstream drove home in describing the company's new mining services.
+
+0:02:41.2 --> 0:02:48.6
+Blockstream mining includes a mining hosting service and mining pool with the long-term goal of getting more people to participate in Bitcoin mining,
+
+0:02:48.8 --> 0:02:51.0
+as well as driving revenue for Blockstream.
+
+0:02:51.2 --> 0:02:54.3
+It hopes to offer the service to retail investors by next year.
+
+0:02:54.8 --> 0:02:58.3
+While mining and running full nodes ensures that Bitcoin remains decentralized,
+
+0:02:58.4 --> 0:03:01.7
+China has been working on its own digital currency that will be anything but.
+
+0:03:01.7 --> 0:03:06.4
+This week, details emerge around a forthcoming token that will be run by the People's Bank of China.
+
+0:03:06.4 --> 0:03:09.3
+It's now reported that the currency will consist of two layers.
+
+0:03:09.3 --> 0:03:14.6
+The first layer will be run by the Chinese Central Bank, while the second layer will be run by business institutions.
+
+0:03:14.6 --> 0:03:18.0
+With this model, the country hopes to retain tight control of the currency,
+
+0:03:18.0 --> 0:03:21.5
+while giving it an opportunity to scale and find significant adoption.
+
+0:03:21.5 --> 0:03:25.9
+As China is working to create a government-controlled digital currency,
+
+0:03:25.9 --> 0:03:30.4
+New Zealand is working to integrate true cryptocurrencies into its government operations.
+
+0:03:30.4 --> 0:03:35.8
+The country published a new ruling that integrates crypto assets as taxable forms of payment.
+
+0:03:35.8 --> 0:03:39.7
+This means that legally, businesses in New Zealand can pay their employees in Bitcoin
+
+0:03:39.7 --> 0:03:43.2
+or other cryptocurrencies that meet certain criteria.
+
+0:03:43.2 --> 0:03:48.2
+Finally, in what has been a big week for government attitudes around cryptocurrency,
+
+0:03:48.2 --> 0:03:52.0
+Bitcoin magazine's Colin Harper published a cover story exploring the ongoing battle
+
+0:03:52.0 --> 0:03:55.7
+between cryptocurrency service providers and banks in Israel.
+
+0:03:55.7 --> 0:03:59.9
+Speaking with the founder of Israel exchanges Bits of Gold, which won a court case over
+
+0:03:59.9 --> 0:04:04.0
+its right to receive banking services. Harper illustrated that the rest of the country's
+
+0:04:04.0 --> 0:04:09.0
+crypto businesses haven't been so lucky. In their defense, the Israeli Bitcoin Association
+
+0:04:09.0 --> 0:04:13.3
+plans to fight what it sees as a fundamental injustice in the country's courts and hopefully
+
+0:04:13.3 --> 0:04:17.2
+gain the banking services that cryptocurrency businesses need to stay alive.
+
+0:04:17.2 --> 0:04:27.8
+In today's interview, we spoke with Dennett Lewis about what it was like to sell coffee
+
+0:04:27.8 --> 0:04:36.0
+for crypto at our Bitcoin 2019 conference back in June. Hey, Dennett. Hey, how's it going?
+
+0:04:36.0 --> 0:04:39.0
+Hey, welcome to the Bitcoin Magazine Podcast.
+
+0:04:39.0 --> 0:04:42.6
+This is Dave you're talking to, and I'm here with Billy Sly.
+
+0:04:42.6 --> 0:04:43.6
+What's up, everybody?
+
+0:04:43.6 --> 0:04:44.5
+Happy to be here.
+
+0:04:44.5 --> 0:04:45.8
+Hey, Billy and Dave.
+
+0:04:45.8 --> 0:04:50.7
+So, Dennett, you were at the Bitcoin 2019 conference, selling coffee.
+
+0:04:50.7 --> 0:04:52.3
+Yes, I was.
+
+0:04:52.3 --> 0:04:56.3
+So, you were accepting cryptocurrency for coffee.
+
+0:04:56.5 --> 0:04:58.8
+Yes, it was a lot of fun.
+
+0:04:58.8 --> 0:05:06.0
+Okay, so can you tell us about how you came to be selling coffee at the Bitcoin 2019 conference?
+
+0:05:06.0 --> 0:05:21.2
+Yeah, so I have a mobile cafe and I go to different events and set up and majority of time I'm using traditional payment methods, a mix of cash and credit cards.
+
+0:05:21.2 --> 0:05:34.2
+But this particular venue, there were some requests that I accept Bitcoin, and I have been at some crypto conferences in the past as an attendee.
+
+0:05:34.2 --> 0:05:40.2
+This is my first time at the conference as a vendor at a crypto conference.
+
+0:05:40.2 --> 0:05:41.6
+So I thought it would be kind of fun.
+
+0:05:41.6 --> 0:05:46.6
+So I set up a POS system to take cryptos,
+
+0:05:48.0 --> 0:05:51.2
+primarily Bitcoin and a couple others.
+
+0:05:51.2 --> 0:05:56.0
+Wait, wait, so what was the system, this POS system?
+
+0:05:56.0 --> 0:05:57.9
+I played around with numerous systems.
+
+0:05:57.9 --> 0:06:02.1
+I looked at a handful of them, BitPay and a number of ones.
+
+0:06:02.1 --> 0:06:05.0
+And I guess I just got the Coinbase one working.
+
+0:06:05.0 --> 0:06:06.6
+So I kind of went with it.
+
+0:06:06.6 --> 0:06:09.2
+And I normally, in a non-crypto world,
+
+0:06:09.2 --> 0:06:11.6
+I do use square payments.
+
+0:06:11.6 --> 0:06:14.8
+So I researched it and actually square, you can't,
+
+0:06:14.8 --> 0:06:17.0
+you can track, they have a feature
+
+0:06:17.0 --> 0:06:18.8
+where you can track crypto payments
+
+0:06:18.8 --> 0:06:22.0
+or basically you can charge on square and put other,
+
+0:06:22.0 --> 0:06:24.2
+but they don't actually have a mechanism
+
+0:06:24.2 --> 0:06:26.5
+to make the, to accept the payment.
+
+0:06:26.5 --> 0:06:29.0
+So that's where I was looking for something that would work.
+
+0:06:29.0 --> 0:06:32.5
+And I set up a Coinbase merchant system first,
+
+0:06:32.5 --> 0:06:35.6
+but that I thought I was all set and then I got there
+
+0:06:35.6 --> 0:06:38.4
+and was set up and ready to take some payments
+
+0:06:38.4 --> 0:06:43.2
+and the first five or six customers all had the same question
+
+0:06:43.2 --> 0:06:45.5
+when I got there and that's, do you take lightning?
+
+0:06:45.5 --> 0:06:47.4
+Yeah, I remember that.
+
+0:06:47.4 --> 0:06:49.2
+What was your answer?
+
+0:06:50.2 --> 0:06:52.6
+Well, the first few times I said no.
+
+0:06:52.6 --> 0:06:55.0
+And then by the time I got the third request,
+
+0:06:55.0 --> 0:06:56.9
+I'm like, well, I guess I need to figure this out.
+
+0:06:56.9 --> 0:06:59.6
+So I started asking, well, how do I do it?
+
+0:06:59.6 --> 0:07:00.6
+Can you help me?
+
+0:07:00.6 --> 0:07:03.1
+And then I set up some lightning wallets
+
+0:07:03.1 --> 0:07:05.6
+and started taking lightning.
+
+0:07:05.6 --> 0:07:07.2
+Was that process difficult at all?
+
+0:07:07.2 --> 0:07:09.0
+since you were doing it at the conference?
+
+0:07:09.0 --> 0:07:12.1
+Well, the challenge was I had a line at that point.
+
+0:07:12.1 --> 0:07:13.7
+So I did have customers in line.
+
+0:07:13.7 --> 0:07:18.0
+So I kind of had to be working on the fulfilling orders
+
+0:07:18.0 --> 0:07:21.3
+as well as trying to download and set up a new system.
+
+0:07:21.3 --> 0:07:24.8
+So how did Lightning go compared to accepting
+
+0:07:24.8 --> 0:07:28.8
+regular cryptocurrency or regular Bitcoin, I should just say?
+
+0:07:28.8 --> 0:07:29.8
+Well, I learned a lot.
+
+0:07:29.8 --> 0:07:32.0
+It was a good learning experience for me.
+
+0:07:32.0 --> 0:07:35.2
+The most awesome thing was a lot of the customers
+
+0:07:35.2 --> 0:07:36.8
+were pretty excited to be paying.
+
+0:07:36.8 --> 0:07:38.4
+The crypto crowd's awesome.
+
+0:07:38.4 --> 0:07:41.1
+They're super supportive, they're patient,
+
+0:07:41.1 --> 0:07:43.6
+and they were just, for the most part,
+
+0:07:43.6 --> 0:07:45.7
+people were just really excited and happy
+
+0:07:45.7 --> 0:07:47.2
+that I was taking cryptos,
+
+0:07:47.2 --> 0:07:49.5
+and they wanted to make a transaction
+
+0:07:49.5 --> 0:07:51.3
+and they were having fun with it.
+
+0:07:51.3 --> 0:07:54.3
+So luckily, the customers were really supportive,
+
+0:07:54.3 --> 0:07:56.2
+helpful, and patient.
+
+0:07:56.2 --> 0:07:58.0
+Lightning was a mix.
+
+0:07:58.0 --> 0:08:01.8
+I would say the first day we had a few bugs in it,
+
+0:08:01.8 --> 0:08:04.2
+it was not seamless.
+
+0:08:04.2 --> 0:08:06.6
+When the payments went, they went through quick,
+
+0:08:06.6 --> 0:08:08.3
+and it was great, it worked really well,
+
+0:08:08.3 --> 0:08:10.0
+I see the potential.
+
+0:08:10.0 --> 0:08:13.3
+But then there was a few people that would try
+
+0:08:13.3 --> 0:08:17.9
+to make a payment and they didn't have the right channels open.
+
+0:08:17.9 --> 0:08:19.6
+I guess there were a number of different issues
+
+0:08:19.6 --> 0:08:23.0
+that would occur and they would cause the payments
+
+0:08:23.0 --> 0:08:25.2
+would not go through.
+
+0:08:25.2 --> 0:08:28.0
+I had a couple of customers, one guy in particular,
+
+0:08:28.0 --> 0:08:31.4
+he was really determined and he was like stayed around
+
+0:08:31.4 --> 0:08:34.9
+on the side and was playing with it for like 20 minutes
+
+0:08:34.9 --> 0:08:37.4
+and eventually did get his payment to go through.
+
+0:08:37.4 --> 0:08:39.2
+I think he said he didn't have enough money
+
+0:08:39.2 --> 0:08:41.7
+in to make the transaction occur.
+
+0:08:41.7 --> 0:08:43.8
+A couple of times people would set it up
+
+0:08:43.8 --> 0:08:46.3
+and they did not have lightning channels.
+
+0:08:46.3 --> 0:08:49.0
+And I guess it takes time to establish.
+
+0:08:49.0 --> 0:08:52.3
+Did lightning cut down on the transaction fee at all?
+
+0:08:52.3 --> 0:08:54.1
+Oh, absolutely.
+
+0:08:54.1 --> 0:08:57.8
+I mean, that is one of the major hurdles
+
+0:08:57.8 --> 0:08:59.4
+with accepting cryptos.
+
+0:08:59.4 --> 0:09:02.6
+Some people did pay on chain with Bitcoin,
+
+0:09:02.6 --> 0:09:06.9
+but the on-chain transactions were quite expensive.
+
+0:09:06.9 --> 0:09:09.1
+Relative to a cup of coffee, I mean, you're...
+
+0:09:09.1 --> 0:09:10.0
+Yeah.
+
+0:09:10.0 --> 0:09:13.0
+Whereas lightning, they're super quick and cheap
+
+0:09:13.0 --> 0:09:14.4
+when it works, right?
+
+0:09:14.4 --> 0:09:16.8
+Did anyone like get really upset
+
+0:09:16.8 --> 0:09:18.5
+for getting rid of their Bitcoin
+
+0:09:18.5 --> 0:09:21.6
+or did anyone try the process and get frustrated?
+
+0:09:21.6 --> 0:09:23.8
+Most of this crowd enjoyed the challenge
+
+0:09:23.8 --> 0:09:26.0
+and they just kind of go to the side and play with it
+
+0:09:26.0 --> 0:09:28.1
+and try to get their payments to go through.
+
+0:09:28.0 --> 0:09:34.1
+Roughly 20% of the customers in that said they absolutely did not want to spend their Bitcoin.
+
+0:09:34.1 --> 0:09:40.2
+They were hodlers and would be happy to get rid of fiat but did not want to get rid of crypto.
+
+0:09:40.2 --> 0:09:45.8
+Especially during the time of the conference was a really good couple of days for Bitcoin.
+
+0:09:45.8 --> 0:09:49.0
+Yeah, yeah, I mean, I guess it's kind of strange.
+
+0:09:49.0 --> 0:09:51.2
+A lot of people are obviously hodling.
+
+0:09:51.2 --> 0:09:53.2
+They want to hold on to their crypto.
+
+0:09:53.2 --> 0:09:57.0
+But then the other side of that is that, you know, if you are really thinking of it,
+
+0:09:57.0 --> 0:10:02.0
+as depending on how you see different cryptocurrencies,
+
+0:10:02.0 --> 0:10:04.7
+it's like you wanna at least test it as a payment method.
+
+0:10:04.7 --> 0:10:08.2
+So, you know, into really believe in a currency,
+
+0:10:08.2 --> 0:10:10.5
+you do kind of have to spend it,
+
+0:10:10.5 --> 0:10:14.2
+but I know not everybody sees cryptocurrency as currencies.
+
+0:10:14.2 --> 0:10:16.9
+Right, so I mean, as a merchant,
+
+0:10:16.9 --> 0:10:18.3
+it was really fun to be there
+
+0:10:18.3 --> 0:10:19.7
+and people did wanna spend it.
+
+0:10:19.7 --> 0:10:23.8
+And for most of the customers were,
+
+0:10:23.8 --> 0:10:25.8
+a lot of them were just interested in trying it
+
+0:10:25.8 --> 0:10:27.4
+and seeing how it works.
+
+0:10:27.4 --> 0:10:30.3
+And a number of people would pull out their phones
+
+0:10:30.3 --> 0:10:32.0
+and video it or take pictures.
+
+0:10:32.0 --> 0:10:35.6
+And like we just made our first lightning purchase.
+
+0:10:35.6 --> 0:10:39.3
+And on the second day, it seemed to work even better.
+
+0:10:39.3 --> 0:10:41.6
+So I think our transactions work quicker.
+
+0:10:41.6 --> 0:10:44.6
+We had considerably less problems on day two
+
+0:10:44.6 --> 0:10:46.2
+and it ran smooth.
+
+0:10:46.2 --> 0:10:49.3
+I mean, they're the potential for a merchant
+
+0:10:49.3 --> 0:10:52.0
+to run a crypto lightning system.
+
+0:10:52.0 --> 0:10:53.3
+I could absolutely see it.
+
+0:10:53.3 --> 0:10:55.0
+It's fast, it's cheap.
+
+0:10:55.0 --> 0:10:57.0
+and it works really well.
+
+0:10:57.0 --> 0:11:01.6
+There are some gaps in the technology
+
+0:11:01.6 --> 0:11:04.7
+that I could see too, or some flaws,
+
+0:11:04.7 --> 0:11:06.6
+that it's still early on.
+
+0:11:06.6 --> 0:11:11.4
+So one of the big challenges from a vendor standpoint
+
+0:11:11.4 --> 0:11:13.5
+is how do I price things?
+
+0:11:13.5 --> 0:11:16.2
+Crypto's going up, so do I price them in dollars,
+
+0:11:16.2 --> 0:11:18.2
+or should I put my price?
+
+0:11:18.2 --> 0:11:20.0
+If my prices were in satoshis,
+
+0:11:20.0 --> 0:11:23.2
+well then by day two, the prices had changed quite a bit
+
+0:11:23.2 --> 0:11:26.6
+I would have been selling really expensive coffee.
+
+0:11:26.6 --> 0:11:28.2
+And then on the wallets,
+
+0:11:29.8 --> 0:11:32.1
+after a few customers, different customers
+
+0:11:32.1 --> 0:11:33.4
+would be using different wallets.
+
+0:11:33.4 --> 0:11:36.4
+And so I ended up downloading a few different wallets
+
+0:11:36.4 --> 0:11:40.4
+and was taking payments on multiple systems.
+
+0:11:40.4 --> 0:11:45.1
+But I noticed the exchange rates are not consistent
+
+0:11:45.1 --> 0:11:48.6
+among different wallets and platforms.
+
+0:11:48.6 --> 0:11:50.0
+So that was sort of an issue.
+
+0:11:50.0 --> 0:11:54.0
+And there was one wallet of Satoshi or blue.
+
+0:11:54.0 --> 0:11:56.2
+I can't remember one of the two I was using,
+
+0:11:56.2 --> 0:12:01.2
+and it had a big gap between what I'd set the exchange rate.
+
+0:12:01.2 --> 0:12:03.2
+So it looks like a $4 cup of coffee.
+
+0:12:03.2 --> 0:12:04.8
+And then when you send it to the customer,
+
+0:12:04.8 --> 0:12:07.3
+the amount might be $3.
+
+0:12:07.3 --> 0:12:09.0
+So if I did it the opposite way,
+
+0:12:09.0 --> 0:12:12.0
+well, it looks like I'm billing them $5 for a coffee.
+
+0:12:12.0 --> 0:12:13.6
+I listed it $4.
+
+0:12:13.6 --> 0:12:15.0
+So there are some challenges trying
+
+0:12:15.0 --> 0:12:17.0
+to get consistency in the prices.
+
+0:12:17.0 --> 0:12:18.5
+And then to use the other wallet,
+
+0:12:18.5 --> 0:12:21.4
+it shows a different number of satoshis should be billed.
+
+0:12:21.4 --> 0:12:24.6
+So kind of figuring out the right amount to bill
+
+0:12:24.6 --> 0:12:27.2
+did take, that was a challenge from a merchant
+
+0:12:27.2 --> 0:12:28.5
+from my standpoint.
+
+0:12:28.5 --> 0:12:33.4
+As a vendor, is there any wallet you preferred to use?
+
+0:12:33.4 --> 0:12:38.4
+Primarily I used a mix of blue wallet and wallet of satoshi.
+
+0:12:39.2 --> 0:12:41.8
+I can't say I preferred one to the other.
+
+0:12:41.8 --> 0:12:44.0
+I mean, I'm used to using Square
+
+0:12:44.0 --> 0:12:47.2
+that something I use a lot.
+
+0:12:47.2 --> 0:12:56.6
+my normal business transaction. So there are some advantages to square the payments, the tracking,
+
+0:12:56.6 --> 0:13:01.2
+and the tracking. And at the end of the day, going into square and seeing how you did,
+
+0:13:01.2 --> 0:13:07.5
+what, how many of each drink you sold is really easy. Whereas when I had multiple wallets going,
+
+0:13:07.5 --> 0:13:11.7
+none of them really offered that kind of tracking, at least not that I knew.
+
+0:13:11.7 --> 0:13:17.3
+Yeah. So at the end of the day, the accounting is to quite a while for me to try to figure
+
+0:13:17.3 --> 0:13:21.8
+out what the accounting was at the end of the day when I had multiple systems running.
+
+0:13:21.8 --> 0:13:27.8
+Yeah, it seems like a lot of merchants in general are used to using Square, Jack Dorsey.
+
+0:13:27.8 --> 0:13:32.0
+But I mean, that's a really interesting point.
+
+0:13:32.0 --> 0:13:33.0
+Yeah.
+
+0:13:33.0 --> 0:13:39.3
+And each wallet that I was playing with kind of had some advantages, the coin-based merchant
+
+0:13:39.3 --> 0:13:44.5
+system. I actually like that you can put pictures in and set it up a little bit like square,
+
+0:13:45.2 --> 0:13:51.4
+but then the fees were high. So what we did is we put a little lowest confirmation setting for
+
+0:13:51.4 --> 0:13:57.5
+on-chain transactions. You said this was your first conference as a merchant, but you have
+
+0:13:57.5 --> 0:14:07.5
+attended crypto conferences in the past? Right.
+
+0:14:01.2 --> 0:14:05.4
+What were you attending those out of just interest for crypto in general?
+
+0:14:05.4 --> 0:14:08.0
+Yeah, personal interest.
+
+0:14:08.0 --> 0:14:12.5
+And from your interest in traveling those conferences,
+
+0:14:12.5 --> 0:14:15.8
+are you, you know, you're obviously a merchant,
+
+0:14:15.8 --> 0:14:20.4
+so are you looking at it as in like one of these is better than the other?
+
+0:14:20.4 --> 0:14:25.3
+Or as in they all give me business and that's mainly what I care about.
+
+0:14:25.3 --> 0:14:29.7
+So for instance, our conference was all Bitcoin, it was Bitcoin-focused.
+
+0:14:29.7 --> 0:14:33.7
+You know, have you yourself, do you have a personal preference?
+
+0:14:33.7 --> 0:14:36.7
+You know, is there a community you've really taken to?
+
+0:14:36.7 --> 0:14:40.7
+I mean, I like the crypto crowd.
+
+0:14:40.7 --> 0:14:42.7
+The Bitcoin people are awesome.
+
+0:14:42.7 --> 0:14:47.7
+I did have one guy that came up and paid in Litecoin.
+
+0:14:47.7 --> 0:14:50.7
+And I had a couple of people paid in different ones.
+
+0:14:50.7 --> 0:14:57.7
+I think I had Ethereum, a Bitcoin cash, and then I forget a stable coin that Coinbase has.
+
+0:14:57.7 --> 0:15:01.5
+So I did have a couple of different cryptos that I accepted.
+
+0:15:01.5 --> 0:15:09.0
+I kind of like Litecoin from a merchant standpoint because it's fast and the fees are low.
+
+0:15:09.0 --> 0:15:12.8
+Lightning shows that Bitcoin can certainly have that.
+
+0:15:12.8 --> 0:15:18.2
+Was there any cryptocurrency that gave you more trouble than others?
+
+0:15:18.2 --> 0:15:20.6
+Ethereum gave me trouble.
+
+0:15:20.6 --> 0:15:21.6
+Really?
+
+0:15:21.6 --> 0:15:22.6
+Yeah.
+
+0:15:22.6 --> 0:15:24.8
+I don't know why, but Ethereum was really slow.
+
+0:15:24.8 --> 0:15:27.6
+I think one of the payments didn't even go through.
+
+0:15:27.6 --> 0:15:31.8
+Well, I guess you should take that up with whoever's
+
+0:15:31.8 --> 0:15:33.6
+king of Ethereum.
+
+0:15:33.6 --> 0:15:37.1
+You went to these conferences and you saw all this crypto
+
+0:15:37.1 --> 0:15:40.0
+stuff as an opportunity for business.
+
+0:15:40.0 --> 0:15:42.3
+Is that kind of correct?
+
+0:15:42.3 --> 0:15:44.9
+Well, something I'm keeping my eye out on
+
+0:15:44.9 --> 0:15:48.7
+is from a personal interest, but also from a business,
+
+0:15:48.7 --> 0:15:52.3
+what I have fun experimenting and kind of trying
+
+0:15:52.3 --> 0:15:53.3
+to beat the front of things.
+
+0:15:53.3 --> 0:15:56.0
+So what's the upcoming trends
+
+0:15:56.0 --> 0:16:00.5
+and how can we be geared up ahead of things for it?
+
+0:16:00.5 --> 0:16:01.3
+Totally.
+
+0:16:01.3 --> 0:16:04.1
+So are you able to, like when you're, you know,
+
+0:16:04.1 --> 0:16:07.2
+go to a conference, you accept a bunch of different cryptos,
+
+0:16:07.2 --> 0:16:09.7
+are you storing up bags and you don't have,
+
+0:16:09.7 --> 0:16:10.8
+obviously this is personal
+
+0:16:10.8 --> 0:16:14.8
+or are you converting directly back to USD?
+
+0:16:14.8 --> 0:16:16.5
+Well, that's kind of a,
+
+0:16:16.5 --> 0:16:19.6
+I was not converting directly back to USD.
+
+0:16:19.6 --> 0:16:21.6
+So you're a hoteler?
+
+0:16:21.6 --> 0:16:29.1
+I guess that would be cool.
+
+0:16:29.1 --> 0:16:36.9
+One kind of cool thing is I was at another event that I do a weekly market.
+
+0:16:36.9 --> 0:16:45.8
+I think it was just last week and I still have a Bitcoin sticker on my cafe.
+
+0:16:45.8 --> 0:16:50.0
+I did have someone come up in Bay actually with lightning.
+
+0:16:50.0 --> 0:16:51.8
+I thought that was kind of cool.
+
+0:16:51.8 --> 0:16:53.2
+Yeah, it's pretty interesting.
+
+0:16:53.2 --> 0:16:56.2
+It sounds like lightning is definitely
+
+0:16:56.2 --> 0:16:57.9
+going to be the way to go with merchants,
+
+0:16:57.9 --> 0:17:01.1
+at least when transacting with Bitcoin.
+
+0:17:01.1 --> 0:17:06.0
+So I mean, I see lightning from what I've used.
+
+0:17:06.0 --> 0:17:08.5
+It is definitely the way to go because the on chain
+
+0:17:08.5 --> 0:17:11.5
+is a little slower and more expensive,
+
+0:17:11.5 --> 0:17:13.7
+although I did have on chain payments.
+
+0:17:13.7 --> 0:17:15.7
+So we did accept them.
+
+0:17:15.7 --> 0:17:20.3
+And it actually, I mean, with Coinbase merchants system
+
+0:17:20.3 --> 0:17:24.6
+or a comparable wallet, they actually go through,
+
+0:17:24.6 --> 0:17:26.9
+the process thing part goes through pretty quick.
+
+0:17:26.9 --> 0:17:30.9
+And from a merchant standpoint, it is very usable.
+
+0:17:30.9 --> 0:17:32.7
+So it sounds like that,
+
+0:17:32.7 --> 0:17:34.9
+that just kind of where things are right now,
+
+0:17:34.9 --> 0:17:38.6
+there's not a perfect product for you as a merchant
+
+0:17:38.6 --> 0:17:40.2
+to accept crypto.
+
+0:17:40.2 --> 0:17:42.2
+I would say there are some gaps.
+
+0:17:42.2 --> 0:17:45.6
+So the gaps that I, and the other,
+
+0:17:45.6 --> 0:17:49.4
+I mean, there's a few gaps in also learning or training.
+
+0:17:49.4 --> 0:17:52.2
+So on one of the things too is how do we take tips
+
+0:17:52.2 --> 0:17:56.4
+when we're going with cryptos on a cafe kind of business?
+
+0:17:56.4 --> 0:17:57.5
+Yeah.
+
+0:17:57.5 --> 0:18:01.6
+We did figure out one of the wallets had an address
+
+0:18:01.6 --> 0:18:05.4
+or a barcode scan you could put up for tips.
+
+0:18:05.4 --> 0:18:07.4
+So there were some things, but I didn't realize that
+
+0:18:07.4 --> 0:18:08.9
+till later on.
+
+0:18:08.9 --> 0:18:11.4
+But some of the things, I mean, I need to be familiar with it.
+
+0:18:11.4 --> 0:18:14.3
+I need to know the ins and outs of the features.
+
+0:18:14.3 --> 0:18:16.0
+Yeah, like can you take tips?
+
+0:18:16.0 --> 0:18:17.6
+What if you want to give a discount
+
+0:18:17.6 --> 0:18:20.5
+or what if someone wants an add-on,
+
+0:18:20.5 --> 0:18:23.0
+kind of have to learn how to do those.
+
+0:18:23.0 --> 0:18:26.9
+Tracking is something from a merchant standpoint
+
+0:18:26.9 --> 0:18:28.4
+that's really nice to have.
+
+0:18:28.4 --> 0:18:29.8
+Or at the end of the day,
+
+0:18:29.8 --> 0:18:31.5
+you can know how many cells you made,
+
+0:18:31.5 --> 0:18:36.2
+what, how much of each drink we were selling, for example.
+
+0:18:36.2 --> 0:18:40.0
+So that was a manual process.
+
+0:18:40.0 --> 0:18:47.0
+Part of it was me using multiple platforms, but also I didn't see a really good accounting
+
+0:18:47.0 --> 0:18:49.6
+application on any of these tools.
+
+0:18:49.6 --> 0:18:57.0
+The other was the real problem too was getting consistency in what exchange rate to use.
+
+0:18:57.2 --> 0:19:02.9
+in terms of exchanging US dollars for Bitcoin or I guess lightning.
+
+0:19:02.9 --> 0:19:06.0
+So, Dennett, we haven't even asked you about coffee.
+
+0:19:06.0 --> 0:19:09.4
+Well, I'm more than happy to talk about coffee.
+
+0:19:09.4 --> 0:19:14.6
+What's your story with coffee and when you got into it?
+
+0:19:14.6 --> 0:19:16.2
+Oh, thanks.
+
+0:19:16.2 --> 0:19:19.2
+Yeah, my dad's retired a coffee farmer.
+
+0:19:19.2 --> 0:19:22.8
+So he had a coffee farm in Hawaii when I was a kid growing up.
+
+0:19:22.8 --> 0:19:24.8
+So, count up farm.
+
+0:19:24.8 --> 0:19:27.4
+So he sends me some premium beans.
+
+0:19:27.4 --> 0:19:29.4
+Thought I'd have nothing ever to do with coffee
+
+0:19:29.4 --> 0:19:34.9
+and went down the tech road, got a regular degree and job.
+
+0:19:34.9 --> 0:19:38.2
+And then years later, with the twist of life,
+
+0:19:38.2 --> 0:19:40.2
+I wound up in the coffee industry.
+
+0:19:40.2 --> 0:19:44.0
+My dad kind of gave me some coffee to get me started.
+
+0:19:44.0 --> 0:19:47.6
+And then I started off the first year or two
+
+0:19:47.6 --> 0:19:52.0
+going through the crossfit and the fitness crowd
+
+0:19:52.0 --> 0:19:57.7
+because I have friends there and kind of in the community and then the business sort of grew from there.
+
+0:19:57.7 --> 0:20:01.3
+So did you grow up on a coffee farm in Hawaii?
+
+0:20:01.3 --> 0:20:05.1
+Yeah, I did. In South Kona on the big island of Hawaii.
+
+0:20:05.1 --> 0:20:06.9
+Wow. And you moved.
+
+0:20:06.9 --> 0:20:08.3
+Oh yeah.
+
+0:20:08.3 --> 0:20:09.4
+Why?
+
+0:20:09.4 --> 0:20:11.3
+Oh, it's way too much work.
+
+0:20:11.3 --> 0:20:13.2
+Being a coffee farmer?
+
+0:20:13.2 --> 0:20:16.1
+Oh, it's a lot of work, absolutely.
+
+0:20:16.1 --> 0:20:17.5
+Without Hawaii?
+
+0:20:17.5 --> 0:20:19.2
+Hawaii is nice.
+
+0:20:19.2 --> 0:20:23.2
+But I mean, when you grow up there, you kind of want to experience something else.
+
+0:20:23.7 --> 0:20:29.4
+So you had, you got your, you got out and you started experimenting, trying to be on the front of things.
+
+0:20:29.8 --> 0:20:33.8
+You and your dad was still operating the coffee business at the time.
+
+0:20:34.2 --> 0:20:41.3
+No, he's retired, but he is still in touch with the pickers and is able to get me beans when I need them.
+
+0:20:41.9 --> 0:20:42.4
+Yeah.
+
+0:20:42.4 --> 0:20:44.9
+You're also like in San Francisco.
+
+0:20:44.9 --> 0:20:51.2
+So we kept on having this like reoccurring conversation when we were there. There are a lot of crazy bands
+
+0:20:51.9 --> 0:20:57.3
+The the city of San Francisco keeps passing and as tourists, you know
+
+0:20:57.3 --> 0:21:00.4
+We can't really speak as well as you you can about it, but
+
+0:21:01.1 --> 0:21:07.1
+What do you think of some of them? Well, there's a lot of regulations for oh, this was really funny
+
+0:21:07.1 --> 0:21:08.5
+so
+
+0:21:08.5 --> 0:21:10.5
+one of the bands or one of the
+
+0:21:10.5 --> 0:21:16.2
+the health department has certain requirements in San Francisco. For example, as a vendor,
+
+0:21:16.2 --> 0:21:22.2
+we need to use paper straws. Yeah, we're not supposed to use plastic straws. It's a well-intended
+
+0:21:22.2 --> 0:21:29.0
+rule, but this was so funny. You know, Max Kaiser has a kind of report. So he came up and I gave
+
+0:21:29.0 --> 0:21:34.2
+him a cup of coffee and I put a paper straw and told him, sorry, that's what we have for
+
+0:21:34.2 --> 0:21:42.8
+San Francisco. It dissolves after before you finish your drink. And Max, like, just so quickly,
+
+0:21:42.8 --> 0:21:48.3
+goes, oh, it's just like the money, just like fiat currency. It's paper and it's going to dissolve.
+
+0:21:49.0 --> 0:21:52.7
+That's a good, that's a pretty good Max Kaiser impression. I got to give it to you.
+
+0:21:54.6 --> 0:22:00.0
+I thought that was pretty quick-witted to connect the dots there. But yeah, we have,
+
+0:22:00.0 --> 0:22:05.4
+There's lots of different environmental policies and regulatory issues that we have.
+
+0:22:05.4 --> 0:22:11.2
+So it's really just learning what the health department works once. But yeah, it's fully
+
+0:22:11.2 --> 0:22:20.8
+compostable, cups having only paper straws, et cetera. Yeah, I think Max. Oh, we also can't sell a
+
+0:22:20.8 --> 0:22:26.9
+bottle of water in San Francisco. I'm far that. This is a bother me at all.
+
+0:22:26.9 --> 0:22:32.0
+How do these bans and regulations affect beans and barbells or coffee business?
+
+0:22:32.0 --> 0:22:37.8
+Well, I mean, I just have to learn what they want and make sure I'm compliant with the health department
+
+0:22:37.8 --> 0:22:45.3
+and the rules. The tax code is very confusing and complex. I'll give them that. For example,
+
+0:22:45.3 --> 0:22:51.2
+if someone orders a drink to go, that's generally coffee to go is not taxable, but if it's for
+
+0:22:51.2 --> 0:22:57.4
+there than it is taxable. So, and there's a lot of, a lot of different rules that take
+
+0:22:57.4 --> 0:23:03.2
+a while to try to figure out. What's more difficult accepting different types of crypto
+
+0:23:03.2 --> 0:23:08.7
+currencies than trying to manage that from an accounting standpoint or just San Francisco
+
+0:23:08.7 --> 0:23:16.0
+taxing? Oh, the taxing is way more complex. There are some accounting principles that probably have
+
+0:23:16.0 --> 0:23:21.6
+to be solved before merchant can be really serious with cryptos. The exchange rate, what
+
+0:23:21.6 --> 0:23:27.9
+rate to use and what time to use it. So I don't know. I mean, do I need to track each
+
+0:23:27.9 --> 0:23:32.0
+cup of coffee that I sold throughout the day and what the exchange rate was at the time
+
+0:23:32.0 --> 0:23:37.9
+of the sale? Or can I just use the rate at the end of the day and do everything based on
+
+0:23:37.9 --> 0:23:43.6
+one exchange rate? So there's lots of kind of crypto to fiat accounting that I don't
+
+0:23:43.6 --> 0:23:49.5
+know. And again, like I said, the exchange between one wall, it wasn't the same on the other. So I could see
+
+0:23:50.2 --> 0:23:56.8
+Accounting slash tax it taxing. There's a lot of little refinements that will have to be defined
+
+0:23:57.2 --> 0:24:04.0
+Yeah, this is this is like a kind of a different kind of view for a lot of people who are pretty into crypto
+
+0:24:04.0 --> 0:24:07.6
+But I'd like to see some kind of like wallet or bank account
+
+0:24:07.6 --> 0:24:13.6
+They could hold this you know, and I think cash app might already do that but an actual account
+
+0:24:13.6 --> 0:24:15.5
+I mean my
+
+0:24:15.5 --> 0:24:21.6
+My goal was not to immediately sell the crypto and put it back into fiat as quickly as possible.
+
+0:24:21.6 --> 0:24:24.5
+I thought it would be more interesting to actually hold it
+
+0:24:24.9 --> 0:24:30.7
+HODL it. HODL some of the crypto, like you said, by doing that for accounting,
+
+0:24:30.9 --> 0:24:35.2
+yeah, like I don't really know. Do I use the end-of-the-day exchange rate?
+
+0:24:35.8 --> 0:24:42.3
+And what do you do when when you're running three or four different wallets and each one has a slightly different exchange rate going
+
+0:24:42.3 --> 0:24:49.5
+at every minute. So it's pretty complicated right now. It is. It is. And I think those
+
+0:24:49.5 --> 0:24:54.8
+are some issues that really need to get solved though. Yeah. Having where you're pulling
+
+0:24:54.8 --> 0:25:01.1
+the exchange rates and how you're, how can you handle it from the accounting standpoint.
+
+0:25:01.1 --> 0:25:07.4
+So did it plans moving forward for you to get more involved with crypto to be at more
+
+0:25:07.4 --> 0:25:13.6
+crypto conferences, anything like that? Yeah, I'm kind of exploring that. We definitely,
+
+0:25:14.8 --> 0:25:21.3
+we're flirting with the idea of being a lot of fun to make a crypto cafe. So if anyone in the
+
+0:25:21.3 --> 0:25:27.6
+crypto crowd would be interested in helping us get started with a crypto based brick and mortar,
+
+0:25:27.6 --> 0:25:32.8
+let me know. That would be something I'd love to do. It'd be really cool to make it sort of a hub
+
+0:25:32.8 --> 0:25:38.6
+been a test bed of a place where people could test out different wallets and payments from both
+
+0:25:39.5 --> 0:25:44.9
+both sides get some merchant feedback. I think there is a need for that and I'd love to be part
+
+0:25:44.9 --> 0:25:51.9
+of it or love to set it up. Otherwise, I look forward to going to more crypto and Bitcoin conferences
+
+0:25:51.9 --> 0:25:58.3
+as a vendor in the future. I think it's really cool to see a vendor coming and actually trying
+
+0:25:58.3 --> 0:26:04.4
+to do this experimenting. It's kind of the only way you really get to look at the actual payment side of
+
+0:26:04.4 --> 0:26:09.6
+it is. And I have a different perspective. Like I don't know how many people making the wallets
+
+0:26:09.6 --> 0:26:14.8
+or realize that like having a sales summary at the end of the day would be really useful.
+
+0:26:15.3 --> 0:26:21.3
+Having a little track tracking just for what the merchant needs is something that would be
+
+0:26:21.3 --> 0:26:27.7
+helpful for merchant at the end of the day. Of course, having the fast seamless cheap transactions,
+
+0:26:27.7 --> 0:26:33.6
+great too. Absolutely. All everything you're saying is great to hear. What we're trying to do
+
+0:26:33.6 --> 0:26:41.7
+is to identify those areas that are holding people up. It sounds like you're definitely being held up
+
+0:26:41.7 --> 0:26:48.1
+to a degree by advances, by user interface and just the offerings that these different wallets have.
+
+0:26:49.1 --> 0:26:57.6
+I've got one last little thing I'm very curious about and that is the price of coffee just across
+
+0:26:57.6 --> 0:27:03.6
+like the US and really and I think most everywhere I've traveled but at any
+
+0:27:03.6 --> 0:27:09.0
+place that's not like a waffle house let's take your Starbucks or at beans and
+
+0:27:09.0 --> 0:27:14.1
+barbells or you know anywhere like that you're starting cup of Joe's four bucks
+
+0:27:14.1 --> 0:27:20.3
+at the least am I right yes well I mean they're so expensive there are some
+
+0:27:20.3 --> 0:27:25.2
+that are less there's a lot that goes into the coffee behind the scenes that
+
+0:27:25.2 --> 0:27:26.7
+people don't realize.
+
+0:27:26.7 --> 0:27:30.6
+From farmer, basically, we're trying to get the farmers
+
+0:27:30.6 --> 0:27:31.5
+paid better.
+
+0:27:31.5 --> 0:27:34.1
+So you were looking at quality throughout the supply chain.
+
+0:27:34.1 --> 0:27:36.3
+How do you work with high-end farms,
+
+0:27:36.3 --> 0:27:37.8
+where they're paying their farmers well?
+
+0:27:37.8 --> 0:27:40.3
+What kind of certifications are needed?
+
+0:27:40.3 --> 0:27:44.2
+And then also, once you get your green coffee,
+
+0:27:44.2 --> 0:27:47.6
+you want to roast it and take more of a craft approach,
+
+0:27:47.6 --> 0:27:50.9
+as opposed to a large batch approach.
+
+0:27:50.9 --> 0:27:53.2
+So that gets more expensive when you're doing things
+
+0:27:53.2 --> 0:27:56.4
+at the craft level in smaller batches,
+
+0:27:56.4 --> 0:28:00.9
+and then also through the baristas and serving a product.
+
+0:28:00.9 --> 0:28:04.3
+So I mean, it's, from my side,
+
+0:28:04.3 --> 0:28:07.3
+it takes a lot of time to get up to these events,
+
+0:28:07.3 --> 0:28:11.0
+to be set up and to be delivering the coffee.
+
+0:28:11.0 --> 0:28:13.8
+Also, you have a time of dialing things in,
+
+0:28:13.8 --> 0:28:17.1
+trying to really highlight what the coffee has to offer.
+
+0:28:17.1 --> 0:28:19.9
+So it's what we can call third wave
+
+0:28:19.9 --> 0:28:22.3
+or maybe even borderline fourth wave.
+
+0:28:22.3 --> 0:28:25.6
+It's trying to get a better experience for the customer
+
+0:28:25.6 --> 0:28:30.6
+instead of a batch, a large batch brewing system.
+
+0:28:30.6 --> 0:28:33.2
+It's paying attention to the steps
+
+0:28:33.2 --> 0:28:34.6
+throughout the process.
+
+0:28:34.7 --> 0:28:41.4
+I we all love coffee. We all drinking coffee this morning. Everyone drinks coffee all the time. I think it's one of those
+
+0:28:42.3 --> 0:28:46.8
+Great natural things in the world that that helps a lot of us, you know, make it through the day
+
+0:28:47.6 --> 0:28:50.0
+That's very interesting specifically to hear about
+
+0:28:50.6 --> 0:28:56.7
+All making sure that people are you're buying from people who are being paid well and and things like that because there's obviously
+
+0:28:57.1 --> 0:29:01.7
+people have identified crypto being you know the tool that we can we can enable
+
+0:29:01.7 --> 0:29:05.6
+people, someone living in a country that doesn't have a stable.
+
+0:29:05.6 --> 0:29:09.6
+Yeah, I certainly could hold some value for people.
+
+0:29:09.6 --> 0:29:15.1
+I mean, coffee is a global commodity, and it comes from different regions of the world.
+
+0:29:15.1 --> 0:29:21.5
+Certainly, Africa, South Central and South America are a big coffee-growing regions that
+
+0:29:21.5 --> 0:29:25.4
+could become big crypto communities in the future.
+
+0:29:25.4 --> 0:29:27.2
+Those are all the questions we have, Dennett.
+
+0:29:27.2 --> 0:29:32.9
+But it's nice to have you on the show and hear from a frontiersman in coffee in crypto.
+
+0:29:32.9 --> 0:29:34.4
+Well, thank you very much.
+
+0:29:34.4 --> 0:29:38.7
+It's been, it was my honor and it was really fun to be there and the crypto crowd couldn't
+
+0:29:38.7 --> 0:29:43.5
+have been more supportive and it was really good experience from my side.
+
+0:29:43.5 --> 0:29:44.5
+Thanks, man.
+
+0:29:44.5 --> 0:29:45.7
+All right, take care.
+
+0:29:45.7 --> 0:29:47.3
+I did it.
+
+0:29:47.3 --> 0:29:48.3
+Nice talking to you.
+
+0:29:48.3 --> 0:29:49.3
+You too.
+
+0:29:49.3 --> 0:29:50.3
+Bye.
+
+0:29:50.3 --> 0:29:57.3
+Bye.
+
+0:29:57.3 --> 0:30:02.2
+The Bitcoin Magazine Podcast is a BTC Media-produced podcast on the Let's Talk Bitcoin Network.
+
+0:30:02.2 --> 0:30:05.4
+music provided by Billy Sly from the Crypto Cantina.
+
+0:30:05.4 --> 0:30:08.9
+Special thanks to Dinnert Lewis for hopping on a call with us to talk about selling coffee
+
+0:30:08.9 --> 0:30:09.9
+for crypto.
+
+0:30:09.9 --> 0:30:14.4
+Visit BitcoinMagazine.com for more in-depth news, analysis, and resources about the most
+
+0:30:14.4 --> 0:30:15.8
+successful peer-to-peer currency.
+
+0:30:15.8 --> 0:30:18.3
+And make sure to follow us on Twitter at BitcoinMagazine.
+
+0:30:18.3 --> 0:30:22.0
+Find and subscribe to the show wherever you get your podcast.
+
+0:30:22.0 --> 0:30:24.0
+And give us that 5-star review.
+
+0:30:24.0 --> 0:30:27.0
+It helps us find new listeners and it helps improve the show.
+
+0:30:27.0 --> 0:30:28.0
+Thanks for tuning in guys.
+
+0:30:28.0 --> 0:30:29.0
+We'll see you next time.

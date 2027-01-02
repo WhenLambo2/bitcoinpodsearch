@@ -1,0 +1,821 @@
+0:00:05.2 --> 0:00:10.8
+What's up, and welcome to the first ever Bitcoin Magazine podcast. I'm Dave and I'm Graham
+
+0:00:11.3 --> 0:00:16.6
+Dave, why does Bitcoin matter? Well, you know Graham. It is the world's most popular cryptocurrency
+
+0:00:17.0 --> 0:00:23.2
+It's also decentralized meaning no person authority or organization controls it for that reason
+
+0:00:23.2 --> 0:00:29.7
+Bitcoin has the potential to up in traditional financial systems the same systems that have failed people for centuries
+
+0:00:29.7 --> 0:00:32.4
+Anyone with a computer can buy or receive it.
+
+0:00:32.4 --> 0:00:36.5
+It's programmable money free from tyranny, oppression, and hyperinflation.
+
+0:00:36.5 --> 0:00:38.4
+And if you're listening to this podcast,
+
+0:00:38.4 --> 0:00:40.6
+chances are you probably already know this.
+
+0:00:40.6 --> 0:00:42.0
+So why are we here?
+
+0:00:42.0 --> 0:00:44.4
+Well, the Bitcoin market is pretty variable.
+
+0:00:44.4 --> 0:00:46.3
+And there's a lot of information out there.
+
+0:00:46.3 --> 0:00:48.6
+To stay on top of this ever-changing landscape,
+
+0:00:48.6 --> 0:00:51.7
+we'll be guiding you through the major stories shaping the price,
+
+0:00:51.7 --> 0:00:54.3
+philosophy, and community around Bitcoin.
+
+0:00:54.3 --> 0:00:56.1
+Founded in 2012,
+
+0:00:56.1 --> 0:00:58.6
+Bitcoin Magazine is the original source of news,
+
+0:00:58.6 --> 0:01:02.2
+commentary, and thought leadership driving the revolution that is Bitcoin.
+
+0:01:02.2 --> 0:01:05.6
+The Bitcoin Magazine podcast aims to preserve that tradition.
+
+0:01:05.6 --> 0:01:08.8
+And we'll feature brief interviews from leading experts in the space,
+
+0:01:08.8 --> 0:01:12.0
+providing you with what you need to know and nothing else.
+
+0:01:12.0 --> 0:01:16.6
+So without further ado, here it is, the Bitcoin Magazine podcast.
+
+0:01:16.6 --> 0:01:26.3
+Today we're talking to Jameson Lop about how to disappear while still staying connected to the modern world.
+
+0:01:26.3 --> 0:01:28.3
+But first, the news.
+
+0:01:28.3 --> 0:01:33.7
+Finally, the US Securities and Exchange Commission has published a clear framework for digital
+
+0:01:33.7 --> 0:01:34.9
+assets.
+
+0:01:34.9 --> 0:01:39.6
+The purpose of this framework is to give crypto companies and investors guidelines about whether
+
+0:01:39.6 --> 0:01:41.8
+a cryptocurrency is a security.
+
+0:01:41.8 --> 0:01:46.6
+The detailed framework comes after years of guidance by enforcement, where the SEC prosecuted
+
+0:01:46.6 --> 0:01:49.2
+ICO operators to set an example.
+
+0:01:49.2 --> 0:01:54.0
+This 13-page framework attached in our show notes is not intended to be law, but instead
+
+0:01:54.0 --> 0:01:57.0
+an analytic tool for thinking about ICOs.
+
+0:01:57.0 --> 0:02:01.2
+Moving around the legal ease, there is not much new in the framework from what securities
+
+0:02:01.2 --> 0:02:03.8
+experts have been advising for some time.
+
+0:02:03.8 --> 0:02:08.8
+The real distinction comes from a clarification from the SEC that a token's definition as
+
+0:02:08.8 --> 0:02:11.9
+a security can ultimately change.
+
+0:02:11.9 --> 0:02:16.0
+China is again threatening cryptocurrency with a proposed ban on mining.
+
+0:02:16.0 --> 0:02:20.1
+The country's planning agency recently published a list of hundreds of business activities
+
+0:02:20.1 --> 0:02:24.4
+the agency would like to phase out because they did not meet relevant laws and regulations,
+
+0:02:24.4 --> 0:02:27.2
+either because they were unsafe, wasted resources,
+
+0:02:27.2 --> 0:02:28.7
+or polluted the environment.
+
+0:02:28.7 --> 0:02:30.5
+One of those activities added to the list
+
+0:02:30.5 --> 0:02:32.4
+was cryptocurrency mining.
+
+0:02:32.4 --> 0:02:35.0
+As of now, no target date or plan has been laid out
+
+0:02:35.0 --> 0:02:37.7
+for how to eliminate the country's crypto mining industry.
+
+0:02:37.7 --> 0:02:39.7
+A Cambridge University study from December
+
+0:02:39.7 --> 0:02:41.9
+stated that nearly half of Bitcoin mining pools
+
+0:02:41.9 --> 0:02:43.4
+are located in Asia.
+
+0:02:43.4 --> 0:02:45.2
+Experts speculate that this majority
+
+0:02:45.2 --> 0:02:47.2
+is probably based out of China.
+
+0:02:47.2 --> 0:02:48.9
+In past years, the Chinese government
+
+0:02:48.9 --> 0:02:51.1
+has made public claims on banning Bitcoin.
+
+0:02:51.1 --> 0:02:52.9
+Although this has never actually happened,
+
+0:02:52.9 --> 0:02:55.3
+they did ban ICOs in 2017.
+
+0:02:55.3 --> 0:02:58.3
+Currently, Bitcoin is defined in China as a virtual commodity.
+
+0:02:58.3 --> 0:03:00.3
+All financial institutions are prohibited
+
+0:03:00.3 --> 0:03:02.3
+in transacting or dealing with it.
+
+0:03:02.3 --> 0:03:04.2
+Cryptocurrency exchanges are banned
+
+0:03:04.2 --> 0:03:07.6
+and Bitcoin mining companies require strict reporting.
+
+0:03:07.6 --> 0:03:09.9
+A court in Nova Scotia has approved a motion
+
+0:03:09.9 --> 0:03:12.5
+to move the case against Quadriga CX
+
+0:03:12.5 --> 0:03:14.7
+into bankruptcy proceedings.
+
+0:03:14.7 --> 0:03:16.9
+These developments follow Ernst & Young's
+
+0:03:16.9 --> 0:03:18.5
+fourth monitor report
+
+0:03:18.5 --> 0:03:21.6
+in which the firm recommended bankruptcy reclassification
+
+0:03:21.6 --> 0:03:27.8
+for the case and reported that the CEO, Gerald Cotton, mixed Quadriga CX business finances
+
+0:03:27.8 --> 0:03:29.9
+with his personal finances.
+
+0:03:29.9 --> 0:03:35.2
+Under bankruptcy proceedings, Ernst & Young will act as trustee and have far greater leeway
+
+0:03:35.2 --> 0:03:41.0
+to audit Quadriga CX's finances and business practices by reviewing documents from the exchange
+
+0:03:41.0 --> 0:03:43.5
+and by working directly with witnesses.
+
+0:03:43.5 --> 0:03:51.0
+So far, 119 Quadriga CX users have applied to represent approximately 115,000 customers
+
+0:03:51.0 --> 0:03:54.3
+affected by the exchanges shut down in February.
+
+0:03:54.3 --> 0:03:56.9
+Of these, seven were selected to work with the monitor
+
+0:03:56.9 --> 0:03:59.2
+and law firms to examine court documents
+
+0:03:59.2 --> 0:04:01.3
+and communicate with other affected users
+
+0:04:01.3 --> 0:04:05.6
+in order to recover the missing $136 million.
+
+0:04:05.6 --> 0:04:07.4
+In Bitcoin Magazine's cover story,
+
+0:04:07.4 --> 0:04:09.1
+our reporter Colin Harper chronicles
+
+0:04:09.1 --> 0:04:10.9
+the journey of the Lightning Torch.
+
+0:04:10.9 --> 0:04:13.3
+The Lightning Torch was a single Lightning network payment
+
+0:04:13.3 --> 0:04:15.3
+that was forwarded to Bitcoiners around the world
+
+0:04:15.3 --> 0:04:17.8
+via Twitter with each user adding a few,
+
+0:04:17.8 --> 0:04:20.5
+or in some cases, a lot of sats along the way.
+
+0:04:20.5 --> 0:04:24.7
+Launched by Hold-O-Not, a Bitcoin Twitter personality, it reached the likes of Twitter
+
+0:04:24.7 --> 0:04:30.0
+CEO Jack Dorsey, and even an outspoken Bitcoin advocate living in an economically sanctioned
+
+0:04:30.0 --> 0:04:30.5
+Iran.
+
+0:04:30.8 --> 0:04:34.6
+Over its four-month run, it didn't just gain viral notoriety.
+
+0:04:34.6 --> 0:04:39.3
+The Lightning torch made a real case for the power of a borderless, permissionless currency.
+
+0:04:39.3 --> 0:04:45.2
+In total, it passed through 278 unique participants from 56 countries and touched every continent
+
+0:04:45.2 --> 0:04:49.1
+outside of Antarctica, all without the help of a central authority.
+
+0:04:49.1 --> 0:04:53.3
+Now it's speculated that the torch will burn out in the hands of Bitcoin Venezuela so
+
+0:04:53.3 --> 0:04:59.0
+they can use the over 7 BTC it has accumulated as proceeds to purchase food, medicine, and
+
+0:04:59.0 --> 0:05:01.3
+other necessities.
+
+0:05:01.3 --> 0:05:04.6
+The Bitcoin price eclipsed the $5,000 mark this month.
+
+0:05:04.6 --> 0:05:08.7
+Well, that's a pretty arbitrary threshold when the price passes a nice round number like
+
+0:05:08.7 --> 0:05:09.7
+that.
+
+0:05:09.7 --> 0:05:10.7
+People take notice.
+
+0:05:10.7 --> 0:05:15.0
+The mainstream media reported on it, and even though many Bitcoin hodlers claim not
+
+0:05:15.0 --> 0:05:19.3
+to care about the moderate price fluctuations, they certainly like to see the price going
+
+0:05:19.3 --> 0:05:21.3
+up rather than declining.
+
+0:05:21.3 --> 0:05:26.4
+In one of his latest price analysis videos, Bitcoin Magazine's Bitcoin Schmidtcoin called
+
+0:05:26.4 --> 0:05:30.5
+the next macro resistance level at $5,600.
+
+0:05:30.5 --> 0:05:36.7
+Instead of the market fails to rally, it will retest the established support level at $4,700.
+
+0:05:36.7 --> 0:05:41.0
+Some speculators have claimed that the price increase is the start of the next bull market.
+
+0:05:41.0 --> 0:05:46.0
+Others like major Chinese OTC trader Zhao Dong expect the increase to encourage investors
+
+0:05:46.0 --> 0:06:05.1
+to leave the market, putting a new bull run off for as much as two years.
+
+0:06:05.1 --> 0:06:07.2
+Today we're joined by Jameson Lop.
+
+0:06:07.2 --> 0:06:10.5
+He's a Bitcoin engineer and the CTO of Casa.
+
+0:06:10.5 --> 0:06:15.2
+is a well-known advocate for digital privacy. And his decision to live off the grid following
+
+0:06:15.2 --> 0:06:18.8
+several cases of harassment was recently featured in a New York Times article.
+
+0:06:19.8 --> 0:06:25.9
+So, Jameson, why did you decide to pursue such a high level of privacy? Like, how did you go about
+
+0:06:25.9 --> 0:06:34.6
+doing it? So, you know, one of the problems, I think, with this day and age, the communication
+
+0:06:34.6 --> 0:06:42.2
+age and all the changes that have resulted from it is that it's very, very easy to go
+
+0:06:42.2 --> 0:06:49.3
+from being a low profile average person who's just going about their life to becoming a very
+
+0:06:49.3 --> 0:06:56.0
+high profile person who might get targeted by various bad actors.
+
+0:06:56.0 --> 0:07:05.3
+And so what I've tried to tell people who would immediately brush off most of this stuff as
+
+0:07:05.3 --> 0:07:09.7
+you know paranoia is that it can happen to anyone.
+
+0:07:09.7 --> 0:07:15.9
+This is not necessarily just for people who are you know social media influencers or you
+
+0:07:15.9 --> 0:07:18.8
+know trying to be a public person.
+
+0:07:18.8 --> 0:07:25.6
+This really is for anyone who has a digital footprint, who has a life on the internet,
+
+0:07:25.6 --> 0:07:32.6
+and that who might do or say things completely unintentionally, that result in a lot of attention
+
+0:07:32.6 --> 0:07:36.3
+being focused on them by the global online community.
+
+0:07:36.3 --> 0:07:39.7
+Okay, so what was the first thing you did?
+
+0:07:39.7 --> 0:07:46.8
+Yeah, I mean, I started with a lot of the popular resources out there.
+
+0:07:46.8 --> 0:07:51.9
+There are various books that are called, like how to disappear, you know, how to become
+
+0:07:51.9 --> 0:07:53.6
+invisible.
+
+0:07:53.6 --> 0:07:59.8
+There are a few prominent privacy experts out there who have a lot of really good advice,
+
+0:07:59.8 --> 0:08:05.2
+at least good advice as of 10 or 20 years ago.
+
+0:08:05.2 --> 0:08:09.6
+There's very good advice for like the analog things of like, how do you protect your home
+
+0:08:09.6 --> 0:08:14.7
+address and your mailing address and like the ownership of your private property.
+
+0:08:14.7 --> 0:08:21.7
+I started off with a lot of that because that really is the harder thing to do from a sort
+
+0:08:21.7 --> 0:08:25.9
+of resources and time and a finance perspective.
+
+0:08:25.9 --> 0:08:33.0
+So I started with that base of knowledge and started talking to attorneys who could help
+
+0:08:33.0 --> 0:08:39.3
+me set up the legal mechanisms, the legal frameworks necessary for that.
+
+0:08:39.3 --> 0:08:43.7
+But then simultaneously I was also thinking about all of the different attack vectors
+
+0:08:43.7 --> 0:08:52.0
+online and how do I ensure that none of my real information gets put into any database,
+
+0:08:52.0 --> 0:08:55.0
+at least as far as I can control.
+
+0:08:55.0 --> 0:09:01.4
+That basically means that you have to set up other addresses, other phone numbers, other
+
+0:09:01.4 --> 0:09:09.1
+emails, other contact information that you can still get access if someone is trying
+
+0:09:09.1 --> 0:09:14.8
+to contact you through those means, but none of which should be pointing to where you really are.
+
+0:09:15.0 --> 0:09:22.2
+The ultimate, I guess, extreme part of all of this is, you know, in order to really disappear from the
+
+0:09:22.2 --> 0:09:29.6
+sense that it's very difficult for someone, even if someone like hires a private investigator who
+
+0:09:29.6 --> 0:09:37.1
+has access to fairly protected confidential databases, if you want that level of protection,
+
+0:09:37.1 --> 0:09:42.1
+and then you really have to throw away everything
+
+0:09:42.2 --> 0:09:43.4
+in your current life.
+
+0:09:44.5 --> 0:09:49.3
+Everything that is connected to your current physical
+
+0:09:49.3 --> 0:09:51.2
+and digital identity.
+
+0:09:51.2 --> 0:09:54.1
+And so that's what takes the most effort is,
+
+0:09:54.1 --> 0:09:59.1
+how do you transition away from using your actual house
+
+0:10:00.5 --> 0:10:04.8
+as your mailing address from using cars
+
+0:10:04.8 --> 0:10:06.9
+and other public property that's registered
+
+0:10:06.9 --> 0:10:09.3
+to you and your name and your address,
+
+0:10:09.3 --> 0:10:12.7
+and how do you set up everything that you need
+
+0:10:12.7 --> 0:10:15.1
+to live your normal life in a way
+
+0:10:15.1 --> 0:10:16.9
+that is not connected to you?
+
+0:10:16.9 --> 0:10:19.0
+And that's what takes the most effort.
+
+0:10:19.0 --> 0:10:23.6
+You can get a good level of online privacy
+
+0:10:23.6 --> 0:10:26.0
+from marketing companies and other stuff
+
+0:10:26.0 --> 0:10:30.1
+if you just spend a weekend configuring your computer
+
+0:10:30.1 --> 0:10:33.4
+and your home network to use things like VPNs and Tor
+
+0:10:33.4 --> 0:10:35.5
+and in various ad blockers.
+
+0:10:35.5 --> 0:10:40.5
+But if you want to go deep dive all the way to the bottom
+
+0:10:40.5 --> 0:10:43.7
+of making sure that your actual residence
+
+0:10:43.7 --> 0:10:45.2
+is not in any databases,
+
+0:10:45.2 --> 0:10:48.0
+that basically results in you having to start all over
+
+0:10:48.0 --> 0:10:52.7
+from scratch and build a completely new entity
+
+0:10:52.7 --> 0:10:56.6
+that is very difficult to tie to your identity.
+
+0:10:56.6 --> 0:10:59.8
+So in the article, there's a lot about like what you did
+
+0:10:59.8 --> 0:11:01.3
+for your digital privacy.
+
+0:11:01.3 --> 0:11:03.8
+And I'm just curious for the rest of your life,
+
+0:11:03.8 --> 0:11:06.5
+like externally, was there anything you had to sacrifice?
+
+0:11:06.5 --> 0:11:09.1
+Like is there, I'm sure there are like parts of this,
+
+0:11:09.1 --> 0:11:11.6
+parts of your life that we're not really thinking about
+
+0:11:11.6 --> 0:11:13.5
+that you've had to give up.
+
+0:11:13.5 --> 0:11:16.3
+Yeah, so one thing that I guess I haven't talked about
+
+0:11:16.3 --> 0:11:18.6
+as much, a few people have touched on it,
+
+0:11:18.6 --> 0:11:23.6
+but I really went to the kind of a level beyond that
+
+0:11:25.7 --> 0:11:30.4
+where I want not only to make it difficult
+
+0:11:30.4 --> 0:11:33.2
+for external attackers all over the world
+
+0:11:33.2 --> 0:11:37.3
+to find me, but I actually want to protect myself
+
+0:11:37.3 --> 0:11:39.6
+even from unintentional data leaks.
+
+0:11:39.6 --> 0:11:44.6
+And by that, I mean the fact that people talk.
+
+0:11:44.6 --> 0:11:47.0
+We are social creatures.
+
+0:11:47.0 --> 0:11:51.3
+And as soon as you reveal any bit of information
+
+0:11:51.3 --> 0:11:54.2
+to someone, you have to assume that they're gonna talk
+
+0:11:54.2 --> 0:11:55.2
+about it to someone else.
+
+0:11:55.2 --> 0:11:58.6
+Not necessarily because there are gossipy type of person,
+
+0:11:58.6 --> 0:11:59.9
+but this is just what people do.
+
+0:11:59.9 --> 0:12:03.1
+You have small talk, you talk to each other
+
+0:12:03.1 --> 0:12:05.9
+about what's going on in your neighborhood and whatnot.
+
+0:12:05.9 --> 0:12:10.9
+And so what I'm getting at is that where I am now,
+
+0:12:10.9 --> 0:12:14.1
+none of my neighbors or people that I interact with,
+
+0:12:14.1 --> 0:12:16.6
+none of the service providers that I talk to,
+
+0:12:16.6 --> 0:12:19.4
+none of them know my real name or identity.
+
+0:12:19.4 --> 0:12:21.5
+I have a pseudonym for that.
+
+0:12:21.5 --> 0:12:26.2
+And in order to maintain that pseudonym,
+
+0:12:26.2 --> 0:12:30.4
+that does mean that I can't have any possessions
+
+0:12:30.4 --> 0:12:32.9
+or other things inside my house.
+
+0:12:32.9 --> 0:12:34.9
+like if someone is coming inside my house,
+
+0:12:34.9 --> 0:12:39.9
+I can't have my graduation diploma on the wall
+
+0:12:40.8 --> 0:12:43.2
+with my real name on it, for example.
+
+0:12:43.2 --> 0:12:47.0
+So yeah, that is, even taking it to the next level,
+
+0:12:47.0 --> 0:12:49.5
+where you can make an argument that
+
+0:12:50.5 --> 0:12:54.9
+I could probably be okay, letting a few close friends here,
+
+0:12:54.9 --> 0:12:59.5
+know who I really am and what's kind of at stake
+
+0:12:59.5 --> 0:13:01.0
+and why I need to remain private.
+
+0:13:01.0 --> 0:13:04.2
+and they would probably respect my privacy,
+
+0:13:04.2 --> 0:13:07.6
+but it's just not a risk that I'm willing to take.
+
+0:13:07.6 --> 0:13:11.1
+Was there anything that was actually just surprisingly easy?
+
+0:13:11.1 --> 0:13:16.1
+That's actually, the only thing that I think that was easy
+
+0:13:17.4 --> 0:13:22.4
+was actually getting anonymous VPN set up.
+
+0:13:23.1 --> 0:13:26.3
+There are a few VPNs out there that accept cryptocurrency.
+
+0:13:26.3 --> 0:13:33.1
+So you can basically acquire some Monero, for example, which is really hard to track, and
+
+0:13:33.1 --> 0:13:41.3
+then pay for your anonymous VPN with a third party mailbox that you set up that is not
+
+0:13:41.3 --> 0:13:45.2
+tied to your identity and pay for it in crypto that can't be traced.
+
+0:13:45.2 --> 0:13:48.1
+And I haven't had any problems with that.
+
+0:13:48.1 --> 0:13:55.2
+I have had problems with other services that I've set up, like basically phone number proxies
+
+0:13:55.2 --> 0:14:02.4
+and stuff that was tend to be a lot less reliable than VPNs. I even had some problems with the
+
+0:14:02.4 --> 0:14:05.3
+physical mailbox.
+
+0:14:06.2 --> 0:14:19.2
+routing that I had set up. So I set up a variety of different private mailboxes that basically forward my mail all over the place before it finally ends up at a destination where I can pick it up.
+
+0:14:19.2 --> 0:14:35.2
+And it actually took me a few months to get that all working correctly. So I had a month's worth of mail that ended up in an infinite loop between a few of these post office boxes where they kept just sending it back.
+
+0:14:35.2 --> 0:14:39.6
+kept just sending you back and forth to each other until I finally figured out what was going on.
+
+0:14:40.5 --> 0:14:43.7
+Well, where does Bitcoin fit into your quest for privacy?
+
+0:14:44.4 --> 0:14:51.6
+Well, I mean, Bitcoin does not have the strongest level of privacy. So I mean,
+
+0:14:51.6 --> 0:15:01.0
+I don't make purchases with Bitcoin that need to be highly private. I'm definitely keeping track
+
+0:15:01.0 --> 0:15:07.5
+of advances in the space, like with better mixing software that's coming out.
+
+0:15:07.5 --> 0:15:15.1
+And I'm hoping that someday in the not too far future, I'll be able to have a higher degree of
+
+0:15:15.1 --> 0:15:23.6
+confidence that my actual funds are private. It's just, you know, pretty much all of the
+
+0:15:23.6 --> 0:15:30.4
+the crypto that I've acquired over the years has been through exchanges that do AML KYC.
+
+0:15:30.4 --> 0:15:36.0
+So I assume that pretty much all of it is trackable, except with the exception of maybe
+
+0:15:36.0 --> 0:15:38.6
+the Monero.
+
+0:15:38.6 --> 0:15:46.8
+And even the Zcash that I've gotten over the years, I have not been using the shielded addresses
+
+0:15:46.8 --> 0:15:53.5
+on that simply because not a lot of the wallet software out there has made it easy to do so.
+
+0:15:53.5 --> 0:15:59.5
+So you know, most of that, I don't even really touch it that often in the first place.
+
+0:15:59.5 --> 0:16:07.8
+So I mostly think of it as something that I'm waiting for the privacy to improve on rather
+
+0:16:07.8 --> 0:16:11.9
+than using it in order to improve my privacy.
+
+0:16:11.9 --> 0:16:21.8
+I would say that there is a fairly strong argument that some of the more conventional payment
+
+0:16:21.8 --> 0:16:29.4
+methods I've set up are arguably more private than Bitcoin. And by that, I mean, you're setting
+
+0:16:29.4 --> 0:16:38.8
+up anonymous LLCs that have bank accounts and then tying other throwaway virtual debit cards
+
+0:16:38.8 --> 0:16:45.1
+to those anonymous LLCs bank accounts and really setting up like multiple layers of proxies
+
+0:16:45.1 --> 0:16:49.4
+and abstractions away from my actual identity.
+
+0:16:49.4 --> 0:16:54.7
+What could your average person easily do to be more private?
+
+0:16:54.7 --> 0:17:03.6
+The easiest thing to do, like I said, was you can spend a few hours or a weekend doing
+
+0:17:03.6 --> 0:17:10.4
+a configuration of your computers and your network to help protect you from online marketers.
+
+0:17:10.4 --> 0:17:15.0
+That's like the really low-hanging fruit.
+
+0:17:15.0 --> 0:17:22.7
+If you want to go to the next level, then you could, for example, try to get rid of the
+
+0:17:22.7 --> 0:17:26.3
+tracking device that you carry around in your pocket.
+
+0:17:26.3 --> 0:17:35.4
+So, you know, setting up a new phone that is not connected to your identity isn't too difficult.
+
+0:17:35.4 --> 0:17:38.0
+It's a little more complicated than I thought it would be.
+
+0:17:38.0 --> 0:17:41.7
+Like I thought you could just go into any gas station and buy a burner phone like they
+
+0:17:41.7 --> 0:17:46.8
+they did in the wire, but it is still possible to do that as well.
+
+0:17:46.8 --> 0:17:53.2
+And that would protect you from a lot of different things.
+
+0:17:53.2 --> 0:17:58.0
+Not only the mobile phone companies, but any number of applications that might be running
+
+0:17:58.0 --> 0:18:03.3
+on your phone and reporting location data that's tied to your identity.
+
+0:18:03.3 --> 0:18:07.5
+If your house is burning down, what is the one thing you would grab?
+
+0:18:07.5 --> 0:18:09.3
+My dog.
+
+0:18:09.3 --> 0:18:21.6
+is an integral part of my security system.
+
+0:18:21.6 --> 0:18:25.2
+The Bitcoin Magazine podcast is a BTC Media Produce podcast
+
+0:18:25.2 --> 0:18:27.3
+on the Let's Talk Bitcoin network.
+
+0:18:27.3 --> 0:18:30.5
+This episode was produced and edited by myself and Dave.
+
+0:18:30.5 --> 0:18:32.8
+Stories covered in this episode come from articles written
+
+0:18:32.8 --> 0:18:35.9
+by Bitcoin Magazine staff, including Peter Chihuaga,
+
+0:18:35.9 --> 0:18:39.1
+Colin Harper, Jimmy Akie, and Aaron Van Wierdom.
+
+0:18:39.0 --> 0:18:42.6
+The music provided by Billy Sly from the Crypto Cantina.
+
+0:18:42.6 --> 0:18:46.8
+Special thanks to our guest, Jameson Lop, and of course Satoshi Nakamoto.
+
+0:18:46.8 --> 0:18:48.6
+We are eternally grateful.
+
+0:18:48.6 --> 0:18:53.4
+Visit bitcoinmagazine.com for more in-depth news, analysis, and resources about the most
+
+0:18:53.4 --> 0:18:55.3
+successful peer-to-peer currency.
+
+0:18:55.3 --> 0:18:58.8
+And make sure to follow us on Twitter at bitcoinmagazine.
+
+0:18:58.8 --> 0:19:02.3
+You can find more engaging crypto podcasts over at letstalkbickcoin.com.
+
+0:19:02.3 --> 0:19:06.4
+And you can follow them on Twitter at the LTB Network for all the latest episodes and
+
+0:19:06.4 --> 0:19:07.4
+news.
+
+0:19:07.4 --> 0:19:12.5
+to subscribe to the show on the Apple Podcast app, Spotify, or wherever else you get your podcast.
+
+0:19:12.5 --> 0:19:16.8
+And if you've got the time, please leave us a review. It really helps us improve the show
+
+0:19:16.8 --> 0:19:20.5
+and reach new listeners. Thanks for tuning in, we'll see you next time.

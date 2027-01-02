@@ -1,0 +1,956 @@
+0:00:05.3 --> 0:00:11.3
+Hello again everyone and welcome back to the Bitcoin Magazine podcast. I'm Graham and I'm Dave
+
+0:00:11.9 --> 0:00:17.5
+Today we're talking to our technical editor Aaron Van Wierdom about blockchain forking on Bitcoin
+
+0:00:17.6 --> 0:00:20.1
+but first here's what's going on an
+
+0:00:22.6 --> 0:00:28.5
+Intelligence branch of the Russian government use Bitcoin to fund its cyber warfare efforts to interfere with the 2016
+
+0:00:28.5 --> 0:00:36.5
+US presidential election according to the Mueller report this branch the main intelligence director of the general staff of the Russian Army or
+
+0:00:36.5 --> 0:00:42.2
+or GRU hacked into the computer hardware of the Clinton campaign, the Democratic National Committee,
+
+0:00:42.2 --> 0:00:47.4
+and the Democratic Congressional Campaign Committee, leading to leaked emails detailing how Clinton was
+
+0:00:47.4 --> 0:00:53.1
+given preferential treatment by the DNC during the 2016 Democratic primaries. One of the sub-units
+
+0:00:53.1 --> 0:00:58.3
+of the GRU ran a Bitcoin mining operation to purchase computer hardware using the hacks and to
+
+0:00:58.3 --> 0:01:03.6
+develop malware to gain access to the DNC's sensitive information. According to the report,
+
+0:01:03.6 --> 0:01:10.9
+This IT unit stored its bitcoin in the UK-based CEX.io, a cryptocurrency cloud mining service and exchange.
+
+0:01:10.9 --> 0:01:15.4
+They also used bitcoin to purchase the domain name DCLeaks.com.
+
+0:01:15.4 --> 0:01:19.4
+The Department of Justice had already tied these hacks to bitcoin in 2018.
+
+0:01:19.4 --> 0:01:25.2
+However, the Mueller investigation confirmed suspicions that autocratic regimes like North Korea and Russia
+
+0:01:25.2 --> 0:01:28.9
+are using cryptocurrencies to bypass US and international sanctions,
+
+0:01:28.9 --> 0:01:33.3
+allowing them to fund illicit activities without immediately alerting international governments.
+
+0:01:33.3 --> 0:01:39.0
+Even though Russia was successful in evading CEX.IO's KYC AML policies, Mueller's team
+
+0:01:39.0 --> 0:01:41.5
+eventually discovered the activity.
+
+0:01:41.5 --> 0:01:46.2
+In a first-ever penalty, the U.S. Department of Treasury's Financial Crimes Enforcement
+
+0:01:46.2 --> 0:01:52.0
+Network, or FinCIN, has punished a peer-to-peer Bitcoin trader for violating its regulations.
+
+0:01:52.0 --> 0:01:58.3
+FinCIN claimed that Eric Powers, an individual trader, exchanged BTC totaling about $5 million
+
+0:01:58.3 --> 0:02:02.9
+and made individual transactions of more than 10,000 over 200 times.
+
+0:02:02.9 --> 0:02:06.9
+This was all without registering as a money services business, maintaining any written
+
+0:02:06.9 --> 0:02:12.4
+policies for compliance with the Bank Secrecy Act or reporting suspicious transactions.
+
+0:02:12.4 --> 0:02:18.9
+As punishment, Powers was required to forfeit $100,000 in fiat and $800,000 worth of crypto
+
+0:02:18.9 --> 0:02:19.9
+assets.
+
+0:02:19.9 --> 0:02:23.5
+He's also agreed to cease all money transmission services.
+
+0:02:23.5 --> 0:02:28.1
+This was Vincent's first enforcement action against a peer-to-peer cryptocurrency exchange.
+
+0:02:28.1 --> 0:02:33.1
+It could be a bad sign for those who want to trade BTC as anonymously as possible without
+
+0:02:33.1 --> 0:02:39.3
+federal registration, but probably only if they hope to do so in very large volumes.
+
+0:02:39.3 --> 0:02:43.6
+In a message broadcast to the Blockstream Satellite earlier this month, an anonymous
+
+0:02:43.6 --> 0:02:47.6
+challenger set the stage for a million-dollar quest called Satoshi's Treasure.
+
+0:02:47.6 --> 0:02:52.9
+It's been confirmed that Eric Meltzer, co-founder of Primitive Ventures, is one of the orchestrators
+
+0:02:52.9 --> 0:02:55.9
+of the hunt, but he may not have been the broadcaster.
+
+0:02:55.9 --> 0:03:01.3
+The treasure, likely a single private key tied to an address with $1 million worth of BTC,
+
+0:03:01.3 --> 0:03:06.0
+has been broken up into 1,000 pieces and Treasure Hunters must collect 400 of them to access
+
+0:03:06.0 --> 0:03:07.4
+the stash.
+
+0:03:07.4 --> 0:03:11.7
+According to the initial message, the challenger will periodically provide clues to pieces of
+
+0:03:11.7 --> 0:03:16.2
+the treasure on the website satoshistredger.xyz.
+
+0:03:16.2 --> 0:03:20.8
+Since Bitcoin Magazine reported on the initial broadcast, a Twitter user named John Contrell
+
+0:03:20.8 --> 0:03:24.2
+has posted his process for obtaining the first three key shards.
+
+0:03:24.2 --> 0:03:28.4
+However, as these treasure hunters approach the million dollar prize, it's likely the
+
+0:03:28.4 --> 0:03:31.6
+clues will become much, much harder to crack.
+
+0:03:31.6 --> 0:03:34.9
+Finally, the bottom of Bitcoin's bear market is in.
+
+0:03:34.9 --> 0:03:40.7
+This is a new report from the Bitcoin fund, Adamant Capital, authored by founders of Adamant Capital,
+
+0:03:40.7 --> 0:03:42.4
+including Turr Demester.
+
+0:03:42.4 --> 0:03:47.0
+The report argues that Bitcoin is undervalued at its current price, similar to previously
+
+0:03:47.0 --> 0:03:52.1
+held sentiments by Adamant during downtrends in 2012 and 2015.
+
+0:03:52.1 --> 0:03:56.9
+According to the report, Bitcoin has now entered an accumulation phase of its bear market,
+
+0:03:56.9 --> 0:03:59.4
+the first stage of a potential bull market.
+
+0:03:59.4 --> 0:04:04.1
+While Adamet admits it's not an oracle and its research isn't a crystal ball, the firm
+
+0:04:04.1 --> 0:04:08.6
+lays out an intuitive argument for why Bitcoin has experienced the worst of its current bear
+
+0:04:08.6 --> 0:04:09.6
+market.
+
+0:04:09.6 --> 0:04:14.2
+The report highlights several fundamental drivers for Bitcoin's next bull market, including
+
+0:04:14.2 --> 0:04:19.1
+the partnership or investment in Bitcoin-related products by traditional institutions, second-layer
+
+0:04:19.1 --> 0:04:24.9
+scaling such as the lightning network, the 2020 halving, and, surprisingly, millennials,
+
+0:04:24.9 --> 0:04:29.8
+a new generation of investors who came to financial literacy around the time of the 2008
+
+0:04:29.8 --> 0:04:30.4
+Great Recession.
+
+0:04:30.8 --> 0:04:40.8
+Negative price factors that remain in play include the possibility of major exchange hacks, Bitcoin minor capitulation, regulatory threats, and hard-forked contingents.
+
+0:04:40.8 --> 0:04:52.2
+According to a legal petition filed with the Supreme Court of New York, the New York Office of the Attorney General wants to take a closer look into the business operations of Bitfinex and the related stablecoin issuer of Tether.
+
+0:04:52.2 --> 0:04:59.7
+The investigation would look into Bitfinex's suite of interrelated companies for ongoing fraud due to the possible loss of theft of approximately
+
+0:05:00.5 --> 0:05:06.7
+$850 million. The New York office of the attorney general alleges that Bitfinex used the funds from Tether to hide the
+
+0:05:07.0 --> 0:05:16.4
+$850 million in losses from customer funds, which were entrusted to a Panama-based payment processor crypto capital, who later claimed the funds have been seized by regulatory authorities.
+
+0:05:16.5 --> 0:05:19.9
+During this time, Bitfinex claimed cash withdrawals were unobstructed.
+
+0:05:19.9 --> 0:05:24.6
+Although Bitfinex does not allegedly operate in New York, the investigation seeks to determine
+
+0:05:24.6 --> 0:05:28.6
+the extent to which New York investors were exposed to ongoing fraud being carried out
+
+0:05:28.6 --> 0:05:30.6
+between Bitfinex and Tether.
+
+0:05:30.6 --> 0:05:35.0
+A blog post on the Bitfinex website indicates that the funds transferred to crypto capital
+
+0:05:35.0 --> 0:05:38.3
+are not lost but have been, in fact, seized and safeguarded.
+
+0:05:38.3 --> 0:05:42.9
+Bitfinex also claims to be actively exercising their rights to get these funds released.
+
+0:05:42.9 --> 0:05:46.4
+While such events have affected the Bitcoin price and sentiment in the short term, it's
+
+0:05:46.4 --> 0:05:53.6
+not clear what the long-term impact might be.
+
+0:05:53.6 --> 0:05:59.2
+Today, we're joined by Bitcoin Magazine's technical editor, Aaron Van Wierdom, to discuss a recent
+
+0:05:59.2 --> 0:06:05.4
+infographic he published which maps various Bitcoin forks that have occurred. Aaron, to start right
+
+0:06:05.4 --> 0:06:14.4
+off the bat, what is forking? So there are actually two totally different types of forks. That was
+
+0:06:14.4 --> 0:06:19.9
+sort of one of the reasons we made the infographic is to explain the difference. The word fork just
+
+0:06:19.9 --> 0:06:22.3
+This means two totally different things.
+
+0:06:22.3 --> 0:06:23.7
+That's important to keep in mind.
+
+0:06:23.7 --> 0:06:27.2
+It's just the same word for two completely different things.
+
+0:06:27.2 --> 0:06:29.7
+One type of fork is a software fork,
+
+0:06:29.7 --> 0:06:33.2
+which is really just a copy of code.
+
+0:06:33.2 --> 0:06:36.2
+And then it's usually tweaked to do something new.
+
+0:06:36.2 --> 0:06:38.8
+And then the other type of fork is a blockchain fork,
+
+0:06:38.8 --> 0:06:42.4
+which means that a blockchain splits
+
+0:06:42.4 --> 0:06:44.4
+or two different blocks are found
+
+0:06:44.4 --> 0:06:46.3
+and from their current two blockchains
+
+0:06:46.3 --> 0:06:48.9
+start and that can have all sorts of implications
+
+0:06:48.9 --> 0:06:54.2
+different types of results. So these two main types of forks, software forks and
+
+0:06:54.2 --> 0:06:58.0
+blocking forks are two very different things and they both have all sorts of sub-paragraphs
+
+0:06:58.0 --> 0:07:03.0
+and different ways you can play out and some of that is shown in this infographic.
+
+0:07:03.8 --> 0:07:07.1
+So what's the difference between a hard fork and a soft fork?
+
+0:07:07.8 --> 0:07:13.5
+First of all, regular blocking fork, maybe I should mention that there's a regular blocking fork
+
+0:07:13.5 --> 0:07:16.2
+is something that happens regularly, right?
+
+0:07:16.2 --> 0:07:19.4
+If two blocks are found at the same time, for example,
+
+0:07:19.4 --> 0:07:22.6
+by different miners on different parts of the network,
+
+0:07:22.6 --> 0:07:24.6
+then one of these blocks,
+
+0:07:24.6 --> 0:07:26.3
+then different parts of the network
+
+0:07:26.3 --> 0:07:29.1
+will actually consider different versions
+
+0:07:29.1 --> 0:07:30.6
+of transaction history,
+
+0:07:30.6 --> 0:07:32.3
+valid for a little while,
+
+0:07:32.3 --> 0:07:35.0
+until one block is found,
+
+0:07:35.0 --> 0:07:36.6
+one of the two networks,
+
+0:07:36.6 --> 0:07:38.0
+or one of the two blockchains,
+
+0:07:38.0 --> 0:07:39.6
+then that block chain becomes one,
+
+0:07:39.6 --> 0:07:42.9
+and everyone defaults to the line of logic, right?
+
+0:07:42.9 --> 0:07:45.8
+So that's what a regular blockchain fork is.
+
+0:07:45.8 --> 0:07:50.3
+Now, a hard fork is actually a type of upgrade
+
+0:07:50.3 --> 0:07:52.1
+of protocol rules.
+
+0:07:52.1 --> 0:07:55.8
+And it is named after just a regular blockchain fork
+
+0:07:55.8 --> 0:08:00.0
+kind of thing because, so it removes rules
+
+0:08:00.0 --> 0:08:01.2
+or it loses rules.
+
+0:08:01.2 --> 0:08:03.1
+And this means that it's incompatible
+
+0:08:03.1 --> 0:08:05.7
+with a previous version of a protocol.
+
+0:08:05.7 --> 0:08:08.8
+So if a hard fork upgrade takes place,
+
+0:08:08.8 --> 0:08:12.0
+then in a way the blockchain splits into two
+
+0:08:12.0 --> 0:08:17.0
+and then everyone should move over to kind of the new protocol.
+
+0:08:17.1 --> 0:08:21.1
+Not important that everyone moves over to this new protocol.
+
+0:08:21.1 --> 0:08:25.8
+And the confusing thing about the name hard fork is that
+
+0:08:25.8 --> 0:08:28.2
+a blockchain fork doesn't actually happen.
+
+0:08:28.2 --> 0:08:31.0
+It's just everyone moves to a name called protocol.
+
+0:08:31.0 --> 0:08:34.0
+And it's like in theory, it could happen,
+
+0:08:34.0 --> 0:08:34.8
+but it shouldn't.
+
+0:08:34.8 --> 0:08:36.6
+Like that's the whole point of a hard fork.
+
+0:08:36.6 --> 0:08:39.0
+So even though it's called a hard fork,
+
+0:08:39.0 --> 0:08:40.7
+the point is that everyone should move
+
+0:08:40.7 --> 0:08:43.7
+and move to the new protocol and start using that.
+
+0:08:43.7 --> 0:08:48.0
+Now, the SOFRIC does the opposite thing.
+
+0:08:48.0 --> 0:08:51.3
+While a hard fork removes rules or losing rules,
+
+0:08:51.3 --> 0:08:56.3
+SOFRIC adds rules or makes rules stricter.
+
+0:08:57.0 --> 0:09:00.2
+So that's also a protocol upgrade.
+
+0:09:00.2 --> 0:09:02.7
+And the nice thing about the SOFRIC
+
+0:09:02.7 --> 0:09:04.9
+is that it is backwards compatible.
+
+0:09:04.9 --> 0:09:07.8
+So as long as a majority of hash power
+
+0:09:07.8 --> 0:09:09.6
+is enforcing the new rules,
+
+0:09:09.6 --> 0:09:14.0
+then everyone should be forced to this new protocol.
+
+0:09:14.0 --> 0:09:18.6
+So even non-agraded, no should follow the new upgraded protocol.
+
+0:09:18.5 --> 0:09:21.4
+So that's one big benefit that software has over hardcore.
+
+0:09:21.4 --> 0:09:24.7
+While a hardcore requires everyone to upgrade.
+
+0:09:24.7 --> 0:09:26.7
+Everyone needs to move to the new protocol rules,
+
+0:09:26.7 --> 0:09:30.6
+because otherwise a blockchain port takes place and that's what you do not want.
+
+0:09:30.6 --> 0:09:33.5
+While the software just requires an majority of hash power,
+
+0:09:33.5 --> 0:09:37.9
+ultimately to upgrade and then everyone should follow on this new protocol.
+
+0:09:37.9 --> 0:09:43.5
+Okay, so can you describe some of the main reasons why forking happens on the Bitcoin blockchain?
+
+0:09:44.1 --> 0:09:46.9
+So software and forking are not unique to Bitcoin, actually.
+
+0:09:46.9 --> 0:09:53.8
+software forts are just, it's just something that happens in open source software and you can create
+
+0:09:53.8 --> 0:10:01.4
+a software for all sorts of reasons. You can create a software fork or very much, so let's fix the
+
+0:10:01.4 --> 0:10:07.0
+best one in this case. So you can create a software for very minor, this in software for example.
+
+0:10:08.6 --> 0:10:13.5
+One example that's not shown in this entry where there actually is Peter's house of
+
+0:10:13.5 --> 0:10:19.0
+of Bitpoint Core or former Bitpoint Core contributor, he had one point, forks, Bitpoint
+
+0:10:19.0 --> 0:10:29.7
+Core, and made a relatively minor tweak to implement full replays by P. So that basically
+
+0:10:29.7 --> 0:10:34.5
+means if you send a conflicting transaction with the higher P, then this software that
+
+0:10:34.5 --> 0:10:39.3
+he forks will accept this transaction as, you know, it has higher P, so that's fine.
+
+0:10:39.3 --> 0:10:42.3
+The actual Bitcoin Core code doesn't do that.
+
+0:10:42.3 --> 0:10:44.8
+Like it says a complex intersection on network,
+
+0:10:44.8 --> 0:10:46.4
+it rejects the latter one,
+
+0:10:46.4 --> 0:10:49.9
+unless there is a flag, kind of a complex,
+
+0:10:51.2 --> 0:10:54.5
+I'm sorry, but the point is that this is a very minor tweet.
+
+0:10:54.5 --> 0:10:57.7
+So you can take the Bitcoin Core software,
+
+0:10:57.7 --> 0:11:01.3
+make a very minor tweet and just release it.
+
+0:11:01.3 --> 0:11:03.5
+And then you have a new version of Bitcoin.
+
+0:11:04.7 --> 0:11:06.7
+Actually, it's just part of the same Bitcoin.
+
+0:11:06.7 --> 0:11:09.6
+So I looked at something similar with this one,
+
+0:11:09.6 --> 0:11:13.1
+not so you made a fork, which implemented a bunch
+
+0:11:13.1 --> 0:11:16.4
+of optimizations for miners.
+
+0:11:16.4 --> 0:11:18.8
+But you can also do something much more radical,
+
+0:11:18.8 --> 0:11:22.3
+which is to fork the Bitcoin Core code
+
+0:11:22.3 --> 0:11:24.9
+and actually have it do something that
+
+0:11:24.9 --> 0:11:27.5
+makes it incompatible with Bitcoin itself.
+
+0:11:27.5 --> 0:11:32.3
+So for example, Bitcoin Cash was started as a Bitcoin
+
+0:11:32.3 --> 0:11:37.1
+for software fork, but then it created the blockchain for it.
+
+0:11:37.1 --> 0:11:42.2
+Can you walk us through the significant forks that have occurred on Bitcoin in the past?
+
+0:11:42.2 --> 0:11:46.3
+Yeah, so we included a bunch of them in the infographic, of course.
+
+0:11:46.3 --> 0:11:50.8
+The point of the infographic though, I should know, wasn't to include all forks,
+
+0:11:50.8 --> 0:11:57.6
+because if we include all forks, it would just be too many, and it's hard to keep track of which fork exists,
+
+0:11:57.6 --> 0:12:02.3
+because you can make a software fork that's so minor that no one will even know about it,
+
+0:12:02.3 --> 0:12:08.1
+over and there's been so many blockchain ports as well can include all of them
+
+0:12:08.1 --> 0:12:18.2
+including like just abandoned orphan blocks and like all that so major ones it totally depends
+
+0:12:18.2 --> 0:12:25.0
+who you ask really so to name an example that's not included in the infographic is
+
+0:12:25.0 --> 0:12:30.6
+LicePoint is a software fork or this way or actually to be a bit more specific
+
+0:12:30.6 --> 0:12:33.7
+which is the main implementation of Flyswoam,
+
+0:12:33.7 --> 0:12:36.5
+is the software fork of Bitpoint Core,
+
+0:12:36.5 --> 0:12:39.2
+which is the main implementation of Bitpoint at the moment.
+
+0:12:40.8 --> 0:12:42.9
+So then, you know, if you'd asked Charlie Lee,
+
+0:12:42.9 --> 0:12:45.6
+what are the most important forks,
+
+0:12:45.6 --> 0:12:48.2
+he probably named Flyswoam as an example.
+
+0:12:49.7 --> 0:12:51.5
+It's hard to deny, like you said,
+
+0:12:51.5 --> 0:12:54.1
+Bitpoint cache has probably been a pretty major event
+
+0:12:54.1 --> 0:12:56.5
+in Bitpoint history, and that was a fork as well.
+
+0:12:56.5 --> 0:12:57.5
+So that was a blockchain fork,
+
+0:12:57.5 --> 0:12:59.3
+well, it started as a software fork,
+
+0:12:59.3 --> 0:13:01.7
+and then it resulted in a blockchain fork.
+
+0:13:01.7 --> 0:13:04.9
+So I think there was that there was really a difference
+
+0:13:04.9 --> 0:13:07.0
+in vision for Bitcoin itself,
+
+0:13:07.0 --> 0:13:08.7
+which has been lingering for years.
+
+0:13:08.7 --> 0:13:13.1
+So two groups of Bitcoin users really had a different idea
+
+0:13:13.1 --> 0:13:16.1
+where Bitcoin should go or what it should be.
+
+0:13:16.1 --> 0:13:19.3
+And then in the end, finally, in 2017,
+
+0:13:19.3 --> 0:13:21.5
+one group of users just said, okay, well,
+
+0:13:21.5 --> 0:13:25.5
+which is gonna go, which is gonna create a blockchain fork,
+
+0:13:25.5 --> 0:13:27.0
+which will be its own currency
+
+0:13:27.0 --> 0:13:32.0
+and we'll continue with that sort of version of Bitcoin as they see it.
+
+0:13:32.0 --> 0:13:36.6
+So why did the Bitcoin Cash community want to create a new version of Bitcoin?
+
+0:13:36.6 --> 0:13:42.3
+Derifishing for Bitcoin just has a very different trade-off, basically.
+
+0:13:42.3 --> 0:13:49.1
+It makes a different trade-off in favor of transactional capability,
+
+0:13:49.1 --> 0:13:53.3
+so it allows for more transactions per second,
+
+0:13:53.3 --> 0:13:55.3
+therefore also allows for cheaper fees.
+
+0:13:55.2 --> 0:14:04.2
+But it has a big trade-off that is actually more expensive to be a part of that, to be a fully validating part of the system itself, to run a full node.
+
+0:14:04.2 --> 0:14:08.2
+It has other trade-offs when it comes to mining and fees.
+
+0:14:08.2 --> 0:14:11.2
+Ultimately, it's a security trade-off.
+
+0:14:11.2 --> 0:14:18.2
+So they're okay with a lesser security model, or a less secure security model in favor of them.
+
+0:14:18.2 --> 0:14:24.2
+Outside of the infographic, can you think of any other event that helps prove Bitcoin's decentralized structure?
+
+0:14:24.2 --> 0:14:29.3
+The point of the infographic was not to include everything that ever happens, but more like
+
+0:14:29.3 --> 0:14:33.2
+Givik's example of the different types of forks that can happen and a soft fork had
+
+0:14:33.2 --> 0:14:37.4
+already happened at that point.
+
+0:14:37.4 --> 0:14:49.2
+But segregated was a big event, was a soft fork, and what it did was, it did two things
+
+0:14:49.2 --> 0:14:50.2
+at once.
+
+0:14:50.2 --> 0:14:57.4
+So one part of the upgrade was it fixed the Malabilty bug, as it was called.
+
+0:14:57.4 --> 0:15:04.4
+So the Malabilty bug, it's a little bit technical, but it basically meant that transactions on
+
+0:15:04.4 --> 0:15:11.0
+the network as long as they were unconfirmed could sort of be changed in minor ways.
+
+0:15:11.0 --> 0:15:19.1
+But it made the transaction look a bit different, although even though it did the same thing,
+
+0:15:19.1 --> 0:15:21.4
+I could move to save a bit points from the same address
+
+0:15:21.4 --> 0:15:22.2
+to the same address.
+
+0:15:22.2 --> 0:15:25.0
+And nothing, I get changed, but it changed
+
+0:15:25.0 --> 0:15:27.3
+what bit-contransactions look like.
+
+0:15:27.3 --> 0:15:31.5
+And that's very much complicated, more advanced,
+
+0:15:31.5 --> 0:15:34.8
+sort of, transaction structures, like, with, for example,
+
+0:15:34.8 --> 0:15:37.0
+which is used in the Lightning Network,
+
+0:15:38.3 --> 0:15:39.8
+where transaction, unconfirmed,
+
+0:15:39.8 --> 0:15:41.7
+transaction is built on each other.
+
+0:15:41.7 --> 0:15:44.0
+And for that, it's actually very important
+
+0:15:44.0 --> 0:15:46.3
+that a transaction can't be changed,
+
+0:15:46.3 --> 0:15:49.9
+it shouldn't be able to change what it looks like.
+
+0:15:49.9 --> 0:15:52.0
+So the second we're getting witness,
+
+0:15:52.0 --> 0:15:54.2
+fix that and in fixing that,
+
+0:15:54.2 --> 0:15:57.9
+it enables technologies like with lighting that work.
+
+0:15:57.9 --> 0:15:59.8
+At the same time, it also
+
+0:16:00.8 --> 0:16:04.2
+cleverly increased the block size limit a little bit.
+
+0:16:04.2 --> 0:16:08.4
+Well, it about doubled the block size limit.
+
+0:16:08.4 --> 0:16:11.7
+And it did so in a way that it was backwards compatible
+
+0:16:11.7 --> 0:16:12.9
+to older nodes.
+
+0:16:12.9 --> 0:16:17.9
+So even if there are upgraded nodes on the network
+
+0:16:17.9 --> 0:16:19.8
+and non-upgraded nodes on that work,
+
+0:16:19.8 --> 0:16:22.4
+they shall be fully compatible with one
+
+0:16:22.4 --> 0:16:25.9
+each other as part of the same vector by network.
+
+0:16:25.9 --> 0:16:28.3
+So that was a very clever upgrade.
+
+0:16:28.3 --> 0:16:30.8
+It was a very clever way to do that.
+
+0:16:30.8 --> 0:16:32.9
+Before it activated, it became subject
+
+0:16:32.9 --> 0:16:35.4
+to political maneuvering, basically.
+
+0:16:37.2 --> 0:16:40.2
+While the upgrade was segregated with this itself
+
+0:16:40.2 --> 0:16:42.4
+was not very controversial.
+
+0:16:42.4 --> 0:16:49.4
+there were this, especially miners and just this part of the Bitcoin community, one that
+
+0:16:49.4 --> 0:16:58.2
+has a lot of size increase hard for it. So miners were refusing to implement or to activate
+
+0:16:58.2 --> 0:17:03.4
+segregated witness unless there was also a block size increase hard for it. Now in the
+
+0:17:03.4 --> 0:17:09.8
+end a group of companies and miners came together in New York and they made this deal where
+
+0:17:09.8 --> 0:17:14.7
+they would minus react to phase segregated witness and then they would also be blocked
+
+0:17:14.7 --> 0:17:20.9
+at its hardcore and this to shape in the form of BTC1 which was a software fork with Bitcoin
+
+0:17:20.9 --> 0:17:27.8
+core maintained by Jeff Garcik and they had embedded this code where segregated witness
+
+0:17:27.8 --> 0:17:32.6
+would activate and then a little bit later that would be hard for. So, secondary and
+
+0:17:32.6 --> 0:17:40.4
+The winners did activate, but then a whole bunch of Bitcoin users that, first of all,
+
+0:17:40.4 --> 0:17:44.4
+weren't part of the agreement in New York, and second of all, didn't agree with that
+
+0:17:44.4 --> 0:17:48.6
+New York agreement, and these included developers as well.
+
+0:17:48.6 --> 0:17:50.8
+They started to push back against this hard fork.
+
+0:17:50.8 --> 0:17:52.5
+They never signed up for a hard fork.
+
+0:17:52.5 --> 0:17:55.0
+They never once did the hard fork.
+
+0:17:55.0 --> 0:17:59.1
+So that culminated in the no-to-ex movements.
+
+0:17:59.1 --> 0:18:05.5
+And about a week before this talk was going to take place, the people behind it, including
+
+0:18:05.5 --> 0:18:08.8
+JetRars, they can tell other people that were in New York.
+
+0:18:08.8 --> 0:18:10.8
+They bailed on it.
+
+0:18:10.8 --> 0:18:13.1
+They acknowledged there was no consensus for it.
+
+0:18:13.1 --> 0:18:15.2
+And they gave up.
+
+0:18:15.2 --> 0:18:18.6
+Does the average Bitcoin user need to understand this stuff?
+
+0:18:18.6 --> 0:18:23.1
+Well, I think you don't need to actually understand any of it.
+
+0:18:23.1 --> 0:18:24.1
+It's not necessary.
+
+0:18:24.1 --> 0:18:26.0
+It's one of the nice things about Bitcoin.
+
+0:18:26.0 --> 0:18:30.6
+I think it does sort of have this digital property
+
+0:18:30.6 --> 0:18:34.9
+where it just works and you don't actually need
+
+0:18:34.9 --> 0:18:39.4
+to worry about any of this if you don't want to, right?
+
+0:18:39.4 --> 0:18:43.5
+If you own Bitcoin, you're just holding then.
+
+0:18:43.5 --> 0:18:49.5
+It's okay to not think about it for a couple of years and then, you know, your Bitcoin will still be there.
+
+0:18:49.5 --> 0:18:55.9
+You wouldn't have to be engaged with any of the sort of scaling debates for like any of that.
+
+0:18:55.9 --> 0:19:01.5
+You're going to just ignore it in the same way that you can ignore altcoins and in the same way,
+
+0:19:01.5 --> 0:19:06.1
+if you like if you build an application that works on Bitcoin,
+
+0:19:06.1 --> 0:19:09.3
+one of the nice things about Bitcoin is that it's backwards compatible generally,
+
+0:19:09.3 --> 0:19:14.5
+like every upgrade at least for since like the last 13 or so it hasn't been backwards compatible
+
+0:19:14.5 --> 0:19:19.4
+so if you build some kind of application for Bitcoin don't use it for a couple of years and
+
+0:19:19.4 --> 0:19:24.9
+have fired up it should still work everyone everything should still be working fine you know
+
+0:19:24.9 --> 0:19:32.6
+all of this all of these additional forks they well it's very different what it would mean for
+
+0:19:32.6 --> 0:19:38.1
+you if you're a miner you might want to look into this going up because it gives you some extra options
+
+0:19:38.1 --> 0:19:41.8
+like that's something you might be interested in.
+
+0:19:41.8 --> 0:19:44.8
+If you're older, you might want to learn about
+
+0:19:44.8 --> 0:19:47.2
+a different four points that have happened
+
+0:19:47.2 --> 0:19:51.5
+because they're basically free money.
+
+0:19:51.5 --> 0:19:54.0
+They're like gifts of free money for you, right?
+
+0:19:54.0 --> 0:19:57.6
+If you've held Bitcoin for the past three years
+
+0:19:57.6 --> 0:19:59.9
+and haven't touched it, then by now you also have
+
+0:19:59.9 --> 0:20:02.7
+some Bitcoin cash, some Bitcoin SV,
+
+0:20:02.7 --> 0:20:04.3
+which you can't potentially sell.
+
+0:20:04.3 --> 0:20:09.1
+I also like to find other four points, but these are worth a lot less.
+
+0:20:09.1 --> 0:20:15.8
+But if you added all up together, you got like a 6% dividend for something, which is
+
+0:20:15.8 --> 0:20:16.8
+nice.
+
+0:20:16.8 --> 0:20:22.0
+It's mainly informational just people find it interesting, but you don't need to care
+
+0:20:22.0 --> 0:20:23.0
+about any of it.
+
+0:20:23.0 --> 0:20:33.8
+You can use Bitcoin and that's the only thing you need to care about.
+
+0:20:33.8 --> 0:20:38.6
+The Bitcoin Magazine Podcast is a BTC Media Produced Podcast on the Let's Talk Bitcoin
+
+0:20:38.6 --> 0:20:39.6
+Network.
+
+0:20:39.6 --> 0:20:42.8
+Today's episode was produced by myself and Dave.
+
+0:20:42.8 --> 0:20:48.2
+Stories in this episode come from articles written by Bitcoin Magazine staff including Peter Chihuaga,
+
+0:20:48.2 --> 0:20:52.7
+Colin Harper, Jimmy Iki, Land and Manning, and Aaron Van Wierdom.
+
+0:20:52.7 --> 0:20:56.1
+The music provided by Billy Sly from the Crypto Cantina.
+
+0:20:56.1 --> 0:21:01.6
+A very special thanks to our guest Aaron Van Wierdom, and also Satoshi Nakamoto, we are eternally grateful.
+
+0:21:02.2 --> 0:21:07.4
+Visit Bitcoin Magazine dot com for more in-depth news, analysis, and resources about the most
+
+0:21:07.4 --> 0:21:12.9
+successful peer-to-peer currency and make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:21:12.9 --> 0:21:17.2
+You can find more engaging crypto podcast over at letstalkbickcoin.com and you can also
+
+0:21:17.2 --> 0:21:22.1
+follow them on Twitter at the LTB Network for all the latest episodes and news.
+
+0:21:22.1 --> 0:21:26.6
+Be sure to subscribe to the show on Apple Podcast App, Spotify, or wherever else you get your
+
+0:21:26.6 --> 0:21:27.6
+podcast.
+
+0:21:27.6 --> 0:21:30.4
+If you got the time, please leave us a rating and review.
+
+0:21:30.4 --> 0:21:33.5
+It really helps us to improve the show and reach new listeners.
+
+0:21:33.5 --> 0:21:35.2
+Thanks for tuning in guys, we'll see you next time.

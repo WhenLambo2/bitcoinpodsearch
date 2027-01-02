@@ -1,0 +1,1286 @@
+0:00:06.1 --> 0:00:10.7
+Greetings. Welcome to the Bitcoin Magazine podcast. I'm Dave and I'm Graham.
+
+0:00:10.7 --> 0:00:15.9
+Today we're talking with Max Caden, CEO of HODL HODL, a peer-to-peer Bitcoin exchange
+
+0:00:15.9 --> 0:00:17.5
+that doesn't hold funds.
+
+0:00:17.5 --> 0:00:19.9
+But first, let's take a quick look at the news.
+
+0:00:19.9 --> 0:00:28.7
+The peer-to-peer Bitcoin marketplace Paxful is looking to expand adoption in Latin America.
+
+0:00:28.7 --> 0:00:32.5
+Teaming up with Mexico-based money conversion service AirtiM.
+
+0:00:32.5 --> 0:00:37.9
+Through the partnership, the two will allow users to buy and sell BTC from their Paxful accounts
+
+0:00:37.9 --> 0:00:40.4
+and use air TMs payment methods.
+
+0:00:40.4 --> 0:00:45.3
+The partners say they hope to introduce Bitcoin to 300,000 new customers in the region,
+
+0:00:45.3 --> 0:00:50.6
+including places like Venezuela, where Bitcoin can offer a powerful alternative to the available
+
+0:00:50.6 --> 0:00:56.6
+fiat currency. But not all the recent news around peer-to-peer Bitcoin transactions has been positive.
+
+0:00:56.6 --> 0:01:00.5
+One of the largest exchanges in the world, LocalBitcoins, may not be considered
+
+0:01:00.5 --> 0:01:04.5
+peer-to-peer as previously thought. Speaking of LocalBitcoins,
+
+0:01:04.5 --> 0:01:08.1
+They've ran into several legal difficulties over the last several months.
+
+0:01:08.1 --> 0:01:12.8
+Most recently, a US citizen has been sentenced to fines and prison time for running unlicensed
+
+0:01:12.8 --> 0:01:18.1
+exchange services on local bitcoins. This marks a continued uptrend from the US federal authorities
+
+0:01:18.1 --> 0:01:23.1
+and prosecuting bitcoin traders. In April, the DOJ sentenced another trader to prison time in an
+
+0:01:23.1 --> 0:01:29.4
+$800,000 fine for similar charges. In both cases, LocalBitcoins.com was mentioned by the DOJ as the
+
+0:01:29.4 --> 0:01:33.2
+the mechanism used by both defendants to advertise their service.
+
+0:01:33.2 --> 0:01:37.9
+At the end of May, the exchange withdrew all services from Iran to comply with U.S. sanctions.
+
+0:01:37.9 --> 0:01:41.5
+And at the beginning of June, several users have reported that local Bitcoins no longer
+
+0:01:41.5 --> 0:01:43.3
+allows anonymous transactions.
+
+0:01:43.3 --> 0:01:48.7
+A report published by the CME Group shows that last month was their Bitcoin futures
+
+0:01:48.7 --> 0:01:53.1
+products most successful month since it launched in 2017.
+
+0:01:53.1 --> 0:02:00.3
+The report shows that the average daily volume was up 36% since April and 250% year over year.
+
+0:02:00.3 --> 0:02:04.5
+In total, 223 new trading accounts were added in May.
+
+0:02:04.5 --> 0:02:08.6
+CME's report is one more sign that legacy investors are easing into crypto.
+
+0:02:08.6 --> 0:02:12.9
+In addition to Fidelity's digital asset platform, which launched in March and
+
+0:02:12.9 --> 0:02:17.6
+ICE's Bitcoin futures platform back, which will test in July, NASDAQ and
+
+0:02:17.6 --> 0:02:22.0
+the crypto data provider Crypto Compare have partnered to release a cryptocurrency
+
+0:02:22.0 --> 0:02:24.8
+pricing product for institutional investors.
+
+0:02:24.8 --> 0:02:27.8
+So, big banks are coming.
+
+0:02:27.8 --> 0:02:30.6
+In a feature roundup from Bitcoin Magazine's Colin Harper,
+
+0:02:30.6 --> 0:02:33.9
+a picture of Bitcoin's gradually increasing usability emerged.
+
+0:02:33.9 --> 0:02:36.8
+In it, he highlights some of the applications, services,
+
+0:02:36.8 --> 0:02:38.8
+and pieces of hardware that are now available
+
+0:02:38.8 --> 0:02:42.2
+to let users more easily participate in the Bitcoin network.
+
+0:02:42.2 --> 0:02:44.0
+Included in the roundup were hardware wallets
+
+0:02:44.0 --> 0:02:45.5
+from Ledger and Trezor,
+
+0:02:45.5 --> 0:02:47.4
+Cosses Precinct Bitcoin Nodes,
+
+0:02:47.4 --> 0:02:49.0
+Coin Tumbling Service Coin Join,
+
+0:02:49.0 --> 0:02:58.2
+and the BTC Rewards Service, Lolly.
+
+0:02:58.2 --> 0:03:04.6
+If you followed some of the recent news around cryptocurrency exchanges, you might have noticed that the peer-to-peer Bitcoin exchange,
+
+0:03:04.6 --> 0:03:09.3
+local Bitcoins, has had a wide array of legal difficulties over the last several months.
+
+0:03:09.3 --> 0:03:15.3
+Breaking from its tradition for privacy, the peer-to-peer exchange has mandated customers to follow KYC standards.
+
+0:03:15.3 --> 0:03:20.4
+In late May, local Bitcoins announced it was completely withdrawing its services from Iran.
+
+0:03:20.4 --> 0:03:25.4
+And with recent scrutiny and prosecution of unlicensed cryptocurrency exchanges by US authorities,
+
+0:03:25.4 --> 0:03:29.0
+A business model pivot or withdrawal for US customers seems imminent for local
+
+0:03:29.0 --> 0:03:29.6
+bitcoins.
+
+0:03:30.0 --> 0:03:33.8
+With these changes in mind, many Bitcoin users are speculating over what
+
+0:03:33.8 --> 0:03:37.3
+alternatives they have for peer to peer cryptocurrency markets.
+
+0:03:37.6 --> 0:03:41.2
+To understand the current regulatory atmosphere and opportunity for peer to
+
+0:03:41.2 --> 0:03:45.0
+peer exchanges, we sat down with Max Caden, CEO of Hotal Hotal.
+
+0:03:51.5 --> 0:03:52.1
+Hey, Max.
+
+0:03:52.1 --> 0:03:53.1
+Thanks for coming on the show.
+
+0:03:53.6 --> 0:03:54.6
+Thanks for having me.
+
+0:03:54.9 --> 0:03:57.2
+Uh, it's a pleasure to start off.
+
+0:03:57.2 --> 0:03:58.5
+Can you tell us about Hotal Hotal?
+
+0:03:59.1 --> 0:03:59.8
+How does it work?
+
+0:03:59.8 --> 0:04:04.8
+We are peer-to-peer non-custodial exchange.
+
+0:04:04.8 --> 0:04:08.8
+To be, to explain in like more easier way,
+
+0:04:08.8 --> 0:04:12.8
+we're in between local Bitcoins and BISC.
+
+0:04:12.8 --> 0:04:16.8
+In that sense that we are web-based as local Bitcoins,
+
+0:04:16.8 --> 0:04:21.8
+but we have non-custodial traits
+
+0:04:21.8 --> 0:04:27.8
+and we have non-custodial infrastructure built in huddle huddle.
+
+0:04:27.8 --> 0:04:32.8
+So in that sense, we don't call any funds, North Crypto, North fiat.
+
+0:04:33.3 --> 0:04:40.4
+Instead, and that's the main difference for HODL HODL from our main competitors, such as
+
+0:04:40.4 --> 0:04:47.0
+local Bitcoins or PEXFOL, each time the trade happening between buyer and seller, we create
+
+0:04:47.0 --> 0:04:52.9
+a unique multi-signature address on the Bitcoin blockchain with three signatures, where one
+
+0:04:52.9 --> 0:04:58.3
+signature goes to the seller, one signature goes to the buyer, and one signature goes
+
+0:04:58.3 --> 0:05:06.2
+to the huddle huddle in case of dispute. And to release those funds from the escrow, you need
+
+0:05:06.2 --> 0:05:15.7
+actual two futures. So you need to reach a consensus. So there's like a game free behind that because
+
+0:05:15.7 --> 0:05:24.6
+you need to reach a consensus. And also when the seller deposits Bitcoins into that escrow,
+
+0:05:24.6 --> 0:05:32.1
+he won't be able to return them back if he for example already receives the fiat from the buyer
+
+0:05:32.1 --> 0:05:41.2
+and on the other hand the buyer won't be able to get those coins without sending fiat. So you need
+
+0:05:41.2 --> 0:05:45.9
+to send fiat, you need to receive the confirmation and then both of the parties involved in that
+
+0:05:45.9 --> 0:05:50.4
+contract seller and the buyer they signed the release transaction and funds are
+
+0:05:50.4 --> 0:05:56.1
+walk it out to a wallet of the buyer. So basically all trades on
+
+0:05:56.1 --> 0:06:01.5
+hodlhodlhodl happens through multi-signature addresses or through Bitcoin
+
+0:06:01.5 --> 0:06:07.6
+based smart contracts as you prefer to name it. So the responsibility of every
+
+0:06:07.6 --> 0:06:12.6
+transaction falls on the user? Of course there's a responsibility on the
+
+0:06:12.6 --> 0:06:18.6
+traders. So before you start we always ask you to provide a proper wallet
+
+0:06:18.6 --> 0:06:25.2
+where the coins should be deposited out of escrow, they should be returned out of escrow.
+
+0:06:25.2 --> 0:06:34.9
+If, for example, you didn't receive the fiat. So in that case, we rely on our traders or our
+
+0:06:34.9 --> 0:06:44.6
+consumers because, you know, as we say in Bitcoin, we provide you tools to be your own bank, but nobody
+
+0:06:44.6 --> 0:06:49.6
+told you that being your own bank is easy. You need to do your own research, you need to educate
+
+0:06:49.6 --> 0:06:57.1
+yourself and we provide tons of educational materials on huddle huddle, screencast, guides,
+
+0:06:58.7 --> 0:07:07.3
+Bitcoin quiz, whatever. So before you trade and we actually have a really like solid UI
+
+0:07:07.3 --> 0:07:16.8
+you eat. So it's easy to use us. It's easy to understand. There's like hints always hidden. So you can read what
+
+0:07:16.8 --> 0:07:23.4
+these lines mean, what this means, what is requested from you. So basically we always provide you with
+
+0:07:23.4 --> 0:07:30.6
+support and help. So it's easy to use us. Actually, a lot of people using hodlofol, they don't understand
+
+0:07:30.6 --> 0:07:34.6
+but they're not trading through our centralized storage,
+
+0:07:34.6 --> 0:07:36.6
+which we don't have.
+
+0:07:36.6 --> 0:07:42.4
+They're just trading through this multi-signature escrow accounts.
+
+0:07:42.4 --> 0:07:46.1
+So, hodl-hodl is run by you and your team.
+
+0:07:46.1 --> 0:07:48.5
+So what's the difference between your exchange
+
+0:07:48.5 --> 0:07:51.3
+and some of the other more decentralized ones?
+
+0:07:51.3 --> 0:07:56.4
+We are sort of mixed between centralized and decentralized.
+
+0:07:56.4 --> 0:08:00.6
+You might consider that having a team behind the project
+
+0:08:00.6 --> 0:08:09.3
+CEO, CTO, and managers is part of the centralized history.
+
+0:08:09.3 --> 0:08:14.8
+Or part of the centralized characteristics
+
+0:08:14.8 --> 0:08:19.0
+of the project.
+
+0:08:19.0 --> 0:08:21.5
+But to be honest, I think that the main thing,
+
+0:08:21.5 --> 0:08:25.2
+why we believe that we are not purely decentralized
+
+0:08:25.2 --> 0:08:27.0
+is that we have a server.
+
+0:08:27.0 --> 0:08:29.5
+So we are web-based.
+
+0:08:29.5 --> 0:08:37.4
+That means that at some point, of course, as we see in Russia with local Bitcoins,
+
+0:08:38.3 --> 0:08:43.4
+Russian official authorities restricted local Bitcoins, but there still are people
+
+0:08:43.4 --> 0:08:48.0
+are using through VPN and poor and all other stuff using local Bitcoins.
+
+0:08:48.7 --> 0:08:55.6
+I think we're centralizing that way that we're web-based, because if you compare with purely
+
+0:08:55.6 --> 0:09:02.4
+decentralized exchange which is BISC. It's a software so you download it on your
+
+0:09:02.4 --> 0:09:07.6
+machine and you work from your machine so the software cannot be shut down but
+
+0:09:07.6 --> 0:09:12.5
+to be honest even in decentralized projects there's always a lead team
+
+0:09:12.5 --> 0:09:20.7
+behind any project so it's I think it's in in my opinion it's nonsense to believe
+
+0:09:20.7 --> 0:09:23.5
+that there's no
+
+0:09:22.1 --> 0:09:33.9
+people or team of developers or team of decision makers within any even decentralized project
+
+0:09:33.9 --> 0:09:37.3
+or the project that claims that it's decentralized.
+
+0:09:37.3 --> 0:09:43.3
+Because you always need, there are people who are making decisions or at least proposing
+
+0:09:43.3 --> 0:09:44.3
+something.
+
+0:09:44.3 --> 0:09:48.9
+I think that the only decentralized thing out there is BTC itself.
+
+0:09:48.9 --> 0:09:51.7
+So Bitcoin is decentralized.
+
+0:09:51.7 --> 0:09:57.1
+But if we speak about the project development doubt that it will be able at some point.
+
+0:09:57.1 --> 0:10:02.7
+Local bitcoins is pulled out of Iran and HODL HODL recently announced that they would welcome
+
+0:10:02.7 --> 0:10:08.8
+those Iranian traders with far-sea translation and a discounted exchange rate.
+
+0:10:08.8 --> 0:10:13.6
+Did your team foresee this happening or was it more of a reactionary measure?
+
+0:10:13.6 --> 0:10:21.0
+Well, actually, we expected one of the reasons why we started HODL HODL that we understood
+
+0:10:21.0 --> 0:10:26.2
+that due to the fact that on local Bitcoins you trade through their wallets,
+
+0:10:26.2 --> 0:10:32.5
+so basically they process your crypto, we expected that at some point they will be forced to
+
+0:10:32.5 --> 0:10:37.3
+imply KOSCML and their users and this will lead to some consequences.
+
+0:10:37.3 --> 0:10:43.7
+In terms of your opinions, no, we didn't expect that, although we have a first-seat translation
+
+0:10:43.7 --> 0:10:45.9
+already for a month or even more.
+
+0:10:45.9 --> 0:10:50.3
+But it was added like just one of the languages that we have.
+
+0:10:50.3 --> 0:10:52.6
+We have Prussian, for example, we have
+
+0:10:54.6 --> 0:10:57.6
+style language, we have Japanese language and alcohol,
+
+0:10:57.6 --> 0:10:58.9
+just one of the languages.
+
+0:10:58.9 --> 0:11:01.4
+So we didn't expect that they will shut down
+
+0:11:01.4 --> 0:11:02.7
+the service for Iranians.
+
+0:11:04.7 --> 0:11:08.2
+As to like regarding the Iran,
+
+0:11:08.2 --> 0:11:10.2
+and this case with local Bitcoins,
+
+0:11:10.2 --> 0:11:12.5
+what we wanted always to point out that
+
+0:11:13.3 --> 0:11:16.3
+we actually would like to serve the regular people,
+
+0:11:16.3 --> 0:11:18.3
+not governments or institutions.
+
+0:11:18.3 --> 0:11:23.3
+and Iranians are very interested in Bitcoin and curious and willing to learn more about
+
+0:11:23.3 --> 0:11:30.8
+their deserved, in our opinion, they deserve quality in non-custodial and safe services
+
+0:11:30.8 --> 0:11:32.3
+like ours.
+
+0:11:32.3 --> 0:11:39.7
+Also, so far we believe that we are strictly within the framework of law in all of the countries
+
+0:11:39.7 --> 0:11:41.8
+we are operating in.
+
+0:11:41.8 --> 0:11:48.8
+So our main goal with Haudel Haudel initially was to help people in countries such as Iran
+
+0:11:48.8 --> 0:11:50.7
+or Vinny Sohalla.
+
+0:11:50.7 --> 0:11:57.1
+Well you name it to achieve more individual freedom by being able to use Bitcoin.
+
+0:11:57.1 --> 0:12:05.2
+So we didn't expect that but we reacted quite I think quite successfully to that story.
+
+0:12:05.2 --> 0:12:12.7
+So yeah, and I think so far it went well.
+
+0:12:12.7 --> 0:12:16.7
+Do you know much about the Bitcoin landscape in Iran?
+
+0:12:16.7 --> 0:12:23.9
+We actually have the person who was translating on Haudel Haudel to Farsi language or to Persian
+
+0:12:23.9 --> 0:12:27.3
+language.
+
+0:12:27.3 --> 0:12:31.0
+He was advising us to some extent.
+
+0:12:31.0 --> 0:12:34.7
+So we are not familiar with that.
+
+0:12:34.7 --> 0:12:43.1
+And to be honest, we still yet to see any traits happening on HoloHodel with Iran.
+
+0:12:43.1 --> 0:12:47.1
+But we are going to learn that.
+
+0:12:47.1 --> 0:12:51.9
+Where do you see them as viable use cases for Bitcoin in places like Iran?
+
+0:12:51.9 --> 0:12:59.2
+I think that there are many use cases for Bitcoin, but now unfortunately, to say at
+
+0:12:59.2 --> 0:13:05.6
+At least we see that in some countries, actually, the main use case of Bitcoin is survival.
+
+0:13:05.6 --> 0:13:12.1
+If you will see it when you sell the use case of Bitcoin in Israel, it's basically providing
+
+0:13:12.1 --> 0:13:19.3
+tools for people to survive, where you have government-printed currency, which is inflating
+
+0:13:19.3 --> 0:13:23.0
+at the rate like several thousands per year.
+
+0:13:23.0 --> 0:13:25.0
+On the other hand, you have Bitcoin.
+
+0:13:25.0 --> 0:13:27.7
+Basically, it's only tool to survive.
+
+0:13:27.7 --> 0:13:36.4
+So I think that apart of saying this regular stuff, like providing financial freedom,
+
+0:13:36.4 --> 0:13:46.0
+etc., etc., I think the use case is to bank on bank and to help people in maybe less developed
+
+0:13:46.0 --> 0:13:55.7
+countries to like catch the wave of new financial phenomenon or new financial revolution that
+
+0:13:55.7 --> 0:13:57.6
+Bitcoin provides.
+
+0:13:57.6 --> 0:14:04.6
+So I think that's the use case of Bitcoin, becoming the global currency for anyone.
+
+0:14:04.8 --> 0:14:10.7
+How do you see Bitcoin regulations shaping up in Iran and other countries with heavy sanctions?
+
+0:14:12.2 --> 0:14:14.2
+I don't know to be honest
+
+0:14:14.9 --> 0:14:21.8
+Because you know well, there's I will give you an example of Russia the market that we're familiar more with
+
+0:14:24.3 --> 0:14:28.8
+Russia is under sanctions already like for how much for three four years
+
+0:14:30.4 --> 0:14:31.8
+and
+
+0:14:31.8 --> 0:14:38.4
+It would be logical to embrace Bitcoin more crypto in general because it will help you to avoid
+
+0:14:39.7 --> 0:14:41.7
+sanctions yet
+
+0:14:42.0 --> 0:14:49.1
+There are only about to introduce a proper regulation and we don't know what will be the regulation crypto regulation in Russia
+
+0:14:49.1 --> 0:14:56.4
+We just can like guess what it will be positive or whether it will be negative etc etc. So I
+
+0:14:57.2 --> 0:14:59.0
+think it's
+
+0:14:59.0 --> 0:15:03.1
+up to government of that country to decide but as I mentioned previously
+
+0:15:03.9 --> 0:15:05.3
+Bitcoin and
+
+0:15:05.3 --> 0:15:10.8
+Haudel Haudel goal is to serve regular people not governments or or not institutions
+
+0:15:11.4 --> 0:15:12.6
+so
+
+0:15:12.6 --> 0:15:14.6
+I don't know
+
+0:15:14.6 --> 0:15:17.2
+I hope that there will be more and more
+
+0:15:17.6 --> 0:15:22.7
+Governments that will actually embrace Bitcoin and will understand the value proposition of Bitcoin
+
+0:15:23.2 --> 0:15:25.2
+But we will see
+
+0:15:25.2 --> 0:15:30.7
+So, I'm thinking of the new international standards for exchanges that will soon come
+
+0:15:30.7 --> 0:15:33.2
+out from the Financial Action Task Force.
+
+0:15:33.2 --> 0:15:37.5
+What would tighter regulatory requirements mean for HODL HODL?
+
+0:15:37.5 --> 0:15:46.4
+Well, for example, we don't operate in the US.
+
+0:15:46.4 --> 0:15:48.8
+We can touch on this later.
+
+0:15:48.8 --> 0:15:56.2
+But it's actually worth looking at the latest ACC or Security Exchange Commission regulation
+
+0:15:56.2 --> 0:16:03.6
+that actually categorized non-custodial wallet providers, which we can be and which we are
+
+0:16:03.6 --> 0:16:09.8
+as huddle huddle, as exempt from money transmittal license and regulations.
+
+0:16:09.8 --> 0:16:16.5
+So we are actually non-custodial service by design and it is impossible for us to send
+
+0:16:16.5 --> 0:16:21.5
+the Bitcoins locked in escrow by our users anywhere, because the users hold the private
+
+0:16:21.5 --> 0:16:27.4
+key necessary to sign transaction, as I mentioned and as I described previously. We don't consider
+
+0:16:27.4 --> 0:16:37.6
+ourself a centralized exchange. Again, we might be considered a centralized service with decentralized
+
+0:16:37.6 --> 0:16:44.7
+storage. So we don't touch crypto, we don't process it, we don't have any wallets, we don't
+
+0:16:44.7 --> 0:16:51.4
+take crypto from Alice and send it to Bob. We don't do that. They work
+
+0:16:51.4 --> 0:16:57.9
+peer to peer purely. So for us, regulations that implies on the centralized
+
+0:16:57.9 --> 0:17:02.1
+exchanges is a regulation that basically implies on the centralized exchanges
+
+0:17:02.1 --> 0:17:08.7
+with those because we don't we aren't we aren't a centralized exchange. We
+
+0:17:08.7 --> 0:17:12.9
+are exchange which with the centralized storage peer to peer non
+
+0:17:12.9 --> 0:17:15.9
+So I don't know how it will work out.
+
+0:17:15.9 --> 0:17:25.9
+Maybe it will create a flow of customers from centralized services to decentralized services.
+
+0:17:25.9 --> 0:17:26.9
+Who knows?
+
+0:17:26.9 --> 0:17:33.9
+But there's a huge difference between centralized exchanges and decentralized exchanges.
+
+0:17:33.9 --> 0:17:42.4
+sense that centralized exchanges are used mostly by day traders who require the frequency of trading.
+
+0:17:43.2 --> 0:17:51.4
+While decentralized options are mostly used by either these are OTC traders who trade large
+
+0:17:51.4 --> 0:17:58.3
+volumes and if you are decentralized exchanges secure enough that they will use your escrow services
+
+0:17:58.3 --> 0:18:06.3
+Or is people who are just willing to acquire one BTC or like fraction of BTC or they want to sell
+
+0:18:06.3 --> 0:18:14.5
+without any additional like burden and without sending any additional to like third party?
+
+0:18:15.4 --> 0:18:21.3
+Because the hodohodo doesn't hold users wallets. Does it also mitigate some of the risk in large-scale
+
+0:18:21.3 --> 0:18:27.6
+hacks? Yeah, because we don't hold any fonts and again as I mentioned we each
+
+0:18:27.6 --> 0:18:34.4
+time the trades open, we just create a multi-sick address on the public Bitcoin blockchain.
+
+0:18:35.8 --> 0:18:42.4
+So if we are even if all of those hack, the hacker will be able to get only one key out of three.
+
+0:18:42.4 --> 0:18:48.6
+And to release coins from escrow, usually there are like many escrow because many trades are
+
+0:18:48.6 --> 0:18:57.4
+happening in the same time.
+
+0:18:50.5 --> 0:18:56.9
+So you need two keys actually to each escrow, two unique keys to each escrow,
+
+0:18:56.9 --> 0:19:02.4
+not like two keys that open up all the escrow accounts.
+
+0:19:02.4 --> 0:19:08.1
+So in that sense, why Holo Holo is quite popular among all two-seat traders?
+
+0:19:08.1 --> 0:19:12.8
+Because in these trades we serve as an escrow agent,
+
+0:19:12.8 --> 0:19:17.1
+so they use our technical solution to trade because they believe that
+
+0:19:17.1 --> 0:19:23.9
+this technical solution provides better security as they will trade with any third party and
+
+0:19:23.9 --> 0:19:34.0
+they must deposit a huge amount of BTC and trust some kind of third party without even knowing
+
+0:19:34.0 --> 0:19:38.8
+their security procedures or all that stuff. So in that case, you just straight through the
+
+0:19:38.8 --> 0:19:44.7
+multi-sick escrow address. The system is built in that way that you don't need to trust us or you
+
+0:19:44.7 --> 0:19:47.3
+you don't need to trust your peer.
+
+0:19:47.3 --> 0:19:52.2
+Use as deposit these coins and you wait for fiat payment
+
+0:19:52.2 --> 0:19:55.0
+to arrive to your banking account or any account
+
+0:19:55.0 --> 0:20:02.0
+that you provide within the payment method that you choose.
+
+0:20:02.0 --> 0:20:04.2
+Back to the reason why I can't actually use total,
+
+0:20:04.2 --> 0:20:04.8
+total.
+
+0:20:04.8 --> 0:20:06.8
+Why aren't you guys in the US?
+
+0:20:06.8 --> 0:20:09.8
+For us, it's legal risk to operate within US.
+
+0:20:09.8 --> 0:20:13.5
+Although, as I mentioned, the latest regulation
+
+0:20:13.5 --> 0:20:20.4
+from Security Exchange Commission stated that all non-custodial wallet providers are exempt
+
+0:20:20.4 --> 0:20:28.2
+from money transfer and license and regulation. But at the moment we actually open up our testnet
+
+0:20:28.2 --> 0:20:37.4
+for US citizens and people with US IPIs. So you can go to the testnet of HODL HODL,
+
+0:20:37.4 --> 0:20:42.4
+especially on our lightning power testnet and try.
+
+0:20:42.9 --> 0:20:47.4
+And we're actually considering of returning back to US.
+
+0:20:47.4 --> 0:20:50.9
+And now we're discussing this
+
+0:20:50.9 --> 0:20:54.0
+with the team of legal experts,
+
+0:20:54.0 --> 0:20:56.7
+because the funny thing is that although
+
+0:20:56.7 --> 0:20:59.3
+where you won't be able to use HODL HODL,
+
+0:20:59.3 --> 0:21:02.2
+you can still enter the website
+
+0:21:02.2 --> 0:21:04.5
+and you can still check it out.
+
+0:21:04.5 --> 0:21:09.5
+And the most popular country that visited Hado Hado
+
+0:21:12.1 --> 0:21:15.7
+during the course of our project is actually US.
+
+0:21:15.7 --> 0:21:19.1
+So we see like 30, 25, 30% of visitors
+
+0:21:19.1 --> 0:21:21.7
+are coming from US to Hado Hado.
+
+0:21:21.7 --> 0:21:25.5
+So, and Brent is well recognized
+
+0:21:25.5 --> 0:21:27.6
+within US scripture community as well.
+
+0:21:27.6 --> 0:21:32.8
+So we are considering to return to US
+
+0:21:34.5 --> 0:21:41.3
+maybe with some other interesting developments that will allow us to mitigate the risks,
+
+0:21:41.3 --> 0:21:43.3
+the legal risks.
+
+0:21:43.3 --> 0:21:55.4
+And so, yeah, we hope that we will have some good news for our US followers, US-based followers,
+
+0:21:55.4 --> 0:21:58.9
+and people that like us in upcoming months.
+
+0:21:58.9 --> 0:22:04.1
+At the beginning of May, HODL-HODL launch Lightning Network enabled payments on its testnet.
+
+0:22:04.1 --> 0:22:06.1
+When is that gonna be live for users?
+
+0:22:06.1 --> 0:22:08.8
+So it's third of June, we will launch
+
+0:22:08.8 --> 0:22:11.6
+lightning powered trades on mainnet.
+
+0:22:11.6 --> 0:22:16.0
+So you will like not you because you are based in your house.
+
+0:22:17.8 --> 0:22:21.8
+All other people will be able to start trading
+
+0:22:23.2 --> 0:22:24.9
+through lightning on hold of hold of.
+
+0:22:24.9 --> 0:22:26.5
+Why we did that?
+
+0:22:26.5 --> 0:22:31.5
+Because we really believe in potential of this technology
+
+0:22:31.5 --> 0:22:36.5
+first of all, and we want to provide our customers,
+
+0:22:37.5 --> 0:22:40.0
+not only with secure peer-to-peer traits,
+
+0:22:40.0 --> 0:22:43.3
+but also with fast and cheap peer-to-peer traits.
+
+0:22:43.3 --> 0:22:45.9
+So lightning will allow us to do that.
+
+0:22:45.9 --> 0:22:48.3
+So we will have, like from third of June,
+
+0:22:48.3 --> 0:22:51.9
+we will have two modes on Holo Holo.
+
+0:22:51.9 --> 0:22:54.3
+One will be like the regular mode,
+
+0:22:55.1 --> 0:22:58.5
+trading through multi-signature addresses.
+
+0:22:58.5 --> 0:23:00.8
+And another one will be lightning mode,
+
+0:23:00.8 --> 0:23:06.4
+where you will be able to trade from your lightning wallet and receive coins to your
+
+0:23:06.4 --> 0:23:08.4
+all-in-lighting wallet.
+
+0:23:08.4 --> 0:23:13.6
+Because the Lightning Network is so new, I've heard people comment on how it could have liquidity
+
+0:23:13.6 --> 0:23:15.8
+problems right out of the gate.
+
+0:23:15.8 --> 0:23:19.7
+Since you're the first peer-to-peer exchange enabling lightning payments, could you sort
+
+0:23:19.7 --> 0:23:22.7
+of explain potential liquidity problems?
+
+0:23:22.8 --> 0:23:31.9
+Well, as this technology is quite young and even lighting developers, they say that you shouldn't risk
+
+0:23:33.0 --> 0:23:35.0
+with big amounts. So
+
+0:23:35.8 --> 0:23:41.3
+there will be like and lightning to be honest is yet to become consumer-friendly.
+
+0:23:42.8 --> 0:23:50.0
+Well crypto is yet to become consumer-friendly in general and lightning especially is yet to become. It's a powerful
+
+0:23:50.0 --> 0:23:56.9
+powerful technology, but it's still like developing. Not only in terms of security and only in terms of
+
+0:23:58.1 --> 0:24:03.5
+like adoption within the crypto community, but also in terms of providing a proper UI
+
+0:24:03.5 --> 0:24:11.4
+UX for the general customers. So in that sense, the liquidity will be
+
+0:24:12.5 --> 0:24:16.4
+yet will be a problem because it will be most probably it will be,
+
+0:24:16.4 --> 0:24:23.4
+lighting will be used by the crypto community and by even not by everyone
+
+0:24:23.4 --> 0:24:30.1
+within the crypto community yet because we see that it needs some time
+
+0:24:30.1 --> 0:24:37.2
+to actually launch properly and to start working properly. As for liquidity
+
+0:24:37.2 --> 0:24:42.2
+problems for any peer-to-peer exchange, well of course there's a problem with
+
+0:24:42.2 --> 0:24:46.2
+liquidity for basically a lot of peer-to-peer exchanges.
+
+0:24:46.2 --> 0:24:48.5
+And for Hado Hado, it's always been a problem.
+
+0:24:48.5 --> 0:24:50.9
+Why? Because we are still quite young.
+
+0:24:50.9 --> 0:24:54.0
+We launched in February 2018.
+
+0:24:54.0 --> 0:25:00.2
+So it's like one year and three months since our launch.
+
+0:25:00.2 --> 0:25:05.3
+And we didn't invest anything in marketing,
+
+0:25:05.3 --> 0:25:09.4
+because we truly believe that if your product is a proper
+
+0:25:09.4 --> 0:25:16.6
+product than most in most use cases you will be well known, you will be respected and people
+
+0:25:16.6 --> 0:25:23.0
+will come by recommendation or by word of mouth to your platform. And we actually see
+
+0:25:23.0 --> 0:25:30.8
+that after one year of hard work we see that now amount of users and boarding with HODL
+
+0:25:30.8 --> 0:25:39.3
+HODL is actually increasing quite significantly. So now for any peer-to-peer exchange liquidity
+
+0:25:39.3 --> 0:25:44.8
+is a problem. Because if you have a centralized exchange, you can basically find an investor
+
+0:25:44.8 --> 0:25:52.1
+who will fund your liquidity pool within this exchange. And if you have a peer-to-peer exchange,
+
+0:25:52.1 --> 0:26:00.7
+you need to find enormous amount of sellers and match them with enormous amount of buyers
+
+0:26:00.7 --> 0:26:03.3
+from the other sites, which is hard.
+
+0:26:03.3 --> 0:26:06.0
+Max, how did you even get into Bitcoin?
+
+0:26:06.0 --> 0:26:13.0
+I was actually working in private banking as a wealth manager.
+
+0:26:13.0 --> 0:26:17.0
+So I'm like for 10 years ahead of career in banking.
+
+0:26:17.0 --> 0:26:23.0
+I've been introduced to Bitcoin by one of my clients in 2013.
+
+0:26:23.0 --> 0:26:28.0
+And at that point, I actually thought that the guy was literally crazy
+
+0:26:28.0 --> 0:26:32.0
+because he was like saying that in a few years
+
+0:26:32.0 --> 0:26:39.4
+that there will be no need for any middleman that will be able to send like millions of money
+
+0:26:40.3 --> 0:26:48.4
+to my friends in Brazil or anywhere in the world without paying any enormous fees without going
+
+0:26:48.4 --> 0:26:55.0
+through the any-can we see ML procedures and without like without any burden that it might
+
+0:26:55.0 --> 0:27:03.6
+arrive in a few days, not just the same day. So I thought, well, it's funny, but he's not serious
+
+0:27:03.6 --> 0:27:12.1
+about that. But at that point, I started to research the topic. And actually, in 2015, he invited me to
+
+0:27:12.1 --> 0:27:23.6
+join his team, his project, which was a Bitcoin project. And yeah, since 2015, I'm in crypto.
+
+0:27:23.6 --> 0:27:43.6
+And actually one of the reasons was not only his invitation, but also at some point, seeing in my office in the bank, I understood that there's actually, might be a possibility that there will be no need for a middleman in the future.
+
+0:27:43.6 --> 0:27:51.0
+So I thought what I'm doing here, because I'm the middleman.
+
+0:27:51.0 --> 0:27:53.3
+And so I'm...
+
+0:27:54.1 --> 0:27:58.3
+Went out of the banks and joined the crypto
+
+0:27:58.8 --> 0:28:02.8
+Okay, tell us about the prediction product you guys are launching so
+
+0:28:04.0 --> 0:28:06.1
+We're kind of making announcement here
+
+0:28:08.3 --> 0:28:13.3
+So the prediction is basically a non-custodial Bitcoin peer-to-peer prediction market
+
+0:28:13.3 --> 0:28:17.9
+So again, we use the same technology that we use within hodlodl
+
+0:28:18.8 --> 0:28:20.8
+multi signature escrow addresses
+
+0:28:20.8 --> 0:28:29.2
+So you will be able to come to our prediction market, you will be able to create prediction.
+
+0:28:29.2 --> 0:28:38.2
+Let's say you will create a prediction that price of Bitcoin on 1 June on Coinbase exchange
+
+0:28:38.2 --> 0:28:45.4
+at 10am Pacific time will be higher than 10,000.
+
+0:28:45.4 --> 0:28:49.3
+You will publish this offer or this prediction on our platform.
+
+0:28:49.3 --> 0:28:54.5
+For example, me, I will go to that platform. I will see your prediction and I will disagree with that
+
+0:28:55.3 --> 0:28:56.4
+and
+
+0:28:56.4 --> 0:29:06.4
+Each one of us will lock in the amount of BTC that is requested by original offers. So you would say I I can literally like
+
+0:29:07.3 --> 0:29:09.3
+bet
+
+0:29:09.7 --> 0:29:15.5
+0.5 BTC on that prediction and I will say okay, I will make the same
+
+0:29:15.5 --> 0:29:22.3
+the same amount of BTC will put in that contract and we will see who is right
+
+0:29:22.3 --> 0:29:27.2
+who's wrong and that first of June when we will see the price where there is
+
+0:29:27.2 --> 0:29:34.5
+bigger than 10,000 on Coinbase or it's slower than 10,000 the winner will take
+
+0:29:34.5 --> 0:29:39.5
+it all. How's it different from Auger? Well first of all we are based on Bitcoin
+
+0:29:39.5 --> 0:29:44.3
+that's the first one that's taking one of the core differences.
+
+0:29:44.3 --> 0:29:51.6
+Yeah. Second of all, we don't have, we don't try to decentralize oracles, what Algore is trying to do.
+
+0:29:52.2 --> 0:30:01.5
+So we will still have a multi-signature escrow where you will deposit BTC, I will deposit BTC,
+
+0:30:01.5 --> 0:30:08.5
+and each one of us will have a key to this escrow and of course, prediction platform,
+
+0:30:08.5 --> 0:30:13.6
+Haudel Haudel's prediction platform will have a key. So in case of the dispute, when you will say,
+
+0:30:13.6 --> 0:30:17.0
+I disagree and I will say I disagree.
+
+0:30:17.0 --> 0:30:20.0
+Hoddle Hoddle, prediction or oracle,
+
+0:30:20.0 --> 0:30:24.4
+will came into the dispute and they would solve either
+
+0:30:24.4 --> 0:30:26.8
+in one direction or in another direction.
+
+0:30:28.1 --> 0:30:32.8
+So we are not trying to decentralize oracle.
+
+0:30:34.4 --> 0:30:38.5
+And also our prediction market is purely peer to peer.
+
+0:30:38.5 --> 0:30:41.9
+So basically it's a prediction between two parties.
+
+0:30:41.9 --> 0:30:46.9
+It's not a prediction between 100 people from one side
+
+0:30:46.9 --> 0:30:49.7
+and other people from different side that actually,
+
+0:30:49.7 --> 0:30:54.4
+like, which sometimes affects the odds,
+
+0:30:54.4 --> 0:30:57.8
+and sometimes it's affects the stakes that are out there.
+
+0:30:57.8 --> 0:31:01.9
+So it's actually pretty interesting too,
+
+0:31:01.9 --> 0:31:06.5
+and there's nothing similar in Bitcoin,
+
+0:31:06.5 --> 0:31:08.7
+and we believe that there's nothing similar
+
+0:31:08.7 --> 0:31:10.4
+in crypto in general.
+
+0:31:10.4 --> 0:31:14.6
+And of course, we didn't make any ICO to fund our projects.
+
+0:31:14.6 --> 0:31:23.2
+So, which is like one of the main advantages because ICO is always a legal threat.
+
+0:31:23.2 --> 0:31:25.2
+It's always a problem.
+
+0:31:25.2 --> 0:31:32.6
+And we've built that purely on based on our resources that we have.
+
+0:31:32.6 --> 0:31:36.7
+So the Oracle validates the winners and losers of any given prediction.
+
+0:31:36.7 --> 0:31:39.2
+Will that Oracle be an AI or a human?
+
+0:31:39.2 --> 0:31:42.1
+No, it will be a person.
+
+0:31:42.1 --> 0:31:44.0
+It is a person actually, it's our support.
+
+0:31:44.0 --> 0:31:46.4
+That's why we state on our prediction market
+
+0:31:46.4 --> 0:31:50.0
+that your prediction should be precise
+
+0:31:50.0 --> 0:31:55.0
+and you should correctly state that, for example,
+
+0:31:56.4 --> 0:31:58.8
+if we return back to that use case
+
+0:31:58.8 --> 0:32:00.4
+of Bitcoin price prediction,
+
+0:32:00.4 --> 0:32:03.0
+you should state the precise currency,
+
+0:32:03.0 --> 0:32:07.3
+the precise exchange, the precise price
+
+0:32:07.3 --> 0:32:14.1
+that you believe will be, like, will Bitcoin price will go bigger than, I don't know, 10,000,
+
+0:32:14.1 --> 0:32:20.8
+or it will be smaller than 10,000, and the precise date and time, so that we have, like,
+
+0:32:20.8 --> 0:32:27.6
+solid prediction contract based on the facts, which we can double check, because the price
+
+0:32:27.6 --> 0:32:34.2
+of BTC on any particular exchange, you always can double check that.
+
+0:32:34.2 --> 0:32:41.2
+And of course, due to that fact, we will also have a pre-moderated sum of our offers and
+
+0:32:41.2 --> 0:32:44.6
+some of your predictions that you have published in our prediction platform.
+
+0:32:45.3 --> 0:32:47.3
+will be pre-moderated
+
+0:32:47.7 --> 0:32:50.3
+And we will see how people actually
+
+0:32:51.3 --> 0:32:58.1
+Formulate this predictions because we don't you don't want to appear in the dispute where one party says
+
+0:32:59.1 --> 0:33:05.0
+I predicted that there will be snow in New York and another party says well in my part of New York
+
+0:33:05.0 --> 0:33:07.0
+there's no snow so I won and
+
+0:33:08.2 --> 0:33:12.6
+Another party will say well in my part of New York there is snow so I won
+
+0:33:12.6 --> 0:33:22.6
+So we are going to avoid the sun precise and to say for us on logical predictions.
+
+0:33:22.6 --> 0:33:33.6
+So we want to like to people to predict like some factual things that can be easily verified.
+
+0:33:33.6 --> 0:33:35.6
+Max, are you going to make any predictions?
+
+0:33:35.6 --> 0:33:38.6
+Of course I'm going to make a prediction.
+
+0:33:38.6 --> 0:33:47.3
+I'm, we will be also able to, for example, to predict an outcome of sports games.
+
+0:33:47.3 --> 0:33:54.2
+So I'm a big fan of Chelsea football club and most probably I will have some predictions
+
+0:33:54.2 --> 0:34:02.8
+on their games next year because this year the season is over and primarily.
+
+0:34:02.8 --> 0:34:08.0
+And I will also like predict some of price movements.
+
+0:34:08.0 --> 0:34:13.8
+Of course I will do that. You can basically hedge your risks also with predictions.
+
+0:34:13.8 --> 0:34:21.1
+Like for example, if you have a long position in BTC, but you still think that there is
+
+0:34:21.1 --> 0:34:27.2
+a probability that Bitcoin will enter the beer market or the price will decrease.
+
+0:34:27.2 --> 0:34:34.3
+You can always put a prediction on our market and by that you will be able to party with
+
+0:34:34.3 --> 0:34:38.5
+hedging the risks, like for example, putting prediction that Bitcoin price will fall.
+
+0:34:38.5 --> 0:34:39.6
+I hope not.
+
+0:34:39.6 --> 0:34:42.7
+Anyway, thanks for talking to us, Max.
+
+0:34:42.7 --> 0:34:43.7
+Really enjoyed it.
+
+0:34:43.7 --> 0:34:44.7
+Cool.
+
+0:34:44.7 --> 0:34:51.9
+I really enjoyed it.
+
+0:34:51.9 --> 0:34:57.0
+The Bitcoin Magazine podcast is a BTC Media-produced podcast on the Let's Talk Bitcoin Network.
+
+0:34:57.0 --> 0:35:00.9
+Today's episode was produced and edited by myself and Dave.
+
+0:35:00.9 --> 0:35:04.6
+Stories this episode come from articles written by Bitcoin Magazine staff, including Peter
+
+0:35:04.6 --> 0:35:09.0
+Chihuaga, Colin Harper, Jimmy Iki, Landon Manning, and Aaron Van Wierno.
+
+0:35:09.0 --> 0:35:13.6
+music provided by Billy Sly from the Crypto Cantina. Special thanks to our guests Max
+
+0:35:13.6 --> 0:35:17.6
+Caden and of course Satoshi Nakamoto, we are eternally grateful.
+
+0:35:17.6 --> 0:35:22.4
+Visit Bitcoin Magazine for more in-depth news, analysis and resources about the most
+
+0:35:22.4 --> 0:35:27.4
+successful period of your currency. And make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:35:27.4 --> 0:35:31.2
+You can find more engaging crypto podcast over at letstalkbittcoin.com and you can
+
+0:35:31.2 --> 0:35:35.3
+follow them on Twitter at the LTB Network for all the latest episodes.
+
+0:35:35.3 --> 0:35:39.0
+Be sure to subscribe to the show on the Apple Podcast app, Spotify, or wherever else you
+
+0:35:39.0 --> 0:35:40.0
+get your podcast.
+
+0:35:40.0 --> 0:35:42.5
+And if you got the time, please leave us a review.
+
+0:35:42.5 --> 0:35:43.9
+You know how much it helps.
+
+0:35:43.9 --> 0:35:45.2
+Thanks again for tuning in guys.
+
+0:35:45.2 --> 0:35:47.4
+We'll see you next time and until then, hodl on.

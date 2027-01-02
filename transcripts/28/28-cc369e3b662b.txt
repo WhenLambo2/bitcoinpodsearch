@@ -1,0 +1,2189 @@
+0:00:17.6 --> 0:00:21.9
+Welcome to the first installment of Bitcoin Magazine Happy Hour.
+
+0:00:21.9 --> 0:00:25.6
+It's going to be a weekly news roundup with some of the Bitcoin Magazine crew.
+
+0:00:25.6 --> 0:00:28.2
+Today we've got Colin Harper with us.
+
+0:00:28.2 --> 0:00:30.8
+I'm Christian, C.K. Snarkz on Twitter.
+
+0:00:30.8 --> 0:00:31.8
+My name's Michael.
+
+0:00:31.8 --> 0:00:34.3
+My name's Cassie, also Bitcoin Cast on Twitter.
+
+0:00:34.3 --> 0:00:40.1
+Usually we will be filming these, but for proof of concept, first week we're just going to
+
+0:00:40.1 --> 0:00:41.1
+record.
+
+0:00:41.1 --> 0:00:44.4
+So what are we sipping on today guys?
+
+0:00:44.4 --> 0:00:48.4
+Yeah, starting off with frost, crushable ale.
+
+0:00:48.4 --> 0:00:52.0
+I've been wanting to try this for a long time.
+
+0:00:52.0 --> 0:00:54.6
+Cassie's over there sipping on one of my favorite cultures.
+
+0:00:54.6 --> 0:00:55.8
+I've actually never had this before.
+
+0:00:55.8 --> 0:00:56.8
+It's really good.
+
+0:00:56.8 --> 0:00:58.2
+Yeah, Matt, she's a really good brewing company.
+
+0:00:58.2 --> 0:01:01.2
+And that's probably the best IPA outside of beer dyrus
+
+0:01:01.2 --> 0:01:01.8
+that you can get into.
+
+0:01:01.8 --> 0:01:04.4
+So nobody cares what I want to drink, dude.
+
+0:01:04.4 --> 0:01:05.4
+Yeah, what is it?
+
+0:01:05.4 --> 0:01:06.6
+What are you drinking, bro?
+
+0:01:06.6 --> 0:01:08.2
+Dude, the beer coiners, right?
+
+0:01:08.2 --> 0:01:10.2
+If Zach Volus listens, he definitely does.
+
+0:01:10.2 --> 0:01:11.2
+I'm not the IPA.
+
+0:01:11.2 --> 0:01:12.2
+Oh, that is pretty good.
+
+0:01:12.2 --> 0:01:13.2
+Cheers, everyone.
+
+0:01:13.2 --> 0:01:14.2
+Cheers, guys.
+
+0:01:14.2 --> 0:01:18.4
+the meeting. All right, so what's on the agenda today, Colin?
+
+0:01:18.4 --> 0:01:24.2
+So we're going to be going over a few topics. I think we'll start very briefly with BACT,
+
+0:01:24.2 --> 0:01:29.8
+because we released kind of a progress report for one of our first articles this week about
+
+0:01:29.8 --> 0:01:35.6
+what the trading volumes were compared to CME and CBOE when they first came out. I also
+
+0:01:35.6 --> 0:01:40.9
+would like for us to go over the crypto ratings council news, Coinbase and all of those guys
+
+0:01:40.9 --> 0:01:46.8
+coming out with kind of a system for gauging how likely a coin is to be a security. And
+
+0:01:46.8 --> 0:01:53.7
+then I think we'll round it out with news about Block 1 and also Sia coin settling with
+
+0:01:53.7 --> 0:02:03.6
+the SEC. So yeah, just to like go right ahead with it. Let's start with BACT. So not very,
+
+0:02:03.6 --> 0:02:09.6
+not a very explosive first week for BACT. The first 24 hours only saw 71 contracts,
+
+0:02:09.6 --> 0:02:13.0
+which is ended up being around about $700,000.
+
+0:02:13.0 --> 0:02:15.5
+And at the end of the week, we had only seen, I think,
+
+0:02:15.5 --> 0:02:20.2
+$5.8 million changing hands on back to them.
+
+0:02:20.2 --> 0:02:20.8
+So.
+
+0:02:20.8 --> 0:02:22.8
+Did you all expect that to be a lot more?
+
+0:02:22.8 --> 0:02:24.6
+I mean, I think a lot of people did, right?
+
+0:02:24.6 --> 0:02:25.8
+Yeah, it's pretty reasonable though.
+
+0:02:25.8 --> 0:02:27.7
+I mean, for something that's just starting out,
+
+0:02:27.7 --> 0:02:29.6
+I feel like any exchange or anything
+
+0:02:29.6 --> 0:02:30.8
+where you're trying to get more volume
+
+0:02:30.8 --> 0:02:32.1
+or you want contracts on it, it's
+
+0:02:32.1 --> 0:02:34.4
+going to be small and beginning.
+
+0:02:34.4 --> 0:02:36.7
+Yeah, I think that's true.
+
+0:02:36.7 --> 0:02:38.6
+I think that was one of the takes
+
+0:02:38.6 --> 0:02:44.1
+I saw on Twitter following because like there were a lot of like snarky like hot takes where people were like like my
+
+0:02:44.3 --> 0:02:46.9
+Institutional money coming bro, and like nothing happened
+
+0:02:47.7 --> 0:02:53.8
+That is the reason the coin fell. Yeah, exactly and like hey every time futures have come out the prices. This is true
+
+0:02:54.4 --> 0:02:59.5
+Yeah, but like okay, so but for CME and CBOE actually in the article that I wrote about this Edward Moya
+
+0:02:59.5 --> 0:03:02.7
+He's like this analyst for some I think it's a day on and a group
+
+0:03:02.7 --> 0:03:04.2
+It's like a legacy finance firm
+
+0:03:04.2 --> 0:03:11.7
+But he basically said like back in 2017 like the correlation there is actually pretty strong because all of these traditional finance guys
+
+0:03:11.7 --> 0:03:15.8
+We're just itching to short Bitcoin and then like you know
+
+0:03:16.2 --> 0:03:23.0
+CBOE opens on the 13th and CME opens on the 17th or maybe that was flipped of December and then you know
+
+0:03:23.0 --> 0:03:28.0
+Q bear market, but I think for back to write like you can't make that correlation because the volume was just so thin
+
+0:03:28.0 --> 0:03:30.5
+You know, it also came out right around that time what?
+
+0:03:34.2 --> 0:03:37.8
+Is that bad? Is that bad news for Bitcoin?
+
+0:03:38.8 --> 0:03:40.9
+I think that Trump is good for Bitcoin.
+
+0:03:41.7 --> 0:03:42.8
+Trump doesn't like it.
+
+0:03:43.6 --> 0:03:45.7
+Yeah, but he's also not paying attention at all.
+
+0:03:45.8 --> 0:03:47.2
+That's pretty true. That's pretty great.
+
+0:03:47.4 --> 0:03:49.2
+Not to have like political ignorance.
+
+0:03:49.7 --> 0:03:52.2
+If Bitcoin went up when Trump was elected,
+
+0:03:52.2 --> 0:03:54.3
+then it's only fitting that it tanks.
+
+0:03:55.2 --> 0:03:56.2
+Possibly impeached.
+
+0:03:58.0 --> 0:03:59.8
+But wait, turning it back to back.
+
+0:04:00.4 --> 0:04:04.2
+Well, what do you, does anyone here know what the volumes were?
+
+0:04:04.2 --> 0:04:09.2
+on CBOE and CME when it first started because I know that the volumes were garbage and then
+
+0:04:09.2 --> 0:04:15.5
+recently people were making comparisons, comparing back volume to the next volume and
+
+0:04:15.5 --> 0:04:18.7
+comparing back volume to CME volume.
+
+0:04:18.7 --> 0:04:21.2
+We do have data for that.
+
+0:04:21.2 --> 0:04:22.4
+We do have data for that.
+
+0:04:22.4 --> 0:04:28.2
+And actually the first 24 hours of the CME's futures which lost on the 17th of December
+
+0:04:28.2 --> 0:04:34.0
+or 2018, or sorry, the 17th of December, 2017, excuse me,
+
+0:04:34.0 --> 0:04:36.0
+were 100 million on the first day.
+
+0:04:36.0 --> 0:04:38.7
+And for the CBOE, right, which launched
+
+0:04:38.7 --> 0:04:42.6
+on the 12th of December, 2017, was 73 million.
+
+0:04:42.6 --> 0:04:43.8
+As compared to back.
+
+0:04:43.8 --> 0:04:48.5
+Compared to back, which was a whole $700,000.
+
+0:04:48.5 --> 0:04:49.5
+Oh man.
+
+0:04:49.5 --> 0:04:52.7
+So like, that's a pretty sizable spread, right?
+
+0:04:52.7 --> 0:04:55.4
+And like, I think there are a few variables at play.
+
+0:04:55.4 --> 0:04:57.4
+Like
+
+0:04:56.2 --> 0:05:00.9
+One of the one of the threads that was hit on in this article I talked to
+
+0:05:01.6 --> 0:05:08.0
+Suzu among others he was on Twitter talking about it a lot as part or founder of three arrows capital
+
+0:05:08.5 --> 0:05:11.1
+He basically said you know look like
+
+0:05:12.0 --> 0:05:18.3
+Institutional investors already have a lot of on-ramps to Bitcoin like people think they don't but like between grayscale fidelity
+
+0:05:19.2 --> 0:05:23.6
+You know things like the CME and CBOE ledger X's call options
+
+0:05:23.6 --> 0:05:31.1
+like there are a lot of Bitcoin investment vehicles and products for the Wall Street traders
+
+0:05:31.1 --> 0:05:34.9
+and for the Wall Street investors, right? So it's like they don't really need back. It's just kind
+
+0:05:34.9 --> 0:05:41.0
+of another drop in the bucket. But he was also of the mindset and I am too, it is too early to tell,
+
+0:05:41.0 --> 0:05:46.6
+right? And you know, $5 million worth of volume in the first week, it's not good, but it's a start,
+
+0:05:46.6 --> 0:05:47.6
+you know?
+
+0:05:47.6 --> 0:05:51.0
+What's been the average daily volume of Bitcoin in general this week though?
+
+0:05:51.0 --> 0:05:53.6
+That's a really good question.
+
+0:05:53.6 --> 0:05:57.4
+Because I feel like in general the volume is like, lack of volume is kind of like why
+
+0:05:57.4 --> 0:05:59.0
+we're seeing the price drop.
+
+0:05:59.0 --> 0:06:01.4
+It's like we're not able to hold at those.
+
+0:06:01.4 --> 0:06:06.8
+Yeah, while you're looking up that data, I feel like it's a little different almost
+
+0:06:06.8 --> 0:06:11.6
+the way that back came out versus those other platforms in the sense that like you said earlier,
+
+0:06:11.6 --> 0:06:16.4
+Colin, when those other platforms came out in 2017, it was like the way that Bitcoin
+
+0:06:16.4 --> 0:06:19.6
+investors or just investors in general could finally short Bitcoin.
+
+0:06:19.6 --> 0:06:24.4
+And I also feel like that's why the volume was so high because people were sitting there all through 2017
+
+0:06:24.4 --> 0:06:29.0
+16 and Bitcoin keeps going up and up and opportunity to short is just more and more attractive
+
+0:06:29.4 --> 0:06:34.4
+And so like as soon as it was available there was like that immediate need because of where the price was here
+
+0:06:34.4 --> 0:06:37.0
+It's like you know back this really really awesome long-term
+
+0:06:37.6 --> 0:06:43.4
+But it's like it came out and when it's when it came out the function that provided kind of already existed and
+
+0:06:43.4 --> 0:06:49.7
+and Bitcoin's price wasn't really in a unique position to really like people didn't need
+
+0:06:49.7 --> 0:06:54.4
+back to capitalize on a certain opportunity that was already available.
+
+0:06:54.4 --> 0:07:00.1
+But on that note, I feel like back this kind of one of those things that is more, I would
+
+0:07:00.1 --> 0:07:06.5
+draw similar, I would draw similarities to Lightning Network in the sense that it's infrastructure,
+
+0:07:06.5 --> 0:07:11.7
+it's there, it's really useful because we know what it's used for and we know what it's
+
+0:07:11.7 --> 0:07:17.3
+going to do physical delivery is revolutionary for something like Bitcoin with a hard cap.
+
+0:07:17.3 --> 0:07:23.3
+But yeah, it's something that once people actually need it, it's results will be proven.
+
+0:07:24.2 --> 0:07:29.9
+Yeah, and I've been listening to a bunch of analysis about physical delivery versus cash
+
+0:07:29.9 --> 0:07:36.7
+settled, which is CME, CBOA are currently cash settled. With cash settled, it really leaves a door
+
+0:07:36.7 --> 0:07:43.0
+open for a lot of paper Bitcoin to essentially be traded. Right? So they're trading Bitcoin,
+
+0:07:43.0 --> 0:07:48.0
+but Bitcoin doesn't have to be owned. They're really just trading contracts.
+
+0:07:48.8 --> 0:07:55.3
+Now, once you have also physically settled Bitcoin futures like BAC, like Ledger X,
+
+0:07:56.3 --> 0:08:02.0
+that kind of keeps the paper, the paper products honest, because there's always going to be a
+
+0:08:02.0 --> 0:08:08.3
+spread between them and if there's an arbitrage opportunity between the paper and the physically
+
+0:08:08.3 --> 0:08:14.0
+back people will, right? If it's cheaper to buy the paper and then go make money and
+
+0:08:14.0 --> 0:08:20.0
+get physically settled Bitcoin futures on the other end, people will arm that until the
+
+0:08:20.0 --> 0:08:21.0
+other side is honest.
+
+0:08:21.0 --> 0:08:24.8
+Right, and that's something that's really prominent in the gold market and something
+
+0:08:24.8 --> 0:08:31.0
+that a lot of like Austrians will say is don't buy the spot paper by spot species, right?
+
+0:08:31.0 --> 0:08:34.6
+want to make sure that you're getting hard asset. And that's an important distinction you said.
+
+0:08:34.6 --> 0:08:39.8
+For those that don't know, the CME and CBOE, which traded on the Chicago-American dial exchange
+
+0:08:39.8 --> 0:08:44.4
+and the Chicago Board of Exchange, some of the largest stock exchanges in the world,
+
+0:08:45.0 --> 0:08:52.4
+they're settled in cash and BAC's futures are actually settled in Bitcoin. So at the end of the
+
+0:08:52.4 --> 0:08:55.4
+day, like Christian said, people were trading BAC, they're actually getting Bitcoin into their
+
+0:08:55.4 --> 0:08:59.8
+back to counts at the back to warehouse. But to go back to what Cassie was asking earlier,
+
+0:09:01.0 --> 0:09:07.5
+Bitcoin's 24. This is on the sorry. They don't have weekly volume unless they do. Oh, come on.
+
+0:09:07.5 --> 0:09:13.2
+They're not good data fees. I'm just a big one. You're a big one. Magazine or bust?
+
+0:09:14.4 --> 0:09:22.2
+Well, anyway, so they don't have a weekly transaction volume or counter or if they do. I'm not
+
+0:09:22.2 --> 0:09:27.2
+seeing it and I'm incompetent. But right now the reported 24-hour volume is 3.39 billion.
+
+0:09:28.3 --> 0:09:33.2
+So we could probably have that say anywhere in the ballpark of like 1.5 billion, I think in 24-hour
+
+0:09:33.2 --> 0:09:37.4
+volume. So I mean you're looking at what like 7 billion over the course of the week. So like
+
+0:09:37.4 --> 0:09:43.2
+volume is still like ticking, I think doing pretty well. Again, I'm of the mindset that this is just
+
+0:09:43.2 --> 0:09:50.1
+because most institutional investors just already have their route into Bitcoin and a lot of what
+
+0:09:50.1 --> 0:09:53.8
+was a lot of the people that I talked to for this article
+
+0:09:53.8 --> 0:09:55.9
+due to run hedge funds and things like that.
+
+0:09:56.0 --> 0:10:10.0
+We're basically saying like those who are already in or in and those who want to get in are either need more convincing or waiting for the right like, you know, the regulatory approval to train it for their clients. Things like that.
+
+0:10:10.0 --> 0:10:14.0
+One thing I want to return to and then I'll open back up the table,
+
+0:10:14.0 --> 0:10:16.5
+I really like Michael's comparison to the Lightning Network,
+
+0:10:16.5 --> 0:10:20.0
+this idea of you could build on BACT because as people have said this week,
+
+0:10:20.0 --> 0:10:22.5
+BACT is a lot more than just a futures platform,
+
+0:10:22.5 --> 0:10:25.0
+conceivably in the future,
+
+0:10:25.0 --> 0:10:30.0
+BACT might open futures to retail investors,
+
+0:10:30.0 --> 0:10:34.9
+and they're also trying to devise a custody solution and a point of sale solution for merchants,
+
+0:10:34.9 --> 0:10:37.6
+which could be really exciting if you, like me,
+
+0:10:37.6 --> 0:10:40.2
+really juiced by the idea of a Bitcoin circular economy.
+
+0:10:41.8 --> 0:10:47.5
+Cool, what's the next subject? All right, next subject is, oh yeah, the crypto ratings council.
+
+0:10:48.5 --> 0:10:56.3
+So the news here, Coinbase and Kraken, grayscale, investments, Anchorage, custody,
+
+0:10:57.0 --> 0:11:03.4
+let's see who else. Gemini. Gemini. No, Gemini. Bitrix, Ploniex,
+
+0:11:03.4 --> 0:11:06.1
+will circle, but they own Bloney X.
+
+0:11:06.1 --> 0:11:09.7
+They basically came out this week and published this thing called,
+
+0:11:09.7 --> 0:11:14.6
+or announced this, the formation of this thing called the crypto ratings council.
+
+0:11:14.6 --> 0:11:16.4
+And what the crypto ratings council is,
+
+0:11:16.4 --> 0:11:18.8
+it's basically all these companies coming together and
+
+0:11:18.8 --> 0:11:23.5
+creating a de facto self regulatory organization
+
+0:11:23.5 --> 0:11:29.1
+to rate the likelihood that an asset will be considered a security by the SEC.
+
+0:11:29.1 --> 0:11:33.0
+So in their first ratings, just to give you guys an idea,
+
+0:11:33.0 --> 0:11:34.8
+like things like Bitcoin, Manero, Die,
+
+0:11:34.8 --> 0:11:37.5
+Litecoin, Ethereum, or sorry, not Ethereum,
+
+0:11:37.5 --> 0:11:40.8
+but Bitcoin, Manero, Die, and Litecoin got a one.
+
+0:11:40.8 --> 0:11:42.4
+Ethereum Zcash got a two,
+
+0:11:42.4 --> 0:11:44.7
+sort of like a Gorlan and Chainlink.
+
+0:11:44.7 --> 0:11:46.4
+Shout out to the linklets out there.
+
+0:11:47.9 --> 0:11:50.8
+And things like Loom Network, Hydro-Hastra,
+
+0:11:50.8 --> 0:11:53.4
+Christian cannot believe that I said that.
+
+0:11:53.4 --> 0:11:58.1
+This motherfucker has a Chainlink sticker on his laptop.
+
+0:11:58.1 --> 0:11:59.7
+It's almost as bad as walking around
+
+0:11:59.7 --> 0:12:01.4
+with that stupid Neo backpack.
+
+0:12:01.4 --> 0:12:02.3
+But yeah.
+
+0:12:02.3 --> 0:12:05.5
+Hey man, that was the first swag I ever got from the conference. Sorry to speak.
+
+0:12:05.5 --> 0:12:07.4
+I wore a decudge shirt yesterday because it was free.
+
+0:12:07.4 --> 0:12:09.4
+Right. Oh my God. So much free swag.
+
+0:12:09.4 --> 0:12:14.7
+Hey, there's a lot of people that need free shit that, you know, don't come off it.
+
+0:12:14.7 --> 0:12:18.7
+Anyway, and so the highest rating they gave, they're not also, they're not disclosing
+
+0:12:18.7 --> 0:12:22.6
+which projects they gave a five, which is pretty interesting, which means those are the
+
+0:12:22.6 --> 0:12:28.0
+ones that are most vulnerable to be classified as a security by the United States Securities
+
+0:12:28.0 --> 0:12:30.1
+and exchange commission.
+
+0:12:30.1 --> 0:12:33.1
+But Maker Dow got a 4.5.
+
+0:12:33.1 --> 0:12:34.4
+So David Hoffman, if you're listening,
+
+0:12:34.4 --> 0:12:36.7
+your baby is at risk.
+
+0:12:36.7 --> 0:12:37.6
+It's good to hear it.
+
+0:12:37.6 --> 0:12:40.9
+But yeah, so a lot of people,
+
+0:12:40.9 --> 0:12:43.1
+this is really controversial.
+
+0:12:43.1 --> 0:12:44.4
+A lot of people were like,
+
+0:12:44.4 --> 0:12:47.4
+why the fuck do you guys have the,
+
+0:12:47.4 --> 0:12:49.9
+like what gives you the right to make these plans?
+
+0:12:49.9 --> 0:12:50.7
+Exactly.
+
+0:12:50.7 --> 0:12:51.9
+Can I ask a question?
+
+0:12:51.9 --> 0:12:54.2
+How is this different from those ratings
+
+0:12:54.2 --> 0:12:55.2
+that came out like twice?
+
+0:12:55.2 --> 0:12:56.4
+Twice? Yeah, like,
+
+0:12:56.4 --> 0:12:57.3
+Why is this ratings?
+
+0:12:57.3 --> 0:12:59.1
+How is this compare that?
+
+0:12:59.1 --> 0:13:03.7
+Well, OK, so that's a pretty good question,
+
+0:13:03.7 --> 0:13:05.5
+because they're just as clowny.
+
+0:13:05.5 --> 0:13:07.2
+But why is his ratings were like,
+
+0:13:07.2 --> 0:13:09.1
+these are way less clowny.
+
+0:13:09.1 --> 0:13:11.9
+Why is his ratings made no fucking shit?
+
+0:13:11.9 --> 0:13:12.9
+I mean, that's pretty fair.
+
+0:13:12.9 --> 0:13:14.4
+Yeah, so the why is crypto ratings
+
+0:13:14.4 --> 0:13:16.2
+were like actual investment ratings,
+
+0:13:16.2 --> 0:13:21.3
+like in the same way that companies will rate AAA mortgages,
+
+0:13:21.3 --> 0:13:23.5
+which are also a joke.
+
+0:13:23.5 --> 0:13:26.3
+But these are actually just, they're not evaluating
+
+0:13:26.3 --> 0:13:27.8
+whether or not it's a smart investment,
+
+0:13:27.8 --> 0:13:30.7
+they're just trying to create a guideline,
+
+0:13:30.7 --> 0:13:32.5
+a rough guideline for saying, okay,
+
+0:13:32.5 --> 0:13:34.7
+this might be a security, this might not be.
+
+0:13:35.7 --> 0:13:36.6
+Got you.
+
+0:13:36.6 --> 0:13:37.6
+And yeah, so.
+
+0:13:37.6 --> 0:13:39.4
+Do you think this is intended for mostly?
+
+0:13:39.4 --> 0:13:41.8
+I mean, I think this is mainly just for like themselves.
+
+0:13:41.8 --> 0:13:42.8
+Yeah, exactly.
+
+0:13:42.8 --> 0:13:44.7
+Like they're not gonna, I mean,
+
+0:13:44.7 --> 0:13:47.3
+I talked to the lawyer running this thing,
+
+0:13:47.3 --> 0:13:51.0
+or like help who helped them draft the guidelines
+
+0:13:51.0 --> 0:13:52.3
+and like the rating system.
+
+0:13:52.3 --> 0:13:53.7
+And they basically said like, yeah,
+
+0:13:53.7 --> 0:13:56.0
+we don't expect regulators to pay attention to this.
+
+0:13:56.0 --> 0:14:01.0
+It's purely for exchanges and service providers
+
+0:14:01.0 --> 0:14:03.3
+to know whether or not they might be in hot water
+
+0:14:03.3 --> 0:14:04.9
+for playing with a certain asset,
+
+0:14:06.1 --> 0:14:08.3
+which is really funny because half of the assets,
+
+0:14:08.3 --> 0:14:11.4
+or most of the assets they mentioned and have listed,
+
+0:14:11.4 --> 0:14:14.5
+like the exchanges on this crypto ratings council
+
+0:14:14.5 --> 0:14:15.7
+have already listed.
+
+0:14:15.7 --> 0:14:17.7
+You know, like Coinbase, for instance,
+
+0:14:17.7 --> 0:14:19.9
+has already listed like all of these except for,
+
+0:14:19.9 --> 0:14:24.8
+I think, Hejra, Hashgraph, Loom Network, FOM,
+
+0:14:24.8 --> 0:14:33.4
+And I'm pretty, yeah, I mean, that's really, really, that's really kind of what it was.
+
+0:14:33.4 --> 0:14:34.4
+Yeah.
+
+0:14:34.4 --> 0:14:35.4
+Slap a fine on there.
+
+0:14:35.4 --> 0:14:36.4
+It'll be fine.
+
+0:14:36.4 --> 0:14:37.4
+Yeah.
+
+0:14:37.4 --> 0:14:38.4
+And money.
+
+0:14:38.4 --> 0:14:39.4
+It's a matter.
+
+0:14:39.4 --> 0:14:40.4
+Yeah, we're getting to that later.
+
+0:14:40.4 --> 0:14:42.2
+And one of the, who was that I talked to?
+
+0:14:42.2 --> 0:14:46.9
+I talked to a securities lawyer and he basically just said, I'll actually read the quote from
+
+0:14:46.9 --> 0:14:50.0
+the article because it was pretty, pretty scathing.
+
+0:14:50.0 --> 0:14:52.0
+Thank you.
+
+0:14:50.2 --> 0:14:53.2
+So, is it interesting?
+
+0:14:53.2 --> 0:14:55.5
+No, it was this dude named Robert Corno.
+
+0:14:55.5 --> 0:14:57.2
+She works with Steven Pali.
+
+0:14:57.2 --> 0:14:58.2
+Is it Pali?
+
+0:14:58.2 --> 0:15:01.3
+Yeah, Steven Pali at Anderson and Kill.
+
+0:15:01.3 --> 0:15:03.5
+He said a counsel in quotes,
+
+0:15:03.5 --> 0:15:05.6
+a financial service industry participants
+
+0:15:05.6 --> 0:15:08.2
+making affirmative determinations
+
+0:15:08.2 --> 0:15:10.0
+on how and when federal and state securities
+
+0:15:10.0 --> 0:15:11.7
+and commodities laws apply to products
+
+0:15:11.7 --> 0:15:13.8
+in which they are transacting business
+
+0:15:13.8 --> 0:15:16.0
+is troubling on several levels, he said.
+
+0:15:16.0 --> 0:15:18.4
+The SEC and CFDC rules on the formation
+
+0:15:18.4 --> 0:15:20.9
+and approval of self-regulatory organizations
+
+0:15:20.9 --> 0:15:22.8
+like FINRA for example, are written
+
+0:15:22.8 --> 0:15:25.4
+so that applicants actually inform the regulatory bodies
+
+0:15:25.4 --> 0:15:27.3
+of steps they are taking to have punitive members
+
+0:15:27.3 --> 0:15:29.1
+operate within the bounds of the law.
+
+0:15:29.1 --> 0:15:31.0
+This seems to be more of an ad hoc
+
+0:15:31.0 --> 0:15:36.0
+decolulatory judgment form of a cartel
+
+0:15:36.5 --> 0:15:38.8
+without any judicial or regulatory oversight.
+
+0:15:38.8 --> 0:15:41.6
+So this dude just out here just like putting them on blast.
+
+0:15:41.6 --> 0:15:42.9
+Like so for those of you wondering like,
+
+0:15:42.9 --> 0:15:44.7
+yeah, this doesn't hold actually any weight.
+
+0:15:44.7 --> 0:15:47.9
+They don't have any regulatory say or oversight.
+
+0:15:50.8 --> 0:15:52.2
+All right, here's my take.
+
+0:15:52.2 --> 0:15:54.8
+I gave everyone else a chance, but I mean,
+
+0:15:54.8 --> 0:15:58.3
+this is really like they're just trying to self-regulate.
+
+0:15:58.3 --> 0:16:01.6
+They're trying to show that everything is fine,
+
+0:16:01.6 --> 0:16:04.8
+that every asset they've listed is not a fine,
+
+0:16:04.8 --> 0:16:07.7
+like all this kind of stuff, they're just trying to play.
+
+0:16:07.7 --> 0:16:09.9
+And honestly, I'm completely fine with it
+
+0:16:09.9 --> 0:16:12.8
+because as we're gonna discuss later on with EOS,
+
+0:16:12.8 --> 0:16:17.8
+like these government institutions and CFTC and SEC
+
+0:16:17.8 --> 0:16:20.8
+that's supposed to be protecting you are not protecting you.
+
+0:16:20.8 --> 0:16:23.0
+And they're utterly incompetent.
+
+0:16:23.0 --> 0:16:25.5
+And this kind of like, I don't know,
+
+0:16:25.5 --> 0:16:30.2
+like dancing around and trying to like appear to,
+
+0:16:30.2 --> 0:16:33.3
+you know, we have your best interest of your clients
+
+0:16:33.3 --> 0:16:35.4
+and of the people and trying to make sure
+
+0:16:35.4 --> 0:16:37.4
+that they're only exposed to good,
+
+0:16:37.4 --> 0:16:40.5
+not illegal investments.
+
+0:16:40.5 --> 0:16:43.7
+You know, it's just show and they're really just trying
+
+0:16:43.7 --> 0:16:46.0
+to kind of put lipstick on a pig
+
+0:16:46.0 --> 0:16:48.5
+and make it seem like everything is okay,
+
+0:16:48.5 --> 0:16:51.2
+when really, you know, they're just playing the game
+
+0:16:51.2 --> 0:16:53.2
+and you know, they're just trying to make a book
+
+0:16:53.2 --> 0:16:54.5
+and they really do not give a shit
+
+0:16:54.5 --> 0:16:56.5
+about protecting people, which is fine,
+
+0:16:56.5 --> 0:16:58.5
+but it's just, you know, it's kind of just bullshit
+
+0:16:58.5 --> 0:17:02.6
+that there's these institutions around that are,
+
+0:17:02.6 --> 0:17:04.5
+you know, essentially, you know,
+
+0:17:04.5 --> 0:17:06.6
+they have the power to find,
+
+0:17:06.6 --> 0:17:07.8
+stop you from running your business,
+
+0:17:07.8 --> 0:17:08.8
+stop you from doing this,
+
+0:17:08.8 --> 0:17:11.4
+making it extremely difficult to fundraise,
+
+0:17:11.4 --> 0:17:14.0
+but at the same time, they're, you know,
+
+0:17:14.0 --> 0:17:20.0
+They're gonna let an EOS just get away with, you know, raising $4 billion very illegally, maliciously.
+
+0:17:20.0 --> 0:17:26.0
+Oh, I've got some. Well, I was gonna just ask, I mean, all of you, Christian, does Bitcoin fix this?
+
+0:17:27.5 --> 0:17:36.0
+I mean, Bitcoin making it really hard for governments to raise funds and continue to fund these stupid regulations.
+
+0:17:36.0 --> 0:17:37.6
+Yeah, it does fix it.
+
+0:17:37.6 --> 0:17:39.9
+Bitcoin does literally fix this, everyone.
+
+0:17:39.9 --> 0:17:40.7
+No, it doesn't.
+
+0:17:40.7 --> 0:17:42.0
+Does it fix this at all?
+
+0:17:42.0 --> 0:17:47.1
+Because the problem here is like there are no clear regulation. I mean, well, okay, that's actually
+
+0:17:47.8 --> 0:17:49.8
+There's stupid agencies
+
+0:17:51.4 --> 0:17:56.6
+Because they have infinite I don't know I mean like okay, but look a Bitcoiners want it both ways
+
+0:17:56.6 --> 0:17:58.6
+We want to shit on shit coins
+
+0:17:59.0 --> 0:18:01.3
+But then we also want to shit on regulators
+
+0:18:01.3 --> 0:18:05.6
+No, but the regulators are trying to make sure that people don't lose all their money gambling on shit
+
+0:18:05.6 --> 0:18:07.6
+But they do care what you have added.
+
+0:18:07.6 --> 0:18:09.6
+This is a problem with regulators.
+
+0:18:09.6 --> 0:18:12.6
+The problem with regulators is the incentives.
+
+0:18:12.6 --> 0:18:16.6
+The incentives, like one of you just said, are not aligned the right way.
+
+0:18:16.6 --> 0:18:21.6
+A regulator's make their money by viewing things that don't necessarily leave everyone else better off.
+
+0:18:21.6 --> 0:18:27.6
+It's more like fees. It's like a fee-based kind of thing, where the more work they do or whatever you can look at it.
+
+0:18:27.6 --> 0:18:29.6
+That's why they do the work they do.
+
+0:18:29.6 --> 0:18:35.1
+Bitcoin will make that so much more efficient because they won't have room to be able to
+
+0:18:35.1 --> 0:18:40.4
+have the position that they do because just incentives, economically, will kind of price
+
+0:18:40.4 --> 0:18:42.5
+those kind of people out of it.
+
+0:18:42.5 --> 0:18:43.5
+There's no need.
+
+0:18:43.5 --> 0:18:46.9
+Y'all can go ahead and app me on Twitter, but Bitcoin doesn't fix everything.
+
+0:18:46.9 --> 0:18:50.2
+Fix to some things, but it doesn't fix everything.
+
+0:18:50.2 --> 0:18:53.1
+Pure or short, if you're listening, please app me.
+
+0:18:53.1 --> 0:18:58.8
+Well, I actually have a lot of comments for what you just said, but I think we kind of-
+
+0:18:58.8 --> 0:19:00.0
+Get at it, now let's get at it.
+
+0:19:00.0 --> 0:19:02.0
+Well, I mean, like, so the thing is,
+
+0:19:02.0 --> 0:19:04.4
+like, so there are two sides to this, right?
+
+0:19:04.4 --> 0:19:06.6
+There's this idea that the SEC has said, you know,
+
+0:19:06.6 --> 0:19:08.0
+the howie test, for those of you who don't know,
+
+0:19:08.0 --> 0:19:12.6
+the howie test is a theoretical test that you can use.
+
+0:19:12.6 --> 0:19:15.2
+It's like a yes or no kind of questionnaire thing.
+
+0:19:15.2 --> 0:19:17.6
+Just one quick comment about the howie test.
+
+0:19:17.6 --> 0:19:19.8
+I've asked a couple of like recently graduated
+
+0:19:19.8 --> 0:19:21.6
+securities lawyers about the howie test,
+
+0:19:21.6 --> 0:19:22.6
+and they had never heard of it.
+
+0:19:22.6 --> 0:19:25.0
+So like, that's to show how far it really goes,
+
+0:19:25.0 --> 0:19:26.7
+and like what they're teaching you in the classroom
+
+0:19:26.7 --> 0:19:30.6
+of the textbook and like how practical and realistic it is to actually use something like
+
+0:19:30.6 --> 0:19:31.6
+that in real life.
+
+0:19:31.6 --> 0:19:32.6
+And it's got a lot more life.
+
+0:19:32.6 --> 0:19:35.4
+So let's break down what the HOWE test is.
+
+0:19:35.4 --> 0:19:42.6
+So the HOWE test is this test that is defined in the 1933 Securities Act, which basically
+
+0:19:42.6 --> 0:19:46.5
+is the foundation of all securities law in the United States.
+
+0:19:46.5 --> 0:19:48.5
+And what the how is test basically says.
+
+0:19:48.5 --> 0:19:52.5
+is security can be defined as an asset.
+
+0:19:52.5 --> 0:19:55.5
+This is like totally just like watered down
+
+0:19:55.5 --> 0:19:58.1
+surface level explanation.
+
+0:19:58.1 --> 0:20:01.2
+But it basically says if a centralized entity
+
+0:20:01.2 --> 0:20:04.4
+issues an investment and the people who are buying
+
+0:20:04.4 --> 0:20:07.3
+that investment think that they are buying equity
+
+0:20:07.3 --> 0:20:09.8
+in something that will eventually appreciate,
+
+0:20:09.8 --> 0:20:11.9
+then that's probably a security, right?
+
+0:20:11.9 --> 0:20:16.2
+Appreciate based on the sales person's work.
+
+0:20:16.2 --> 0:20:19.2
+Yeah, I appreciate basically on the,
+
+0:20:19.2 --> 0:20:21.4
+appreciate based on the performance
+
+0:20:21.4 --> 0:20:23.8
+of the company issuing the asset, right?
+
+0:20:24.7 --> 0:20:26.6
+So this is why, for instance,
+
+0:20:26.6 --> 0:20:30.0
+and it's complicated because William Henman,
+
+0:20:30.0 --> 0:20:33.0
+who is, I can't remember what title he holds at the SEC,
+
+0:20:33.0 --> 0:20:35.0
+but he's one of the big guys.
+
+0:20:35.0 --> 0:20:38.2
+And he basically said last year that
+
+0:20:38.2 --> 0:20:42.5
+Ethereum's ICO was a security sale,
+
+0:20:42.5 --> 0:20:46.0
+but now that Ethereum has sufficiently decentralized,
+
+0:20:46.9 --> 0:20:49.5
+that's what he said, I'm not saying that,
+
+0:20:49.5 --> 0:20:53.2
+is since it's done that, it's no longer a security.
+
+0:20:53.2 --> 0:20:55.3
+And so, you know, there's two sides of this, right?
+
+0:20:55.3 --> 0:20:57.1
+People say that the how we test exists
+
+0:20:57.1 --> 0:21:01.3
+and tokens should just fucking register with the SEC.
+
+0:21:01.3 --> 0:21:02.9
+But there's the kind of what Cassie said too,
+
+0:21:02.9 --> 0:21:06.3
+where like, this is a pretty like arcane
+
+0:21:06.3 --> 0:21:10.4
+and like frankly archaic way of deeming
+
+0:21:10.4 --> 0:21:13.0
+whether or not something should be considered a security.
+
+0:21:13.0 --> 0:21:15.2
+And also the SEC is kind of flip-flopped
+
+0:21:15.2 --> 0:21:16.8
+on like what it's going,
+
+0:21:16.8 --> 0:21:19.7
+like it's been very, as Nick Carter said on Twitter today,
+
+0:21:19.7 --> 0:21:21.1
+it's been extremely mercurial
+
+0:21:21.1 --> 0:21:24.5
+on what it deems a security and what it doesn't.
+
+0:21:24.5 --> 0:21:28.3
+Wait, so there's something deemed not a security
+
+0:21:28.3 --> 0:21:30.9
+if the creators of said security
+
+0:21:30.9 --> 0:21:33.5
+or not a security hop on a panel together
+
+0:21:33.5 --> 0:21:35.7
+and basically collectively agree
+
+0:21:35.7 --> 0:21:37.7
+that they never thought that the theory would scale.
+
+0:21:37.7 --> 0:21:39.4
+Are you talking about the theory?
+
+0:21:39.4 --> 0:21:41.4
+I'm telling you, like, it's we...
+
+0:21:41.4 --> 0:21:46.4
+Vitalik and Joe Lubin are on the same panel there, and Vitalik is sitting there nodding his head, and Joe goes,
+
+0:21:46.4 --> 0:21:50.4
+yeah, we knew Ethereum would never scale, and Vitalik's like, hmm, yes, exactly.
+
+0:21:50.4 --> 0:21:54.4
+Is that just a gacha kind of thing? What's your question?
+
+0:21:54.4 --> 0:21:57.4
+I was making a pun. I was making a joke.
+
+0:21:57.4 --> 0:21:58.4
+Yeah, it's more rhetorical, yeah.
+
+0:21:58.4 --> 0:22:00.4
+Yeah, it was very rhetorical. I just couldn't feel like...
+
+0:22:00.4 --> 0:22:05.4
+But on the serious note, you know, this, like, gray line and how we test the areas is kind of interesting,
+
+0:22:05.4 --> 0:22:10.5
+because it's like the, I guess I could also ask it in a different way, which is that
+
+0:22:10.5 --> 0:22:15.1
+if you knew from the beginning, or I mean this obviously they didn't know we're assuming,
+
+0:22:15.1 --> 0:22:21.2
+but if the original asset isn't meant to like be the final pathway to success, then how
+
+0:22:21.2 --> 0:22:25.6
+do you, how exactly do you regulate and judge the future versions of said asset, even if
+
+0:22:25.6 --> 0:22:30.8
+they're like Ethereum 2.0 is a brand new coin and that will have its own price, right? So
+
+0:22:30.8 --> 0:22:34.8
+how do you regulate that if you know, depending on how you choose what Ethereum 1.0 was?
+
+0:22:34.8 --> 0:22:36.8
+Is it gonna be a new coin?
+
+0:22:36.8 --> 0:22:40.5
+Yeah, so you have to trade your eve for beacon eve.
+
+0:22:40.5 --> 0:22:45.9
+So there will be a period in time where there's gonna be two different versions of eve floating around.
+
+0:22:45.9 --> 0:22:48.7
+I mean, they're already each classic and stuff, but it's just typically on this.
+
+0:22:48.7 --> 0:22:50.5
+That just shows how far removed.
+
+0:22:50.5 --> 0:22:54.9
+Like ever since I started working at Bitcoin Magazine, I just like don't follow any other coin anymore.
+
+0:22:54.9 --> 0:22:56.7
+I used to do it like all the time.
+
+0:22:56.7 --> 0:22:58.5
+You know, is it shit coin moving out?
+
+0:22:58.5 --> 0:22:59.7
+Okay. I don't know.
+
+0:22:59.7 --> 0:23:00.5
+I don't know.
+
+0:23:00.5 --> 0:23:01.3
+Shit coin.
+
+0:23:02.5 --> 0:23:03.8
+What's the next subject?
+
+0:23:03.8 --> 0:23:09.2
+Alright, so actually it would have been really good because Christian nodded to EOS.
+
+0:23:09.2 --> 0:23:11.5
+Yoss, I've heard so many different ones.
+
+0:23:11.5 --> 0:23:12.8
+I call it EOS.
+
+0:23:12.8 --> 0:23:13.3
+Yes.
+
+0:23:13.3 --> 0:23:15.0
+But he alluded to...
+
+0:23:15.0 --> 0:23:16.2
+Shake coin number two.
+
+0:23:16.2 --> 0:23:19.6
+When he was giving his hot take, when he was good at EOS...
+
+0:23:19.6 --> 0:23:21.6
+I mean, I'm gonna try to pound this.
+
+0:23:21.6 --> 0:23:23.4
+I don't want to pilt her.
+
+0:23:23.4 --> 0:23:24.6
+Yeah, grab me some pilt.
+
+0:23:24.6 --> 0:23:25.6
+There's maybe a chaser.
+
+0:23:25.6 --> 0:23:28.6
+Alright, beer break.
+
+0:23:28.6 --> 0:23:35.8
+So, Kristen was talking in his analysis about EOS settling with the SEC for running a $4
+
+0:23:35.8 --> 0:23:38.5
+billion security sale.
+
+0:23:38.5 --> 0:23:41.5
+Security token sale would have been a good transition back then.
+
+0:23:41.5 --> 0:23:43.1
+We're going to do it now.
+
+0:23:43.1 --> 0:23:44.5
+That's the next thing we're coming up with.
+
+0:23:44.5 --> 0:23:51.9
+The big news this week, the Block 1 settled with the SEC for $24 million for running an
+
+0:23:51.9 --> 0:23:55.9
+allegedly $4 billion token sale.
+
+0:23:55.9 --> 0:24:02.1
+Larry Sirmak pointed out of the block. This is 0.6% of the funds they raised from a year-long ICO.
+
+0:24:03.2 --> 0:24:10.2
+Y'all, like, that's fucking wild. I will. So I'll just, I'll start with this right off the bat.
+
+0:24:10.2 --> 0:24:13.3
+I'm going to credit someone else on Twitter. I forgot who's probably like
+
+0:24:13.3 --> 0:24:18.6
+Loum Dark or something. But somebody asked on Twitter, what exactly do you expect? Like,
+
+0:24:18.6 --> 0:24:23.7
+if you're surprised by this short, small, minimal find, what did you think the right amount was
+
+0:24:23.7 --> 0:24:25.2
+was supposed to be.
+
+0:24:25.2 --> 0:24:27.6
+Because we haven't seen this before.
+
+0:24:27.6 --> 0:24:31.2
+What exactly are you surprised by and what were you expecting?
+
+0:24:31.2 --> 0:24:34.1
+If it was illegal, the right amount is perfect.
+
+0:24:34.1 --> 0:24:36.2
+All your money and you're going to fucking jail.
+
+0:24:36.2 --> 0:24:38.6
+I mean, it's pretty, no, that would be the right way
+
+0:24:38.6 --> 0:24:40.4
+to take him down, right?
+
+0:24:40.4 --> 0:24:43.3
+That were like standardization of the way that they're
+
+0:24:43.2 --> 0:24:50.2
+Finding these companies right like what like what exactly backs up the amount that they chose to find them like is it a percentage clearly? It's not because
+
+0:24:51.4 --> 0:24:54.1
+But I mean scia coin settled. I mean that's a different
+
+0:24:55.3 --> 0:24:57.9
+100 and 50 percent of their days. I thought was zero
+
+0:24:58.6 --> 0:25:01.0
+Yeah, I've been so I'm like looking into this right now
+
+0:25:01.5 --> 0:25:03.5
+My understanding was that scia coin
+
+0:25:04.0 --> 0:25:10.0
+Settled for nothing because they SEC and then like talk there's something so as a part of scia coin settlement. This is from
+
+0:25:10.0 --> 0:25:13.9
+This is from Steven Zeng at the block.
+
+0:25:13.9 --> 0:25:20.5
+Everything not Bitcoin Magazine gets an AO from me.
+
+0:25:20.5 --> 0:25:23.8
+Okay, well I for one support fellow journalists.
+
+0:25:23.8 --> 0:25:25.8
+The block.
+
+0:25:25.8 --> 0:25:28.8
+Block the block.
+
+0:25:28.8 --> 0:25:30.7
+As part of the settlement, Steven writes,
+
+0:25:30.7 --> 0:25:34.3
+Nebula's, that's the company behind Siacoin,
+
+0:25:34.3 --> 0:25:35.6
+has agreed to pay penalties and
+
+0:25:35.6 --> 0:25:39.1
+the discouragement of approximately $225,000.
+
+0:25:40.4 --> 0:25:45.3
+So, Siacoin also seems to have gotten off pretty okay.
+
+0:25:46.7 --> 0:25:49.5
+I think Steven is using discouragement right here,
+
+0:25:49.5 --> 0:25:54.3
+but discouragement usually relates to relinquishing money.
+
+0:25:54.3 --> 0:25:56.6
+So, in this case, that would be relinquishing assets
+
+0:25:56.6 --> 0:25:59.3
+directly related to the sale, right?
+
+0:25:59.3 --> 0:26:03.8
+So, when EOS settled,
+
+0:26:03.8 --> 0:26:06.1
+there was no discouragement or no rescission order
+
+0:26:06.1 --> 0:26:09.9
+that would say that they had to actually pay back token buyers.
+
+0:26:09.9 --> 0:26:12.4
+So like, I mean, if we're talking about magnitude,
+
+0:26:12.4 --> 0:26:15.5
+like EOS got away like a fucking banded in this.
+
+0:26:15.5 --> 0:26:17.1
+And not only did they get away like a bandit,
+
+0:26:17.1 --> 0:26:20.0
+but like, so not only do they not pay that much,
+
+0:26:20.0 --> 0:26:23.6
+in my opinion, but they also, sorry, last point,
+
+0:26:23.6 --> 0:26:28.6
+but like, but they also have the ability going forward
+
+0:26:28.9 --> 0:26:31.9
+to issue securities tokens based on exemptions
+
+0:26:31.9 --> 0:26:35.7
+through rules in the Securities and Exchange Act.
+
+0:26:35.7 --> 0:26:38.4
+I think it's like rule A and rule D.
+
+0:26:38.4 --> 0:26:41.8
+So going forward, they can still sell security stokens
+
+0:26:41.8 --> 0:26:43.6
+to accredited investors if they want to.
+
+0:26:43.6 --> 0:26:44.7
+On the EOS platform?
+
+0:26:44.7 --> 0:26:45.9
+Yes.
+
+0:26:45.9 --> 0:26:48.0
+And this is important for their voice,
+
+0:26:48.0 --> 0:26:50.4
+like social media thing, which by the way,
+
+0:26:50.4 --> 0:26:53.6
+funny observation, they paid more for the voice.com domain,
+
+0:26:53.6 --> 0:26:55.8
+$30 million and they didn't the actual settlement,
+
+0:26:55.8 --> 0:26:56.7
+which is crazy.
+
+0:26:56.7 --> 0:26:57.5
+But you were.
+
+0:26:57.5 --> 0:26:59.6
+So, Cycoin know how two raises, right?
+
+0:26:59.6 --> 0:27:03.7
+one in 2015 and one in 2018 or 2017,
+
+0:27:03.7 --> 0:27:06.4
+and only one of them was technically fined.
+
+0:27:06.4 --> 0:27:07.2
+Oh, interesting.
+
+0:27:07.2 --> 0:27:11.4
+So one was like, okay, because of some very like pedantic,
+
+0:27:11.4 --> 0:27:14.0
+I don't know, loophole, and the other,
+
+0:27:14.0 --> 0:27:15.8
+I don't know, it all seems just very like,
+
+0:27:15.8 --> 0:27:16.7
+wishy-washy to me.
+
+0:27:16.7 --> 0:27:18.5
+Yeah. None of it really makes sense.
+
+0:27:18.5 --> 0:27:20.5
+None of it is backed in like any sort of like,
+
+0:27:20.5 --> 0:27:22.4
+here's the foundation upon which we're going to be
+
+0:27:22.4 --> 0:27:25.5
+finding people and like, these are the rules,
+
+0:27:25.5 --> 0:27:27.3
+and then it's just kind of like slapping.
+
+0:27:27.3 --> 0:27:30.0
+It's very scatter shot for sure.
+
+0:27:30.0 --> 0:27:32.9
+Yeah, so this is something I've been saying for a long time.
+
+0:27:32.9 --> 0:27:37.4
+All of these tokens, ICOs, whatever,
+
+0:27:37.4 --> 0:27:39.9
+they're essentially attacks on regulators, right?
+
+0:27:39.9 --> 0:27:43.9
+And they are exposing regulators in an extremely high volume
+
+0:27:43.9 --> 0:27:49.7
+way to essentially all the flaws in the regulation, right?
+
+0:27:49.7 --> 0:27:52.2
+So these regulations are not scalable whatsoever,
+
+0:27:52.2 --> 0:27:54.2
+and they're not enforceable whatsoever.
+
+0:27:54.2 --> 0:28:02.5
+The hydra of shit that emerged in 2017 is really really exposing that right? It's exposing how corrupt the government is how
+
+0:28:03.7 --> 0:28:12.0
+inconsistent this informant this enforcement action is and you know how easy it is to hire the right lawyers and get around it and
+
+0:28:12.1 --> 0:28:13.9
+I mean to be honest
+
+0:28:13.9 --> 0:28:22.2
+It's all fucking bullish as hell for Bitcoin because all of these people are just so busy trying to handle the hydra of shit and Bitcoin is
+
+0:28:22.2 --> 0:28:25.2
+Just chugging along that's pretty sure that's a good no one's touching Bitcoin
+
+0:28:25.2 --> 0:28:31.3
+No one's thinking about Bitcoin Bitcoin is honestly the great example not a security a one
+
+0:28:32.1 --> 0:28:36.5
+Money I'm gonna put you like man. This is I'm gonna put you in like an orange cheerleader
+
+0:28:38.6 --> 0:28:42.3
+Let's go go back to Christian's point there. I think another thing
+
+0:28:42.3 --> 0:28:46.2
+I'm really wearing a Bitcoin shirt. I know you know three days in her out. Yeah, one of the things
+
+0:28:46.2 --> 0:28:48.4
+Well, it's actually yellow says that like Bitcoin SV bro
+
+0:28:48.4 --> 0:28:53.2
+Get the fuck out.
+
+0:28:53.2 --> 0:28:54.2
+They were all friends.
+
+0:28:54.2 --> 0:28:55.2
+Get the fuck out.
+
+0:28:55.2 --> 0:28:55.8
+Oh my god.
+
+0:28:55.8 --> 0:28:56.8
+Cassie made these.
+
+0:28:56.8 --> 0:28:57.3
+OK.
+
+0:28:57.3 --> 0:28:58.1
+No, I didn't.
+
+0:28:58.1 --> 0:29:02.0
+For context, guys, this is a throwback Bitcoin magazine shirt.
+
+0:29:02.0 --> 0:29:05.0
+And it's got a yellow hue to it.
+
+0:29:05.0 --> 0:29:08.5
+These were printed back in 2014 though, so for 2015.
+
+0:29:08.5 --> 0:29:11.6
+Those were printed in 2019 and January of this year.
+
+0:29:11.6 --> 0:29:12.6
+They're a bunch of friends.
+
+0:29:12.6 --> 0:29:14.6
+I'm still pissed that I didn't get one.
+
+0:29:14.6 --> 0:29:15.6
+You can't get one.
+
+0:29:15.6 --> 0:29:16.2
+Yeah.
+
+0:29:16.2 --> 0:29:17.2
+I'm pissed off.
+
+0:29:17.2 --> 0:29:19.9
+We got matching shirts for our conference.
+
+0:29:19.9 --> 0:29:21.0
+Well, anyway.
+
+0:29:21.0 --> 0:29:22.7
+So back to the block one thing.
+
+0:29:22.7 --> 0:29:25.2
+One of the things I think it's also kind of exposing
+
+0:29:25.2 --> 0:29:27.9
+is not just the failure of regulators,
+
+0:29:27.9 --> 0:29:29.8
+but the fact that.
+
+0:29:31.0 --> 0:29:36.4
+Like, I talked to Hester Piers crypto mom from the SEC about this a while ago for an article
+
+0:29:36.4 --> 0:29:41.2
+that we published in 2018, but like Congress needs to get on its shit and create some sort
+
+0:29:41.2 --> 0:29:48.2
+of framework and do something to create legislation that will define Bitcoin and cryptocurrencies
+
+0:29:48.2 --> 0:29:51.1
+as a unique asset class because they agree.
+
+0:29:51.1 --> 0:29:54.3
+But you look at the congressional hearing, look at how long that was and by the end of
+
+0:29:54.3 --> 0:29:57.8
+it, do you think that anyone understood what they were talking about?
+
+0:29:57.8 --> 0:30:04.7
+No, but at least it opened the door for conversation, I guess but I agree and you know like I also think like sure like they don't understand
+
+0:30:04.7 --> 0:30:06.3
+It but they don't have to understand that you know
+
+0:30:06.3 --> 0:30:11.0
+They can get a task force of industry professionals in the same way that they would have you know
+
+0:30:11.5 --> 0:30:18.0
+Melt them and Jeremy a layer serving on the panel for those meetings right or for those testimonies
+
+0:30:18.7 --> 0:30:21.4
+You know, that's what they need they need something like that
+
+0:30:21.4 --> 0:30:25.8
+But Christian apparently disagrees with me that we don't need Bitcoin or like well like
+
+0:30:25.8 --> 0:30:32.0
+Like the last thing we need is for the US government to get together and decide what
+
+0:30:32.0 --> 0:30:34.0
+the definitions of shit is.
+
+0:30:34.0 --> 0:30:37.9
+Is much better is for confusion to continue to ensue.
+
+0:30:37.9 --> 0:30:41.4
+So there is resistance and there's pragmatism right?
+
+0:30:41.4 --> 0:30:46.6
+And like like eventually the United States government is going to come together and rule
+
+0:30:46.6 --> 0:30:48.1
+something about cryptocurrencies.
+
+0:30:48.1 --> 0:30:51.3
+Hopefully it should let us senators own a shit little bit coin at that point.
+
+0:30:51.3 --> 0:30:52.3
+I mean they probably will.
+
+0:30:52.3 --> 0:30:53.3
+Yeah.
+
+0:30:53.3 --> 0:30:54.8
+So let's just let it go.
+
+0:30:54.8 --> 0:30:57.1
+We don't need to rush on any of these actions.
+
+0:30:57.1 --> 0:31:00.1
+That only helps token chills for a reason.
+
+0:31:00.1 --> 0:31:00.6
+Not necessarily.
+
+0:31:00.6 --> 0:31:03.1
+So think about Lightning Network, for example.
+
+0:31:03.1 --> 0:31:05.2
+Because every time you sell Bitcoin,
+
+0:31:05.2 --> 0:31:06.1
+it's a taxable event.
+
+0:31:06.1 --> 0:31:07.7
+The Lightning Network can never be successful
+
+0:31:07.7 --> 0:31:09.9
+until there's clarity on regulation there.
+
+0:31:09.9 --> 0:31:12.2
+So we do need some sort of clarity.
+
+0:31:12.2 --> 0:31:14.4
+Yeah, see, that's a good point.
+
+0:31:14.4 --> 0:31:18.7
+And that's definitely, I think, that's up.
+
+0:31:18.7 --> 0:31:20.4
+The Lightning Network won't be successful
+
+0:31:20.4 --> 0:31:23.6
+until Bitcoin stops going up, not because of the government.
+
+0:31:23.6 --> 0:31:25.6
+All y'all fools making fun of people
+
+0:31:25.6 --> 0:31:27.2
+for wanting to spend Bitcoin too.
+
+0:31:27.2 --> 0:31:29.4
+Like just hold your coins, bro.
+
+0:31:29.4 --> 0:31:30.8
+It's like why everyone always uses this.
+
+0:31:30.8 --> 0:31:32.1
+Yeah, it's just mass macro incentives.
+
+0:31:32.1 --> 0:31:33.7
+Yeah, it's not even about like making
+
+0:31:33.7 --> 0:31:36.2
+or like mocking someone that chooses to,
+
+0:31:36.2 --> 0:31:37.8
+but it's more like, well dude,
+
+0:31:37.8 --> 0:31:39.4
+if you've been in Bitcoin,
+
+0:31:39.4 --> 0:31:40.8
+or you don't even have to be in Bitcoin long
+
+0:31:40.8 --> 0:31:42.4
+and if you've just seen the price history
+
+0:31:42.4 --> 0:31:45.8
+and realized that it's 10 to 20 Xs every two, three years,
+
+0:31:46.7 --> 0:31:49.3
+common sense should not make you want to not spend Bitcoin.
+
+0:31:49.3 --> 0:31:50.8
+So if you choose to spend Bitcoin
+
+0:31:50.8 --> 0:31:52.3
+and you know all those things,
+
+0:31:52.3 --> 0:31:55.7
+the fact that your $20 in Bitcoin today will be worth
+
+0:31:55.7 --> 0:31:57.7
+even just a hundred bucks still.
+
+0:31:57.7 --> 0:31:59.2
+Like why would you spend it if you choose to?
+
+0:31:59.2 --> 0:32:00.0
+That's not a lot.
+
+0:32:00.0 --> 0:32:02.6
+Maybe I wanna have fun feeding the chickens, you know?
+
+0:32:02.6 --> 0:32:03.5
+That's what, and you know what?
+
+0:32:03.5 --> 0:32:05.6
+The thing is it's totally fine,
+
+0:32:05.6 --> 0:32:08.0
+but in 10 years you might be the one looking
+
+0:32:08.0 --> 0:32:09.9
+at how many satis spent to feed the chickens
+
+0:32:09.9 --> 0:32:10.9
+and then like fuck.
+
+0:32:10.9 --> 0:32:13.4
+So the reality is not because of government,
+
+0:32:13.4 --> 0:32:16.0
+like again, the taxable event thing is a hindrance,
+
+0:32:16.0 --> 0:32:17.4
+but that's only in the US.
+
+0:32:17.4 --> 0:32:19.4
+People are not spending Bitcoin globally
+
+0:32:19.4 --> 0:32:21.6
+because of macroeconomic conditions.
+
+0:32:21.6 --> 0:32:26.1
+Yeah, there's a handful of big coiners out there with a $20,000 Xboxes
+
+0:32:31.5 --> 0:32:35.8
+Dude, Laslow's having a good time though, like if you saw, so
+
+0:32:35.8 --> 0:32:39.6
+Dude, Laslow's a boss. Yeah, if you saw the next. So for anyone who doesn't know,
+
+0:32:39.6 --> 0:32:42.1
+Laslow, I'm gonna butcher his last name.
+
+0:32:42.1 --> 0:32:47.5
+Hanyak? Hanyak? Hanyak? Hanyak's. Sorry, Laslow. But anyway, so this dude is the pizza guy
+
+0:32:47.5 --> 0:32:52.5
+He spent $10,000 on the first like that's recorded 10,000 Bitcoin. Sorry
+
+0:32:52.5 --> 0:32:56.0
+It's a Bitcoin on a pizza and 2011 or 2010
+
+0:32:56.8 --> 0:33:00.5
+And it was like the first ever recorded Bitcoin purchase
+
+0:33:00.9 --> 0:33:04.6
+He actually did it like 10 more times over the course of the year to
+
+0:33:05.5 --> 0:33:10.3
+But like if you saw the 60 minute interview dude lives in like a really nice house in Florida
+
+0:33:10.3 --> 0:33:13.8
+He also invented GPU mining. I think home boys doing great. Yeah
+
+0:33:13.8 --> 0:33:21.9
+The dude probably has, you know, out several digit percentage of the Bitcoin network.
+
+0:33:21.9 --> 0:33:25.6
+So I think he's just had nobody.
+
+0:33:25.6 --> 0:33:26.6
+Yeah.
+
+0:33:26.6 --> 0:33:30.3
+Anyway, I want to ground it back to this block one news really quickly because one of the
+
+0:33:30.3 --> 0:33:35.3
+things that I thought was really interesting that came out of this is this idea.
+
+0:33:35.3 --> 0:33:36.3
+Okay.
+
+0:33:36.3 --> 0:33:38.0
+So like what happens, right?
+
+0:33:38.0 --> 0:33:44.2
+settles for 24 million after it raised 4 billion allegedly people say but it
+
+0:33:44.2 --> 0:33:50.5
+probably did and one of the takes was well the SEC basically basically just
+
+0:33:50.5 --> 0:33:56.2
+signaled to people hey like run your ICO and then post-actome you could just pay
+
+0:33:56.2 --> 0:34:01.3
+for it and settle with us later. I don't think that that's true Stephen
+
+0:34:01.3 --> 0:34:07.3
+Paley and a really good op-ed about it and he basically said like anyone who says
+
+0:34:07.3 --> 0:34:11.8
+that doesn't know what they're talking about because this was a one-off thing for EOS, a
+
+0:34:11.8 --> 0:34:16.2
+very powerful organization also hired really great lawyers but I just kind of wanted to
+
+0:34:16.2 --> 0:34:18.9
+open that up for discussion and see what you all think about that.
+
+0:34:18.9 --> 0:34:20.3
+Bullish for Tether.
+
+0:34:20.3 --> 0:34:21.3
+That's all I have to say.
+
+0:34:21.3 --> 0:34:22.3
+What?
+
+0:34:22.3 --> 0:34:23.3
+Wait, no, no, no.
+
+0:34:23.3 --> 0:34:24.3
+Expound.
+
+0:34:24.3 --> 0:34:30.8
+The organization behind EOS also backs Tether.
+
+0:34:27.9 --> 0:34:34.7
+Wait, what is that together block one tether bit the next Ipanex that are all in a cabal together bullish for tether
+
+0:34:34.7 --> 0:34:38.4
+That's bullish that just shows like a cartel of like very powerful
+
+0:34:40.1 --> 0:34:45.8
+You think that the us is gonna take down Bitcoin they can't even fucking take down Eos worth Heather
+
+0:34:48.4 --> 0:34:53.9
+What's the next subject now that's it? What's your take? What's my take dude? I mean it's
+
+0:34:53.9 --> 0:35:04.9
+It's just the overall situation just shows that there's a lack of clarity and I just think it's all, you know, it's crazy because at the end of the day we're all just, um, why are we interested?
+
+0:35:04.9 --> 0:35:05.9
+Why are we involved?
+
+0:35:05.9 --> 0:35:14.9
+It's because we have skin in the game in this industry somehow or some way, whether that's Bitcoin, hopefully, or just anything, even like, you know, your career, if you're someone that works in the space.
+
+0:35:14.9 --> 0:35:20.9
+So it's just fun to watch all this play out and, um, you know, there's really no, I don't have any opinions on it.
+
+0:35:20.9 --> 0:35:26.1
+History being written for me. I'll let them form you opinions a hundred years from now
+
+0:35:26.1 --> 0:35:31.1
+You know I feel like when you're buying goodwill with the government money is power and they got a shit ton of money
+
+0:35:31.1 --> 0:35:35.3
+So yeah, they do and if you if you read like if you want to make sense of
+
+0:35:36.3 --> 0:35:43.4
+the waiver for the settlement that you signed and also just like the parameters of the settlement Catherine Woo as
+
+0:35:43.4 --> 0:35:48.8
+Ever has a really good annotated version on it. I would definitely recommend reading that
+
+0:35:48.8 --> 0:35:53.4
+Also, I know we allotted these three stories, but I want to talk about just like one more
+
+0:35:53.4 --> 0:35:54.4
+thing really quickly.
+
+0:35:54.4 --> 0:35:55.4
+Yeah, we got time.
+
+0:35:55.4 --> 0:36:00.6
+If you all have been paying attention in the news, you know that Hong Kong is going
+
+0:36:00.6 --> 0:36:02.1
+through some growing pains right now.
+
+0:36:02.1 --> 0:36:08.7
+A lot of protests, something like 2 million Hong Kong residents have like any given day
+
+0:36:08.7 --> 0:36:12.3
+have like come out and have protest.
+
+0:36:12.3 --> 0:36:19.9
+this it's basically an agreement with the Chinese government, an extradition agreement, where political
+
+0:36:21.2 --> 0:36:25.9
+prisoners or people, enemies of the state, as what they would say, can be extradited from Hong Kong
+
+0:36:26.7 --> 0:36:34.9
+to mainland China. But in light of all this stuff, local bitcoins volume in Hong Kong hit an all-time
+
+0:36:34.9 --> 0:36:40.6
+high recently. And I think that's fascinating because that is, that is stress testing,
+
+0:36:41.3 --> 0:36:46.3
+bitcoins adoption in a place where arguably bitcoin is already probably pretty popular like
+
+0:36:46.3 --> 0:36:51.7
+it is in America, in the United States, I should say, and in parts of Europe. But it mimics what
+
+0:36:51.7 --> 0:36:58.4
+we've seen in other places of socio economic and political duress like Venezuela, Iran,
+
+0:36:58.4 --> 0:37:04.1
+Colombia, Russia, Russia. Yeah, so just kind of wanted to throw that out there as kind of a rounding
+
+0:37:04.1 --> 0:37:05.1
+out thing.
+
+0:37:05.1 --> 0:37:10.1
+Well, I think I'll add to that is I think it's when we talk about like seeing high Bitcoin
+
+0:37:10.1 --> 0:37:14.6
+volumes in places of socioeconomic distress that are more third world country as opposed
+
+0:37:14.6 --> 0:37:16.2
+to somewhere like Hong Kong.
+
+0:37:16.2 --> 0:37:20.2
+I think it's important to understand like, yes, Bitcoin is really helpful in places like
+
+0:37:20.2 --> 0:37:24.1
+Venezuela and Colombia and Argentina, but for the majority of the population, especially
+
+0:37:24.1 --> 0:37:27.3
+like right now in Venezuela, they just want something to eat and like they don't have
+
+0:37:27.3 --> 0:37:28.3
+power.
+
+0:37:28.3 --> 0:37:29.3
+They don't have access to Wi-Fi.
+
+0:37:29.3 --> 0:37:30.3
+So it's a privilege.
+
+0:37:30.3 --> 0:37:31.3
+Yeah, it's a privilege.
+
+0:37:31.3 --> 0:37:32.3
+Absolutely.
+
+0:37:32.3 --> 0:37:38.2
+Shout out to a rhythm trader who said that last month protesters called for a run on the Chinese banks
+
+0:37:38.2 --> 0:37:40.6
+And it seems like what this news we're talking about right now
+
+0:37:41.1 --> 0:37:45.1
+It seems that they're taking it one step further by opting out of the entire system
+
+0:37:46.1 --> 0:37:47.6
+Respect
+
+0:37:47.6 --> 0:37:49.0
+What's your take CK?
+
+0:37:49.0 --> 0:37:49.6
+Yeah
+
+0:37:49.6 --> 0:37:53.9
+I just think it's super super interesting to keep seeing this narrative be
+
+0:37:54.3 --> 0:37:58.4
+Reproven out and Hong Kong is very much first world city in
+
+0:37:58.4 --> 0:38:01.9
+and city, state, whatever you want to classify it.
+
+0:38:01.9 --> 0:38:04.2
+So we've seen this in the third world
+
+0:38:04.2 --> 0:38:06.5
+where their fiat is garbage
+
+0:38:06.5 --> 0:38:08.9
+and where you can kind of expect Bitcoin
+
+0:38:08.9 --> 0:38:10.3
+to be the best option.
+
+0:38:10.3 --> 0:38:12.1
+But here we are, Hong Kong,
+
+0:38:12.1 --> 0:38:15.5
+one of the banking centers of the entire world
+
+0:38:15.5 --> 0:38:17.8
+with the extremely powerful currency,
+
+0:38:17.8 --> 0:38:19.6
+with the established business sector.
+
+0:38:19.6 --> 0:38:22.7
+And here we go, Bitcoin is Plan B.
+
+0:38:22.7 --> 0:38:24.8
+Bitcoin is where people are actually turning to
+
+0:38:24.8 --> 0:38:25.9
+when they need it.
+
+0:38:25.9 --> 0:38:26.8
+Absolutely, man.
+
+0:38:26.8 --> 0:38:31.4
+And, you know, let's just wait and see when we get those kind of volumes in the US.
+
+0:38:31.4 --> 0:38:35.3
+I mean, we already have like pretty, pretty strong investors seen into Bitcoin.
+
+0:38:35.3 --> 0:38:40.0
+Yeah, the Americans are stacking Sats, but in the words of Matt Odell, safety,
+
+0:38:40.0 --> 0:38:42.8
+instanto, she's in stay humble stack sats, everybody.
+
+0:38:43.3 --> 0:38:43.8
+All right, guys.
+
+0:38:43.8 --> 0:38:46.3
+Well, I think that rounds out our first week of Bitcoin magazine.
+
+0:38:46.3 --> 0:38:47.0
+Happy hour.
+
+0:38:47.1 --> 0:38:48.4
+Cassie, where can people find you?
+
+0:38:48.7 --> 0:38:50.2
+Uh, Bitcoin cast on Twitter.
+
+0:38:50.5 --> 0:38:53.6
+I'm on Twitter to last name, a Tibert, A.I.
+
+0:38:53.7 --> 0:38:54.5
+B.E.R.G.
+
+0:38:54.5 --> 0:38:58.5
+and the Bitcoin magazine unboxing videos as well.
+
+0:38:58.5 --> 0:39:00.4
+Might be an up and coming star, baby.
+
+0:39:00.5 --> 0:39:07.9
+Project reviews stay tuned. Where can they find you Christian? Yeah at CK underscore snark's and my podcast at POV crypto pod
+
+0:39:07.9 --> 0:39:12.8
+It's the Bitcoin versus the Iranian podcast and you can find me at as I lay
+
+0:39:13.1 --> 0:39:15.9
+Hotling or as I lay hodling depending on how you
+
+0:39:16.5 --> 0:39:19.9
+Pronounce it and you can also just want me by searching my name CEO L. I am
+
+0:39:20.7 --> 0:39:22.0
+HR PER
+
+0:39:22.0 --> 0:39:26.0
+But anyway, thanks guys for tuning in to the pilot episode
+
+0:39:26.3 --> 0:39:29.8
+Keep your eyes and ears peeled for next week and have a good weekend
+
+0:39:30.5 --> 0:39:32.5
+I don't want to kill their eyes too.
+
+0:39:32.5 --> 0:39:34.5
+Hey, Cheers, hold it.
+
+0:39:34.5 --> 0:39:36.5
+Cheers, guys.
+
+0:39:36.5 --> 0:39:38.5
+Let's go.

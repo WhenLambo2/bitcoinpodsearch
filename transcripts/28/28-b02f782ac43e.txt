@@ -1,0 +1,923 @@
+0:00:03.2 --> 0:00:08.5
+What's up everyone welcome back to the Bitcoin magazine podcast. I'm Graham and I'm Dave
+
+0:00:09.0 --> 0:00:12.8
+Today we're talking to Kyle Torpy about different happenings in the Bitcoin community
+
+0:00:13.1 --> 0:00:18.2
+Kyle is a longtime contributor to Bitcoin magazine his work has also been featured in vice motherboard
+
+0:00:18.6 --> 0:00:24.1
+Business Insider the New York Post American Banker and Forbes, but first here's what's going on
+
+0:00:28.6 --> 0:00:35.9
+Fidelity investments and e-trade financial corp have plans to launch digital asset trading platforms according to separate Bloomberg reports
+
+0:00:35.9 --> 0:00:41.8
+Fidelity's cryptocurrency subsidiary, Fidelity Digital Assets, is close to launching Bitcoin
+
+0:00:41.8 --> 0:00:46.1
+trading for its clients within a few weeks. According to an anonymous source, their new
+
+0:00:46.1 --> 0:00:50.6
+Bitcoin trading service will initially only be available to institutional investors.
+
+0:00:50.6 --> 0:00:55.3
+E-Trades crypto trading service will first offer Bitcoin and Ether, but does have plans to list
+
+0:00:55.3 --> 0:01:00.3
+other assets in the future. Last year, the broker opened up access to Bitcoin futures trading from
+
+0:01:00.3 --> 0:01:05.7
+CME Group to its customers. Fidelity and E-Trades move into Bitcoin comes on the heels of a report
+
+0:01:05.7 --> 0:01:10.9
+that TD Ameritrade is also testing out a crypto trading platform, joining the likes of Robinhood
+
+0:01:10.9 --> 0:01:15.2
+in a short but growing list of traditional investment platforms who have already entered
+
+0:01:15.2 --> 0:01:19.0
+or at least interested in joining the crypto space.
+
+0:01:19.0 --> 0:01:23.6
+According to a recent study by Longhash, the percentage of coin-joined Bitcoin transactions
+
+0:01:23.6 --> 0:01:28.9
+has tripled over the last year, sitting at 4.09%.
+
+0:01:28.9 --> 0:01:33.2
+Coin-joined works by allowing multiple users to pull their individual transactions into
+
+0:01:33.2 --> 0:01:38.8
+a single group transaction, which essentially scrambles the funds and obscures the link between
+
+0:01:38.8 --> 0:01:44.6
+sending and receiving, greatly improving anonymity. One factor accounting for the coin-joined boost
+
+0:01:44.6 --> 0:01:50.3
+has been the advent of Wasabi Wallet, whose intro to the crypto industry is largely responsible for more
+
+0:01:50.3 --> 0:01:56.7
+than one out of 25 bitcoin transactions using coin-joined technology. Wasabi Wallet intends to make the
+
+0:01:56.7 --> 0:02:01.3
+technology of coin-joined more accessible and convenient for the average user by adding features
+
+0:02:01.3 --> 0:02:08.2
+of security, privacy, and user experience. As of April 2019, they have garnered more than 33,000
+
+0:02:08.2 --> 0:02:13.8
+user downloads and have claimed to have made almost 30,000 bitcoins fungible through their platform.
+
+0:02:14.4 --> 0:02:22.0
+On Tuesday, May 7, 7000 BTC or 2% of Binance's entire BTC holdings was stolen by hackers.
+
+0:02:22.0 --> 0:02:27.2
+After reporting the hack in a blog post on the company's website, Binance CEO CZ stated that
+
+0:02:27.2 --> 0:02:32.0
+that Binance will use reserves from its secure assets fund to compensate users so that no
+
+0:02:32.0 --> 0:02:34.0
+customer funds will be affected.
+
+0:02:34.0 --> 0:02:38.8
+While trading on the Chinese crypto exchange continues, Binance temporarily suspended deposits
+
+0:02:38.8 --> 0:02:40.3
+and withdrawals.
+
+0:02:40.3 --> 0:02:44.9
+After the hack, CZ suggested the idea of reorganizing the Bitcoin blockchain to rewrite
+
+0:02:44.9 --> 0:02:47.4
+the hack transaction as though it didn't happen.
+
+0:02:47.4 --> 0:02:51.2
+He quickly backpedaled from the suggestion after deliberating with other industry leaders
+
+0:02:51.2 --> 0:02:55.6
+over the sheer difficulty and possible loss of Bitcoin's credibility if such a thing
+
+0:02:55.6 --> 0:03:00.4
+were to happen. Added to this, the proposition of rewriting the Bitcoin blockchain's history
+
+0:03:00.4 --> 0:03:05.4
+was met with fierce opposition by the community. Not only would this reorganization be an ambitious
+
+0:03:05.4 --> 0:03:10.0
+undertaking, it could instigate a split of miners within the community and not to mention
+
+0:03:10.0 --> 0:03:15.0
+shake the overall confidence in Bitcoin's mutability. In light of the hack, these reorganization
+
+0:03:15.0 --> 0:03:19.3
+discussions in the community, especially on Twitter, have shed light on how important the
+
+0:03:19.3 --> 0:03:23.3
+non-technical aspects of Bitcoin play a role in its future.
+
+0:03:23.3 --> 0:03:28.2
+The legal conflict between Bitfinex and the New York Attorney General's Office over $850
+
+0:03:28.2 --> 0:03:31.2
+million in missing funds continues.
+
+0:03:31.2 --> 0:03:35.4
+The exchange and New York's legal advisor have both sent letters to the New York Supreme
+
+0:03:35.4 --> 0:03:37.8
+Court arguing their side.
+
+0:03:37.8 --> 0:03:42.3
+The argument from the Attorney General's Office is that their requested probe is in the interest
+
+0:03:42.3 --> 0:03:44.0
+of protecting the public.
+
+0:03:44.0 --> 0:03:48.7
+Their concern for the exchange drawing on Tether is that there is not enough assurance for
+
+0:03:48.7 --> 0:03:53.1
+security with the stablecoin, and therefore there is a significant possibility that there
+
+0:03:53.1 --> 0:03:55.8
+additional funds could be lost.
+
+0:03:55.8 --> 0:04:00.6
+Still Bitfinex isn't budging, calling the court order a massive regulatory overreach.
+
+0:04:00.6 --> 0:04:05.1
+The exchange denies having done anything wrong and rejects the need for further illegal probing
+
+0:04:05.1 --> 0:04:09.4
+or cutting off its line of credit with the stablecoin Tether.
+
+0:04:09.4 --> 0:04:14.3
+In the background of all this are the exchanges missing funds tied up with crypto capital.
+
+0:04:14.3 --> 0:04:19.0
+Although part of the missing funds have been confirmed as being seized by regulators, Bitfinex
+
+0:04:19.0 --> 0:04:23.0
+and Tether stated in a recent filing that they do not believe that the funds have been
+
+0:04:23.0 --> 0:04:26.5
+seized as previously stated by crypto capital.
+
+0:04:26.5 --> 0:04:31.4
+The Panama-based payment processor, crypto capital, services a number of other cryptocurrency
+
+0:04:31.4 --> 0:04:43.3
+exchanges including Quadriga CX and CEX.io.
+
+0:04:43.3 --> 0:04:46.3
+Kyle Torpy has been writing about Bitcoin since 2011.
+
+0:04:46.3 --> 0:04:50.5
+And today we're talking with him about recent happenings in the Bitcoin community.
+
+0:04:50.5 --> 0:04:53.4
+Like how does one measure decentralization?
+
+0:04:53.4 --> 0:04:55.4
+Should we avoid on Bitcoin Twitter?
+
+0:04:55.2 --> 0:04:59.2
+And how much do Bitcoin users actually need to participate in these ongoing debates?
+
+0:04:59.2 --> 0:05:01.2
+Here's our interview with Kyle.
+
+0:05:01.2 --> 0:05:08.3
+So Kyle, you've covered a bunch of articles about Bitcoin over the years.
+
+0:05:08.3 --> 0:05:12.3
+Do you focus more on the technology or the community itself?
+
+0:05:12.3 --> 0:05:14.3
+It's kind of both.
+
+0:05:14.3 --> 0:05:19.3
+You know, there's so many different facets kind of when it comes to like what brings people to Bitcoin.
+
+0:05:19.3 --> 0:05:25.3
+There's like the sociological, like you said, the technical gold bugs come to it.
+
+0:05:25.3 --> 0:05:32.6
+Sifroponks come to it. I try to cover pretty much every single aspect of it because that's how you get
+
+0:05:32.6 --> 0:05:39.1
+the best overall picture of what's going on, I would say. I mean, the sociological and the
+
+0:05:39.1 --> 0:05:48.5
+technical aspects are kind of intertwined because Bitcoin creates incentives in its code that everyone
+
+0:05:48.5 --> 0:05:52.0
+one is then incentivized to act in a certain way.
+
+0:05:52.0 --> 0:05:57.0
+The miners are incentivized to properly order transactions.
+
+0:05:57.7 --> 0:06:02.0
+Everyone's incentivized to run a full node to make sure
+
+0:06:02.0 --> 0:06:05.6
+all their transactions are actually Bitcoin transactions.
+
+0:06:05.6 --> 0:06:07.4
+And I actually wrote about a piece about this
+
+0:06:07.4 --> 0:06:09.2
+for Bitcoin magazine where I talked about
+
+0:06:09.2 --> 0:06:11.6
+underlying code of Bitcoin is kind of what creates
+
+0:06:11.6 --> 0:06:15.2
+the incentives for this so-called toxic maximalism
+
+0:06:15.2 --> 0:06:18.1
+that people complain about on Twitter and social media
+
+0:06:18.1 --> 0:06:24.3
+because people are incentivized to protect the decentralization of Bitcoin at all costs.
+
+0:06:24.3 --> 0:06:28.1
+And the reason people do that is because of the incentives created in Bitcoin system.
+
+0:06:28.1 --> 0:06:31.6
+And Satoshi even talked about this kind of where he talked like,
+
+0:06:31.6 --> 0:06:36.4
+there's that quote where he said, Bitcoin users might become increasingly tyrannical
+
+0:06:36.4 --> 0:06:39.8
+about keeping the block size small or something like that.
+
+0:06:39.8 --> 0:06:43.3
+Because I think it was in the context of talking about like namecoin.
+
+0:06:43.3 --> 0:06:47.1
+So he was said basically saying like they should have like a completely separate blockchain
+
+0:06:47.1 --> 0:06:49.8
+for name coin and keep Bitcoin just for Bitcoin.
+
+0:06:49.8 --> 0:06:54.6
+Kyle, can you just explain what the block size is on the Bitcoin blockchain?
+
+0:06:54.6 --> 0:06:58.9
+Well, now it's called the block weight limit because it was kind of altered with the
+
+0:06:58.9 --> 0:07:00.8
+secreted, segregated witness improvement.
+
+0:07:00.8 --> 0:07:05.6
+But effectively the idea with the block size limit is it's the limit on the number of transactions
+
+0:07:05.6 --> 0:07:09.2
+that can be included in a block every 10 minutes.
+
+0:07:09.2 --> 0:07:14.7
+So if you, and that has an impact on the cost of operating a full node, I would recommend
+
+0:07:14.7 --> 0:07:21.0
+People who want to dive deep into that to read Paul Storz's, I think it's called a blog
+
+0:07:21.0 --> 0:07:23.5
+coast called measuring decentralization.
+
+0:07:23.5 --> 0:07:28.2
+He goes into how the cost of operating full note is effectively one of the better ways
+
+0:07:28.2 --> 0:07:32.4
+to measure the level of decentralization in Bitcoin.
+
+0:07:32.4 --> 0:07:34.8
+That's probably on his truth coin blog.
+
+0:07:34.8 --> 0:07:39.7
+So how would a user go about actually measuring Bitcoin's level of decentralization at any
+
+0:07:39.7 --> 0:07:40.7
+given time?
+
+0:07:40.7 --> 0:07:46.6
+I mean, it's difficult because we don't really know how decentralized mining is.
+
+0:07:46.6 --> 0:07:50.1
+Like they're all we really have to go on is are those charts of like the distribution
+
+0:07:50.1 --> 0:07:54.2
+of the mining pools, but doesn't really tell you much because those mining pools are made
+
+0:07:54.2 --> 0:07:58.8
+up of a bunch of individual miners who can like move to a different pool whenever they
+
+0:07:58.8 --> 0:07:59.8
+want.
+
+0:07:59.8 --> 0:08:01.8
+So there's that, there's like the cost of operating the full node.
+
+0:08:01.8 --> 0:08:05.5
+And the location of a Bitcoin net is not supposed to be public, right?
+
+0:08:05.5 --> 0:08:06.5
+Potentially, yes.
+
+0:08:06.5 --> 0:08:11.4
+Like, that's kind of like the whole value proposition really, if you want to get more
+
+0:08:11.4 --> 0:08:16.0
+into the technical level, in my opinion, is that, and this is actually discussed in the
+
+0:08:16.0 --> 0:08:21.5
+side chains, original side chains white paper, where the basic problem that Bitcoin solved
+
+0:08:21.5 --> 0:08:26.6
+is you want the people that are basically processing transactions to be potentially anonymous.
+
+0:08:26.6 --> 0:08:32.3
+So it's not even really necessarily the level of decentralization. It's more
+
+0:08:32.3 --> 0:08:36.0
+that they're anonymous and incentivized to act properly.
+
+0:08:36.0 --> 0:08:42.5
+So I wrote this other piece about how Ripple and Stellar aren't really crypto currencies
+
+0:08:42.5 --> 0:08:48.0
+because they don't really allow for anonymity in the validators and their systems.
+
+0:08:48.0 --> 0:08:53.4
+Because it can't work because it would be open to civil attacks and all the validators could
+
+0:08:53.4 --> 0:08:57.0
+be the same person and you wouldn't know. So Bitcoin solves that with proof of work,
+
+0:08:57.0 --> 0:09:00.8
+basically that the miners prove that they have some skin in the game.
+
+0:09:00.8 --> 0:09:06.4
+So they should be somewhat trusted. It's not like a huge amount of trust, but they're
+
+0:09:06.4 --> 0:09:12.0
+trusted to order transactions and not clued to cause double spins and things like that.
+
+0:09:12.0 --> 0:09:18.7
+So recently you read an op-ed for Bitcoin magazine about how Bitcoin makes privacy a polarizing topic.
+
+0:09:18.7 --> 0:09:25.5
+Can you explain that thesis? Yeah, I mean, as Bitcoin itself gains more privacy, hopefully,
+
+0:09:25.5 --> 0:09:29.8
+I think it becomes maybe more clear to people that this is why we're all here
+
+0:09:29.8 --> 0:09:36.0
+for the kind of the cypherpunk ideology, whether people realize it or not, because, you know, people
+
+0:09:36.0 --> 0:09:40.1
+say that only, you know, crates like use cases for criminals, but there are, you know, a number
+
+0:09:40.1 --> 0:09:45.1
+of interesting use cases for non-criminals too, and, you know, some things that are criminal,
+
+0:09:45.1 --> 0:09:50.8
+maybe they shouldn't be illegal or whatever. So, it's good to have this, you know, alternative
+
+0:09:50.8 --> 0:09:54.6
+for people to use especially with you know the world moves.
+
+0:09:54.5 --> 0:09:57.6
+closer to a cashless society.
+
+0:09:57.6 --> 0:10:00.3
+Eventually, you have this black and white option
+
+0:10:00.3 --> 0:10:03.6
+between complete surveillance or no surveillance.
+
+0:10:03.6 --> 0:10:05.9
+As everything becomes more digitized,
+
+0:10:05.9 --> 0:10:10.6
+there's less of a gray area there in terms of how closely
+
+0:10:10.6 --> 0:10:12.3
+governments are tracking everything.
+
+0:10:12.3 --> 0:10:14.7
+You wrote another article about how people in the Bitcoin
+
+0:10:14.7 --> 0:10:17.9
+community should deal with people in the space who are toxic,
+
+0:10:17.9 --> 0:10:19.3
+like a fraud.
+
+0:10:19.3 --> 0:10:21.8
+Why did you feel the need to write that article?
+
+0:10:21.8 --> 0:10:27.1
+Yeah, someone like that person is really just looking for attention more than anything else.
+
+0:10:27.1 --> 0:10:31.4
+So I think it's similar to, you know, whether you like Trump or not,
+
+0:10:31.4 --> 0:10:36.7
+like he definitely used the media to, they basically, like the media basically turned their news networks
+
+0:10:36.7 --> 0:10:39.0
+into 24-7 coverage of Trump.
+
+0:10:39.0 --> 0:10:42.4
+And now a lot of them are looking back on that and saying like,
+
+0:10:42.4 --> 0:10:48.2
+maybe we really should have just like, you know, covered him differently instead of like making our news networks
+
+0:10:48.2 --> 0:10:50.7
+cover him 24 7 half all these people like
+
+0:10:51.4 --> 0:10:53.0
+Raging about him all the time
+
+0:10:53.0 --> 0:10:56.7
+So when it you know, I think about this a lot in the context of Twitter because I use it a lot
+
+0:10:56.7 --> 0:10:58.2
+And I think it's it's probably better
+
+0:10:58.2 --> 0:11:01.7
+You know if someone is if there is some like scammer out there
+
+0:11:01.7 --> 0:11:07.8
+Who's just trying to get more attention and bring more people into his scammers cult that you should really just you know
+
+0:11:07.8 --> 0:11:09.3
+if you want to
+
+0:11:09.3 --> 0:11:14.8
+You know reply to them and you know point out why all the things that they're saying aren't true or all the things
+
+0:11:14.8 --> 0:11:16.6
+They've done in the past why you shouldn't believe this person
+
+0:11:16.6 --> 0:11:23.1
+You know, it's probably I think the best course of action, but I don't you shouldn't be like, you know, I don't think like
+
+0:11:23.4 --> 0:11:27.9
+quote tweeting people and like bringing more attention to them is such a good idea
+
+0:11:28.5 --> 0:11:32.0
+Because that's probably really what they want at the end of the day
+
+0:11:32.0 --> 0:11:34.2
+That's the reason they make all these outrageous claims
+
+0:11:34.2 --> 0:11:38.9
+Because they just want you to get outraged and then you know quote something they say and put it on your Twitter
+
+0:11:38.9 --> 0:11:43.8
+Other social media write an article about it more people find out who they are and then maybe they can get scammed
+
+0:11:44.3 --> 0:11:46.3
+But yeah, it's a hard
+
+0:11:46.3 --> 0:11:52.9
+It's a difficult there isn't just one individual in this space where I've thought about how to deal with you know
+
+0:11:52.9 --> 0:12:00.1
+All the lies or misleading statements that they make do you have any general advice for newcomers to the Bitcoin Twitter community?
+
+0:12:00.1 --> 0:12:02.7
+I mean people are always gonna be mean on the internet
+
+0:12:02.7 --> 0:12:04.4
+So that's one thing to remember
+
+0:12:04.4 --> 0:12:10.8
+So you kind of have to have tough tough skin or just like don't get too upset if people call you an idiot or something
+
+0:12:10.8 --> 0:12:14.9
+Because that's gonna happen a lot in terms of the community like another thing to remember is like I
+
+0:12:14.9 --> 0:12:17.8
+I mean, it depends on what you mean by the community.
+
+0:12:17.8 --> 0:12:21.1
+There's a hardcore user base and there's other ones probably on Twitter and stuff, but the
+
+0:12:21.1 --> 0:12:24.9
+vast majority of people that are using Bitcoin probably don't even know about the block size
+
+0:12:24.9 --> 0:12:26.9
+debate and things like that.
+
+0:12:26.9 --> 0:12:32.4
+It's important to remember that some people are just out there using Bitcoin and don't
+
+0:12:32.4 --> 0:12:38.7
+really think about all these technical debates that happen underneath the surface.
+
+0:12:38.7 --> 0:12:43.4
+At this stage, do you think newcomers need to be aware of these more technical debates?
+
+0:12:43.4 --> 0:12:48.7
+Yeah, people do need to be aware that why they're using Bitcoin in the first place.
+
+0:12:48.7 --> 0:12:53.9
+And I definitely do think that's not necessarily an issue right now, but I mean, it could become
+
+0:12:53.9 --> 0:12:59.2
+an issue if people don't understand why Bitcoin is valuable and why it's important.
+
+0:12:59.2 --> 0:13:04.8
+And then everyone goes off and uses something else that's basically like a government.
+
+0:13:04.8 --> 0:13:10.0
+Bitcoin could turn out becoming like the complete opposite of that, like, safe-for-punk vision.
+
+0:13:10.0 --> 0:13:14.1
+And, you know, every transaction is completely tracked and traceable.
+
+0:13:14.1 --> 0:13:20.4
+And that's an issue because you need like the liquidity for money to be useful.
+
+0:13:20.4 --> 0:13:24.4
+So if like everyone moves over to this, you know, government coin or whatever, that makes
+
+0:13:24.4 --> 0:13:28.7
+Bitcoin itself much less useful, you know, and it's obviously one of the problems with
+
+0:13:28.7 --> 0:13:31.2
+Bitcoin today that it's not that liquidated.
+
+0:13:31.2 --> 0:13:34.9
+So it is like still very volatile and less useful as a money.
+
+0:13:34.9 --> 0:13:37.2
+You started something on Twitter called crypto retreat.
+
+0:13:37.2 --> 0:13:38.8
+Can you explain what that is?
+
+0:13:38.8 --> 0:13:47.8
+Yeah, that's just something I've been working on. I kind of wanted like just one news feed that I could look at throughout the day with all the important stuff.
+
+0:13:47.8 --> 0:13:52.8
+It's basically just anything related to Bitcoin or, you know, online privacy.
+
+0:13:52.8 --> 0:14:05.8
+Because I think there's like a huge, there's a lot of, there's a lot in common with like why Bitcoin is useful that we already kind of covered and then like why, you know, Facebook and Google are, you know, people are kind of revolting against those.
+
+0:14:05.8 --> 0:14:09.4
+those. It's kind of like the same. I see a lot of similarities there in terms of like people
+
+0:14:09.4 --> 0:14:14.5
+protecting their data. And if you look at Bitcoin as just like financial data, then you know,
+
+0:14:14.5 --> 0:14:19.9
+it's all about people like protecting their, you know, right to privacy. So yeah, it's just
+
+0:14:19.9 --> 0:14:25.0
+like a newsfeed for all of that kind of stuff. It's still work in progress. It's very, I mean,
+
+0:14:25.0 --> 0:14:30.3
+I kind of just made it for myself and then put it on Twitter so other people could use it too.
+
+0:14:30.3 --> 0:14:34.6
+And I've been getting pretty good feedback on it, but I'm still tweaking it a lot. And it's just
+
+0:14:34.6 --> 0:14:36.6
+just something I've been building in my free time.
+
+0:14:36.2 --> 0:14:40.6
+Okay, what the heck is going on with the ad Bitcoin account?
+
+0:14:40.6 --> 0:14:46.6
+So I put an op-ed out in Coin Journal because everyone was talking about it on Easter weekend,
+
+0:14:46.6 --> 0:14:48.6
+but I was like the family at the time and stuff.
+
+0:14:48.6 --> 0:14:51.6
+So I was just kind of reading stuff and didn't really participate that much.
+
+0:14:51.6 --> 0:14:56.6
+But then I went back and I thought about it a lot and put out an op-ed where, because
+
+0:14:56.6 --> 0:15:00.5
+first of all, if for those who don't know, the account is tweeting out basically Bitcoin
+
+0:15:00.5 --> 0:15:02.1
+cash propaganda nonstop.
+
+0:15:02.1 --> 0:15:04.6
+So it's basically like a Bitcoin cash account.
+
+0:15:04.6 --> 0:15:09.7
+So a lot of Bitcoiners want them to want Twitter to ban the account or give it to someone else
+
+0:15:09.7 --> 0:15:14.6
+because it's like misrepresenting Bitcoin basically, which I tend to agree with.
+
+0:15:14.6 --> 0:15:18.6
+And there's been a lot of people that have been speculating that the account was bought
+
+0:15:18.6 --> 0:15:26.9
+by Roger Ver who was a very important figure in the early days of Bitcoin and got the nickname
+
+0:15:26.9 --> 0:15:31.4
+Bitcoin Jesus, but now a lot of Bitcoiners call him Bitcoin Judas because he's just because
+
+0:15:31.4 --> 0:15:38.4
+of a lot of his shenanigans, including owning Bitcoin.com and using it as a platform to promote
+
+0:15:38.4 --> 0:15:43.2
+Bitcoin Cash. I would say mislead people into thinking Bitcoin Cash and Bitcoin Core are
+
+0:15:43.2 --> 0:15:48.0
+two flavors of the same thing or that kind of thing. I had heard a rumor a while ago.
+
+0:15:48.0 --> 0:15:54.7
+I was right in this op-ed. I talked to Pete Rizzo from CoinDesk and he confirmed that the
+
+0:15:54.7 --> 0:15:59.7
+account was leased to coin desk from 2013 to 2017.
+
+0:15:59.7 --> 0:16:03.5
+And, you know, the activity of the account did change after that.
+
+0:16:03.5 --> 0:16:04.6
+So it's unclear if, you know,
+
+0:16:04.6 --> 0:16:09.4
+that the original account holder still has it or it was sold to Roger or someone else.
+
+0:16:09.4 --> 0:16:17.0
+But yeah, my view on it is I kind of went into this like a long spiel that would have applied a lot of other words in this,
+
+0:16:17.0 --> 0:16:21.5
+just like nouns like technology or business, you know,
+
+0:16:21.5 --> 0:16:26.8
+because Bloomberg, they own the crypto at technology at business because they're valuable and they
+
+0:16:26.8 --> 0:16:30.5
+won't have those handles. They want to be like the authority on those topics.
+
+0:16:30.5 --> 0:16:36.4
+So my whole spiel was like, instead of like Twitter allowing people to grab those accounts
+
+0:16:36.4 --> 0:16:40.4
+and squat on like basically do domain squatting on them, they should just like lease out the
+
+0:16:40.4 --> 0:16:47.8
+accounts themselves. As long as whoever they lease the account to is not doing crazy things,
+
+0:16:47.8 --> 0:16:51.5
+they can earn additional income that way, perhaps.
+
+0:16:51.5 --> 0:16:53.5
+Basically, I think the Bitcoin account
+
+0:16:53.5 --> 0:16:56.0
+should just be auctioned off to the highest bidder
+
+0:16:56.0 --> 0:16:58.4
+and as long as they're not like scamming
+
+0:16:58.4 --> 0:17:01.4
+or as long as they're Twitter,
+
+0:17:01.4 --> 0:17:03.4
+thanks to their creating quality content
+
+0:17:03.4 --> 0:17:04.9
+for the Twitter user base,
+
+0:17:04.9 --> 0:17:08.9
+then they'll get to keep renting the account from Twitter.
+
+0:17:08.9 --> 0:17:11.3
+We interviewed Jameson Lop a few episodes back
+
+0:17:11.3 --> 0:17:14.1
+and he talked to us about his level of privacy.
+
+0:17:14.1 --> 0:17:17.6
+By comparison, where do you fall on the privacy spectrum?
+
+0:17:18.0 --> 0:17:22.8
+Yeah, I've read a lot of Jameson stuff and listened to a lot of his interviews about this.
+
+0:17:22.9 --> 0:17:27.2
+And a lot of it is like really demoralizing because it's just so hard to
+
+0:17:27.8 --> 0:17:33.7
+secure your privacy or, you know, use software that isn't proprietary and you can
+
+0:17:33.7 --> 0:17:35.0
+like go through and read the code.
+
+0:17:35.1 --> 0:17:40.7
+You have to give over all of your personal information to do like anything, like your
+
+0:17:40.9 --> 0:17:43.5
+address, your phone number, your, you know, whatever.
+
+0:17:43.5 --> 0:17:48.1
+I mean, I just, earlier today I was, I got an email from someone because I was thinking
+
+0:17:48.1 --> 0:17:50.6
+about writing for their website.
+
+0:17:50.6 --> 0:17:55.1
+And they sent me like this form to fill out as part of like their application.
+
+0:17:55.1 --> 0:17:59.6
+And they were asking for like my home address, my passport number, like all this other crazy
+
+0:17:59.6 --> 0:18:03.9
+personal data that like, it's just like generally accepted that like none, like people just
+
+0:18:03.9 --> 0:18:06.6
+hand over this data without really thinking about it much.
+
+0:18:06.6 --> 0:18:11.6
+And all of this, all this data is like people will say like, who, why do I care?
+
+0:18:11.6 --> 0:18:16.7
+I don't really care about privacy or whatever, but I mean, privacy is connected to like security.
+
+0:18:16.7 --> 0:18:21.4
+And I remember some interviewer who was talking about this, like with people on Twitter, if
+
+0:18:21.4 --> 0:18:24.5
+you have a certain amount of followers, you don't know how many of those followers are
+
+0:18:24.5 --> 0:18:26.7
+like mentally unstable.
+
+0:18:26.7 --> 0:18:32.3
+So you could just say something on Twitter that like triggers someone and then they can
+
+0:18:32.3 --> 0:18:38.2
+easily gain access to your address or whatever with some basic like googling and then show
+
+0:18:38.2 --> 0:18:44.8
+open your house and try to do something to you. I mean, that's in terms of the pitch on
+
+0:18:44.8 --> 0:18:50.6
+why people should care about privacy. I think they should think about it in terms of security.
+
+0:18:50.6 --> 0:18:58.4
+The less people know about you and your activities and everything, the more secure you are. I
+
+0:18:58.4 --> 0:19:05.1
+know me and Jameson are probably very paranoid spectrum for this kind of thing. That's probably
+
+0:19:05.1 --> 0:19:07.8
+why it brought us to Bitcoin in the first place.
+
+0:19:07.8 --> 0:19:11.4
+I think it will become more important as you mentioned,
+
+0:19:11.4 --> 0:19:13.6
+like as the world becomes more digitized,
+
+0:19:13.6 --> 0:19:14.8
+even more so than today.
+
+0:19:14.8 --> 0:19:17.4
+And yeah, that goes back to what I was saying about
+
+0:19:17.4 --> 0:19:19.4
+why Bitcoin is valuable in the first place.
+
+0:19:19.5 --> 0:19:22.1
+What projects have you been excited about lately?
+
+0:19:22.1 --> 0:19:25.0
+I like Wasabi Wallet a lot.
+
+0:19:25.0 --> 0:19:30.5
+They've very much put forth the effort to bring more privacy to Bitcoin.
+
+0:19:30.5 --> 0:19:33.6
+The whole purpose of the wall is to do more coin joins.
+
+0:19:33.6 --> 0:19:37.9
+I'm not sure if the increase in coin joins recently is directly tied to them,
+
+0:19:37.9 --> 0:19:42.4
+but you can see a direct increase in the percentage of Bitcoin transactions
+
+0:19:42.4 --> 0:19:47.4
+that are coin joins since they launched in August of I think it was last year.
+
+0:19:47.4 --> 0:19:53.9
+So I mean, yeah, anything that makes it easy for people to use Bitcoin more privately,
+
+0:19:53.9 --> 0:19:59.6
+I'm definitely for. And I also like, you know, all the lightning network stuff for the same reason.
+
+0:19:59.6 --> 0:20:06.1
+And, you know, obviously, because I'll make the payments, payment experience better for people.
+
+0:20:06.1 --> 0:20:11.7
+And then another one I like is Abra, because they basically let anyone in the world to,
+
+0:20:11.7 --> 0:20:16.5
+you know, get some Bitcoin and then peg the value of that Bitcoin to any real world asset
+
+0:20:16.5 --> 0:20:20.2
+in the palm of their hand on their phone. So they have like private keys on their phone.
+
+0:20:20.2 --> 0:20:25.8
+And those private keys are tied to the value of some Bitcoin and there's some Bitcoin in a
+
+0:20:25.8 --> 0:20:32.1
+smart contract that tracks the price of Apple stock or the US dollar or gold or whatever.
+
+0:20:32.1 --> 0:20:37.1
+So you can have people in Venezuela, for example, who they're dealing with hyperinflation,
+
+0:20:37.1 --> 0:20:44.5
+but then Bitcoin is still pretty volatile itself. So they could like obtain some Bitcoin and then
+
+0:20:44.5 --> 0:20:47.8
+then peg it to the US dollar or something or whatever they choose.
+
+0:20:47.8 --> 0:20:52.1
+And that makes it like the value of Bitcoin to them even stronger than it would be if they
+
+0:20:52.1 --> 0:20:56.1
+were just holding free-fluting Bitcoin.
+
+0:20:56.1 --> 0:20:59.2
+But the one thing I would say about Abrad is that I don't think it's like sufficiently
+
+0:20:59.2 --> 0:21:00.7
+decentralized yet.
+
+0:21:00.7 --> 0:21:05.6
+So it seems like it could be easily shut down in its current form.
+
+0:21:05.6 --> 0:21:09.9
+But I think they're working on decentralizing their platform more over time.
+
+0:21:09.9 --> 0:21:14.5
+But I mean, I should also say the only way they can really solve the centralization problem
+
+0:21:14.5 --> 0:21:20.3
+is by decentralizing the Oracle that makes it possible to track the price of all the real-world assets.
+
+0:21:20.3 --> 0:21:23.1
+And I think that's an extremely difficult problem to solve.
+
+0:21:23.1 --> 0:21:35.4
+The Bitcoin Magazine Podcast is a BTC media-produced podcast on the Let's Talk Bitcoin network.
+
+0:21:35.4 --> 0:21:38.9
+Today's episode was produced and edited by myself and Dave.
+
+0:21:38.9 --> 0:21:44.0
+Stories in this episode come from articles written by Bitcoin Magazine staff, including Peter Chihuaga,
+
+0:21:44.0 --> 0:21:47.9
+Colin Harper, Jimmy Iki, Landen Manning, and Aaron Van Wertum.
+
+0:21:47.9 --> 0:21:51.3
+The music provided by Billy Sly from the CryptoCantina.
+
+0:21:51.3 --> 0:21:56.1
+Special thanks to our guest Kyle Torpy and of course Satoshi Nakamoto, who you are eternally
+
+0:21:56.1 --> 0:21:57.1
+grateful.
+
+0:21:57.1 --> 0:22:02.0
+Visit BitcoinMagazine.com for more in-depth news, analysis and resources about the most
+
+0:22:02.0 --> 0:22:07.0
+successful peer-to-peer currency and make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:22:07.0 --> 0:22:11.2
+Be sure to subscribe to the show on the Apple Podcast app, Spotify, Google Play or
+
+0:22:11.2 --> 0:22:12.8
+wherever else you get your podcast.
+
+0:22:12.8 --> 0:22:15.2
+And if you've got the time, please leave us a review.
+
+0:22:15.2 --> 0:22:18.7
+It really helps us improve the show and reach new listeners.
+
+0:22:18.7 --> 0:22:20.5
+Thanks for tuning in guys, we'll see you next time.

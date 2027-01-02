@@ -1,0 +1,1799 @@
+0:00:06.0 --> 0:00:13.6
+Hey guys, welcome back to the Bitcoin magazine podcast. I'm Dave and Graham over here today's episode is gonna be a little bit different
+
+0:00:13.8 --> 0:00:21.4
+We're talking with Leo Whis president of the Hong Kong Bitcoin Association about the protests that have been happening in Hong Kong since April
+
+0:00:21.5 --> 0:00:23.5
+Right in just a little bit of context
+
+0:00:23.5 --> 0:00:27.0
+Hong Kongers like Leo have been protesting against this extradition bill
+
+0:00:27.0 --> 0:00:32.8
+Which if put in a law would effectively allow any Hong Kong nationals or foreign citizens passing through the city to be sent for trial
+
+0:00:32.8 --> 0:00:36.8
+on the Chinese mainland where courts are under the Chinese political party.
+
+0:00:36.8 --> 0:00:42.8
+If you didn't already know, Hong Kong acts as sort of a pseudo-sovereign state separate from China,
+
+0:00:42.8 --> 0:00:46.8
+which Leah will help explain. But basically, this bill is a big deal.
+
+0:00:46.8 --> 0:00:51.8
+In freedom, liberty, sovereignty, these are all different values that Hong Kongers feel could be threatened
+
+0:00:51.8 --> 0:00:53.8
+if this bill is passed into Chinese law.
+
+0:00:53.8 --> 0:01:05.2
+So without further ado, here's our interview with Leah Wies.
+
+0:01:05.2 --> 0:01:10.2
+Yeah, so before we were doing the Bitcoin magazine podcast, we had another show.
+
+0:01:10.2 --> 0:01:16.8
+It was a little bit more about blockchain topics, but we did a few episodes on censorship
+
+0:01:16.8 --> 0:01:17.9
+in China.
+
+0:01:17.9 --> 0:01:19.3
+So we've covered a little bit.
+
+0:01:19.3 --> 0:01:24.2
+We were covering the Great Firewall, but we've looked at some of this stuff.
+
+0:01:24.2 --> 0:01:29.2
+And I was getting caught up on the topic this morning, really.
+
+0:01:29.2 --> 0:01:33.4
+So I've got like a very rough understanding,
+
+0:01:33.4 --> 0:01:35.2
+but I kind of wanted to ask you about it.
+
+0:01:35.2 --> 0:01:37.4
+And from what I can tell, you've been
+
+0:01:37.4 --> 0:01:42.0
+in a pretty unique position as far as seeing the protest
+
+0:01:42.0 --> 0:01:44.2
+in events next week.
+
+0:01:44.2 --> 0:01:47.3
+Yeah, I'd say Hong Kong is generally in a quite unique position.
+
+0:01:47.3 --> 0:01:49.6
+It's very much wedged between two different worlds.
+
+0:01:49.6 --> 0:01:51.9
+And it's a city full of contradiction.
+
+0:01:51.9 --> 0:01:56.1
+Also when it comes to being more and more subject
+
+0:01:56.1 --> 0:02:00.9
+authoritarian regime that wants to control everything,
+
+0:02:00.9 --> 0:02:05.5
+but still having free access to the world's information.
+
+0:02:05.5 --> 0:02:09.1
+Yeah, and can I ask, can you just explain
+
+0:02:09.1 --> 0:02:12.1
+why Hong Kong is a separately governed
+
+0:02:12.1 --> 0:02:14.9
+and economic system than China?
+
+0:02:14.9 --> 0:02:17.1
+The rest of me, China?
+
+0:02:17.1 --> 0:02:22.1
+So this all goes back to 1840 when the European powers
+
+0:02:22.1 --> 0:02:24.6
+wanted to open up the markets in China.
+
+0:02:24.6 --> 0:02:27.4
+and they wanted to do so by force.
+
+0:02:27.4 --> 0:02:29.8
+China didn't have much to trade with Europe,
+
+0:02:29.8 --> 0:02:32.1
+so European nations,
+
+0:02:32.1 --> 0:02:34.6
+yeah Britain is very forefront.
+
+0:02:35.7 --> 0:02:39.6
+They forced China to open its force,
+
+0:02:41.6 --> 0:02:46.6
+brought heroin and opium into the mainland,
+
+0:02:48.1 --> 0:02:51.8
+and established Hong Kong as its military base
+
+0:02:51.8 --> 0:02:53.5
+to protect the trade.
+
+0:02:53.5 --> 0:03:02.3
+And as China went through a couple of changes itself, there was a revolution in 1911.
+
+0:03:02.3 --> 0:03:04.9
+The Republic of China was founded.
+
+0:03:04.9 --> 0:03:09.4
+The Communists started their rise in the 1920s.
+
+0:03:09.4 --> 0:03:14.8
+China went through lots and lots of turbulent times in the 20s and 30s and 40s in the Civil
+
+0:03:14.8 --> 0:03:15.8
+War.
+
+0:03:15.8 --> 0:03:22.9
+And all that time, Hong Kong was a haven of stability for especially traders.
+
+0:03:22.9 --> 0:03:29.3
+missionaries who wanted to spread Christian believe into China, but also for Chinese traders who wanted to
+
+0:03:29.8 --> 0:03:35.2
+Yeah, make money by by selling and buying by importing and exporting good and
+
+0:03:37.0 --> 0:03:38.2
+in
+
+0:03:38.2 --> 0:03:39.2
+the
+
+0:03:39.2 --> 0:03:45.9
+1960s there you would have a large influx of refugees coming from China while Mao
+
+0:03:46.5 --> 0:03:48.5
+Mao Zedong was
+
+0:03:48.7 --> 0:03:50.2
+Yeah
+
+0:03:50.2 --> 0:03:53.0
+neglecting is maybe a bit of too weak of a word.
+
+0:03:53.0 --> 0:03:58.0
+But yeah, actively suppressing his population politically
+
+0:03:58.3 --> 0:04:00.4
+and culturally and economically.
+
+0:04:00.4 --> 0:04:05.4
+So millions of people fled and many of them fled to Hong Kong
+
+0:04:05.7 --> 0:04:08.3
+where they would find work in factories
+
+0:04:08.3 --> 0:04:11.8
+in manufacturing toys or suing together garments,
+
+0:04:12.5 --> 0:04:15.2
+assembling smaller electronics.
+
+0:04:15.2 --> 0:04:20.2
+And this made the city very, very rich in the 60s,
+
+0:04:20.9 --> 0:04:24.5
+and the mainly in the 60s, 70s, 80s, 90s.
+
+0:04:24.5 --> 0:04:26.1
+To the White Works, to our Hong Kong,
+
+0:04:26.1 --> 0:04:28.1
+almost made up of just back then,
+
+0:04:28.1 --> 0:04:29.8
+I think just five or six million people,
+
+0:04:29.8 --> 0:04:33.9
+made up a third of the GDP of all of China,
+
+0:04:33.9 --> 0:04:36.4
+which today has 1.4 billion people.
+
+0:04:36.4 --> 0:04:40.7
+And so China started opening up after Mao's death.
+
+0:04:40.8 --> 0:04:49.6
+And, yeah, Hong Kong businessmen, as well as Taiwanese businessmen, were among the first
+
+0:04:49.6 --> 0:04:56.7
+to step afoot into the country and build factories there and make use of the countries
+
+0:04:56.7 --> 0:05:02.3
+like newly established Special Economic Zones that allowed you to, yeah, allow some kind
+
+0:05:02.3 --> 0:05:05.1
+of capitalism in the country.
+
+0:05:05.1 --> 0:05:19.5
+And as China grew more prosperous and became more open again, the time came to return Hong
+
+0:05:19.5 --> 0:05:25.5
+Kong to China, or rather to, as it's usually called, an English to hand over Hong Kong to
+
+0:05:25.5 --> 0:05:26.5
+China.
+
+0:05:26.5 --> 0:05:34.9
+So 1898, after the Second Opium Wars, Britain had made a contract with the empire to lease
+
+0:05:34.9 --> 0:05:38.5
+the northern part of Hong Kong for 99 years.
+
+0:05:38.5 --> 0:05:42.1
+And so in 1997, this lease would be over.
+
+0:05:42.1 --> 0:05:47.4
+And of course, there's a lot of ambiguity
+
+0:05:47.4 --> 0:05:49.8
+in exactly what that meant and which parts would have to be
+
+0:05:49.8 --> 0:05:50.4
+given back.
+
+0:05:50.4 --> 0:05:57.1
+But since China claimed all of Hong Kong
+
+0:05:57.1 --> 0:06:02.2
+to be right through theirs, and since the UK wasn't too
+
+0:06:02.2 --> 0:06:09.3
+interested in maintaining colonies overseas. They didn't really know exactly what to do with Hong Kong.
+
+0:06:10.3 --> 0:06:17.9
+Yeah, Margaret Thatcher and Deng Xiaoping did decide on some kind of agreement that would
+
+0:06:18.6 --> 0:06:29.0
+resume sovereignty of the people of the public. And that came with a catch, meaning Hong Kong was
+
+0:06:29.0 --> 0:06:31.2
+was to be given its own constitution.
+
+0:06:31.2 --> 0:06:36.2
+That constitution was to be valid for at least 50 years.
+
+0:06:36.9 --> 0:06:41.9
+And Hong Kong's way of life was to remain unchanged.
+
+0:06:42.6 --> 0:06:45.0
+And what exactly that meant has, of course,
+
+0:06:45.0 --> 0:06:48.9
+been subject to a lot of debates and a lot of conflict.
+
+0:06:50.3 --> 0:06:53.4
+Mainly also because there are a couple of expectations
+
+0:06:53.4 --> 0:06:56.0
+in that constitution that would,
+
+0:06:56.0 --> 0:07:02.2
+Yeah, would kind of give people the impression that Hong Kong would, for example, be given
+
+0:07:02.2 --> 0:07:09.0
+democracy or the expectation that Hong Kong would get some kind of national security law
+
+0:07:09.0 --> 0:07:13.8
+that would make treason against the people of the Republic of China on the ship force.
+
+0:07:13.8 --> 0:07:20.6
+And of course, when Margaret Thatcher and actually our thing, yeah, kind of just discussed this,
+
+0:07:20.6 --> 0:07:25.0
+there was also the expectation of the West that if China would become richer and more
+
+0:07:25.0 --> 0:07:31.2
+open more up, it would also become more democratic. And within, yeah, maybe within like 2020,
+
+0:07:31.2 --> 0:07:36.6
+2030, and this wouldn't be much of a debate anymore anyway. And this Hong Kong would become
+
+0:07:37.4 --> 0:07:42.5
+more like China and China would become more like the West. And eventually, especially,
+
+0:07:42.5 --> 0:07:48.4
+if you can imagine how confident the West was in the 1990s, when they had just won the Cold War
+
+0:07:48.4 --> 0:07:50.9
+and they had emerged at these, yeah,
+
+0:07:50.9 --> 0:07:54.8
+it's like the morally just pinnacle of civilization.
+
+0:07:54.8 --> 0:07:56.0
+And they were very much convinced
+
+0:07:56.0 --> 0:07:57.4
+that what happens with Soviet Union
+
+0:07:57.4 --> 0:07:59.7
+would eventually happen to China as well.
+
+0:07:59.7 --> 0:08:03.3
+And that giving Hong Kong back, so to say,
+
+0:08:04.3 --> 0:08:07.0
+wouldn't cause much more issues.
+
+0:08:07.0 --> 0:08:10.4
+But now we are at the point where Hong Kong people
+
+0:08:10.4 --> 0:08:13.6
+feel like they are not Chinese,
+
+0:08:13.6 --> 0:08:15.0
+that they have their own identity,
+
+0:08:15.0 --> 0:08:17.5
+that they want to determine their own fate.
+
+0:08:17.5 --> 0:08:21.3
+They do want to be able to elect their own rulers.
+
+0:08:21.3 --> 0:08:23.4
+They do want to keep their freedoms.
+
+0:08:23.4 --> 0:08:24.8
+They want to keep the freedom of speech,
+
+0:08:24.8 --> 0:08:26.6
+the freedom of association.
+
+0:08:26.6 --> 0:08:29.6
+They're property rights, and they're rights to travel.
+
+0:08:34.3 --> 0:08:37.3
+They want China to sort of keep its promises
+
+0:08:37.3 --> 0:08:41.2
+that China made in those agreements,
+
+0:08:41.2 --> 0:08:43.7
+and especially in this constitution.
+
+0:08:43.7 --> 0:08:46.1
+But what China wants, and this especially true
+
+0:08:46.1 --> 0:08:54.1
+for the last five years, where China has not only asserted more and more control over itself,
+
+0:08:54.1 --> 0:09:00.1
+over its own citizens, but also over Taiwan, over Hong Kong, over its immediate neighbors,
+
+0:09:00.1 --> 0:09:06.3
+like the Philippines or Vietnam, and has even started to influence European politics or
+
+0:09:06.3 --> 0:09:11.0
+politics in New Zealand or northern America.
+
+0:09:11.0 --> 0:09:16.0
+The people I think are quite understandably upset.
+
+0:09:16.0 --> 0:09:23.6
+And in this particular case, we are protesting a law
+
+0:09:23.6 --> 0:09:28.8
+called the Extrajudicial Law and Mentional Bill, which
+
+0:09:29.2 --> 0:09:46.2
+is not exactly an extradition treaty, but rather an amendment that would allow Hong Kong to extradite people for a certain list of offenses if China asks them to.
+
+0:09:46.2 --> 0:09:59.2
+And China still being under a separate legal jurisdiction with proper rule of law and independent courts would, of course, very quickly lose all of its freedom.
+
+0:09:59.2 --> 0:10:03.8
+and privileges, if China can simply demand anybody
+
+0:10:03.8 --> 0:10:07.3
+to be basically kidnapped on the streets of Hong Kong
+
+0:10:07.3 --> 0:10:10.6
+by the Hong Kong police and sent to China
+
+0:10:10.6 --> 0:10:15.6
+to camps and prisons where they're never heard from again.
+
+0:10:17.6 --> 0:10:20.3
+What do you, what do people from Hong Kong call themselves?
+
+0:10:20.3 --> 0:10:22.4
+Hong Kongians?
+
+0:10:22.4 --> 0:10:26.5
+Hong Kongian, which is between Hong Konger or Hong Kongers.
+
+0:10:26.5 --> 0:10:31.5
+Okay, so Hong Kongers elect their own leaders, don't they?
+
+0:10:32.2 --> 0:10:35.5
+They elect a portion of parliament.
+
+0:10:35.5 --> 0:10:37.9
+So about half of parliament is more or less
+
+0:10:37.9 --> 0:10:39.7
+democratically elected.
+
+0:10:39.7 --> 0:10:42.0
+Some of the municipal,
+
+0:10:42.0 --> 0:10:44.6
+there's the district council,
+
+0:10:44.6 --> 0:10:46.3
+the also democratically elected,
+
+0:10:46.3 --> 0:10:50.1
+but the chief executive was sort of the prime minister
+
+0:10:50.1 --> 0:10:54.8
+is elected by an election council
+
+0:10:54.8 --> 0:11:04.8
+of just around 1200 people, some of which might have some democratic touches, but mainly
+
+0:11:04.8 --> 0:11:11.4
+those are selected by Beijing and by the local business community.
+
+0:11:11.4 --> 0:11:18.9
+And China is an extremely influential global power, so I would understand that something
+
+0:11:18.9 --> 0:11:21.9
+you know, Hong Kong appears like this, you know,
+
+0:11:21.9 --> 0:11:25.0
+at least in economic terms, like a jewel
+
+0:11:25.0 --> 0:11:28.3
+that is not totally part of that nation.
+
+0:11:28.3 --> 0:11:32.0
+So I guess I can understand why China would want
+
+0:11:32.0 --> 0:11:36.3
+to have more control and influence on Hong Kong.
+
+0:11:36.3 --> 0:11:38.7
+But yeah, I mean, I think for them,
+
+0:11:38.7 --> 0:11:42.7
+it's really just like control for the sake of control.
+
+0:11:42.7 --> 0:11:46.4
+It's very easy to imagine a reality in which China
+
+0:11:46.4 --> 0:11:51.7
+is perfectly fine with having like a rich Hong Kong that rules itself and that's still
+
+0:11:51.7 --> 0:11:58.2
+as long as it calls itself part of China. But the Communist Party is also quite worried
+
+0:11:58.2 --> 0:12:07.0
+about its place in China and it fears any kind of opposition from anybody. And of course
+
+0:12:07.0 --> 0:12:11.7
+opposition that comes from within its own borders, it's seen as a lot more threatening.
+
+0:12:11.7 --> 0:12:19.8
+So this is also about, yeah, this is about silencing and pre-empting anybody who could
+
+0:12:19.8 --> 0:12:23.8
+challenge the CCP and their rule over China.
+
+0:12:23.8 --> 0:12:30.1
+Leo, can you sort of take a step back and explain, maybe just explain it to me like I'm
+
+0:12:30.1 --> 0:12:34.8
+5, why China would want to extradite somebody from Hong Kong?
+
+0:12:34.8 --> 0:12:36.4
+Why is this such a big issue?
+
+0:12:36.4 --> 0:12:47.8
+Yeah, so I do have sometimes trouble understanding exactly what the thought process of Chinese
+
+0:12:47.8 --> 0:12:50.0
+leaders as well.
+
+0:12:50.0 --> 0:13:00.0
+But think of it as a dictatorship.
+
+0:13:00.0 --> 0:13:05.8
+And this dictatorship does not have a lot of legitimacy over its own rule.
+
+0:13:05.8 --> 0:13:08.2
+not democratically elected.
+
+0:13:08.2 --> 0:13:11.2
+It doesn't really, I mean, it came to power itself
+
+0:13:11.2 --> 0:13:15.6
+through a civil war through, yeah, very simple, violent means.
+
+0:13:15.6 --> 0:13:19.9
+And a lot of people don't want to see them in power.
+
+0:13:19.9 --> 0:13:22.2
+A lot of, they have a lot of enemies,
+
+0:13:22.2 --> 0:13:25.8
+partly from, for example, the nationalist party
+
+0:13:25.8 --> 0:13:30.0
+that they weren't to war with, they have foreign enemies,
+
+0:13:30.0 --> 0:13:32.1
+they have the inside of the Communist Party,
+
+0:13:32.1 --> 0:13:35.7
+they have different clicks that all want to rise to power.
+
+0:13:35.8 --> 0:13:44.8
+And now we have Xi Jinping as the president of China and as the party secretary general
+
+0:13:44.8 --> 0:13:52.3
+of the Communist Party, and he is very paranoid about anybody threatening a rule.
+
+0:13:52.3 --> 0:13:57.5
+And so if there are people in Hong Kong who simply through their words, simply by publishing
+
+0:13:57.5 --> 0:14:00.8
+books and by speaking.
+
+0:14:02.0 --> 0:14:13.0
+create a following or have the charisma to potentially lead protests or lead labor movement
+
+0:14:13.0 --> 0:14:19.0
+that would threaten the party's rule, then that's something that needs to be avoided at all costs.
+
+0:14:19.0 --> 0:14:27.0
+And it's easy for the party to simply throw anybody in jail in China as they see fit already,
+
+0:14:27.0 --> 0:14:33.0
+And they would very much like to do that with all the Chinese dissidents, all the people
+
+0:14:33.0 --> 0:14:36.2
+that could threaten the power, no matter where they are in the world.
+
+0:14:36.2 --> 0:14:41.6
+And the fact that there is a little island just outside of their influence area, that
+
+0:14:41.6 --> 0:14:49.8
+theoretically is part of their own country that does not formally submit to this control.
+
+0:14:49.8 --> 0:14:52.3
+It's a big embarrassment.
+
+0:14:52.3 --> 0:14:58.1
+It's something that they probably also don't really, they probably consider this a big mistake,
+
+0:14:58.1 --> 0:15:00.0
+that they ever agreed to this.
+
+0:15:00.0 --> 0:15:02.9
+And so now they want to turn that around.
+
+0:15:02.9 --> 0:15:07.5
+And they want to, they don't want anybody to be able to voice opposition to their regime
+
+0:15:07.5 --> 0:15:11.1
+from within China, which means from within Hong Kong.
+
+0:15:11.1 --> 0:15:16.9
+Leo, can you tell us what the current atmosphere in Hong Kong feels like right now?
+
+0:15:16.9 --> 0:15:21.4
+So over the last week, we had intense protests, probably
+
+0:15:21.4 --> 0:15:29.0
+the largest protests since the handover on Sunday.
+
+0:15:29.0 --> 0:15:32.7
+That's on Sunday, June 9.
+
+0:15:32.7 --> 0:15:36.2
+We had about 1 million people marching in the street,
+
+0:15:36.2 --> 0:15:39.5
+and 1 million people out of a population of 7 million
+
+0:15:39.5 --> 0:15:42.0
+is a very impressive number.
+
+0:15:42.0 --> 0:15:45.1
+You can imagine how the subway system,
+
+0:15:45.1 --> 0:15:48.8
+highly efficient subway system, completely collapsed under these numbers.
+
+0:15:48.8 --> 0:15:56.3
+How 1 million people try to stretch along a 4, 5, 6 kilometer long road,
+
+0:15:56.3 --> 0:16:00.5
+simply clog the entire city core for all of Sunday.
+
+0:16:00.5 --> 0:16:06.3
+And the response of the government to that was, we will go ahead.
+
+0:16:06.3 --> 0:16:10.6
+We don't now tear your voice, and we will go ahead with this bill.
+
+0:16:10.6 --> 0:16:15.5
+And so at this point, the hope that people
+
+0:16:15.5 --> 0:16:18.3
+felt being in this large crowd protesting,
+
+0:16:18.3 --> 0:16:23.6
+this bill and protesting China turned into partly resignation,
+
+0:16:23.6 --> 0:16:27.5
+partly frustration, partly anger.
+
+0:16:27.5 --> 0:16:31.5
+And so now people start talking about different things.
+
+0:16:31.5 --> 0:16:33.9
+They no longer talk about just marching on the street,
+
+0:16:33.9 --> 0:16:36.6
+but they talk about blocking the government building,
+
+0:16:36.6 --> 0:16:38.9
+or they talk about a general strike.
+
+0:16:38.9 --> 0:16:46.8
+So on Wednesday morning, when the bill was supposed to be read in Parliament, Parliament
+
+0:16:46.8 --> 0:16:53.0
+still has to approve, even though Parliament is more than 50% pro-government and more than
+
+0:16:53.0 --> 0:17:02.6
+50% appointed by Beijing, there is a 48% or something percent opposition that is partly
+
+0:17:02.6 --> 0:17:10.6
+democratically elected, that once that took, there is, there, there aren't that many government
+
+0:17:11.4 --> 0:17:18.0
+parliamentarians that you need to convince to not vote for this. So people started surrounding
+
+0:17:18.0 --> 0:17:29.5
+the government offices on Wednesday, June 12th, and they did so before morning rush hour in a
+
+0:17:29.5 --> 0:17:31.9
+in a way that caught the police by surprise,
+
+0:17:31.9 --> 0:17:36.0
+and in a way that mobilized people at exactly the time
+
+0:17:36.0 --> 0:17:38.6
+when they would have left their home anyway,
+
+0:17:38.6 --> 0:17:43.6
+meaning about 100,000, 150,000, mainly young people
+
+0:17:43.9 --> 0:17:46.5
+surrounded the government building in anger,
+
+0:17:46.5 --> 0:17:49.4
+and yeah, simply blocked all the entrances.
+
+0:17:49.4 --> 0:17:52.3
+And this led to the government not being able
+
+0:17:52.3 --> 0:17:54.8
+to open their doors that morning,
+
+0:17:54.8 --> 0:17:58.5
+meaning the parliament could also not open
+
+0:17:58.5 --> 0:18:05.0
+the bill could not be read. And as the police tried to clear the area in the afternoon with
+
+0:18:05.9 --> 0:18:11.9
+firing rubber bullets and bean bags and 150 rounds, I believe, of tear gas into the crowd,
+
+0:18:12.5 --> 0:18:19.9
+people would simply not leave. And towards the evening, as people got up work, the crowd got even
+
+0:18:19.9 --> 0:18:25.9
+bigger. And yes, and now slowly you have this feeling of not necessarily victory, but the feeling
+
+0:18:25.9 --> 0:18:29.9
+of hope again, for people to feel like, yes, we can, we can delay this.
+
+0:18:29.9 --> 0:18:36.9
+Because at that point, the government not only delayed the reading until June 26th.
+
+0:18:37.8 --> 0:18:45.4
+but kept the government closed for all of Thursday and Friday, which yeah people consider quite a large victory.
+
+0:18:45.4 --> 0:18:55.8
+So now we have more smaller demonstrations in town, mainly by smaller interest groups.
+
+0:18:55.8 --> 0:19:03.1
+There's going to be another big demonstration on Sunday that is again expected to mobilize more the general population,
+
+0:19:03.1 --> 0:19:07.8
+rather than just the young people, not just the people willing to stand tear gas, but
+
+0:19:08.6 --> 0:19:19.1
+the people who just want to show their face at the protest. And then, yeah, I have no idea
+
+0:19:19.1 --> 0:19:28.2
+exactly what's going to happen, but there is a chance that this show of United Opposition in Hong
+
+0:19:28.2 --> 0:19:33.2
+does convince enough of the either government ministers or the
+
+0:19:33.2 --> 0:19:42.2
+some of the government parliamentarians to either withdraw their support for the bill
+
+0:19:42.2 --> 0:19:52.2
+or to no longer keep pushing for it. And if the bill is delayed until around June 11,
+
+0:19:52.2 --> 0:19:57.2
+then the Legislative Council will go into recess for the summer and then the
+
+0:19:57.2 --> 0:20:01.7
+summer and then the bill is very likely dead. So a lot of the voices we heard
+
+0:20:01.7 --> 0:20:09.1
+now from pro-vaging politicians or so-called heavyweights or simply the
+
+0:20:09.1 --> 0:20:14.3
+tycoons have been a little bit confusing. Of course there's lots of rumors and
+
+0:20:14.3 --> 0:20:19.0
+there's always a question of what does China really want with this and then
+
+0:20:19.0 --> 0:20:25.6
+how much are they willing to push. And yeah people are currently very
+
+0:20:25.6 --> 0:20:32.0
+be carefully optimistic that this bill could be withdrawn or that they could simply be
+
+0:20:33.6 --> 0:20:41.6
+powerful enough to delay the bill until a point where it no longer will no longer be pushed.
+
+0:20:41.6 --> 0:20:46.8
+And who are the special interest groups who make up the protests? I'd also, and after you
+
+0:20:46.8 --> 0:20:53.3
+tell me that, I'd also like to know about just genuinely the people who are making up this protest.
+
+0:20:53.3 --> 0:21:02.0
+Yes, so on June 9, when you had a million people on the street, you can really assume
+
+0:21:02.0 --> 0:21:07.6
+that the population is quite well represented. You have like four people, young people,
+
+0:21:07.6 --> 0:21:16.5
+young business owners, you have lawyers, the special interest group. Today is a demonstration
+
+0:21:16.5 --> 0:21:22.7
+of mothers. They, yeah, I mean, you can call them a special interest group. There's been
+
+0:21:22.7 --> 0:21:31.2
+a couple of comments by the police and a couple of, especially the chief executive who have
+
+0:21:31.2 --> 0:21:37.4
+referenced themselves of like loving mothers who just care for their population. And so
+
+0:21:37.4 --> 0:21:43.5
+now the actual mothers of those protesting are protesting against police violence tonight.
+
+0:21:43.5 --> 0:21:51.1
+special interest groups was probably like the lawyers. The lawyer is demonstrated about 10 days ago, I believe.
+
+0:21:51.1 --> 0:22:02.3
+So they held a called a silent march, marching from the, from central where most of these law firms have their offices to the government to petition them to voice their concerns.
+
+0:22:02.3 --> 0:22:09.7
+We could see, yeah, all sorts of, the journalists are protesting in their own way.
+
+0:22:09.7 --> 0:22:18.2
+They, for example, showed up at a press conference today wearing helmets and wearing reflective
+
+0:22:18.2 --> 0:22:26.6
+vests to remind the people of how the day two were on the streets and the day two were
+
+0:22:26.6 --> 0:22:29.1
+hit by tear gas and rubber bullets.
+
+0:22:29.1 --> 0:22:32.4
+And, Leo, where do you find yourself in this conflict?
+
+0:22:32.4 --> 0:22:39.9
+Yeah, so the Bitcoin community in Hong Kong, I would say, is largely united behind the
+
+0:22:39.9 --> 0:22:40.9
+protest.
+
+0:22:40.9 --> 0:22:48.0
+There are a couple of businesses who have come out in quite strong opposition to this
+
+0:22:48.0 --> 0:22:49.0
+law.
+
+0:22:49.0 --> 0:22:55.5
+A few others have simply given their employees the choice of whether they want to work that
+
+0:22:55.5 --> 0:22:57.5
+day or not or whether they want to protest.
+
+0:22:57.5 --> 0:23:02.2
+And so for our community, of course, we're very much concerned of this law as well.
+
+0:23:02.2 --> 0:23:06.3
+We're very much concerned about Hong Kong losing its special status.
+
+0:23:06.3 --> 0:23:10.6
+I think the status quo has served the Bitcoin community incredibly well.
+
+0:23:10.6 --> 0:23:15.3
+And especially the predictability of law is what keeps it here.
+
+0:23:15.3 --> 0:23:17.4
+Hong Kong is quite unique in the world in that it...
+
+0:23:18.1 --> 0:23:26.1
+Has a very predictable and easy to understand approach to Bitcoin Bitcoin is a virtual commodity here
+
+0:23:26.3 --> 0:23:30.0
+It can be legally traded it can be legally owned
+
+0:23:30.8 --> 0:23:34.4
+Business can can make use of it in any way they want to see fit
+
+0:23:35.6 --> 0:23:39.0
+Without having to apply for special licenses or without having to
+
+0:23:39.8 --> 0:23:43.7
+Yeah, to worry about taxation issues too much
+
+0:23:43.7 --> 0:23:47.0
+It fits in really relatively well.
+
+0:23:47.0 --> 0:23:49.5
+There's of course a few barriers in Hong Kong, for example,
+
+0:23:49.5 --> 0:23:51.8
+banks have more or less collectively refused
+
+0:23:51.8 --> 0:23:54.0
+to deal with Bitcoin businesses.
+
+0:23:54.0 --> 0:23:56.6
+But there's not really any worry that somebody
+
+0:23:56.6 --> 0:24:01.4
+who uses Bitcoin in Hong Kong needs to even worry so much
+
+0:24:01.4 --> 0:24:04.0
+about filling out special form.
+
+0:24:04.0 --> 0:24:05.5
+There's no capital gains tax here.
+
+0:24:05.5 --> 0:24:07.1
+We don't have VAT.
+
+0:24:07.1 --> 0:24:12.1
+There are theoretical some, theoretical some,
+
+0:24:12.1 --> 0:24:17.1
+KYC and AML requirements for general commodities too,
+
+0:24:17.1 --> 0:24:21.1
+but they are far less strict than that for money.
+
+0:24:21.1 --> 0:24:26.1
+And yeah, the about 30 or 40 ATMs that exist in the city
+
+0:24:26.1 --> 0:24:31.1
+will sell you Bitcoin without, yeah, without you having to show
+
+0:24:31.1 --> 0:24:33.1
+your ID, for example.
+
+0:24:33.1 --> 0:24:44.3
+And if now, and if now, China's law is applied in Hong Kong through the use of such forced
+
+0:24:44.3 --> 0:24:50.3
+extradition, then of course we need to suddenly worry about what the legal situation of the
+
+0:24:50.3 --> 0:24:51.7
+coin is in China.
+
+0:24:51.7 --> 0:24:55.2
+And nobody knows anything about that.
+
+0:24:55.2 --> 0:25:02.6
+Do you see, this might be a stretch, but do you see Bitcoin as a method for protest against
+
+0:25:02.6 --> 0:25:12.2
+this issue? No, not so much as a direct issue of protest. I do think big point is an important
+
+0:25:12.2 --> 0:25:20.8
+tool for these people as well, to keep accepting donations for their supplies, to keep their
+
+0:25:20.8 --> 0:25:30.6
+savings outside of a banking system that can just easily turn against them. It is a very
+
+0:25:30.6 --> 0:25:35.6
+practical tool for people. But what matters to people on the streets is more the ability
+
+0:25:35.6 --> 0:25:45.8
+to quickly communicate with each other, the ability to not fall asleep, and lucky weather.
+
+0:25:45.8 --> 0:25:52.2
+Money is not so much an issue for this protest. I do think there's some, so in this case,
+
+0:25:52.2 --> 0:25:59.2
+in this protest, I think the banks have been surprisingly favorable of the status quo. Not
+
+0:25:59.2 --> 0:26:06.0
+not so much that they openly support the protesters, but they have not come out in support of this
+
+0:26:06.0 --> 0:26:13.1
+law. And some of the major banks, including HSCC and Standard Chartered, have low-keyed
+
+0:26:13.1 --> 0:26:22.4
+signals that they are okay with their employees going to protest. But of course, the Chinese
+
+0:26:22.4 --> 0:26:28.3
+government is very much propped up by its banking sector. And I have seen reports of
+
+0:26:28.3 --> 0:26:40.9
+people withdrawing cash in large numbers from mainland Chinese banks, so people who had bank accounts with mainland Chinese banks would close them or would withdraw their cash.
+
+0:26:41.7 --> 0:26:47.2
+So that's something where Bitcoin can be an interesting alternative for those or simply were.
+
+0:26:47.2 --> 0:26:54.9
+Yeah, we were just reminded of the fragility of any kind of banking system that can easily
+
+0:26:54.9 --> 0:26:57.3
+be brought down by a bank run.
+
+0:26:57.3 --> 0:27:05.2
+We've also seen people queue up at subway ticket stations, subway ticket machines, because
+
+0:27:05.2 --> 0:27:09.6
+they didn't want to use electronic payments to purchase their tickets.
+
+0:27:09.6 --> 0:27:15.4
+Because this purchasing history could later be used against them to prove that they took
+
+0:27:15.4 --> 0:27:17.4
+part in the competitively good protest.
+
+0:27:17.4 --> 0:27:23.3
+And so we very much, yeah, we're very much aware of the
+
+0:27:23.3 --> 0:27:26.8
+fragility of the banking system and Bitcoin as an alternative to storing your
+
+0:27:26.8 --> 0:27:31.2
+wealth, as well as Bitcoin as an alternative to making anonymous transfers.
+
+0:27:31.2 --> 0:27:36.0
+But I don't think it's being used in a large scale by these protesters and it's
+
+0:27:36.0 --> 0:27:39.1
+not something you're currently worrying about. They're worrying about how to build
+
+0:27:39.1 --> 0:27:44.1
+barricades and how to resist tear gas. And I understand the app Telegram has been
+
+0:27:44.1 --> 0:27:49.6
+use a lot as a method for communication and organization for these protests over the last
+
+0:27:49.6 --> 0:27:50.6
+week.
+
+0:27:50.6 --> 0:27:51.6
+Could you talk about that?
+
+0:27:52.2 --> 0:28:05.2
+Telegram has proven to be very efficient tool of communication, similarly efficient as Twitter, but not as open, not as much in the public.
+
+0:28:05.2 --> 0:28:12.2
+Telegram has been proven to still work even when the internet is very slow.
+
+0:28:12.2 --> 0:28:20.2
+You can imagine when 150,000 people surround the government building that the cell phone masks in the area are quite overwhelmed.
+
+0:28:20.2 --> 0:28:23.6
+And Telegram is often one of the last apps that's still working.
+
+0:28:23.6 --> 0:28:28.2
+So even if you just have 2G internet, you can still catch up with your Telegram chats
+
+0:28:28.2 --> 0:28:32.7
+and you no longer can catch up with Signal and you can no longer catch up with WhatsApp, for example.
+
+0:28:32.7 --> 0:28:38.7
+WhatsApp also has a limitation on group size.
+
+0:28:38.7 --> 0:28:46.5
+And I think the fact that these groups are encrypted in WhatsApp matters very little to these people.
+
+0:28:46.5 --> 0:28:51.3
+Because in a group of 250 people, or when you're looking at signal, you have groups with
+
+0:28:51.3 --> 0:28:56.6
+1000 people, 10,000 people, and encryption doesn't really matter.
+
+0:28:56.6 --> 0:29:01.1
+You have 10,000 people in a group, somebody is going to be a mole, and there's too much
+
+0:29:01.1 --> 0:29:06.0
+of risk that one of 10,000 people is going to be arrested or lose their phone on the street
+
+0:29:06.0 --> 0:29:09.9
+and suddenly a police officer gets to see the chat.
+
+0:29:09.9 --> 0:29:15.2
+And what matters here is that the police should not be able to see who is in the chat.
+
+0:29:15.2 --> 0:29:17.7
+And then WhatsApp is very easy for police to see that,
+
+0:29:17.7 --> 0:29:20.5
+because everybody's conflicted with their phone numbers,
+
+0:29:20.5 --> 0:29:22.7
+and same in signal.
+
+0:29:22.7 --> 0:29:26.3
+But in Telegram, that's not the case.
+
+0:29:26.3 --> 0:29:28.1
+In Telegram, you can hide your phone number
+
+0:29:28.1 --> 0:29:29.8
+from even your contacts.
+
+0:29:29.8 --> 0:29:33.7
+And you can refuse to sync your contacts with the cloud,
+
+0:29:33.7 --> 0:29:36.4
+which you can also cannot do and watch that.
+
+0:29:36.4 --> 0:29:39.3
+And then you can just give somebody,
+
+0:29:39.3 --> 0:29:42.1
+even somebody you've never met,
+
+0:29:42.1 --> 0:29:44.7
+simply your Telegram username,
+
+0:29:44.7 --> 0:29:46.5
+they can add you to a group.
+
+0:29:46.5 --> 0:29:49.6
+And you're now part of a communication network
+
+0:29:49.6 --> 0:29:53.4
+without being at risk of the admin or any other member
+
+0:29:53.4 --> 0:29:55.1
+ranting you out to the police.
+
+0:29:56.2 --> 0:29:59.4
+Yeah, and from what I understand also,
+
+0:29:59.4 --> 0:30:02.9
+Telegram experienced a DDOS attack
+
+0:30:02.9 --> 0:30:05.8
+in the Hong Kong area this week too.
+
+0:30:05.8 --> 0:30:06.6
+Yeah, yeah.
+
+0:30:06.6 --> 0:30:09.2
+So that did impair service a bit more than
+
+0:30:09.2 --> 0:30:10.5
+like the cell phone services.
+
+0:30:10.5 --> 0:30:14.3
+But that for me, it worked relatively well.
+
+0:30:14.3 --> 0:30:18.1
+I do think telegram responded to that quite well.
+
+0:30:18.1 --> 0:30:20.5
+I did hear complaints that people can't open it,
+
+0:30:20.5 --> 0:30:25.0
+but on a large scale, I would argue that the DDOS tax failed.
+
+0:30:25.0 --> 0:30:29.1
+And I read that one of the group organizers for a,
+
+0:30:29.1 --> 0:30:31.8
+I believe it was a telegram group,
+
+0:30:31.8 --> 0:30:34.6
+was tracked down by the police,
+
+0:30:34.6 --> 0:30:38.7
+and he was not even taking part in the protests,
+
+0:30:38.7 --> 0:30:43.4
+but the police entered his house and...
+
+0:30:43.4 --> 0:30:52.4
+Yeah, and I'm not 100% confident that I know how this person got caught, but I do assume it was through the phone number.
+
+0:30:52.4 --> 0:31:06.4
+So somebody would have their phone number in their address book or their phone number was visible to everybody, and now the police arrested them.
+
+0:31:06.4 --> 0:31:15.7
+The police did also now force them to hand over the phone numbers of other people in the group.
+
+0:31:15.7 --> 0:31:20.5
+I think it's quite important that this admin is not able to do that.
+
+0:31:20.5 --> 0:31:26.0
+For an efficient messaging system that can be used in such mass protest, the users also
+
+0:31:26.0 --> 0:31:29.8
+have to be protected from the admin.
+
+0:31:29.8 --> 0:31:37.8
+Yeah, it's probably good news that the police isn't able to figure this out themselves
+
+0:31:37.8 --> 0:31:38.8
+to his own group.
+
+0:31:38.8 --> 0:31:46.8
+And I very much hope that the admins wasn't able to turn over a large number of numbers
+
+0:31:46.8 --> 0:31:47.8
+and not some of the members.
+
+0:31:47.8 --> 0:31:53.8
+Because as we've seen in the past, these trials are not necessarily fair.
+
+0:31:53.8 --> 0:32:05.6
+They are quite problematic to the point that two people charged with rioting in 2016 have
+
+0:32:05.6 --> 0:32:10.7
+been granted asylum in Germany this year or last year.
+
+0:32:10.7 --> 0:32:18.7
+Meaning, yeah, somebody in the German ministries that decided to use asylum cases was convinced
+
+0:32:18.7 --> 0:32:21.6
+that these activists would not receive a fair trial of alcohol.
+
+0:32:22.8 --> 0:32:29.1
+Wow. On your Twitter, you've been giving advice to people similar to what you're talking about now,
+
+0:32:29.1 --> 0:32:36.8
+about what people can do if they're organizing to keep their communication private.
+
+0:32:36.8 --> 0:32:40.6
+Yeah, absolutely. I believe privacy is a very basic human right.
+
+0:32:41.7 --> 0:32:47.1
+The freedom of speech and the ability to communicate is vital for the functioning of any
+
+0:32:47.1 --> 0:32:53.6
+of society and so spreading the knowledge and how to protect yourself online is something that I'm
+
+0:32:53.6 --> 0:33:01.2
+quite passionate about. And these are different topics and different scale protests certainly,
+
+0:33:01.2 --> 0:33:05.8
+but I was thinking when I was reading about this this morning, I was thinking about the Arab Spring
+
+0:33:06.4 --> 0:33:12.4
+and how important social media was in that and I don't know if you have made that comparison or
+
+0:33:12.4 --> 0:33:15.4
+if you could sort of maybe contrast that.
+
+0:33:15.4 --> 0:33:22.3
+Yeah, sadly, I'm not an expert in what happened in Syria or Egypt or Tunisia at that time.
+
+0:33:22.3 --> 0:33:24.1
+There are probably a lot of parallels.
+
+0:33:24.1 --> 0:33:28.0
+I think the biggest difference is that these people were yearning freedom.
+
+0:33:28.0 --> 0:33:34.0
+These people were inside of repressive regimes and they were demanding rights.
+
+0:33:34.0 --> 0:33:39.1
+And Hong Kongers are inside of a relatively open and liberal regime.
+
+0:33:39.1 --> 0:33:42.4
+in some of the freest economies in the world,
+
+0:33:42.4 --> 0:33:45.5
+and I do think, in general, enjoy a very high degree
+
+0:33:45.5 --> 0:33:48.0
+of personal liberty.
+
+0:33:48.0 --> 0:33:52.1
+And what they demand is to keep those liberties.
+
+0:33:52.1 --> 0:33:54.4
+So it's gonna be much more difficult to convince them
+
+0:33:54.4 --> 0:33:58.6
+to give those up, but they also have, of course,
+
+0:33:58.6 --> 0:34:03.1
+a lot more knowledge and a lot more overseas support
+
+0:34:03.1 --> 0:34:06.5
+because they, yeah, that's where their personal networks are.
+
+0:34:06.5 --> 0:34:09.2
+And Hong Kong does not have sentimental entities.
+
+0:34:09.2 --> 0:34:11.3
+People do not need to first figure out
+
+0:34:11.3 --> 0:34:14.8
+how to jump the great firewall.
+
+0:34:14.8 --> 0:34:17.9
+They do not, there is no ability
+
+0:34:17.9 --> 0:34:19.9
+for the Hong Kong government at this point
+
+0:34:19.9 --> 0:34:24.9
+to censor Twitter or to shut down telegram.
+
+0:34:25.4 --> 0:34:27.5
+And that changes the game quite a lot
+
+0:34:27.5 --> 0:34:30.0
+that makes things very different to Egypt
+
+0:34:30.0 --> 0:34:32.6
+or Syria or Tunisia.
+
+0:34:32.6 --> 0:34:37.9
+And just to take a step back, what brought you to Hong Kong?
+
+0:34:37.9 --> 0:34:38.9
+I came here to study.
+
+0:34:38.9 --> 0:34:43.7
+I did my master's here in statistics in 2011.
+
+0:34:43.7 --> 0:34:47.3
+And shortly after, I started organizing the Bitcoin
+
+0:34:47.3 --> 0:34:49.8
+meetup here in Hong Kong, which has now
+
+0:34:49.8 --> 0:34:53.0
+turned to the Bitcoin Association.
+
+0:34:53.0 --> 0:34:59.5
+So yeah, it's been eight years for me in Hong Kong,
+
+0:34:59.5 --> 0:35:03.0
+quite exciting years.
+
+0:35:03.0 --> 0:35:07.3
+Seen a lot of, yeah, seen Bitcoin change throughout the years
+
+0:35:07.3 --> 0:35:08.9
+and community growth.
+
+0:35:08.9 --> 0:35:13.1
+But Hong Kong, luckily, did not change much at Hong Kong.
+
+0:35:13.1 --> 0:35:16.1
+One of Hong Kong's biggest strengths for lots of weaknesses
+
+0:35:16.1 --> 0:35:19.9
+is its ability to resist change.
+
+0:35:19.9 --> 0:35:23.9
+The entire constitution and the entire political system
+
+0:35:23.9 --> 0:35:27.3
+would set up to resist any kind of change.
+
+0:35:27.3 --> 0:35:30.2
+This could be in good, right?
+
+0:35:30.2 --> 0:35:35.2
+Because we are facing a very powerful organization
+
+0:35:36.1 --> 0:35:38.1
+to the North that would very much love
+
+0:35:38.1 --> 0:35:39.2
+to change Hong Kong.
+
+0:35:39.2 --> 0:35:41.1
+And the fact that they haven't been able to do so
+
+0:35:41.1 --> 0:35:43.4
+is probably incredibly frustrating for them.
+
+0:35:43.4 --> 0:35:48.3
+And yeah, a big illustration for how important
+
+0:35:48.3 --> 0:35:50.0
+these independent institutions are
+
+0:35:50.0 --> 0:35:52.0
+and how important civil society is.
+
+0:35:53.1 --> 0:35:53.9
+But at the same time,
+
+0:35:53.9 --> 0:35:56.0
+there's a lot of things where we think Hong Kong
+
+0:35:56.0 --> 0:35:58.3
+should probably change.
+
+0:35:58.3 --> 0:36:00.8
+There's a lot of ways that, in a lot of ways, Hong Kong
+
+0:36:00.8 --> 0:36:03.2
+is not always a very livable city,
+
+0:36:03.2 --> 0:36:06.8
+and Hong Kong is not always really going with the times.
+
+0:36:07.8 --> 0:36:11.3
+It's not a very technologically advanced place.
+
+0:36:11.3 --> 0:36:14.3
+It's not a very LGBT-friendly place.
+
+0:36:16.1 --> 0:36:20.4
+It hasn't done a lot to reduce car ownership
+
+0:36:20.4 --> 0:36:24.0
+or to increase like green space in the city.
+
+0:36:24.0 --> 0:36:26.8
+for example, the cities in the United States
+
+0:36:26.8 --> 0:36:28.8
+and Europe would have done it.
+
+0:36:28.8 --> 0:36:32.5
+But yeah, the fact that Hong Kong does so much
+
+0:36:32.5 --> 0:36:34.0
+are on the side of the status quo,
+
+0:36:34.0 --> 0:36:38.5
+probably does lead us to be a bit hopeful
+
+0:36:38.5 --> 0:36:42.7
+that as Hong Kong unites behind the status quo
+
+0:36:42.7 --> 0:36:46.2
+in this case of saying no to a new extradition bill,
+
+0:36:47.1 --> 0:36:48.2
+that they will succeed.
+
+0:36:49.3 --> 0:36:51.4
+It sounds like you love Hong Kong
+
+0:36:51.4 --> 0:36:56.4
+And in your Twitter bio, you call it the Everlasting Thriller.
+
+0:36:56.9 --> 0:36:57.7
+So.
+
+0:36:58.0 --> 0:37:00.0
+Do you ever leave Hong Kong?
+
+0:37:00.0 --> 0:37:02.0
+If you have a date to back.
+
+0:37:02.0 --> 0:37:06.0
+At some point, of course, I will leave.
+
+0:37:06.0 --> 0:37:09.0
+It's not that I want to be trapped here,
+
+0:37:09.0 --> 0:37:13.0
+or it's not that I want to see the city die.
+
+0:37:13.0 --> 0:37:16.0
+I don't want to be the last one to turn the lights off.
+
+0:37:16.0 --> 0:37:20.0
+But I am still hopeful for Hong Kong,
+
+0:37:20.0 --> 0:37:23.0
+and I don't think that Hong Kong is dying just yet.
+
+0:37:23.0 --> 0:37:30.8
+the, it's facing probably biggest threat ever. But in a way, I'm much more confident of what
+
+0:37:30.8 --> 0:37:35.7
+Hong Kong will look like in 30 years than what China will look like in 30 years.
+
+0:37:35.7 --> 0:37:40.9
+And can you talk about the Hong Kong Bitcoin Association? I think that that is your current
+
+0:37:40.9 --> 0:37:49.5
+job right now, right? Yes. It's not exactly a job. It's a role. I do have, I do have other
+
+0:37:49.5 --> 0:37:57.6
+I do to cover my living expenses and the Bitcoin Association is something like a hobby, something
+
+0:37:57.6 --> 0:38:01.6
+like a role, something like a passion.
+
+0:38:01.6 --> 0:38:09.3
+We are a community of enthusiasts and entrepreneurs and developers who are excited about Bitcoin.
+
+0:38:09.3 --> 0:38:13.9
+Some of us are excited more about Bitcoin and specifics, other more about things like
+
+0:38:13.9 --> 0:38:18.4
+lightning or even altcoins or general blockchain,
+
+0:38:18.4 --> 0:38:22.2
+the relatively broad and colorful community.
+
+0:38:23.4 --> 0:38:26.0
+We would host, of course, the meetups.
+
+0:38:26.0 --> 0:38:29.2
+This is probably the most longstanding event
+
+0:38:29.2 --> 0:38:30.8
+that we've hosted.
+
+0:38:30.8 --> 0:38:33.8
+They look very similar to most meetups in the world.
+
+0:38:33.8 --> 0:38:35.5
+Please stay high when you're here,
+
+0:38:35.5 --> 0:38:37.6
+BitcoinHK on meetup.com.
+
+0:38:38.6 --> 0:38:42.0
+We would also host talks, panel discussions.
+
+0:38:42.0 --> 0:38:47.0
+We would host a job fair happening tomorrow, 2015.
+
+0:38:49.0 --> 0:38:53.0
+We are hosting a conference for cryptocurrency exchanges.
+
+0:38:53.0 --> 0:38:58.0
+July 29th, we hosted the Lightning Hack Day in March 30.
+
+0:38:58.8 --> 0:39:02.1
+So those are sort of the type of events that we do.
+
+0:39:02.1 --> 0:39:06.0
+On top of that, of course, it would help out anybody
+
+0:39:06.0 --> 0:39:10.2
+who is hosting events here or is coming through.
+
+0:39:10.2 --> 0:39:17.7
+I'm very, yeah, very excited about connecting how to community to the world and vice versa.
+
+0:39:17.7 --> 0:39:18.7
+Yeah.
+
+0:39:18.7 --> 0:39:22.4
+And what's your background?
+
+0:39:22.4 --> 0:39:23.4
+Where are you from?
+
+0:39:23.4 --> 0:39:25.5
+I was born in Italy.
+
+0:39:25.5 --> 0:39:26.5
+Okay.
+
+0:39:26.5 --> 0:39:30.6
+I grew up mainly in Germany, Austria.
+
+0:39:30.6 --> 0:39:39.9
+I studied economics in Vienna, moved to Hong Kong, studied statistics, worked for a data analytics
+
+0:39:39.9 --> 0:39:46.8
+firm and later for logistics consultancy that was around the time when I got big into Bitcoin.
+
+0:39:47.8 --> 0:39:53.0
+And yeah, over the last years, I've been writing about information security and online privacy
+
+0:39:53.0 --> 0:40:04.0
+topics. Yeah, as well as teaching about Bitcoin and lecturing on this whole range of subjects.
+
+0:40:04.0 --> 0:40:10.7
+That's awesome. Is there anything else you wanted to talk about that we didn't touch on?
+
+0:40:10.7 --> 0:40:18.9
+Not that I can think of anything now. Great question. Lots of fun topics.
+
+0:40:18.9 --> 0:40:23.0
+Leo, are you planning on going to the protest today?
+
+0:40:23.0 --> 0:40:31.2
+I believe there will not be too much happening this Saturday. I will go on Sunday for sure.
+
+0:40:31.2 --> 0:40:34.2
+I will definitely at least drop by.
+
+0:40:34.2 --> 0:40:38.2
+And then we'll see what the next week brings.
+
+0:40:38.2 --> 0:40:40.2
+I had one last question.
+
+0:40:40.2 --> 0:40:42.2
+I just kind of wanted to ask you,
+
+0:40:42.2 --> 0:40:45.2
+when you're in that large crowd and you're, you know,
+
+0:40:45.2 --> 0:40:48.2
+standing there and facing off against police,
+
+0:40:48.2 --> 0:40:51.2
+can you just sort of describe like what the police are doing
+
+0:40:51.2 --> 0:40:54.2
+and what the feeling is like?
+
+0:40:54.2 --> 0:40:56.2
+Most of the times in the protest,
+
+0:40:56.2 --> 0:40:58.2
+there wouldn't be much police visible.
+
+0:40:58.2 --> 0:41:06.2
+police visible. Most of the time people are marching peacefully or they're sitting on the streets and people are incredibly peaceful.
+
+0:41:06.2 --> 0:41:11.2
+There's absolutely no violence. There's not even theft. There's not even people being rude to each other.
+
+0:41:11.2 --> 0:41:17.2
+People separate the trash. They will make sure they clean up after themselves.
+
+0:41:17.2 --> 0:41:22.2
+There are these instances when police filled up barriers.
+
+0:41:22.2 --> 0:41:26.2
+They would position themselves with shields.
+
+0:41:26.2 --> 0:41:30.2
+On Wednesday, we, for the first time,
+
+0:41:30.2 --> 0:41:34.2
+saw people shooting rubber bullets into the crowd
+
+0:41:34.2 --> 0:41:38.2
+to get people to flee, to repeatedly
+
+0:41:38.2 --> 0:41:42.2
+cover the area in tear gas to get people to run away.
+
+0:41:43.2 --> 0:41:51.6
+And so you don't have this type of protest that you would have in Europe or let's say
+
+0:41:51.6 --> 0:41:59.4
+at the G8 or WTO protest in North America where people come well prepared for a riot
+
+0:41:59.4 --> 0:42:04.9
+and then face off police by throwing stones.
+
+0:42:04.9 --> 0:42:07.8
+You have these standoffs.
+
+0:42:07.8 --> 0:42:09.9
+You have the police throwing tear gas.
+
+0:42:09.9 --> 0:42:17.8
+running away, assembling at the next corner. Police, of course, have to assemble, reassemble
+
+0:42:17.8 --> 0:42:25.9
+as well, and then protesters come back. And the main goal is to keep the government buildings
+
+0:42:25.9 --> 0:42:33.0
+locked down. The main goal is to keep people from, yeah, from being able to host their
+
+0:42:33.0 --> 0:42:39.2
+hold their meetings and from being able to conduct their their bill readings and
+
+0:42:41.0 --> 0:42:46.2
+it doesn't really matter whether then people face off the police directly outside of the
+
+0:42:46.2 --> 0:42:51.4
+government entrance or whether that there's a perimeter a few hundred meters away. What matters
+
+0:42:51.4 --> 0:42:58.2
+is that wherever government employees are dedicated to enter the area that this entrance block.
+
+0:42:58.2 --> 0:43:04.6
+And during these protests, when people are out and they're standing together, I imagine
+
+0:43:04.6 --> 0:43:13.8
+their people are chanting or there's their pickets. What are people saying?
+
+0:43:13.8 --> 0:43:18.1
+I think if I pronounce it right, the protest slogan for when death is supposed to be in
+
+0:43:18.1 --> 0:43:23.9
+thick boy and sort of repeal the bill. Thick boy, I think, thick boy, repeal the bill.
+
+0:43:23.9 --> 0:43:26.9
+So they would, yeah, they would scream repeal the bill, repeal the bill.
+
+0:43:26.9 --> 0:43:29.9
+Um, the, to, yeah, not bring the bill forward.
+
+0:43:29.9 --> 0:43:33.9
+Um, the, the protest slogan, the dominant ones, which are 10 or 14, would have been,
+
+0:43:33.9 --> 0:43:35.9
+and all you would, all you would, all you would,
+
+0:43:35.9 --> 0:43:36.9
+jump for is shooting.
+
+0:43:36.9 --> 0:43:40.9
+Um, I want universal suffrage, much less catchy.
+
+0:43:40.9 --> 0:43:44.9
+Um, but, um, yeah, then there are a couple of others,
+
+0:43:44.9 --> 0:43:46.9
+the people of course call the police names.
+
+0:43:46.9 --> 0:43:50.9
+Um, they would, um, accuse the police of being triads or,
+
+0:43:50.9 --> 0:43:54.9
+or they would ask for the chief executive to step down.
+
+0:43:54.9 --> 0:43:58.4
+Those are sort of the things that I pick up.
+
+0:43:58.4 --> 0:44:00.6
+OK, cool.
+
+0:44:00.6 --> 0:44:01.6
+Thanks so much, man.
+
+0:44:01.6 --> 0:44:03.8
+I really appreciate you talking to us.
+
+0:44:03.8 --> 0:44:05.4
+I know it's late over there.
+
+0:44:05.4 --> 0:44:07.6
+Yeah, very happy to talk about this.
+
+0:44:07.6 --> 0:44:10.7
+Thank you for helping spread the word about Hong Kong
+
+0:44:10.7 --> 0:44:13.6
+in addition to Bitcoin.
+
+0:44:13.6 --> 0:44:18.8
+Well, your willingness to talk to us is very heroic.
+
+0:44:18.8 --> 0:44:20.6
+So we really appreciate that.
+
+0:44:20.6 --> 0:44:23.1
+Yeah, we look forward to seeing you at Bitcoin.
+
+0:44:23.1 --> 0:44:24.9
+Yeah, looking forward to see you in South Africa.
+
+0:44:24.9 --> 0:44:26.5
+But nine days, eight days.
+
+0:44:26.5 --> 0:44:28.3
+And we will definitely buy you a beer.
+
+0:44:28.3 --> 0:44:29.1
+Yeah.
+
+0:44:29.1 --> 0:44:30.6
+Awesome.
+
+0:44:30.6 --> 0:44:31.2
+Awesome.
+
+0:44:31.2 --> 0:44:32.0
+Can't wait.
+
+0:44:32.0 --> 0:44:33.6
+All right, take care, man.
+
+0:44:33.6 --> 0:44:41.8
+See you there.
+
+0:44:41.8 --> 0:44:45.4
+The Bitcoin Magazine Podcast is a BTC Media Produced podcast
+
+0:44:45.4 --> 0:44:47.3
+on the Let's Talk Bitcoin Network.
+
+0:44:47.3 --> 0:44:50.9
+Today's episode was produced and edited by myself and Dave.
+
+0:44:50.9 --> 0:44:54.4
+The music provided by Billy Sly from the Crypto Cantina.
+
+0:44:54.4 --> 0:44:56.5
+And a very special thanks to our guests Leo Wies.
+
+0:44:56.5 --> 0:45:00.7
+Be careful over there in Hong Kong in the protest and travel safely to Bitcoin 2019.
+
+0:45:00.7 --> 0:45:02.0
+We'll see you soon, buddy.
+
+0:45:02.0 --> 0:45:06.1
+Visit Bitcoin Magazine.com for more in-depth news, analysis, and resources
+
+0:45:06.1 --> 0:45:08.3
+about the most successful peer-to-peer currency.
+
+0:45:08.3 --> 0:45:11.3
+And make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:45:11.3 --> 0:45:15.0
+You can find more engaging crypto podcast over at Let's Talk Bitcoin.com.
+
+0:45:15.0 --> 0:45:19.0
+You can follow them on Twitter at the LTB Network for all the latest episodes.
+
+0:45:19.0 --> 0:45:22.8
+Be sure to subscribe to the show on the Apple Podcast app, Spotify, Google Play,
+
+0:45:22.8 --> 0:45:27.5
+wherever else you listen to your podcast and you can even find us on YouTube so make sure to subscribe to us there.
+
+0:45:28.1 --> 0:45:33.2
+If you've got the time, please leave us a review. It really really helps the show and you already know that.
+
+0:45:33.8 --> 0:45:36.4
+Again guys, thanks for tuning in and we'll see you next week.

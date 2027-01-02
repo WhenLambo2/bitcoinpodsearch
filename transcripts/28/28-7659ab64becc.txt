@@ -1,0 +1,1196 @@
+0:00:06.2 --> 0:00:12.4
+Hello again, and welcome back to the Bitcoin magazine podcast. I'm Graham and sitting cross for me is old Dave
+
+0:00:13.1 --> 0:00:14.7
+How's it going everyone?
+
+0:00:14.7 --> 0:00:20.0
+Hope you're all well, and we hope you had a great independence day mine was quite free. I
+
+0:00:21.0 --> 0:00:24.9
+Definitely felt the freedom for sure and I didn't blow off any fingers
+
+0:00:24.9 --> 0:00:28.6
+So, you know got all my digits. That's that's good today
+
+0:00:28.6 --> 0:00:33.0
+We're gonna talk about something that hasn't really gotten a lot of the attention that it actually deserves
+
+0:00:33.0 --> 0:00:38.0
+That's the FATF's new guidelines for cryptocurrency.
+
+0:00:38.0 --> 0:00:41.0
+Dave, take us away.
+
+0:00:41.0 --> 0:00:46.8
+Yeah, so the FATF or Financial Action Task Force is basically this international regulatory
+
+0:00:46.8 --> 0:00:52.6
+organization that makes global policy recommendations to help nations prevent money laundering,
+
+0:00:52.6 --> 0:00:56.0
+terrorist financing, nefarious activities, that sort of thing.
+
+0:00:56.0 --> 0:00:58.0
+Ooh, it's pretty long-winded.
+
+0:00:58.0 --> 0:01:02.6
+June 21st, the FATF went public with their guidelines
+
+0:01:02.6 --> 0:01:05.5
+on how governments should regulate cryptocurrency.
+
+0:01:05.5 --> 0:01:09.7
+Simon Lelevelt, a Amsterdam-based regulatory consultant,
+
+0:01:09.7 --> 0:01:12.4
+has been speaking out against these new recommendations
+
+0:01:12.4 --> 0:01:13.9
+for several months.
+
+0:01:13.9 --> 0:01:16.7
+I spoke with them two weeks back during the same week
+
+0:01:16.7 --> 0:01:19.6
+that Facebook's Libra coin went public.
+
+0:01:19.6 --> 0:01:21.4
+Well, I think we're in a historical week
+
+0:01:21.4 --> 0:01:24.4
+as this is the week where the ministries of finance
+
+0:01:24.4 --> 0:01:28.3
+of the world are basically finalizing those recommendations
+
+0:01:28.3 --> 0:01:29.7
+they've been preparing for over a year.
+
+0:01:29.7 --> 0:01:33.1
+So it's happening right now, I would say.
+
+0:01:33.1 --> 0:01:36.0
+Simon does approve of regulations in many instances.
+
+0:01:36.0 --> 0:01:38.6
+For example, the EU's GDPR laws.
+
+0:01:38.6 --> 0:01:40.6
+And after all, he makes his career off
+
+0:01:40.6 --> 0:01:42.8
+of knowing how regulations work.
+
+0:01:42.8 --> 0:01:44.6
+Let's start with the good thing.
+
+0:01:44.6 --> 0:01:47.6
+It's a logical thing that as financial regulators,
+
+0:01:47.6 --> 0:01:50.2
+you will want to make sure that any value that's
+
+0:01:50.2 --> 0:01:53.8
+being transferred into too much amount is somewhere,
+
+0:01:53.8 --> 0:01:56.5
+somehow on your radar.
+
+0:01:56.5 --> 0:01:58.3
+And you can do that in a couple of ways.
+
+0:01:58.3 --> 0:02:01.2
+So integrating virtual assets into your regulatory framework
+
+0:02:01.2 --> 0:02:04.6
+is by itself not spectacular or exciting.
+
+0:02:04.6 --> 0:02:06.6
+I mean, if in an L&N you go to a jeweler
+
+0:02:06.6 --> 0:02:10.2
+and you buy for 30,000 euros, a golden watch,
+
+0:02:10.2 --> 0:02:12.4
+that jeweler will have to notify authorities
+
+0:02:12.4 --> 0:02:15.6
+and say, well, this is a transaction of high value,
+
+0:02:15.6 --> 0:02:16.7
+and so on.
+
+0:02:16.7 --> 0:02:19.2
+So doing that for virtual assets is not
+
+0:02:19.2 --> 0:02:21.2
+by definition a problem.
+
+0:02:21.2 --> 0:02:25.3
+Simply put, Simon thinks the FATF has gone overboard,
+
+0:02:25.3 --> 0:02:28.5
+way overboard with their crypto guidelines.
+
+0:02:28.5 --> 0:02:30.2
+They're overshooting.
+
+0:02:30.2 --> 0:02:34.4
+They haven't defined the subject of regulation properly.
+
+0:02:34.4 --> 0:02:36.6
+If they were to say, well, we are only regulating
+
+0:02:36.6 --> 0:02:40.3
+virtual currencies and we're only requiring very specific
+
+0:02:40.3 --> 0:02:43.4
+information to be available on demand,
+
+0:02:43.4 --> 0:02:46.4
+that would not, not, not definite,
+
+0:02:46.4 --> 0:02:47.7
+by definition be a problem.
+
+0:02:47.7 --> 0:02:51.4
+I mean, there might be a legitimate reason to do so.
+
+0:02:51.4 --> 0:02:53.3
+But what they are doing is they're using
+
+0:02:53.3 --> 0:02:56.1
+very wide definition, which basically says virtual asset
+
+0:02:56.1 --> 0:02:59.5
+is anything that moves or represents a value in society.
+
+0:02:59.5 --> 0:03:01.3
+That's too broad in my sense.
+
+0:03:02.5 --> 0:03:05.2
+And they're over expanding in a sense that they say,
+
+0:03:05.2 --> 0:03:07.6
+please send by default all the information
+
+0:03:07.6 --> 0:03:09.3
+of customers within the transactions.
+
+0:03:09.3 --> 0:03:10.6
+Now, the understand you can't do it
+
+0:03:10.6 --> 0:03:12.3
+at with a blockchain protocol.
+
+0:03:12.3 --> 0:03:15.8
+The bit won't be agreed to by any node.
+
+0:03:15.8 --> 0:03:18.2
+So they say, oh, by the way, you don't really
+
+0:03:18.2 --> 0:03:21.0
+have to throw the information in the transaction.
+
+0:03:21.0 --> 0:03:23.7
+But build an overlay structure where
+
+0:03:23.7 --> 0:03:27.2
+you send it along towards the other entity in the value chain.
+
+0:03:27.2 --> 0:03:31.8
+So they're demanding bank-like export of personal data.
+
+0:03:31.8 --> 0:03:36.5
+And that's pretty much to ask, I think, too much to ask.
+
+0:03:36.5 --> 0:03:38.0
+In case you didn't already know,
+
+0:03:38.0 --> 0:03:41.4
+telecos are gigantic telecommunications companies,
+
+0:03:41.4 --> 0:03:44.2
+like AT&T or Vodafone, who store
+
+0:03:44.2 --> 0:03:49.6
+massive amounts of user data. Simon believes that these guidelines are too much to ask for
+
+0:03:49.6 --> 0:03:55.0
+from cryptocurrency companies and says it's likely a violation of the fourth amendment of the US
+
+0:03:55.0 --> 0:04:01.0
+Constitution, which in a nutshell says people have the right to be safe and secure in their homes,
+
+0:04:01.0 --> 0:04:05.1
+their effects, papers, and from unreasonable searches and seizures.
+
+0:04:05.8 --> 0:04:10.1
+It's too much to ask because if you look at the Fourth Amendment in the US and if you look at the
+
+0:04:10.1 --> 0:04:18.0
+carpenter ruling of the Supreme Court. This is based on telco information. If we ask telcos to
+
+0:04:18.0 --> 0:04:23.8
+collect information of private citizens, which are innocent citizens, and we ask them to collect it
+
+0:04:23.8 --> 0:04:31.4
+and retain it for possible future use to catch thieves or crooks or criminals, that is too much.
+
+0:04:31.4 --> 0:04:35.4
+And that's there's a ruling of the US Supreme Court on that. There's also in Europe an equivalent
+
+0:04:35.4 --> 0:04:39.0
+ruling on Taylor two case also in the telco area.
+
+0:04:39.2 --> 0:04:47.2
+You can't go around retaining, and we're not even always talking about sending, but you
+
+0:04:47.2 --> 0:04:50.9
+can't even go around retaining the data of customers that are innocent, because sometimes
+
+0:04:50.9 --> 0:04:54.6
+somewhere, somehow a crooked criminal can occur.
+
+0:04:54.6 --> 0:04:59.5
+That's too broad an expansion of your government powers.
+
+0:04:59.5 --> 0:05:02.6
+So that's been set in stone by these rulings.
+
+0:05:02.6 --> 0:05:08.5
+So they're really overshooting and ignoring these relevant privacy rulings of the Supreme
+
+0:05:08.5 --> 0:05:11.0
+court and the EU court of justice.
+
+0:05:11.0 --> 0:05:16.0
+And that's, I think, a government official, even when working to catch criminals should
+
+0:05:16.0 --> 0:05:20.3
+still respect the other government officials that also do their work.
+
+0:05:20.3 --> 0:05:25.2
+On Twitter and his personal blog, Leilvel has been saying violating privacy is only one
+
+0:05:25.2 --> 0:05:28.8
+part of the potential problems created by these guidelines.
+
+0:05:28.8 --> 0:05:33.7
+In summary, he calls them fundamentally disproportionate, unsound, and uneconomic.
+
+0:05:33.7 --> 0:05:37.5
+Now I'm not a regulatory consultant guy, but that sounds like an average to me.
+
+0:05:37.5 --> 0:05:43.0
+The root of Layla Veltz-Gertik of this proposal is this specific section called 7B, which he
+
+0:05:43.0 --> 0:05:46.6
+says is the largest threat to the cryptocurrency space today.
+
+0:05:46.6 --> 0:05:53.0
+Okay, so this article 7B basically says, if you send virtual assets, which are then broadly
+
+0:05:53.0 --> 0:05:58.9
+defined, but you must attach, just like banks do with international wire transfers, you must
+
+0:05:58.9 --> 0:06:02.8
+attach the name of the people involved.
+
+0:06:02.8 --> 0:06:07.5
+And you transfer them to the beneficiary virtual asset provider.
+
+0:06:07.5 --> 0:06:10.8
+And it also says, and to any counterparts, if any.
+
+0:06:10.8 --> 0:06:15.5
+Well, if I read this in a blockchain world, it sounds pretty much like if you're setting
+
+0:06:15.5 --> 0:06:21.0
+up a virtual asset system or a virtual currency system and you have notes or validator notes
+
+0:06:21.0 --> 0:06:26.5
+or you have counterparties to the transaction, but also counterparties in the blockchain.
+
+0:06:26.5 --> 0:06:31.3
+It sounds as if you're basically exporting customer data, which by itself everyone in
+
+0:06:31.3 --> 0:06:35.6
+the crypto world agrees that it's stupid to throw in names in a blockchain protocol because
+
+0:06:35.6 --> 0:06:41.2
+in 10 years time, the encryption will be hacked, so it's public data. So you don't want to throw
+
+0:06:41.2 --> 0:06:50.2
+around names just as the FATF orders. And that's a very, very silly thing to do or to demand
+
+0:06:50.8 --> 0:06:53.1
+from the virtual currency world.
+
+0:06:53.1 --> 0:06:58.4
+Lillivolt isn't saying that KYC is too much to ask for from cryptocurrency exchanges.
+
+0:06:58.4 --> 0:07:03.8
+He's saying the FATF is advocating for something far more intrusive and potentially dangerous.
+
+0:07:03.8 --> 0:07:08.7
+Essentially, it means that every cryptocurrency exchange has to share customer data when a customer
+
+0:07:08.7 --> 0:07:15.1
+transfers funds to another exchange or personal wallet. This begs the question, are the FATF's
+
+0:07:15.1 --> 0:07:21.7
+guidelines even feasible? Well, there are, you could say at the endpoints of the exchanges or
+
+0:07:21.7 --> 0:07:26.0
+the virtual asset providers, you could create a system where you say, I want to know my customer.
+
+0:07:26.0 --> 0:07:32.2
+Well, everyone is doing so because if you want to remain keeping your operating your bank account the bank will ask you to do so
+
+0:07:32.2 --> 0:07:40.0
+So you'll do K-WRC you do transaction monitoring and of course you can also request before allowing a currency transfer
+
+0:07:40.0 --> 0:07:45.2
+You can request someone to provide the name of the entity that the money is going to be sent to
+
+0:07:46.4 --> 0:07:52.6
+There's there's stuff that at the endpoints that you could do then there there's also the possibility that exchanges and the
+
+0:07:52.6 --> 0:07:57.8
+virtual asset providers start cooperating on our collective systems to share the information.
+
+0:07:57.8 --> 0:08:02.0
+So in a technical sense, you could say, well, it's going to be hugely costly, but it is possible.
+
+0:08:02.0 --> 0:08:04.2
+And then that's exactly what the FATF says.
+
+0:08:04.2 --> 0:08:06.7
+Oh, look, there are already a couple of guys building it.
+
+0:08:06.7 --> 0:08:07.8
+So it's possible.
+
+0:08:07.8 --> 0:08:10.6
+Whether or not it's technically possible,
+
+0:08:10.6 --> 0:08:15.6
+Lelevelt thinks the FATF solution has a disproportionately bigger cost than what they see
+
+0:08:15.6 --> 0:08:18.8
+as the potential problem with privacy and cryptocurrency.
+
+0:08:18.8 --> 0:08:22.2
+So if governments decide to follow these recommendations,
+
+0:08:22.2 --> 0:08:25.6
+which it sounds like they always do. What are the costs?
+
+0:08:25.6 --> 0:08:31.2
+It's going to be a huge coordination cost and technical cost to build the system, if you would want to build it.
+
+0:08:33.2 --> 0:08:43.2
+And there's the, I would say the spirit of the requirement sort of goes against what cryptocurrency is all about.
+
+0:08:43.2 --> 0:08:51.8
+about taking basically giving power to the people who use virtual currencies, which means
+
+0:08:51.8 --> 0:08:56.8
+shielding them off from too much government intervention. And in spirit, this is a bit
+
+0:08:56.8 --> 0:09:01.8
+too far. Even if you look at the regulation from the UN United Nations resolutions on
+
+0:09:01.8 --> 0:09:07.6
+privacy in a digital age, this is too much. It's beyond what a government might want to
+
+0:09:07.6 --> 0:09:14.6
+to ask and that's where in spirit I think it's harmful to the ecosystem.
+
+0:09:15.0 --> 0:09:22.0
+So it's a cost thing primarily and a privacy thing also primarily I would say.
+
+0:09:22.0 --> 0:09:28.0
+Simon also points out that these guidelines could potentially create a large-scale security problem.
+
+0:09:28.0 --> 0:09:36.0
+In the end, you can be sure technically, I mean, I think it's been last week that the U.S. Customs database has been hacked.
+
+0:09:36.0 --> 0:09:41.0
+There's basically by definition, if you're going to demand this kind of systems, if you
+
+0:09:41.0 --> 0:09:47.3
+demand the storage and retainment of personal data somewhere along the chain, someone's going
+
+0:09:47.3 --> 0:09:51.3
+to lose it and then you've got a data breach.
+
+0:09:51.3 --> 0:09:54.3
+So who's going to have to phone who about this data breach?
+
+0:09:54.3 --> 0:09:56.2
+For certain there's going to be data breaches.
+
+0:09:56.2 --> 0:10:02.0
+And for certain you're throwing away very personal sensitive data of people who are completely
+
+0:10:02.0 --> 0:10:03.8
+innocent into the public domain.
+
+0:10:03.8 --> 0:10:07.6
+So you're basically making a hole in the dikes,
+
+0:10:07.6 --> 0:10:09.5
+letting the water filter through
+
+0:10:09.5 --> 0:10:12.6
+because there's perhaps one fish that you want to catch.
+
+0:10:12.6 --> 0:10:15.0
+It's not a good idea.
+
+0:10:15.0 --> 0:10:16.4
+But there is a hope.
+
+0:10:16.4 --> 0:10:19.2
+Simon believes there's a legitimate argument to be made
+
+0:10:19.2 --> 0:10:21.2
+for why cryptocurrency companies
+
+0:10:21.2 --> 0:10:24.8
+shouldn't have to bend the knee to the FATF's guidelines.
+
+0:10:24.8 --> 0:10:25.8
+Well, I think there is.
+
+0:10:25.8 --> 0:10:29.2
+I think the crypto community could very simply say,
+
+0:10:30.1 --> 0:10:32.7
+as long as we don't have harmonized definitions
+
+0:10:32.7 --> 0:10:37.6
+crypto assets worldwide, as long as we don't have unified legal regimes, we are not in a
+
+0:10:37.6 --> 0:10:42.6
+position to implement this measure worldwide, because what's crypto in one country is not
+
+0:10:42.6 --> 0:10:45.5
+crypto in another country.
+
+0:10:45.5 --> 0:10:50.0
+And we also are unable to comply with all the data protection regulation of those other
+
+0:10:50.0 --> 0:10:54.9
+countries in cases where the country doesn't feel that it's a virtual currency.
+
+0:10:54.9 --> 0:11:00.3
+So we will want to honor the FATF requirement, but technically we will be using the domestic
+
+0:11:00.3 --> 0:11:02.6
+wire transfer regime.
+
+0:11:02.6 --> 0:11:07.8
+So what happens if crypto companies don't want to bend the need to these regulations?
+
+0:11:07.8 --> 0:11:09.9
+Well, it depends on the region.
+
+0:11:09.9 --> 0:11:16.7
+For the US players, I think there's a major risk in the sense that already right now they
+
+0:11:16.7 --> 0:11:21.0
+are regulated as money transfer businesses.
+
+0:11:21.0 --> 0:11:25.2
+Technically speaking, the rule might already be applying to them for four years, but it
+
+0:11:25.2 --> 0:11:27.4
+hasn't been enforced yet.
+
+0:11:27.4 --> 0:11:32.0
+So if they don't want to listen, the supervisor could just say, well, sorry, you haven't been
+
+0:11:32.0 --> 0:11:35.1
+listening for four years and now it's the fifth year so I'm going to hit you with a huge fine.
+
+0:11:35.7 --> 0:11:41.6
+Some some fine like you're out of business almost. So there's pretty much at stake, there's a high
+
+0:11:41.6 --> 0:11:49.4
+risk and that could be the reality of supervision for US players and then in the other countries
+
+0:11:49.4 --> 0:11:56.2
+in the world and regions it really depends upon the local authorities in Europe we will take the
+
+0:11:56.2 --> 0:12:01.4
+FAT air recommendation have a look at it and then see how can we make it work on the EU regulation
+
+0:12:01.4 --> 0:12:07.6
+and there's still room for the European Commission to perhaps say, well, sorry, FITF, nice try,
+
+0:12:07.6 --> 0:12:16.3
+but we're not going for it. So it depends on the region and the local legal authorities
+
+0:12:17.1 --> 0:12:21.5
+how far they want to go and how far they want to stray from what the FITF intends to do.
+
+0:12:22.1 --> 0:12:26.9
+More than likely, in places like the US, companies will have to either comply or relocate.
+
+0:12:26.9 --> 0:12:30.5
+On the other hand, European exchanges might fare better.
+
+0:12:30.5 --> 0:12:32.5
+That's because as Simon has laid out,
+
+0:12:32.5 --> 0:12:36.9
+these recommendations seem to violate the EU's GDPR privacy laws.
+
+0:12:36.9 --> 0:12:39.9
+About a week after my conversation with Simon,
+
+0:12:39.9 --> 0:12:43.5
+world leaders of the G20 Summit declared their intent to comply
+
+0:12:43.5 --> 0:12:45.6
+with the FATF's guidelines.
+
+0:12:45.6 --> 0:12:47.4
+So this is a bad thing, right?
+
+0:12:47.4 --> 0:12:48.6
+Yep.
+
+0:12:48.6 --> 0:12:51.5
+Which leads to another point Simon wanted to drive home.
+
+0:12:51.5 --> 0:12:53.9
+The geopolitical ramifications of all of this.
+
+0:12:53.9 --> 0:12:59.0
+Given the definition of virtual asset, which is so wide and basically anything that is being
+
+0:12:59.0 --> 0:13:03.3
+tokenized in the future will be subject to this. So it's not just virtual currency, it's anything
+
+0:13:03.3 --> 0:13:08.0
+that you can tokenize. And if you say we're going to monitor this and we're going to retain all the
+
+0:13:08.0 --> 0:13:13.3
+transaction data and you must send it out through the whole world, then what you're effectively doing
+
+0:13:13.3 --> 0:13:20.1
+is the digital equivalent of hanging security cameras at each economic transaction. It's not just
+
+0:13:20.1 --> 0:13:22.9
+just hanging security cameras in a public space
+
+0:13:22.9 --> 0:13:24.0
+where everyone can see them.
+
+0:13:24.0 --> 0:13:26.6
+No, it's hanging them at the location of it.
+
+0:13:26.6 --> 0:13:28.5
+It's almost like slooping the pin code
+
+0:13:28.5 --> 0:13:31.2
+for a transaction at the point of sale.
+
+0:13:32.3 --> 0:13:34.7
+But you leave it, you're not interested
+
+0:13:34.7 --> 0:13:37.4
+in the pin code, you're interested in the transaction data.
+
+0:13:37.4 --> 0:13:41.3
+So it's a worldwide surveillance mechanism
+
+0:13:41.3 --> 0:13:42.6
+for all economic transactions.
+
+0:13:42.6 --> 0:13:46.3
+And that's also what has been behind the rule
+
+0:13:46.3 --> 0:13:51.3
+that banks were asked to comply with in 2004 and 2005,
+
+0:13:52.3 --> 0:13:53.8
+this was never about criminality.
+
+0:13:53.8 --> 0:13:55.1
+This was always about
+
+0:13:55.2 --> 0:14:00.1
+FBI asking to know everything that's going on economically.
+
+0:14:00.1 --> 0:14:03.5
+It's the FBI asking, open up your operating system.
+
+0:14:03.5 --> 0:14:04.6
+We wanna see what happens.
+
+0:14:04.6 --> 0:14:07.8
+It's a standard feature for, for,
+
+0:14:07.8 --> 0:14:11.5
+country intelligence and criminal seekers.
+
+0:14:11.5 --> 0:14:14.7
+Let's call them this to want more information
+
+0:14:14.7 --> 0:14:17.2
+and to get to the heart with back doors from doors
+
+0:14:17.2 --> 0:14:18.1
+or what have you.
+
+0:14:18.1 --> 0:14:19.6
+And that's their role.
+
+0:14:19.6 --> 0:14:20.6
+They should ask for it.
+
+0:14:20.6 --> 0:14:22.9
+But there's also entities that should just deny it
+
+0:14:22.9 --> 0:14:25.0
+and say, I understand you want it
+
+0:14:25.0 --> 0:14:26.0
+but you're not gonna get it.
+
+0:14:26.0 --> 0:14:27.7
+So that's the balance that we're seeking
+
+0:14:27.7 --> 0:14:29.6
+in a political sense, I think.
+
+0:14:29.6 --> 0:14:32.9
+Are these guidelines impinging on a human rights violation?
+
+0:14:32.9 --> 0:14:35.0
+Simon seems to think they could,
+
+0:14:35.0 --> 0:14:37.2
+which circles back to this ongoing issue
+
+0:14:37.2 --> 0:14:39.8
+of online privacy that's been heavily debated
+
+0:14:39.8 --> 0:14:42.4
+since the dawn of the internet age.
+
+0:14:42.4 --> 0:14:45.6
+They are in direct violation to human rights principles.
+
+0:14:45.6 --> 0:14:48.9
+There's a UN resolution on digital rights,
+
+0:14:48.9 --> 0:14:51.8
+the right to privacy in a digital age.
+
+0:14:51.8 --> 0:14:54.8
+And I would certainly hold that this retaining information
+
+0:14:54.8 --> 0:14:57.5
+of people that are innocent.
+
+0:14:57.5 --> 0:15:00.8
+This comes to the heart of the Fourth Amendment in the US.
+
+0:15:00.8 --> 0:15:04.0
+I don't know all the amendments, but I look this one up.
+
+0:15:04.0 --> 0:15:06.2
+This is innocent data of innocent people.
+
+0:15:06.2 --> 0:15:08.2
+And it's going to be leaked out everywhere.
+
+0:15:08.2 --> 0:15:11.0
+And it's going to be harmful in any way or the other.
+
+0:15:11.0 --> 0:15:16.6
+And there is a fundamental tension with the human rights.
+
+0:15:16.6 --> 0:15:20.7
+And I think this one's beyond what's appropriate.
+
+0:15:20.7 --> 0:15:23.2
+How would this affect cryptocurrency users?
+
+0:15:23.2 --> 0:15:24.9
+Well, this is important.
+
+0:15:24.9 --> 0:15:27.4
+Simon says it'll move a lot of people and companies
+
+0:15:27.4 --> 0:15:29.6
+into the realm of peer-to-peer cryptocurrency
+
+0:15:29.6 --> 0:15:30.9
+sending and receiving.
+
+0:15:30.9 --> 0:15:33.0
+So if you're struggling with this whole concept
+
+0:15:33.0 --> 0:15:36.0
+of what the guidelines entail for sending and receiving,
+
+0:15:36.0 --> 0:15:38.6
+like I am, think of it as any kind of transaction
+
+0:15:38.6 --> 0:15:41.4
+where you move money on or off an exchange
+
+0:15:41.4 --> 0:15:42.6
+that holds your funds.
+
+0:15:42.6 --> 0:15:44.8
+It would be like if every time you moved your crypto
+
+0:15:44.8 --> 0:15:46.9
+from a trading account to a personal wallet,
+
+0:15:46.9 --> 0:15:48.5
+that information would be reported
+
+0:15:48.5 --> 0:15:51.0
+to a large group of third parties.
+
+0:15:51.0 --> 0:15:52.9
+So what you can do if you want to prevent
+
+0:15:52.9 --> 0:15:59.2
+kind of future is see that the at present the FITA regulation doesn't cover the whole of the market.
+
+0:15:59.2 --> 0:16:05.6
+It covers the professional entities in the market. So there's still a peer-to-peer community area
+
+0:16:05.6 --> 0:16:11.8
+where you can have your own wallet, you can transit with whoever you want, and that won't be subject
+
+0:16:11.8 --> 0:16:17.6
+to regulation because that's the personal domain. Another question is how long is that going to be
+
+0:16:17.6 --> 0:16:22.8
+free of regulation, but there is still the opportunity on a private basis to do so. But once you're
+
+0:16:22.8 --> 0:16:25.8
+you start doing this so much that you make money out of it
+
+0:16:25.8 --> 0:16:27.1
+and it becomes a business,
+
+0:16:27.1 --> 0:16:29.4
+then you will subject to those rules.
+
+0:16:29.4 --> 0:16:31.6
+But there's still the private wallet area
+
+0:16:31.6 --> 0:16:33.7
+where you can do whatever you want.
+
+0:16:33.7 --> 0:16:36.6
+Then again, as soon as you want to turn some of your wallet
+
+0:16:36.6 --> 0:16:38.7
+and you want to convert some of your currency
+
+0:16:38.7 --> 0:16:40.5
+and you need an exchange to do so,
+
+0:16:40.5 --> 0:16:43.5
+then you will hop into the regulated domain.
+
+0:16:43.5 --> 0:16:45.1
+And you will have to ask yourself the question,
+
+0:16:45.1 --> 0:16:47.2
+do I want to be in that domain, yes or no?
+
+0:16:48.3 --> 0:16:51.2
+So there is a sort of hope,
+
+0:16:51.2 --> 0:16:52.9
+But there's, there's, there's,
+
+0:16:52.9 --> 0:16:55.4
+and that's basically also the expectation
+
+0:16:55.4 --> 0:16:57.2
+of the counter effect or the side effect
+
+0:16:57.2 --> 0:16:59.0
+of this FATF regulation.
+
+0:16:59.0 --> 0:17:01.8
+It basically pushes a lot of things
+
+0:17:01.8 --> 0:17:05.7
+that the FATF doesn't want towards this peer-to-peer domain.
+
+0:17:05.7 --> 0:17:07.0
+So, so you don't see it.
+
+0:17:07.0 --> 0:17:09.9
+So, so you're happy and you're obliging all good-willing people
+
+0:17:09.9 --> 0:17:13.4
+to measures that don't have effect while the people who are,
+
+0:17:14.5 --> 0:17:15.9
+well, the counter effect,
+
+0:17:15.9 --> 0:17:18.0
+the thing that you want to observe
+
+0:17:18.0 --> 0:17:21.0
+or want to get hold of moves to another domain.
+
+0:17:21.0 --> 0:17:26.0
+So in that sense, it's also a very understandable but silly idea.
+
+0:17:26.3 --> 0:17:28.3
+These guidelines could effectively split
+
+0:17:28.3 --> 0:17:29.7
+the cryptocurrency community
+
+0:17:29.7 --> 0:17:32.1
+into a kind of black and white economy.
+
+0:17:32.1 --> 0:17:34.8
+We could expect to see decentralized exchange models
+
+0:17:34.8 --> 0:17:36.9
+taking off more rapidly than ever.
+
+0:17:36.9 --> 0:17:38.7
+But these bigger, newer players
+
+0:17:38.7 --> 0:17:41.2
+will definitely follow the regulations.
+
+0:17:41.2 --> 0:17:44.0
+The funny thing is because this is a very historical week
+
+0:17:44.0 --> 0:17:46.4
+because we also have Facebook, of course, announcing
+
+0:17:46.4 --> 0:17:48.9
+their worldwide e-money tokens.
+
+0:17:48.9 --> 0:17:55.2
+So, while we are looking at this very detailed from a financial stability point of view,
+
+0:17:55.2 --> 0:18:00.1
+completely irrelevant cryptocurrency set, we have a from a financial stability point of
+
+0:18:00.1 --> 0:18:04.4
+view, very important player Facebook, who's going to live by the book and who's going to
+
+0:18:04.4 --> 0:18:10.0
+apply this rule, and it's going to send coins and transactions throughout the world and say,
+
+0:18:10.0 --> 0:18:13.5
+ah, yeah, sorry, I got to put the name in it because the FETF wants me to.
+
+0:18:13.5 --> 0:18:14.5
+I'm sorry.
+
+0:18:14.5 --> 0:18:15.5
+I'm so sorry.
+
+0:18:15.5 --> 0:18:16.5
+You're having consent everywhere.
+
+0:18:16.5 --> 0:18:21.3
+everywhere you want to throw this Facebook coin, this Libra coin. But yeah, no enforcement.
+
+0:18:21.3 --> 0:18:26.0
+I need to send your personal data with it. Sorry. Bye-bye. And good luck Cambridge and
+
+0:18:26.0 --> 0:18:32.4
+Analytica or your successor. Have a go with it. Bye-bye. That's the sad element. The
+
+0:18:32.4 --> 0:18:36.2
+focus and the energy is too much irrelevant part of the market in terms of...
+
+0:18:36.5 --> 0:18:40.7
+priorities in the sense of human rights and privacy.
+
+0:18:40.7 --> 0:18:45.1
+Simon was actually thinking about a Facebook coin years before most of us were.
+
+0:18:45.1 --> 0:18:50.8
+In 2016, he read an article about Facebook getting their eMoney license in Ireland.
+
+0:18:50.8 --> 0:18:55.2
+Reflecting back to that time, I was curious what has changed in his mind about a Facebook
+
+0:18:55.2 --> 0:18:56.2
+coin?
+
+0:18:56.2 --> 0:19:01.4
+Well, my concern or my idea was that Facebook was never going to be able to jump through
+
+0:19:01.4 --> 0:19:09.6
+a group of trustworthiness with the public, given their improper treatment of personal
+
+0:19:09.6 --> 0:19:18.4
+data, given their involvement in sending out media messages to the world which are not perhaps
+
+0:19:18.4 --> 0:19:23.1
+truly true or in adapting ad campaigns.
+
+0:19:23.1 --> 0:19:27.5
+My idea was if Facebook were to be a person and that person would say, I'm the bank director
+
+0:19:27.5 --> 0:19:30.6
+of your new bank, you would say no, you disqualify.
+
+0:19:30.6 --> 0:19:37.1
+past is blemish and you're not allowed to become a bank director. Now Facebook is not a person but
+
+0:19:37.1 --> 0:19:45.1
+an entity and I think the trust issue is still there. It was them. It is also now present and that's
+
+0:19:45.1 --> 0:19:50.2
+why regulators and politicians all over the world want hearings and want to say well what's happening
+
+0:19:50.2 --> 0:19:56.8
+here please stop this development of Libra in its track because we do have an issue. I think the
+
+0:19:56.8 --> 0:19:59.5
+The issue is not technically with the question,
+
+0:19:59.5 --> 0:20:01.5
+can they issue financial products
+
+0:20:01.5 --> 0:20:03.4
+or can they do this properly or soundly,
+
+0:20:03.4 --> 0:20:05.9
+but that's really a trust issue at hand.
+
+0:20:05.9 --> 0:20:10.1
+And the power issue because there's not been,
+
+0:20:10.1 --> 0:20:11.9
+if you look, if you compare it to the development
+
+0:20:11.9 --> 0:20:14.3
+of the Visa card system,
+
+0:20:14.3 --> 0:20:17.5
+basically what Facebook is doing is sort of the same.
+
+0:20:17.5 --> 0:20:20.6
+The Visa card system started out with Bank of America,
+
+0:20:20.6 --> 0:20:23.3
+having a smart system and using technology like cards
+
+0:20:23.3 --> 0:20:25.7
+and networks which were hip and new and happening
+
+0:20:25.7 --> 0:20:29.3
+and create a system where you can quickly do credit scoring and transactions.
+
+0:20:29.5 --> 0:20:32.6
+And it was way better than the paper base world that we had until then.
+
+0:20:33.1 --> 0:20:34.1
+So that's cool.
+
+0:20:34.1 --> 0:20:38.0
+And they even had this disruptive framework like chaotic age and chaotic management.
+
+0:20:38.0 --> 0:20:40.4
+They were the disruptors of their time.
+
+0:20:40.9 --> 0:20:44.5
+So one company started with a product and then built an ecosystem,
+
+0:20:44.5 --> 0:20:47.4
+which we now call Visa and MasterCard to support it.
+
+0:20:47.9 --> 0:20:49.8
+Facebook is doing exactly the same.
+
+0:20:49.8 --> 0:20:51.5
+They they're putting in the product.
+
+0:20:51.6 --> 0:20:55.3
+They're putting in the ecosystem around it, but they're doing it much faster than
+
+0:20:55.3 --> 0:20:56.9
+they did before.
+
+0:20:56.9 --> 0:21:00.5
+And I think this, the new thing for me,
+
+0:21:00.5 --> 0:21:03.7
+is that I'm placing the development of Facebook Cash
+
+0:21:03.7 --> 0:21:05.9
+or Lebrac coin or how you want to label it
+
+0:21:05.9 --> 0:21:07.4
+into this historical context.
+
+0:21:07.4 --> 0:21:12.2
+It's basically the new age or the new technology style
+
+0:21:12.2 --> 0:21:13.9
+of setting up a scheme, a payment scheme.
+
+0:21:13.9 --> 0:21:14.9
+And that's what they're doing.
+
+0:21:14.9 --> 0:21:16.5
+They're setting up a payment scheme.
+
+0:21:16.5 --> 0:21:19.2
+And the one thing that may escape attention
+
+0:21:19.2 --> 0:21:22.7
+is that it's not just about a currency thing,
+
+0:21:22.7 --> 0:21:25.5
+but by choosing a basket of different currencies,
+
+0:21:25.5 --> 0:21:27.1
+they basically the Libra,
+
+0:21:27.1 --> 0:21:29.9
+they want the Libra to become the unit of account.
+
+0:21:29.9 --> 0:21:33.5
+They wanted to supersede dollars, euros and yens.
+
+0:21:33.5 --> 0:21:36.5
+So their game is not just at payment mechanisms.
+
+0:21:36.5 --> 0:21:40.0
+Their game is at the heart of our minds,
+
+0:21:40.0 --> 0:21:42.8
+in our minds we should start thinking in Libra.
+
+0:21:42.8 --> 0:21:46.3
+That's basically what they're going for in their approach.
+
+0:21:46.3 --> 0:21:49.9
+And that's one that I did not envisage
+
+0:21:49.9 --> 0:21:52.0
+when I wrote the article in 2016.
+
+0:21:52.0 --> 0:21:53.8
+I just figured, well, it's a big player.
+
+0:21:53.8 --> 0:21:56.1
+They can set up a third scheme like Visa and MasterCard,
+
+0:21:56.1 --> 0:21:57.3
+and that's about it.
+
+0:21:57.3 --> 0:22:00.9
+But the new thing is they basically also want to create us
+
+0:22:00.9 --> 0:22:05.2
+think about Libra as a currency and as a unit of account.
+
+0:22:05.2 --> 0:22:08.3
+But a compromise might be struck by innovation
+
+0:22:08.3 --> 0:22:10.0
+from the private sector.
+
+0:22:10.0 --> 0:22:13.4
+Colin Harper, a Bitcoin magazine staff writer, reports,
+
+0:22:13.4 --> 0:22:15.9
+the blockchain analytics company, Cypher Trace,
+
+0:22:15.9 --> 0:22:17.8
+an attestation platform shift
+
+0:22:17.8 --> 0:22:20.2
+or developing an anonymous identity protocol,
+
+0:22:20.2 --> 0:22:24.4
+which the partners claim will allow crypto service providers to share information
+
+0:22:24.4 --> 0:22:26.2
+without disclosing user identity.
+
+0:22:26.3 --> 0:22:30.4
+This would mean keeping regulators happy without having to sacrifice sensitive
+
+0:22:30.4 --> 0:22:31.4
+client information.
+
+0:22:32.0 --> 0:22:34.2
+Only time will tell if regulators will agree.
+
+0:22:42.9 --> 0:22:44.3
+That's it for today's episode.
+
+0:22:44.4 --> 0:22:45.6
+Thanks again for tuning in.
+
+0:22:46.1 --> 0:22:46.8
+We'll see you next time.
+
+0:22:48.1 --> 0:22:52.2
+The Bitcoin magazine podcast is a BTC media produced podcast on the Let's Talk
+
+0:22:52.2 --> 0:22:53.1
+Bitcoin network.
+
+0:22:53.5 --> 0:22:56.3
+Today's episode was produced and edited by myself and Dave.
+
+0:22:56.3 --> 0:22:59.7
+The music provided by Billy Sly from the crypto cantino.
+
+0:22:59.7 --> 0:23:05.0
+Special thanks to our guests Simon Lelevelle and Satoshi Nakamoto, we are eternally grateful.
+
+0:23:05.0 --> 0:23:09.6
+Visit Bitcoin Magazine for more in-depth news, analysis and resources about the most successful
+
+0:23:09.6 --> 0:23:10.6
+peer-to-peer currency.
+
+0:23:10.6 --> 0:23:14.2
+And make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:23:14.2 --> 0:23:17.9
+You can find more engaging crypto podcasts over at letstalkbickcoin.com and you can follow
+
+0:23:17.9 --> 0:23:21.6
+them on Twitter at the LTV Network for all the latest episodes.
+
+0:23:21.6 --> 0:23:25.2
+Please be sure to subscribe to the show on the Apple Podcast app, Spotify, or wherever
+
+0:23:25.2 --> 0:23:26.2
+else you get your podcasts.
+
+0:23:26.3 --> 0:23:28.9
+And, if you got the time, please leave us a review.
+
+0:23:28.9 --> 0:23:32.1
+It really helps us improve the show and reach your listeners.
+
+0:23:32.1 --> 0:23:34.3
+Thanks again for tuning in, and we'll see you next week.

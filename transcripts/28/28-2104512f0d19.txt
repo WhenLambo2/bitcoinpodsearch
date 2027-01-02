@@ -1,0 +1,1526 @@
+0:00:03.6 --> 0:00:07.6
+Hey guys, welcome back to the Bitcoin magazine podcast. I'm Dave and I'm Graham
+
+0:00:08.5 --> 0:00:11.8
+When we first reached out to Jamison Lop for our first episode
+
+0:00:11.8 --> 0:00:14.6
+We wanted to talk to him about being digitally private
+
+0:00:14.6 --> 0:00:22.3
+But we also found out around the same time Lop was about to publish a op-ed with Bitcoin magazine in it
+
+0:00:22.3 --> 0:00:25.4
+He just breathes the claim that Craig Wright is Satoshi Nakamoto
+
+0:00:25.5 --> 0:00:30.3
+But then our editors and our legal team were like no no not yet
+
+0:00:30.3 --> 0:00:35.2
+Craig Wright is handing out libel lawsuits left and right. It's not ready.
+
+0:00:35.2 --> 0:00:38.6
+Just let us come through it. We will come back to you when you're ready to reach
+
+0:00:38.6 --> 0:00:44.1
+out to him again. So we waited and when the op-ed finally dropped we got
+
+0:00:44.1 --> 0:00:48.3
+Lop back on the line and we talked to him for close to an hour. That's right and
+
+0:00:48.3 --> 0:00:51.8
+for anyone who doesn't live on crypto Twitter here's sort of the background.
+
+0:00:51.8 --> 0:00:55.6
+Jameson Lop obviously a well-known figure in this space. He's a former
+
+0:00:55.6 --> 0:01:00.1
+Bitcoin engineer amongst a digital privacy advocate, that sort of thing.
+
+0:01:00.1 --> 0:01:06.1
+He's been compiling this information for several years and in it, he's disproving Craig Wright's
+
+0:01:06.1 --> 0:01:11.4
+claim of being Satoshi Nakamoto. A lot published all this info in the op-ed and if you haven't
+
+0:01:11.4 --> 0:01:16.9
+given it a read, check it out. There's a link in our show notes, but be warned, it's extensive.
+
+0:01:17.5 --> 0:01:22.4
+Very extensive. So for time's sake, we're going to skip the news today and we're going to jump
+
+0:01:22.4 --> 0:01:25.5
+right into our interview with Jameson. Here it is.
+
+0:01:25.5 --> 0:01:38.6
+Jameson, before we jump into the article, can you give us a little background on your
+
+0:01:38.6 --> 0:01:40.5
+history with Craig?
+
+0:01:40.5 --> 0:01:46.1
+Well, you know, like most people, I really started paying more attention to him and I
+
+0:01:46.1 --> 0:01:54.5
+think 2015 when he had the whole media blitz coming out as Satoshi. Though, I don't know,
+
+0:01:54.5 --> 0:02:00.0
+At what point I realized that I had actually interacted with him a few times before that,
+
+0:02:00.0 --> 0:02:06.8
+I think in 2014 on Twitter, and basically everything he was saying back then seemed
+
+0:02:06.8 --> 0:02:09.2
+kind of like nonsense or gibberish to me.
+
+0:02:09.2 --> 0:02:12.6
+And so I generally did not pay that much attention to him.
+
+0:02:12.6 --> 0:02:17.4
+Though eventually he ended up deleting that Twitter account along with a number of other
+
+0:02:17.4 --> 0:02:23.4
+of his sort of online postings, you know, after the whole media blitz happened.
+
+0:02:23.4 --> 0:02:31.8
+And you know, I was fairly skeptical as most people were and figured, oh, this is just going
+
+0:02:31.8 --> 0:02:37.2
+to be another short-term thing that's going to go down in the annals of Bitcoin history
+
+0:02:37.2 --> 0:02:39.0
+and most people are going to forget about it.
+
+0:02:39.0 --> 0:02:44.4
+But then the years kept dragging on and he just managed to keep coming back with new things
+
+0:02:44.4 --> 0:02:46.4
+and staying in the limelight.
+
+0:02:46.4 --> 0:02:52.7
+And so that's what eventually led me to basically do a lot of my own research and end up compiling
+
+0:02:52.7 --> 0:02:57.8
+a lot of information to try to make it easier for people to understand what has actually
+
+0:02:57.8 --> 0:02:58.8
+been going on.
+
+0:02:58.8 --> 0:02:59.8
+Right.
+
+0:02:59.8 --> 0:03:02.3
+And you've met him before, right?
+
+0:03:02.3 --> 0:03:03.3
+That's right.
+
+0:03:03.3 --> 0:03:13.6
+We met in person at the, I believe, 2017 Bitcoin, or the future of Bitcoin conference
+
+0:03:13.6 --> 0:03:15.1
+in Arnhem.
+
+0:03:15.1 --> 0:03:16.7
+And I had no idea he was going to be there.
+
+0:03:16.7 --> 0:03:19.5
+He was actually a surprise appearance.
+
+0:03:19.5 --> 0:03:28.1
+He wasn't slated to be a speaker or anything, but I think some other speaker, I don't know
+
+0:03:28.1 --> 0:03:32.5
+if it was like John Matonis or someone else who was slated to speak basically got up on
+
+0:03:32.5 --> 0:03:36.2
+stage and then said, you know, I see the rest of my time to crack right and then he went
+
+0:03:36.2 --> 0:03:39.4
+off on an hour long rant about all kinds of stuff.
+
+0:03:39.4 --> 0:03:44.2
+And of course, that was the conference also where Bitcoin ABC was announced and it really
+
+0:03:44.2 --> 0:03:49.2
+kind of started the ball rolling on the whole Bitcoin cash fork.
+
+0:03:49.2 --> 0:03:53.4
+So what was your impression of him when you met him?
+
+0:03:53.4 --> 0:04:00.5
+He was more personable in a face-to-face when he didn't have a camera on him or when he
+
+0:04:00.5 --> 0:04:06.2
+was up on stage in front of a bunch of other people, but it was still very challenging to
+
+0:04:06.2 --> 0:04:12.4
+actually have technical conversation with him because he would throw out a lot of terms
+
+0:04:12.4 --> 0:04:15.8
+that almost nobody understood.
+
+0:04:15.8 --> 0:04:22.1
+And looking back on these things, it's really a kind of like techno babble, you know, trying
+
+0:04:22.1 --> 0:04:27.0
+to confuse people by making yourself seem like you're a lot smarter than everyone else.
+
+0:04:27.0 --> 0:04:33.5
+And you know, if you try to dig down and question him on these things and say, hey, you know,
+
+0:04:33.5 --> 0:04:37.6
+you're saying this in a way that I don't really understand, can you break it down for
+
+0:04:37.6 --> 0:04:38.6
+me?
+
+0:04:38.6 --> 0:04:42.5
+That's when he tends to get more incredulous and just be like, well, you need to go do your
+
+0:04:42.5 --> 0:04:45.4
+own research if you don't understand what I'm talking about.
+
+0:04:45.4 --> 0:04:47.4
+I think that's kind of the hallmark.
+
+0:04:47.3 --> 0:04:50.4
+of someone who's trying to fool a lot of people
+
+0:04:50.4 --> 0:04:53.4
+is that they're not able to explain things simply.
+
+0:04:53.4 --> 0:04:55.7
+And then when you ask them to do so,
+
+0:04:55.7 --> 0:04:58.7
+they get really righteous, like self-righteous about it,
+
+0:04:58.7 --> 0:05:02.7
+and use tactics such as things like,
+
+0:05:02.7 --> 0:05:05.7
+I don't have the time to explain these things to you
+
+0:05:05.7 --> 0:05:07.9
+to basically brush you off.
+
+0:05:07.9 --> 0:05:12.0
+Yeah, it all seems very Trump-like to me.
+
+0:05:12.0 --> 0:05:15.8
+Do you think that the success of Trump in 2016
+
+0:05:15.8 --> 0:05:18.9
+and everything that we've seen leading up to today,
+
+0:05:18.9 --> 0:05:21.4
+sort of was a catalyst for Craig Wright
+
+0:05:21.4 --> 0:05:23.8
+to sort of adopt that mentality
+
+0:05:23.8 --> 0:05:26.0
+and use it to his advantage.
+
+0:05:26.0 --> 0:05:29.3
+Yeah, you know, I don't know if he has, you know,
+
+0:05:29.3 --> 0:05:32.2
+directly gotten these ideas from observing Trump.
+
+0:05:32.2 --> 0:05:36.8
+I mean, I think it's kind of a larger scale change
+
+0:05:36.8 --> 0:05:41.6
+that we're seeing in the general conversation
+
+0:05:41.6 --> 0:05:44.6
+just due to the way that information
+
+0:05:44.6 --> 0:05:53.0
+disseminates these days over the internet where it is possible for you to decry a lot of
+
+0:05:53.0 --> 0:06:01.1
+things as being fake news and basically overwhelming people with misinformation because, you know,
+
+0:06:01.1 --> 0:06:06.2
+and I think in the early days there were a lot of optimists who thought, well, the internet
+
+0:06:06.2 --> 0:06:11.6
+is going to, you know, bring power to truth and, you know, it will enable everyone to speak
+
+0:06:11.6 --> 0:06:16.1
+the truth. But I think that what a lot of people did not foresee was that it was actually also
+
+0:06:16.1 --> 0:06:22.6
+going to make it a lot easier to spread lies and misinformation. And so now we have a real problem
+
+0:06:22.6 --> 0:06:30.0
+in general with distinguishing signal from noise and actually distinguishing what information
+
+0:06:30.0 --> 0:06:38.8
+is relevant or reputable. And that's why it's so easy for people to become basically
+
+0:06:38.8 --> 0:06:47.0
+sophisticated internet marketers and disseminate their own narrative even if it may not be true.
+
+0:06:48.2 --> 0:06:54.4
+Right. I think that's a good lead in to talking about the article, which we both agree is very
+
+0:06:54.4 --> 0:07:02.8
+important and it was timely. Your op-ed is massive and I'm still trying to kind of process all of it
+
+0:07:02.8 --> 0:07:08.4
+and honestly I've had to reread parts at least 10 times or more. How on earth did you go about
+
+0:07:08.8 --> 0:07:09.8
+writing this thing.
+
+0:07:12.9 --> 0:07:17.6
+You know, it actually started out over a year ago
+
+0:07:17.6 --> 0:07:20.4
+where I wasn't really writing.
+
+0:07:20.4 --> 0:07:24.1
+I was just compiling and archiving information
+
+0:07:24.1 --> 0:07:27.2
+because I saw a pattern with Craig
+
+0:07:27.2 --> 0:07:32.2
+where he would make statements about the medium
+
+0:07:32.2 --> 0:07:34.2
+to long-term future.
+
+0:07:34.2 --> 0:07:37.4
+You know, very bold assertive statements, you know,
+
+0:07:37.4 --> 0:07:40.5
+confidence-inspiring statements.
+
+0:07:40.5 --> 0:07:43.7
+And I realized that almost none of these things
+
+0:07:43.7 --> 0:07:45.2
+were actually coming true,
+
+0:07:45.2 --> 0:07:49.4
+but he was banking on the fact that nobody was gonna
+
+0:07:49.4 --> 0:07:53.3
+call him out on it because by the time a year or more
+
+0:07:53.3 --> 0:07:56.1
+had passed, he would have moved on and be making
+
+0:07:56.1 --> 0:07:58.0
+other different bold assertive statements
+
+0:07:58.0 --> 0:08:00.6
+about what was gonna happen a year from now.
+
+0:08:00.6 --> 0:08:04.6
+And so because I had already seen that he had this tendency
+
+0:08:04.6 --> 0:08:09.6
+to try to delete his tracks and cover up old information
+
+0:08:09.6 --> 0:08:11.9
+by trying to scrub it off the internet, I figured,
+
+0:08:11.9 --> 0:08:15.2
+hey, it should be fairly low cost for me
+
+0:08:15.2 --> 0:08:17.4
+to just start archiving everything.
+
+0:08:17.4 --> 0:08:20.8
+And then if this pattern does continue as I anticipate
+
+0:08:20.8 --> 0:08:24.0
+that it probably will, then I'll just be able to resurrect
+
+0:08:24.0 --> 0:08:26.5
+all of this archived information and point out
+
+0:08:26.5 --> 0:08:29.9
+to everybody to say, look, this is his MO,
+
+0:08:29.9 --> 0:08:33.0
+you should expect that he will continue to do this,
+
+0:08:33.0 --> 0:08:36.7
+and therefore you should not place a lot of confidence
+
+0:08:36.7 --> 0:08:38.6
+in the things that he is saying.
+
+0:08:38.6 --> 0:08:42.1
+And so it just started with archiving all this information.
+
+0:08:42.1 --> 0:08:46.0
+And then it ended up being not just me,
+
+0:08:46.0 --> 0:08:48.0
+but a number of other people in the community
+
+0:08:48.0 --> 0:08:50.3
+were also doing their own research and publishing things.
+
+0:08:50.3 --> 0:08:52.3
+And so I started archiving all of that,
+
+0:08:52.3 --> 0:08:56.7
+just creating a massive Google document with everything.
+
+0:08:56.7 --> 0:09:00.1
+And then near the end of 2018,
+
+0:09:00.1 --> 0:09:02.8
+I started trying to actually categorize things
+
+0:09:02.8 --> 0:09:04.9
+and create a theme of saying,
+
+0:09:04.9 --> 0:09:09.8
+These are the main characteristics that we're seeing from him.
+
+0:09:09.8 --> 0:09:12.8
+And here is all the evidence showing that these
+
+0:09:12.8 --> 0:09:17.6
+are his characteristic attributes of what he is doing
+
+0:09:17.6 --> 0:09:19.0
+over the years.
+
+0:09:19.0 --> 0:09:23.3
+And I ended up going a lot further back in history as well
+
+0:09:23.3 --> 0:09:24.7
+and trying to figure out, well, how long
+
+0:09:24.7 --> 0:09:28.0
+has he really had this modus operandi?
+
+0:09:28.0 --> 0:09:32.1
+And as far as I can tell, it seems like decades.
+
+0:09:32.1 --> 0:09:34.4
+But of course, a lot of that really early history stuff
+
+0:09:34.4 --> 0:09:38.4
+got cut out and we mainly focused on the Bitcoin era history.
+
+0:09:39.0 --> 0:09:45.7
+You lay out several things that we know and can prove that he's not Satoshi.
+
+0:09:45.7 --> 0:09:52.5
+What would you say are the most important or like the most glaringly obvious?
+
+0:09:52.5 --> 0:09:56.4
+The most glaringly obvious are the actual,
+
+0:09:56.4 --> 0:10:00.9
+I think things around the protocol itself.
+
+0:10:00.9 --> 0:10:05.0
+I think the simplest one being like the base 58 address stuff,
+
+0:10:05.0 --> 0:10:08.6
+where he didn't seem to understand which characters were allowed
+
+0:10:08.6 --> 0:10:10.2
+are not allowed in base 58.
+
+0:10:10.2 --> 0:10:12.5
+And that one is particularly glaring
+
+0:10:12.5 --> 0:10:18.9
+because Satoshi invented the base 58 character encoding.
+
+0:10:18.9 --> 0:10:23.9
+So you would imagine that the inventor of that encoding
+
+0:10:23.9 --> 0:10:27.9
+would understand why certain characters were not allowed.
+
+0:10:27.9 --> 0:10:31.9
+Then there are a lot of other things
+
+0:10:31.9 --> 0:10:34.4
+that are just like contradictory statements
+
+0:10:34.4 --> 0:10:38.0
+between what Satoshi said and things Craig have said
+
+0:10:38.0 --> 0:10:43.0
+or I think one of the ones that I really liked was,
+
+0:10:43.6 --> 0:10:46.6
+I think it was actually on video or audio recording
+
+0:10:46.6 --> 0:10:49.2
+where he had said he only sent Bitcoins
+
+0:10:49.2 --> 0:10:52.6
+to Hal and Zuko.
+
+0:10:52.6 --> 0:10:57.0
+And at the time, that was what was known
+
+0:10:57.0 --> 0:10:58.3
+as public information.
+
+0:10:58.3 --> 0:11:00.6
+And then maybe a year or so later,
+
+0:11:00.6 --> 0:11:02.6
+my current actually came out and published
+
+0:11:02.6 --> 0:11:04.9
+a bunch of private emails between himself
+
+0:11:04.9 --> 0:11:07.0
+and Satoshi that showed that Satoshi
+
+0:11:07.0 --> 0:11:11.7
+actually sent a decent number of bitcoins back and forth with my current.
+
+0:11:11.7 --> 0:11:17.3
+And so, you know, that was interesting to see, you know, if Craig was Satoshi, you would
+
+0:11:17.3 --> 0:11:22.4
+think that he would know about that unpublished transaction information.
+
+0:11:22.4 --> 0:11:29.1
+And Jameson one I'm thinking of right now was the different online posting time behaviors
+
+0:11:29.1 --> 0:11:31.6
+between Satoshi and Craig.
+
+0:11:31.6 --> 0:11:33.1
+Can you sort of explain that?
+
+0:11:33.1 --> 0:11:35.4
+How you compiled that?
+
+0:11:35.4 --> 0:11:42.5
+Yeah, that one I would say is not as strong evidence. It's more you know, it's another signal
+
+0:11:43.8 --> 0:11:49.4
+But you know in and of itself it is not hard proof. It is technically possible
+
+0:11:50.0 --> 0:11:54.7
+That you know Craig was operating to kind of like split
+
+0:11:55.2 --> 0:11:58.4
+online personas and very meticulously
+
+0:11:58.4 --> 0:12:05.4
+mostly only posting from the Satoshi account during hours that seem to match with the like
+
+0:12:05.4 --> 0:12:12.7
+Eastern Standard Time Zone and then posting as Craig Wright under hours that match the
+
+0:12:12.7 --> 0:12:15.2
+Eastern Australian Time Zone.
+
+0:12:15.2 --> 0:12:21.8
+But the main point there being that if you aggregate up all of the time stamps of public
+
+0:12:21.8 --> 0:12:29.1
+activity by either one of them, meaning like blog posts and code commits and, uh, in foreign posts.
+
+0:12:29.9 --> 0:12:38.9
+There's a pretty clear gap where it would lead you to, to believe that the, the Satoshi entity
+
+0:12:38.9 --> 0:12:44.5
+was sleeping during periods that someone who lived on the east coast of America would sleep,
+
+0:12:44.5 --> 0:12:50.3
+and Craig was sleeping during periods of, of time that you expect someone living in Eastern
+
+0:12:50.3 --> 0:12:52.7
+in Australia would speak or would sleep.
+
+0:12:52.7 --> 0:12:55.5
+And, you know, the whole sleep thing,
+
+0:12:55.5 --> 0:12:57.8
+it's an inferred piece of data.
+
+0:12:57.8 --> 0:13:01.1
+It is the lack of data, is the inactivity,
+
+0:13:01.1 --> 0:13:03.1
+the lack of activity during those hours
+
+0:13:03.1 --> 0:13:05.2
+that leads you to infer that someone is sleeping.
+
+0:13:05.2 --> 0:13:07.2
+But of course, we can't prove that they were sleeping
+
+0:13:07.2 --> 0:13:08.9
+during that time.
+
+0:13:08.9 --> 0:13:10.8
+Right, it sounds like somebody would have to be
+
+0:13:10.8 --> 0:13:15.4
+incredibly smart and dedicated and disciplined
+
+0:13:15.4 --> 0:13:16.8
+to do something like that.
+
+0:13:16.8 --> 0:13:19.6
+And your evidence sort of leads us to believe
+
+0:13:19.6 --> 0:13:21.3
+that he doesn't have that capacity.
+
+0:13:22.8 --> 0:13:24.1
+That's more common, sorry.
+
+0:13:26.0 --> 0:13:28.4
+So, Jameson, you said that Satoshi's identity
+
+0:13:28.4 --> 0:13:30.0
+doesn't really matter.
+
+0:13:30.0 --> 0:13:33.1
+If that's true, why are we still sitting here
+
+0:13:33.1 --> 0:13:34.7
+talking about this whole fiasco?
+
+0:13:36.3 --> 0:13:41.0
+Well, because it is a curiosity for a lot of people,
+
+0:13:41.0 --> 0:13:46.0
+Satoshi has become a mythical, almost like God-like figure,
+
+0:13:46.0 --> 0:13:54.0
+figure, you know, who, someone who has created this incredibly robust system that is, is threatening
+
+0:13:54.0 --> 0:14:01.6
+to, you know, central banks globally, potentially even threatening to nation states in some regards.
+
+0:14:01.6 --> 0:14:07.1
+And so, you know, people revere Satoshi for a number of reasons.
+
+0:14:07.1 --> 0:14:13.8
+And it's also a fascinating story that they were able to have such amazing operational
+
+0:14:13.8 --> 0:14:16.8
+security that no one has been able to find them.
+
+0:14:17.2 --> 0:14:24.6
+I think this is true for a number of cases of people, for example, like fugitives who
+
+0:14:24.6 --> 0:14:28.6
+have gone on the run and managed not to be found for decades.
+
+0:14:28.6 --> 0:14:33.1
+Those types of stories are interesting to people simply because it's so hard to stay
+
+0:14:33.1 --> 0:14:35.8
+off the grid and not be found.
+
+0:14:35.8 --> 0:14:42.8
+And then of course there's also just the aspect that there is decent evidence that Satoshi
+
+0:14:42.8 --> 0:14:51.2
+maybe a billionaire in Bitcoin terms, and yet they have never spent any of that money,
+
+0:14:51.2 --> 0:14:58.9
+which is another major question of why would someone who is so wealthy not to actually make
+
+0:14:58.9 --> 0:15:01.0
+use of any of that wealth?
+
+0:15:01.0 --> 0:15:04.5
+So, what does Craig have to gain from this whole thing then?
+
+0:15:04.5 --> 0:15:07.0
+What do you think his in-game is here?
+
+0:15:07.0 --> 0:15:11.5
+Because it seems like he's doing way more damage to himself than good.
+
+0:15:11.5 --> 0:15:15.4
+Yeah, the end game, I mean, you can get very speculative
+
+0:15:15.4 --> 0:15:16.7
+about what the end game is.
+
+0:15:16.7 --> 0:15:20.1
+The only thing that I'm fairly sure of is that,
+
+0:15:20.1 --> 0:15:22.6
+you know, he's just trying to keep the ball rolling.
+
+0:15:23.7 --> 0:15:28.7
+We could speculate as to why he ended up doing these things
+
+0:15:29.6 --> 0:15:33.1
+that he has done over the past number of years.
+
+0:15:33.1 --> 0:15:35.9
+It seems that it was, you know,
+
+0:15:35.9 --> 0:15:40.3
+just trying to keep the ball rolling from other activities.
+
+0:15:40.3 --> 0:15:48.6
+We are aware of, for example, like the Australian Tax Office fraud, where he was assessed, I think,
+
+0:15:48.6 --> 0:15:55.1
+some pretty steep penalties for trying to take advantage of tax rebates that were,
+
+0:15:55.1 --> 0:16:04.1
+ended up being rejected by the Australian Tax Office. And who knows what other activities he
+
+0:16:04.1 --> 0:16:12.6
+may have been doing where he was privately posing as Satoshi back in the day in order to get various
+
+0:16:12.6 --> 0:16:21.8
+types of investments. And so we, if we believe like the public things that Inchain and Craig have
+
+0:16:21.8 --> 0:16:30.0
+said publicly, they say that their end game is to assert, you know, intellectual property rights
+
+0:16:30.0 --> 0:16:37.1
+over various pieces of the ecosystem and perhaps they're going to be patent trolling or perhaps
+
+0:16:37.1 --> 0:16:43.8
+they just want to prohibit other actors in the ecosystem from doing certain things. One of the
+
+0:16:45.1 --> 0:16:51.5
+explanations that was given in the Satoshi affair was that they were going to try to package up and
+
+0:16:51.5 --> 0:16:57.2
+sell all of this intellectual property for a huge sum of money. But I think at this point,
+
+0:16:57.2 --> 0:17:06.4
+that's fairly unlikely given how poor his reputation is. So yeah, I mean, what is, it's not clear
+
+0:17:06.4 --> 0:17:14.0
+how he is making money at this point in time. We have some evidence and statements that he made
+
+0:17:14.0 --> 0:17:22.7
+a decent amount of money during his initial coming out, Isitoshi. But is Inchain actually
+
+0:17:22.7 --> 0:17:32.5
+a profitable company, I highly doubt it. Is there end game more on the legal side of trying to
+
+0:17:34.2 --> 0:17:41.6
+charge money for use of intellectual property or sue people for use of intellectual property?
+
+0:17:41.6 --> 0:17:52.4
+Really hard to say. There even could be a much deeper game where I think that it's quite possible
+
+0:17:52.7 --> 0:17:59.9
+that everything that Craig is doing is kind of a smokescreen and that the real man behind the curtain
+
+0:17:59.9 --> 0:18:05.8
+has a completely different objective. But this is once again getting highly speculative.
+
+0:18:06.8 --> 0:18:11.1
+Right. That was going to lead me to my next question. What's Calvinair's role in all this?
+
+0:18:12.7 --> 0:18:18.1
+The only thing that we have a pretty decent idea about is that he seems to be bankrolling a lot of
+
+0:18:18.1 --> 0:18:24.3
+And, you know, there is pretty strong evidence that Calvin Air has very deep pockets.
+
+0:18:24.3 --> 0:18:30.1
+He has made hundreds of millions of dollars from his offshore gambling empire over the
+
+0:18:30.1 --> 0:18:31.9
+years.
+
+0:18:31.9 --> 0:18:35.3
+And you know, what do you do when you have that much money?
+
+0:18:35.3 --> 0:18:41.8
+And I imagine he probably has difficulty actually using that money in a number of different
+
+0:18:41.8 --> 0:18:42.8
+countries.
+
+0:18:42.8 --> 0:18:47.4
+I know that I believe various United States authorities
+
+0:18:47.4 --> 0:18:50.6
+seized something like $70 million in assets
+
+0:18:50.6 --> 0:18:52.9
+from him over the years, which is probably only
+
+0:18:52.9 --> 0:18:55.4
+a small amount to him.
+
+0:18:55.4 --> 0:19:02.6
+But it seems like he would be very well positioned
+
+0:19:02.6 --> 0:19:07.8
+to take advantage of censorship-resistant crypto assets.
+
+0:19:08.0 --> 0:19:19.0
+And perhaps he wants to use those in his various online platforms to make it more difficult for authorities to interfere with his operations.
+
+0:19:19.0 --> 0:19:37.9
+And perhaps he also can kind of as a double whammy improve the fungibility of his assets by pouring a lot of them through mining operations and essentially getting freshly minted coins coming out of these.
+
+0:19:37.9 --> 0:19:41.3
+the these electrical burning stations essentially.
+
+0:19:42.9 --> 0:19:46.4
+And I guess this sort of plays into the recent news
+
+0:19:46.4 --> 0:19:50.9
+that Craig filed copyright on Satoshi's white paper.
+
+0:19:50.9 --> 0:19:52.8
+Why do you think it took him so long?
+
+0:19:52.8 --> 0:19:54.2
+I mean, to me, it seems like that would have been
+
+0:19:54.2 --> 0:19:55.7
+a good first move.
+
+0:19:56.9 --> 0:19:59.3
+The, I think the simplest explanation
+
+0:19:59.3 --> 0:20:00.7
+is that he just thought of it.
+
+0:20:00.7 --> 0:20:02.9
+I mean, that, you know, he's just trying
+
+0:20:02.9 --> 0:20:06.2
+to keep the ball rolling and, and, you know,
+
+0:20:06.2 --> 0:20:12.3
+Whether or not it was even Craig who thought of it is hard to say, you know, the Jimmy
+
+0:20:12.3 --> 0:20:19.0
+Nguyen for example is I think a patent attorney or at least a former patent attorney and has
+
+0:20:19.0 --> 0:20:21.8
+done a lot of stuff in IP law.
+
+0:20:21.8 --> 0:20:27.9
+And so who knows which of his employees ideas it might have actually been, but you know,
+
+0:20:27.9 --> 0:20:36.0
+they found an interesting legal loophole where the copyright office does not actually perform
+
+0:20:36.0 --> 0:20:45.1
+any scrutiny or due diligence or, you know, verification as it were on these claims, the
+
+0:20:45.1 --> 0:20:50.7
+copyright office just assumes that if someone fraudulently makes a claim on a copyright,
+
+0:20:50.7 --> 0:20:55.9
+then the real copyright holder will come along and the issue will get settled in court.
+
+0:20:55.9 --> 0:21:00.2
+Of course, that becomes really tricky because we're pretty sure that Satoshi is not going
+
+0:21:00.2 --> 0:21:04.8
+to sue anybody in court over a copyright.
+
+0:21:04.8 --> 0:21:11.8
+good point. Do you think that it's important for the real Satoshi to reveal himself soon?
+
+0:21:11.8 --> 0:21:14.3
+If you do, how would he go about doing that?
+
+0:21:15.7 --> 0:21:22.5
+I mean, I don't think that the real Satoshi should ever reveal their identity. That would create,
+
+0:21:22.5 --> 0:21:30.2
+I think, far more problems. And of course, would be pretty horrible for, I think, Satoshi's future
+
+0:21:30.2 --> 0:21:34.3
+life. If Satoshi is even still alive, is there any?
+
+0:21:34.7 --> 0:21:35.5
+Honestly.
+
+0:21:36.1 --> 0:21:41.7
+Yeah. So if anything, if Satoshi was going to take any action, I
+
+0:21:41.7 --> 0:21:45.1
+would prefer to just see, you know, assigned cryptographic
+
+0:21:45.1 --> 0:21:49.4
+message. For example, from the transaction that we know Satoshi
+
+0:21:49.4 --> 0:21:55.0
+sent to Hal, Satoshi could sign a message from the addresses that
+
+0:21:55.0 --> 0:21:59.5
+contained the UTXOs that were spent to send to Hal Finney, I think, in
+
+0:21:59.5 --> 0:22:07.7
+block nine. But, you know, that would be similar, in fact, to what we saw recently, where an anonymous
+
+0:22:07.7 --> 0:22:17.3
+person signed a message using a Bitcoin address that has appeared in some of the legal filings
+
+0:22:17.3 --> 0:22:24.4
+in the climate lawsuit, where it appeared that Craig had made a statement to a lawyer of his
+
+0:22:24.4 --> 0:22:30.2
+several years ago that the I believe it was the tool of trust held a bunch of
+
+0:22:30.2 --> 0:22:35.7
+Bitcoin in like a dozen or two dozen different addresses and and we've we've
+
+0:22:35.7 --> 0:22:40.7
+now seen that there is cryptographic evidence that whoever controls one of
+
+0:22:40.7 --> 0:22:44.9
+those addresses is quite adamant that they are not Satoshi and not Craig Wright.
+
+0:22:44.9 --> 0:22:50.3
+Interesting. I'm gonna shift gears a little bit here. Let's go back to the
+
+0:22:50.3 --> 0:22:56.7
+article. I just want to ask you, you know, what do you think the impact of your article? What
+
+0:22:56.7 --> 0:23:00.0
+impact do you think it'll have on the Bitcoin community and the future of Bitcoin?
+
+0:23:01.4 --> 0:23:08.8
+Well, I doubt that I changed too many people's minds. If anything, I may have just shown people
+
+0:23:08.8 --> 0:23:16.3
+that there's more evidence than they were aware of in the first place. And it most likely strengthened
+
+0:23:16.3 --> 0:23:23.4
+people's resolve one way or another where I've I've seen you know a lot of the
+
+0:23:23.4 --> 0:23:29.1
+negative feedback of the the people who are Craig Wright believers if you will
+
+0:23:29.1 --> 0:23:35.5
+manage to come up with all kinds of excuses of why the information in my
+
+0:23:35.5 --> 0:23:40.6
+article is not factual or at least not provable or whatever. One of my favorite
+
+0:23:40.6 --> 0:23:45.5
+ones actually was that nothing in my article should be believed because it's
+
+0:23:45.5 --> 0:23:55.6
+an opinion editorial article. Therefore, everything in it is not a provable fact. That was one of the funniest, I guess, logical
+
+0:23:57.2 --> 0:23:59.2
+hoops that somebody jumps through.
+
+0:23:59.7 --> 0:24:07.0
+But, you know, basically what I wanted to do with this is just to have a well
+
+0:24:08.9 --> 0:24:10.9
+thought out and
+
+0:24:11.7 --> 0:24:13.7
+easily findable, you know,
+
+0:24:14.0 --> 0:24:21.1
+comprehensive peace in the future so that if anyone does come into this space and start hearing stuff about Craig
+
+0:24:21.1 --> 0:24:27.2
+and is trying to do their own research and figure out what they should believe that hopefully this will save them a
+
+0:24:27.2 --> 0:24:33.3
+of time. Good. Was there anything that you didn't mention in the article? Oh, there were a lot of
+
+0:24:33.3 --> 0:24:39.7
+things that didn't get mentioned. You know, most of them, like, were his non-Bitcoin history. There
+
+0:24:39.7 --> 0:24:47.6
+were also, there was also a lot of other evidence that was less about his activities in Bitcoin and
+
+0:24:47.6 --> 0:24:55.6
+more about his character that, you know, some of the editors and lawyers decided was too much,
+
+0:24:55.6 --> 0:25:02.8
+I guess on the side of character attack rather than factual statements about his Satoshi claims.
+
+0:25:03.4 --> 0:25:08.8
+So yeah, there's, you know, he's been a busy guy for the past several years and there's
+
+0:25:09.4 --> 0:25:15.8
+there's a lot more out there that would probably sway people one way or another to believe
+
+0:25:16.9 --> 0:25:22.8
+that he's an incredible person. So without getting into detail, you know, for legal reasons,
+
+0:25:22.8 --> 0:25:27.1
+Are there any resources that you could point our listeners to to research us further?
+
+0:25:29.1 --> 0:25:36.1
+Um, I think that I yeah, we linked to a number of them at the very bottom of the article. Um, you
+
+0:25:36.1 --> 0:25:47.6
+know, there's like stop cragright.com. Um, there is a plethora of Reddit posts, uh, by a contrarian on,
+
+0:25:47.6 --> 0:25:58.0
+on the BTC subreddit, for example, where he has a lot of other sort of back history of crags activities.
+
+0:25:58.8 --> 0:26:03.4
+But you know, whether or not that's even really important for people to spend their time doing,
+
+0:26:03.4 --> 0:26:07.9
+I would say probably not. Right, it's kind of catch 22, like you mentioned.
+
+0:26:09.5 --> 0:26:15.8
+I'm curious, have his lawyers reached out to you? I have not been contacted by any legal
+
+0:26:15.8 --> 0:26:23.8
+representation and the only reason that I can figure that that would be the case is because
+
+0:26:23.8 --> 0:26:31.5
+I'm a United States citizen and as far as I can tell, Craig has been kind of poked and
+
+0:26:31.5 --> 0:26:38.0
+prodded by a lot of people but it seems like the only ones that he has had his lawyers
+
+0:26:38.0 --> 0:26:43.0
+actually file actions against are not American citizens.
+
+0:26:43.4 --> 0:26:48.4
+And most likely that is a result of the,
+
+0:26:48.9 --> 0:26:52.6
+I believe it was the speech act of 2010
+
+0:26:52.6 --> 0:26:57.6
+where President Obama basically made it illegal
+
+0:26:59.4 --> 0:27:03.6
+for people in the UK to do what Craig is doing.
+
+0:27:03.6 --> 0:27:07.4
+And the term for that is, I believe,
+
+0:27:07.4 --> 0:27:11.6
+called a libel tourism, where he's taking advantage
+
+0:27:11.6 --> 0:27:14.3
+of the fact that the UK has almost,
+
+0:27:14.3 --> 0:27:18.7
+like, the exact opposite type of libel laws as America,
+
+0:27:18.7 --> 0:27:23.7
+which give a lot more power to the plaintiff
+
+0:27:23.7 --> 0:27:26.9
+who is making a claim that someone has libel them.
+
+0:27:26.9 --> 0:27:31.4
+And so the burden of proof is actually
+
+0:27:31.4 --> 0:27:36.4
+on the defendant in the UK, whereas in United States,
+
+0:27:37.1 --> 0:27:39.0
+the burden of proof is on the plaintiff
+
+0:27:39.0 --> 0:27:41.3
+who was saying, you know, this person, I bailed me.
+
+0:27:42.5 --> 0:27:46.4
+You know, as a result of just a number
+
+0:27:46.4 --> 0:27:49.5
+of legal conversations that I have had
+
+0:27:49.5 --> 0:27:51.6
+with a variety of different lawyers,
+
+0:27:53.0 --> 0:27:56.5
+the laws in America protect me,
+
+0:27:56.5 --> 0:28:00.5
+that speech law protects me against any actions
+
+0:28:00.5 --> 0:28:03.0
+in the UK itself.
+
+0:28:03.0 --> 0:28:06.9
+And in general, there's an extra level of protection,
+
+0:28:06.9 --> 0:28:09.0
+at least from the American standpoint,
+
+0:28:09.0 --> 0:28:14.0
+because Craig is well known enough
+
+0:28:14.3 --> 0:28:16.4
+that he would be considered a public figure.
+
+0:28:16.4 --> 0:28:20.6
+And the burden of proof for a Lebel against public figure
+
+0:28:20.6 --> 0:28:22.2
+is even higher in America,
+
+0:28:22.2 --> 0:28:26.5
+where it has to be shown that the person making
+
+0:28:26.5 --> 0:28:28.6
+the defamatory statements
+
+0:28:28.6 --> 0:28:32.7
+actually knows that what they're saying is incorrect
+
+0:28:32.7 --> 0:28:34.2
+and is doing it with malice.
+
+0:28:34.2 --> 0:28:37.4
+And it's very, very difficult to prove that.
+
+0:28:38.3 --> 0:28:40.6
+And I think that I've done a pretty good job
+
+0:28:40.6 --> 0:28:43.7
+citing all of my sources in the article
+
+0:28:43.7 --> 0:28:46.4
+that show that yes, the article is biased.
+
+0:28:46.4 --> 0:28:50.2
+I obviously have my own beliefs and conclusions
+
+0:28:50.2 --> 0:28:52.4
+about what I'm trying to drive home here,
+
+0:28:52.4 --> 0:28:54.4
+but everything that I've put into the article
+
+0:28:54.4 --> 0:28:57.1
+is backed up with evidence.
+
+0:28:57.1 --> 0:29:03.4
+You know, without even saying his name, you know, we work closely with the gentleman from Bedford.
+
+0:29:04.7 --> 0:29:11.3
+We're we're watching that closely and we wish him the best, but that's sort of why we asked that question because
+
+0:29:12.4 --> 0:29:19.4
+It just seems like lawsuits are getting thrown out left and right. So we're we're really happy to hear that nothing's coming your way yet. Yeah
+
+0:29:21.8 --> 0:29:25.6
+I saw you tweet you commented to Peter too. I
+
+0:29:25.6 --> 0:29:32.6
+I think it might have been yesterday and I do hope he's taking it as seriously as he needs to be.
+
+0:29:32.6 --> 0:29:33.6
+Right.
+
+0:29:33.6 --> 0:29:35.6
+Yeah, I don't envy him.
+
+0:29:35.6 --> 0:29:51.6
+Is there anyone else in the community or maybe even outside of it that, you know, if you're sort of detracting from one person, is there someone who's worth actually paying attention to and following in lieu of this kind of stuff?
+
+0:29:51.6 --> 0:29:59.2
+I don't think that there's any one person and I think that that's how it should be.
+
+0:29:59.2 --> 0:30:10.0
+I think that if you're going to try to follow the evolution of this space, then you need to
+
+0:30:10.0 --> 0:30:16.9
+diversify the perspectives that you're ingesting.
+
+0:30:16.9 --> 0:30:23.0
+the biggest problems that I have, not just with Craig, but with any single leader type
+
+0:30:23.0 --> 0:30:31.0
+figure, including myself is, you know, I don't want myself to become, you know, in this position
+
+0:30:31.0 --> 0:30:32.3
+either.
+
+0:30:32.3 --> 0:30:39.8
+You know, each person is unique and has their own perspective of what Bitcoin is and what
+
+0:30:39.8 --> 0:30:42.2
+Bitcoin should be.
+
+0:30:42.2 --> 0:30:47.7
+And one of the reasons why I got involved in this project in the first place is because
+
+0:30:47.7 --> 0:30:54.0
+I felt like the concept of money itself belongs to humanity at large and therefore it makes
+
+0:30:54.0 --> 0:30:59.3
+sense for it to be an open source project where anyone who cares enough can contribute.
+
+0:30:59.3 --> 0:31:08.8
+So that basically means that if you want to try to get a grasp of what the meat space consensus
+
+0:31:08.8 --> 0:31:12.9
+is for Bitcoin and how it should evolve,
+
+0:31:12.9 --> 0:31:16.3
+then you need to diversify the opinions
+
+0:31:16.3 --> 0:31:17.5
+that you're ingesting.
+
+0:31:17.5 --> 0:31:21.3
+So you need to be listening to developers,
+
+0:31:21.3 --> 0:31:24.8
+you need to be listening to the business owners,
+
+0:31:24.8 --> 0:31:28.2
+you need to be listening to the folks
+
+0:31:28.2 --> 0:31:33.0
+and on the ground, in third world countries,
+
+0:31:33.0 --> 0:31:35.9
+for example, who are living with monetary systems
+
+0:31:35.9 --> 0:31:38.0
+that are completely broken.
+
+0:31:38.0 --> 0:31:41.6
+And we need to figure out how we can best cater
+
+0:31:41.6 --> 0:31:43.4
+to as many of these people as possible
+
+0:31:43.4 --> 0:31:46.4
+and you'll find that, I guess, subset,
+
+0:31:46.4 --> 0:31:49.2
+that overlap of what are the attributes
+
+0:31:49.2 --> 0:31:52.9
+that are gonna be most helpful for most of these people.
+
+0:31:54.0 --> 0:31:56.8
+Is there anything you're working on right now
+
+0:31:56.8 --> 0:31:59.5
+that you weren't working on last time we talked to you about
+
+0:31:59.5 --> 0:32:01.9
+that you're particularly excited about
+
+0:32:01.9 --> 0:32:04.2
+or working towards, I guess?
+
+0:32:04.2 --> 0:32:06.0
+I mean, in general, I'm trying to put the whole
+
+0:32:06.0 --> 0:32:08.2
+Craig Wright thing behind me.
+
+0:32:08.2 --> 0:32:13.2
+I'm sure that Craig will continue with his machinations
+
+0:32:13.3 --> 0:32:16.8
+and manage to find novel new ways
+
+0:32:16.8 --> 0:32:18.9
+to get a lot of media attention.
+
+0:32:18.9 --> 0:32:21.5
+I mean, from a marketing standpoint,
+
+0:32:21.5 --> 0:32:24.3
+the whole copyright thing was,
+
+0:32:24.3 --> 0:32:25.4
+you gotta give him credit.
+
+0:32:25.4 --> 0:32:28.9
+It was a very shrewd use of resources
+
+0:32:28.9 --> 0:32:31.8
+where I think he spent like $55.
+
+0:32:31.8 --> 0:32:36.0
+And as a result, he got major, major media attention
+
+0:32:36.0 --> 0:32:42.0
+with this like $55 expenditure and maybe a few hours of actually like paperwork and filling things out.
+
+0:32:42.4 --> 0:32:47.0
+So, you know, I think that that's the type of thing we can continue to expect.
+
+0:32:47.7 --> 0:32:51.4
+And it is kind of like, like you said, it's like that Trump-like
+
+0:32:52.9 --> 0:33:00.8
+exploitation where on one hand you can decry a lot of the media as fake news whenever whatever they're saying doesn't go along
+
+0:33:01.0 --> 0:33:03.9
+with your narrative, but then you can just do
+
+0:33:03.9 --> 0:33:12.8
+these such outrageous and outlandish things that it's so captivating that
+
+0:33:12.8 --> 0:33:18.7
+media organizations can't help but publish it because they know that they're
+
+0:33:18.7 --> 0:33:21.8
+gonna get a lot of clicks, they know they're gonna get a lot of advertising
+
+0:33:21.8 --> 0:33:28.9
+revenue by doing that. And so it is a really a vicious like catch-22 type of
+
+0:33:28.9 --> 0:33:33.4
+situation. I wish I had a solution for that. I think.
+
+0:33:33.9 --> 0:33:38.6
+At this point, you know, a lot of the conversations that I am seeing where people are talking about Craig
+
+0:33:38.6 --> 0:33:40.8
+They're like, can we please stop talking about Craig?
+
+0:33:40.8 --> 0:33:44.7
+And I don't know how you do that
+
+0:33:45.2 --> 0:33:49.7
+The only thing that I can do is try to stop talking about him as much as possible
+
+0:33:51.9 --> 0:33:57.7
+Jamison Bitcoin 2019 is right around the corner. Do you think there's a possibility that Craig's gonna be there? Oh
+
+0:33:57.7 --> 0:34:08.5
+Ooh. I really don't know. You never know where he's going to show up. It would be interesting,
+
+0:34:08.5 --> 0:34:14.0
+though, because I think there was like a dichotomy or something a year or so ago, when
+
+0:34:14.0 --> 0:34:22.4
+Vitalik basically stood up and was calling him out. But I guess one of the things that
+
+0:34:22.4 --> 0:34:30.7
+more concerned about is various events and organizations and media, in fact, that are consciously
+
+0:34:30.7 --> 0:34:39.3
+making the decision to interview him or people in his organization. Under the guise of, well,
+
+0:34:39.3 --> 0:34:44.8
+we want to present everyone's opinions and we're not biased and we just want to put the
+
+0:34:44.8 --> 0:34:50.0
+information out there for people to consume. I've seen a number of different events and
+
+0:34:50.0 --> 0:34:59.5
+organizations do that. And I think it's once again kind of, you know, letting him exploit that
+
+0:35:01.1 --> 0:35:07.2
+anti-censorship, I guess, aspect that a lot of people in the system are so interested in,
+
+0:35:08.5 --> 0:35:17.5
+where people seem to have a problem differentiating between censorship by authorities and freedom of
+
+0:35:17.5 --> 0:35:22.2
+of association, AKA like self-censorship, of, you know,
+
+0:35:22.2 --> 0:35:25.7
+if we believe that everyone has the right to decide
+
+0:35:25.7 --> 0:35:27.7
+who they're interacting with,
+
+0:35:27.7 --> 0:35:30.9
+then it's perfectly fine for individuals
+
+0:35:30.9 --> 0:35:34.8
+or organizations to decide that they don't want
+
+0:35:34.8 --> 0:35:36.9
+to interact with someone and they don't want to give
+
+0:35:36.9 --> 0:35:39.7
+that person any attention because they think it's a waste
+
+0:35:39.7 --> 0:35:41.7
+of their time and resources.
+
+0:35:41.7 --> 0:35:45.3
+So it's kind of goes hand-in-hand with, I guess,
+
+0:35:45.3 --> 0:35:47.7
+some of the contention around the de-listing
+
+0:35:47.7 --> 0:35:50.6
+of the BSV asset on a number of exchanges,
+
+0:35:50.6 --> 0:35:54.6
+where some people decry that as censorship and others say,
+
+0:35:54.6 --> 0:35:59.2
+well, you know what, they really brought it upon themselves
+
+0:35:59.2 --> 0:36:01.3
+and have created so much of a headache
+
+0:36:01.3 --> 0:36:05.0
+that various organizations don't wanna deal with it,
+
+0:36:05.0 --> 0:36:06.2
+and that's why they're removing it,
+
+0:36:06.2 --> 0:36:07.6
+and they have the right to do that
+
+0:36:07.6 --> 0:36:09.9
+because it's their platform, it's their property.
+
+0:36:09.9 --> 0:36:20.3
+So I just wish that more people would agree that it's okay to ostracize people who have
+
+0:36:20.3 --> 0:36:26.5
+shown themselves to be toxic and threatening to the community because you basically show
+
+0:36:26.5 --> 0:36:27.5
+them the door.
+
+0:36:27.5 --> 0:36:31.0
+You say, you can leave and don't come back and we don't want to have anything to do
+
+0:36:31.0 --> 0:36:32.0
+with you.
+
+0:36:32.0 --> 0:36:37.0
+And I kind of, that is what I would like to see happen in general.
+
+0:36:37.0 --> 0:36:43.8
+of course I can't force anyone to do that. It's up to each individual and organization to decide
+
+0:36:44.7 --> 0:36:46.6
+what they're comfortable with in the first place.
+
+0:36:48.3 --> 0:36:52.8
+The last question I have for you is do you have any privacy updates for us? Have you
+
+0:36:52.8 --> 0:36:54.7
+improved it any more than you already have?
+
+0:36:54.7 --> 0:36:55.4
+Leveled up.
+
+0:36:58.6 --> 0:37:06.5
+Not particularly on the privacy side. I think the only way to really level up again,
+
+0:37:06.5 --> 0:37:14.4
+or at least to do each major leveling up of privacy basically requires you destroying everything that
+
+0:37:14.4 --> 0:37:19.2
+you have and starting over again from scratch. So, you know, maybe in a few years.
+
+0:37:20.7 --> 0:37:26.6
+Oh, yeah. Hey, James, last one you can answer in one word if you want, but what is reason for?
+
+0:37:26.6 --> 0:37:35.0
+I found that very mysterious. Reason number four. I wish that I had an answer to that. And in fact,
+
+0:37:35.0 --> 0:37:42.7
+I have been in communication with someone who was in the Royal Australian Air Force in the 90s,
+
+0:37:42.7 --> 0:37:52.9
+but unfortunately they were not able to get any further information on the specifics for that as well.
+
+0:37:52.9 --> 0:38:05.8
+I'm trying to see this person reached out to me and basically said that it sounded to
+
+0:38:05.8 --> 0:38:13.1
+them like reason for is discharged due to a training failure, which in this case would
+
+0:38:13.1 --> 0:38:16.9
+have been a failure to pass his exams.
+
+0:38:17.5 --> 0:38:26.5
+So that person was also telling me that it's likely that he would have been simultaneously enlisted,
+
+0:38:26.5 --> 0:38:35.5
+but still effectively living as a civilian, and that the Australian Air Force would have been paying for his university fees
+
+0:38:35.5 --> 0:38:40.5
+and giving him a small allowance, maybe for rent or whatever.
+
+0:38:40.5 --> 0:38:42.5
+And
+
+0:38:42.9 --> 0:38:46.8
+And so it's it's still very hard to say what the actual reasoning is
+
+0:38:47.2 --> 0:38:51.0
+you know that there were a number of pages in that area of
+
+0:38:51.8 --> 0:38:56.7
+records that were redacted including like a letter from Craig and I suspected some of that
+
+0:38:57.6 --> 0:39:04.2
+probably has the specific information of of you know why he was discharged and why he
+
+0:39:04.7 --> 0:39:08.1
+Was not allowed to come back, but we'll probably never know
+
+0:39:08.1 --> 0:39:25.5
+The Bitcoin Magazine podcast is a BTC Media Produced podcast on the Let's Talk Bitcoin
+
+0:39:25.5 --> 0:39:26.5
+Network.
+
+0:39:26.5 --> 0:39:29.6
+Today's episode was produced by myself and Dave.
+
+0:39:29.6 --> 0:39:32.1
+Team music provided by Billy Sly from the Crypto CanTina.
+
+0:39:32.1 --> 0:39:36.8
+A very special thanks to our guests, Jameson Lop, and of course Satoshi Nakamoto, who
+
+0:39:36.8 --> 0:39:38.3
+you are eternally grateful.
+
+0:39:38.3 --> 0:39:43.6
+Visit Bitcoin Magazine for more in-depth news, analysis, and resources about the most successful
+
+0:39:43.6 --> 0:39:48.3
+peer-to-peer currency and make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:39:48.3 --> 0:39:52.5
+You can find more engaging crypto podcast over at Let's Talk Bitcoin dot com and you
+
+0:39:52.5 --> 0:39:56.7
+can follow them on Twitter at the LTV Network for all the latest episodes.
+
+0:39:56.7 --> 0:40:00.5
+Be sure to subscribe to the show on Apple Podcast apps, Spotify or wherever else you
+
+0:40:00.5 --> 0:40:01.5
+get your podcasts.
+
+0:40:01.5 --> 0:40:04.1
+And if you've got the time, please leave us a review.
+
+0:40:04.1 --> 0:40:06.6
+Really helps us improve the show and reach new listeners.
+
+0:40:06.6 --> 0:40:08.3
+Thanks for tuning in guys, we'll see you next time.

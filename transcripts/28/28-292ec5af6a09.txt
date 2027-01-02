@@ -1,0 +1,1190 @@
+0:00:03.3 --> 0:00:09.8
+What's up everyone? Welcome back to the Bitcoin Magazine podcast. I'm Dave and I'm Graham today
+
+0:00:09.8 --> 0:00:16.3
+We're joined by Dan held to discuss a recent piece he wrote called quantum narratives the rise and fall of cryptocurrencies
+
+0:00:16.4 --> 0:00:19.7
+We'll also be talking a little bit about his unique writing process
+
+0:00:19.9 --> 0:00:26.6
+Hodlers as revolutionaries gold 2.0 and how Bitcoin permits social freedom stick around it's a good one
+
+0:00:26.7 --> 0:00:29.3
+But first let's check out what's going on in the news
+
+0:00:29.3 --> 0:00:39.1
+Last week, the Bitcoin price broke $8,000 for the first time since July 2018.
+
+0:00:39.1 --> 0:00:43.8
+While it's fluctuated a bit since then, the price has hovered around the milestone ever since.
+
+0:00:43.8 --> 0:00:51.1
+8 BTC, a Chinese cryptocurrency news site, published a story evaluating the potential factors behind the recent price rally.
+
+0:00:51.1 --> 0:00:56.9
+The article identified recent moves into crypto by legacy institutions such as Facebook and JPMorgan.
+
+0:00:56.9 --> 0:01:02.2
+The US-China trade war and Classic FOMO, all as potential factors driving up the price.
+
+0:01:02.2 --> 0:01:07.4
+While price milestones always grab headlines, Blockstream's efforts to develop Bitcoin's
+
+0:01:07.4 --> 0:01:09.8
+second layer took a leap recently as well.
+
+0:01:09.8 --> 0:01:14.2
+The Bitcoin and Blockchain technology company has announced that Liquid Securities, a platform
+
+0:01:14.2 --> 0:01:19.4
+for issuing and managing security tokens on its Liquid sidechain, is ready to go live.
+
+0:01:19.4 --> 0:01:23.3
+Liquid is an auxiliary network built on Bitcoin designed to enable faster, cheaper transfers
+
+0:01:23.3 --> 0:01:25.0
+between exchanges.
+
+0:01:25.0 --> 0:01:29.3
+Liquid Securities allows groups to issue security tokens that leverage the Bitcoin blockchain
+
+0:01:29.3 --> 0:01:31.7
+and choose from a variety of issuer controls.
+
+0:01:32.7 --> 0:01:34.2
+As a Bitcoin-focused company,
+
+0:01:34.2 --> 0:01:36.7
+it's encouraging but not totally surprising
+
+0:01:36.7 --> 0:01:39.9
+when Blockstream launches a new BTC initiative.
+
+0:01:39.9 --> 0:01:42.9
+But when a legacy tech institution like Microsoft
+
+0:01:42.9 --> 0:01:46.6
+builds directly on Bitcoin, that is something else entirely.
+
+0:01:46.6 --> 0:01:49.1
+According to an announcement on May 13th,
+
+0:01:49.1 --> 0:01:52.3
+Microsoft's Project Ion plans to leverage the Bitcoin
+
+0:01:52.3 --> 0:01:55.3
+blockchain to create a trustless digital identity scheme
+
+0:01:55.3 --> 0:01:58.1
+with the hopes of making usernames obsolete.
+
+0:01:58.1 --> 0:02:00.1
+Instead of logging into Facebook, email,
+
+0:02:00.1 --> 0:02:02.2
+or another application with a username,
+
+0:02:02.2 --> 0:02:05.6
+users will be able to use a Digital Distantralize ID,
+
+0:02:05.6 --> 0:02:09.0
+or DID, which essentially acts like a private key
+
+0:02:09.0 --> 0:02:10.4
+to prove ownership.
+
+0:02:10.4 --> 0:02:13.1
+While Microsoft has been developing the technology,
+
+0:02:13.1 --> 0:02:16.8
+it is an open source project, and anyone can run a node.
+
+0:02:16.8 --> 0:02:20.1
+Additionally, the tech giant won't charge a fee for service.
+
+0:02:20.1 --> 0:02:23.1
+Speaking of your identity, the CFTC will need it
+
+0:02:23.1 --> 0:02:24.0
+if you're going to collect
+
+0:02:24.0 --> 0:02:26.3
+a scripto scam whistleblower rewards.
+
+0:02:26.3 --> 0:02:31.3
+At this year's consensus conference, CFTC agency reps had a booth and flyers warning,
+
+0:02:31.3 --> 0:02:34.2
+quote, be on the lookout for virtual currency fraud.
+
+0:02:34.2 --> 0:02:36.5
+And if you see it, let us know, end quote.
+
+0:02:37.0 --> 0:02:38.6
+But what is a scam these days?
+
+0:02:39.0 --> 0:02:44.0
+The CFTC website lists textbook scam behavior like pump and dump schemes, wash or
+
+0:02:44.0 --> 0:02:48.9
+insider trading, unregistered derivatives platforms and creating or reporting fake
+
+0:02:48.9 --> 0:02:50.8
+trading by cryptocurrency exchanges.
+
+0:02:51.2 --> 0:02:52.9
+But there's an incentive.
+
+0:02:52.9 --> 0:03:00.7
+Anyone who's whistle blow ends in more than $1 million sanctions against a scam are entitled to 10 to 30% of the monetary penalty.
+
+0:03:00.7 --> 0:03:06.6
+The catch is, the feds will need to know everything about you, your lawyer, and the scam you're reporting.
+
+0:03:06.6 --> 0:03:10.9
+ICO scams aside, Bitcoin is making another mainstream breakthrough.
+
+0:03:10.9 --> 0:03:17.9
+Major retailers, including Whole Foods, Nordstrom, Regal Cinemas, GameStop, and Baskin Robbins, now accept Bitcoin.
+
+0:03:17.9 --> 0:03:19.9
+Kind of.
+
+0:03:19.9 --> 0:03:24.8
+The breakthrough comes less from Big Box retailers and more from the app, Spedin.
+
+0:03:24.8 --> 0:03:27.4
+That's S-P-E-D-N.
+
+0:03:27.4 --> 0:03:28.4
+Get it?
+
+0:03:28.4 --> 0:03:33.1
+Created by the payment platform, Flexa, in partnership with the cryptocurrency exchange,
+
+0:03:33.1 --> 0:03:38.8
+Gemini, Spedin creates QR codes at checkout, then pays out the merchant and fiat and debits
+
+0:03:38.8 --> 0:03:40.4
+the user's wallet.
+
+0:03:40.4 --> 0:03:41.4
+Sound familiar?
+
+0:03:41.4 --> 0:03:45.3
+For end users, it's not really clear how Spedin provides anything different from what
+
+0:03:45.3 --> 0:03:49.2
+Bitcoin payment providers like FoldApp and BitPay have been doing for years.
+
+0:03:49.2 --> 0:03:54.8
+But grabbing the attention from giants like these is a good sign that the mainstream is warming up
+
+0:03:54.8 --> 0:04:01.0
+to Bitcoin. Currently, Speddon accepts Bitcoin, Ethereum, Bitcoin, Cash, and the stablecoin
+
+0:04:01.0 --> 0:04:13.6
+Gemini dollar. Dan Held is the co-founder and director of business development at Interchange,
+
+0:04:13.6 --> 0:04:19.0
+a portfolio tool for institutional crypto traders and investors. Before that, he worked to Uber on
+
+0:04:19.0 --> 0:04:20.9
+on writer growth and global data.
+
+0:04:20.9 --> 0:04:22.9
+But today we're talking to Dan about a stint
+
+0:04:22.9 --> 0:04:30.6
+as a writer of rhetorical or explainer essays about Bitcoin.
+
+0:04:30.6 --> 0:04:32.9
+Hey, Dan, I read your quantum narrative essay
+
+0:04:32.9 --> 0:04:34.7
+and you're about to publish another essay
+
+0:04:34.7 --> 0:04:36.2
+about Bitcoin security.
+
+0:04:36.2 --> 0:04:37.4
+Have you always been a writer
+
+0:04:37.4 --> 0:04:38.5
+or is this something that started
+
+0:04:38.5 --> 0:04:40.3
+with your interest in Bitcoin?
+
+0:04:40.3 --> 0:04:42.2
+I did actually, I never wrote an article
+
+0:04:42.2 --> 0:04:44.5
+until around like September of 2018.
+
+0:04:44.5 --> 0:04:48.3
+And I've never written long form before that.
+
+0:04:48.3 --> 0:04:51.2
+I wrote my first article in Bitcoin.
+
+0:04:51.2 --> 0:04:56.8
+I wrote my first article about Bitcoin in September 2018 and it was an article called
+
+0:04:56.8 --> 0:04:58.8
+Hodler's Other Revolutionaries.
+
+0:04:58.8 --> 0:05:08.5
+And the reason I wrote it was the amount of intellectual dishonesty in the crypto spaces astronomical,
+
+0:05:08.5 --> 0:05:13.7
+just the complete lack of data-driven thinking, using basic primitive mental models.
+
+0:05:13.7 --> 0:05:20.4
+And one that particularly annoyed me and actually got actually frustrated me so much that I started to write
+
+0:05:20.4 --> 0:05:26.3
+was the idea that holders are free riders, which rubbed me very much the wrong way.
+
+0:05:26.3 --> 0:05:29.3
+And I had to go read as much as I could have had it
+
+0:05:29.3 --> 0:05:32.2
+and write a comprehensive rebuttal to that argument.
+
+0:05:32.2 --> 0:05:34.9
+And that's where I started to write.
+
+0:05:34.9 --> 0:05:38.1
+And once I started writing all this frustration
+
+0:05:38.1 --> 0:05:41.3
+around these, frankly, just really poor,
+
+0:05:41.3 --> 0:05:44.0
+poorly constructed narratives, but had high immemobility,
+
+0:05:44.0 --> 0:05:46.9
+for example, proof of work is wasteful.
+
+0:05:46.9 --> 0:05:50.1
+I wanted to comprehensively take down each piece of fud
+
+0:05:50.1 --> 0:05:53.4
+about Bitcoin that I felt was rooted in,
+
+0:05:53.4 --> 0:05:55.8
+I don't know, just very, very poor thinking.
+
+0:05:55.8 --> 0:05:57.6
+Can you briefly explain your essay,
+
+0:05:57.6 --> 0:05:59.9
+Hodlers are the revolutionaries?
+
+0:05:59.9 --> 0:06:02.8
+Yes, so a Hodler is a Bitcoin Hodler,
+
+0:06:02.8 --> 0:06:04.6
+someone who buys Bitcoin and hodles it
+
+0:06:04.6 --> 0:06:07.3
+because they choose to reduce their time preference
+
+0:06:07.3 --> 0:06:08.8
+and invest in something risky
+
+0:06:09.8 --> 0:06:11.7
+with the idea that they can preserve their wealth
+
+0:06:11.7 --> 0:06:13.8
+in something that is extremely hard to seize
+
+0:06:13.8 --> 0:06:16.5
+and they can transact or send that wealth to anyone else
+
+0:06:16.5 --> 0:06:18.7
+in an immutable manner.
+
+0:06:18.7 --> 0:06:21.1
+Hodlers play an incredibly important part of the ecosystem
+
+0:06:21.1 --> 0:06:23.8
+because Bitcoin is a social contract.
+
+0:06:23.8 --> 0:06:27.6
+Yes, the code is sort of enables at social contract,
+
+0:06:27.6 --> 0:06:30.4
+but that social contract is amongst all of the holders,
+
+0:06:30.4 --> 0:06:33.4
+the believers, the individuals who chose to take risk
+
+0:06:33.4 --> 0:06:35.0
+and invest in Bitcoin.
+
+0:06:35.0 --> 0:06:37.3
+If Bitcoin had stayed at a dollar,
+
+0:06:37.3 --> 0:06:39.7
+then we wouldn't have the amount of hash power behind it.
+
+0:06:39.7 --> 0:06:41.0
+We wouldn't have the developers.
+
+0:06:41.0 --> 0:06:44.2
+We wouldn't have the network effect.
+
+0:06:44.2 --> 0:06:47.4
+The holders or the believers in the new financial system
+
+0:06:47.4 --> 0:06:49.6
+are the entirety of why we're here today.
+
+0:06:49.6 --> 0:06:52.0
+And they play one of the most critical roles.
+
+0:06:52.0 --> 0:06:55.6
+In fact, they breathe life into the Bitcoin protocol.
+
+0:06:55.6 --> 0:06:58.1
+So how do you normally go about writing something like that?
+
+0:06:58.1 --> 0:07:00.1
+Like, what's your process?
+
+0:07:00.1 --> 0:07:02.2
+Yeah, great question.
+
+0:07:02.2 --> 0:07:05.2
+I didn't really know what the hell I was doing.
+
+0:07:06.5 --> 0:07:10.1
+But of course, I've worked at companies
+
+0:07:10.1 --> 0:07:13.2
+at a right, some long-form content, at least internally.
+
+0:07:13.2 --> 0:07:16.2
+I started with the way that narratives
+
+0:07:16.2 --> 0:07:17.6
+are constructed at Uber.
+
+0:07:17.6 --> 0:07:19.0
+So I spent two years at Uber
+
+0:07:19.0 --> 0:07:21.6
+and between my early days in the crypto space.
+
+0:07:21.6 --> 0:07:26.3
+And then I rejoined back in late 2017.
+
+0:07:26.3 --> 0:07:29.9
+I took the techniques internally and employed at Uber,
+
+0:07:29.9 --> 0:07:33.0
+which were around brevity, concise,
+
+0:07:33.0 --> 0:07:36.0
+you know, really tight narratives.
+
+0:07:36.0 --> 0:07:37.4
+Every single time you send an email
+
+0:07:37.4 --> 0:07:39.8
+to multiple people at Uber or your superior
+
+0:07:39.8 --> 0:07:41.3
+or people above them,
+
+0:07:41.3 --> 0:07:43.2
+you would have to write a TLDR on the email,
+
+0:07:43.2 --> 0:07:45.3
+which is the too long didn't read.
+
+0:07:45.3 --> 0:07:48.1
+And so I tried to use that with all of my content.
+
+0:07:48.1 --> 0:07:53.5
+typically try to keep it between 8 to 15 minutes, understanding that people have a very short
+
+0:07:53.5 --> 0:07:54.5
+attention.
+
+0:07:54.5 --> 0:07:57.7
+I also take that content and then reformulate it for Twitter.
+
+0:07:57.7 --> 0:08:03.4
+So starting with that basic construct of keeping it brief is really hard to do.
+
+0:08:03.4 --> 0:08:06.4
+You have to really slice and really cut out things that you think add color, which they
+
+0:08:06.4 --> 0:08:11.5
+do, but for at the expense of attention.
+
+0:08:11.5 --> 0:08:17.3
+In the way that I compile the data as I usually start with, I still usually start by reading
+
+0:08:17.3 --> 0:08:21.4
+the different Bitcoiners who come before me in a lot of their content that they've written,
+
+0:08:21.4 --> 0:08:27.8
+which is usually in medium or Twitter form. And then I take that, I put that together in a dock,
+
+0:08:27.8 --> 0:08:33.3
+a straight copy pasted, and then I clean that up to where I'll keep the quotes I want to keep,
+
+0:08:33.3 --> 0:08:39.9
+and then I add additional context in between. I restructure it. I spend a lot of time on structure
+
+0:08:39.9 --> 0:08:45.2
+in terms of flow. I want to make sure that the pathway, or at least my rationale through the pieces,
+
+0:08:45.2 --> 0:08:48.0
+is somewhat cohesive to where it starts from something
+
+0:08:48.0 --> 0:08:51.6
+very, very simple and leads to the ultimate sort of
+
+0:08:52.8 --> 0:08:54.8
+a narrative I wanna get across.
+
+0:08:54.8 --> 0:08:56.5
+I also write in layman's terms.
+
+0:08:56.5 --> 0:08:58.9
+I'm not here to wanna f*** a Nobel Peace Prize
+
+0:08:58.9 --> 0:09:00.8
+or to get a Pulitzer or whatever.
+
+0:09:00.8 --> 0:09:02.5
+I'm here to get the point across.
+
+0:09:02.5 --> 0:09:04.1
+And so I'm gonna take every single effort
+
+0:09:04.1 --> 0:09:06.3
+to make sure everyone can understand my content,
+
+0:09:06.3 --> 0:09:11.3
+which increases the number of people that will be moved
+
+0:09:11.3 --> 0:09:18.0
+to think about the narrative I'm proposing and then as well it'll increase the propagation
+
+0:09:18.0 --> 0:09:20.2
+of that narrative to many more people.
+
+0:09:20.2 --> 0:09:23.7
+It's pretty clear you're thinking about the reader's experience when you write your essays.
+
+0:09:23.7 --> 0:09:26.1
+You also add some interesting audio touches.
+
+0:09:26.1 --> 0:09:29.0
+What's your content strategy?
+
+0:09:29.0 --> 0:09:30.0
+Yeah, it's a...
+
+0:09:30.0 --> 0:09:32.0
+we are going to take a look at
+
+0:09:30.5 --> 0:09:36.9
+The way that I think about my writing is a growth marketer or growth product sort of mindset,
+
+0:09:36.9 --> 0:09:40.5
+which is how do I increase my propagation and then how do I increase my conversion rate
+
+0:09:40.5 --> 0:09:42.0
+when people read the piece.
+
+0:09:42.0 --> 0:09:44.6
+So those are my objectives.
+
+0:09:44.6 --> 0:09:49.6
+So whether it be the graphic image, the title of the piece, the simplicity of the narrative,
+
+0:09:49.6 --> 0:09:54.9
+those are everything I try to keep in consideration in terms of propagation and conversion.
+
+0:09:54.9 --> 0:10:00.4
+When it comes to different channels, I realize that I'm not a big fan of the people who are
+
+0:10:00.4 --> 0:10:04.5
+big podcaster, like I like some podcasts, but I'm not, you know, I'm not listening to
+
+0:10:04.5 --> 0:10:05.8
+20 podcasts a week.
+
+0:10:06.2 --> 0:10:09.1
+But a lot of people prefer to ingest information that way.
+
+0:10:09.4 --> 0:10:12.2
+And I should reformulate my content for them.
+
+0:10:12.5 --> 0:10:17.5
+As similarly, I take my long form, I turn it into one page for Facebook and LinkedIn,
+
+0:10:17.5 --> 0:10:20.1
+and then I turn it into a tweet storm on Twitter.
+
+0:10:20.4 --> 0:10:24.1
+So I want to make sure that no matter what channel people absorb information through,
+
+0:10:24.4 --> 0:10:28.3
+that I'm propagating my narrative that's digestible for that channel.
+
+0:10:28.3 --> 0:10:41.3
+And then finally, you know, around the music that I, to the best of my knowledge, I'm the only person probably on medium or for that matter, almost any blog I've ever read that scores the article.
+
+0:10:41.3 --> 0:10:50.3
+So I've been listening to Ambient techno for almost almost 20 years now, where I ported my old iTunes playlist.
+
+0:10:50.3 --> 0:10:55.9
+list, it started at start with mp3s through torrenting and then iTunes playlist and then
+
+0:10:55.9 --> 0:11:04.1
+Spotify. And it's my oldest playlist and it's essentially started with game and movie soundtrack.
+
+0:11:04.1 --> 0:11:09.1
+And then the genre actually kind of took off with Tycho. Tycho was kind of popularized the
+
+0:11:09.1 --> 0:11:18.0
+movement. And so when I listened to that music, I feel the feelings that I have are moments.
+
+0:11:18.0 --> 0:11:21.1
+I kind of see moments where I feel certain feelings with it.
+
+0:11:21.1 --> 0:11:26.5
+So I score the article based on feelings or based on a soundtrack,
+
+0:11:26.5 --> 0:11:28.9
+I think matches the tone and feel of the piece.
+
+0:11:28.9 --> 0:11:31.9
+And I think that's most, you know,
+
+0:11:31.9 --> 0:11:35.3
+eloquently captured in my seasons article,
+
+0:11:35.3 --> 0:11:37.8
+which is part two of the planting Bitcoin series.
+
+0:11:37.8 --> 0:11:42.2
+It's very intense, which was the entirety of why I did that
+
+0:11:42.2 --> 0:11:44.2
+because it's the 2008 financial crisis.
+
+0:11:44.2 --> 0:11:47.2
+And I think people forget how daunting or like how scary
+
+0:11:47.2 --> 0:11:52.6
+of a moment that was. And so I feel like music can really play a critical part and getting
+
+0:11:52.6 --> 0:11:59.1
+that point across. My next article that's coming out has kind of worn meandering questioning
+
+0:11:59.1 --> 0:12:04.1
+feel to it, which is, hey, we're exploring this idea. How should we, you know, this is
+
+0:12:04.1 --> 0:12:10.0
+an exploratory exercise. We're not exactly sure, but let's, we're trying to find our path.
+
+0:12:10.0 --> 0:12:14.7
+We're trying to find what might happen. So it's more of an exploratory feel.
+
+0:12:14.7 --> 0:12:19.5
+Let's take a step back and talk about another article you recently wrote quantum narratives.
+
+0:12:19.5 --> 0:12:22.2
+What do you think are the important narratives around Bitcoin?
+
+0:12:22.2 --> 0:12:28.4
+Yeah, so Nick Carter, and I forget who else you worked with on this, came up with kind of a generalized,
+
+0:12:28.4 --> 0:12:32.7
+a little heat map of flow of narratives over time.
+
+0:12:32.7 --> 0:12:40.7
+You know, Bitcoin said many different narratives from dark web money to, you know, like e-cash,
+
+0:12:40.7 --> 0:12:47.3
+like a cheap coffee payments, cheap PayPal merchant sort of narratives.
+
+0:12:47.3 --> 0:12:50.9
+But I think the one that's continuous from the beginning and also reflects Bitcoin's protocol
+
+0:12:50.9 --> 0:12:57.4
+market fit, which is a play on product market fit, is Gold 2.0, which I have an extensive
+
+0:12:57.4 --> 0:13:02.5
+tweet storm that covers comprehensively why that's the case.
+
+0:13:02.5 --> 0:13:07.3
+A few off the top of my head is just Satoshi references Bitcoin.
+
+0:13:07.3 --> 0:13:11.1
+He makes an analogy that Bitcoin is like precious metals four times.
+
+0:13:11.1 --> 0:13:17.2
+A 21 million hard cap clearly indicates that he considers it initially like more of a store
+
+0:13:17.2 --> 0:13:19.1
+of value.
+
+0:13:19.1 --> 0:13:25.9
+He talks about supply shocks, bringing in greater and greater waves of adherence or believers.
+
+0:13:25.9 --> 0:13:29.3
+In the first message in the blockchain, he didn't say visas on the verge of raising processing
+
+0:13:29.3 --> 0:13:30.3
+fees.
+
+0:13:30.3 --> 0:13:34.9
+He said, you know, you get chunced around the second bailout for banks.
+
+0:13:34.9 --> 0:13:41.6
+In addition, the first written message that he has after the white paper clearly indicates
+
+0:13:41.6 --> 0:13:47.7
+that he goes, you know, the root of all of our problems start with central banks.
+
+0:13:47.7 --> 0:13:53.9
+In addition to that, you've got, you know, other things here where Satoshi said, I had
+
+0:13:53.9 --> 0:13:57.2
+a code at all up first before I wrote the white paper to make sure it could work.
+
+0:13:57.2 --> 0:14:00.8
+Well, a lot of the code indicates that it's a goal 2.0.
+
+0:14:00.8 --> 0:14:04.1
+The white paper is simply a marketing message, which any good marketer would know.
+
+0:14:04.2 --> 0:14:08.4
+It's a marketing message for the cipher punks who don't give a shit about gold.
+
+0:14:08.4 --> 0:14:12.2
+They don't really, I mean, maybe a bit in Xabo did, but not many of them care about gold
+
+0:14:12.2 --> 0:14:13.3
+or monetary policy.
+
+0:14:13.3 --> 0:14:18.2
+They wanted privacy and irreversibility or finality of their payments.
+
+0:14:18.2 --> 0:14:19.6
+That's what the cipher punks cared about.
+
+0:14:19.6 --> 0:14:20.6
+And that's what Satoshi gave them.
+
+0:14:20.6 --> 0:14:22.4
+It was marketing message in the white paper.
+
+0:14:22.4 --> 0:14:23.6
+I think it was grayscale.
+
+0:14:23.6 --> 0:14:27.8
+If we recently came out with an ad where they were lugging around these huge bags of
+
+0:14:27.8 --> 0:14:32.7
+gold and their tagline is essentially the gold 2.0 narrative, can you explain how Bitcoin
+
+0:14:32.7 --> 0:14:33.7
+is gold 2.0?
+
+0:14:33.7 --> 0:14:37.9
+So money, you know, different monies are kind of like different species of money.
+
+0:14:37.9 --> 0:14:45.6
+They have certain genetic code that endowed them with certain traits or, you know, characteristics
+
+0:14:45.6 --> 0:14:47.4
+as money.
+
+0:14:47.4 --> 0:14:54.2
+And those traits are like fungibility to visibility, immutability, transferability, et cetera.
+
+0:14:54.2 --> 0:14:59.8
+And Bitcoin has superior genetic code, which manifests itself into a form of superior traits,
+
+0:14:59.8 --> 0:15:07.1
+at the apex predator of money and ultimately as we've seen through as we've seen the revolution,
+
+0:15:08.0 --> 0:15:15.4
+the older species typically die out. And I don't think gold has one advantage over Bitcoin,
+
+0:15:15.4 --> 0:15:21.0
+which is that it has the longer shared collective illusion value or shared belief.
+
+0:15:21.8 --> 0:15:25.9
+But the younger generation, I think, is pretty much the millennials and younger
+
+0:15:25.9 --> 0:15:31.6
+or buying into Bitcoin. And I think we'll see in another financial crisis that you can't really trust
+
+0:15:31.6 --> 0:15:38.2
+gold. It leads to centralization risk where people store gold together and they store it in bigger
+
+0:15:38.2 --> 0:15:45.3
+bolts that can be easily seized. Whereas Bitcoin sees abilities extremely difficult, especially even
+
+0:15:45.3 --> 0:15:51.0
+if you put all the bitcoins together in a centralized manner like a custodial account, even then they
+
+0:15:51.0 --> 0:15:55.7
+They can have their private key, essentially like a multi-seag arrangement where it would
+
+0:15:55.7 --> 0:16:01.0
+require five different people from five different nationalities to be coerced.
+
+0:16:01.0 --> 0:16:05.6
+So I think gold is a relic.
+
+0:16:05.6 --> 0:16:08.0
+I haven't seen a good argument from gold bugs.
+
+0:16:08.0 --> 0:16:10.9
+They're typically very primitive in their thinking.
+
+0:16:10.9 --> 0:16:16.3
+And if you're at all futurist, we're not going to be taking gold on spacecraft.
+
+0:16:16.3 --> 0:16:19.6
+They're all these different kinds of Bitcoin subcultures.
+
+0:16:19.6 --> 0:16:20.6
+Where do you fit in?
+
+0:16:20.6 --> 0:16:24.0
+Yeah, I would say between like a cypherpunk and an Austrian.
+
+0:16:25.6 --> 0:16:29.3
+Yeah, I mean, I'm from Texas originally, so being libertarian,
+
+0:16:29.3 --> 0:16:31.9
+you know, like a libertarian Austrian cypherpunk,
+
+0:16:32.8 --> 0:16:39.0
+you know, not a lot of Texans are very technical. So very technical or really believed in Bitcoin
+
+0:16:39.0 --> 0:16:43.3
+back and back when I started to believe in it. So, you know, I'm a mixture of, yeah,
+
+0:16:43.3 --> 0:16:48.8
+like Austrian school of economics libertarian plus cypherpunk, which largely overlapped quite a bit.
+
+0:16:48.8 --> 0:16:55.4
+Yeah, I guess like just like Texan actually probably works in this space for, you know, like your
+
+0:16:55.4 --> 0:17:01.3
+identification in like a Bitcoin subculture. I don't know. I read one that was like a
+
+0:17:02.1 --> 0:17:06.6
+Zeno cypherpunk feminist or something like that. And I was like, I don't know the hell that is.
+
+0:17:08.2 --> 0:17:12.9
+Yeah, I mean, look, Texans are kind of conservative with some things. That's why I'm libertarian.
+
+0:17:12.9 --> 0:17:16.8
+Look, I believe in freedom. That's the core root of everything that I believe in.
+
+0:17:16.8 --> 0:17:22.4
+whether that be social freedom or monetary freedom. And I think Bitcoin is our best shot at enabling
+
+0:17:22.4 --> 0:17:31.6
+both. Yeah. Can you elaborate on the social aspect of that? Yeah. So when more powerful adversaries than
+
+0:17:31.6 --> 0:17:37.7
+you have extreme difficulty in seizing your money, which money isn't just numbers, money is stored
+
+0:17:37.7 --> 0:17:45.0
+energy and time that you've spent to earn it. When a more powerful adversary has difficulty seizing
+
+0:17:45.0 --> 0:17:50.1
+that from you. It changes the power dynamic of the whole world and that bleeds into the
+
+0:17:50.1 --> 0:17:55.8
+social aspect as well. Before you might have social freedoms but not monetary freedoms or
+
+0:17:55.8 --> 0:18:01.0
+before you might have no social freedoms but monetary freedom and it doesn't really mean a lot of
+
+0:18:01.0 --> 0:18:07.1
+meals. You're free with both. And so I think Bitcoin gives us our best shot at individuals taking
+
+0:18:07.1 --> 0:18:12.4
+sovereignty over, I would say the most important part of their body which is they're stored energy
+
+0:18:12.4 --> 0:18:16.7
+in time, their cumulative stored energy in time, the money, the output of it.
+
+0:18:16.7 --> 0:18:21.5
+It's really a compression of all of your hours that you spent, blood, sweat, and tears, earning
+
+0:18:21.5 --> 0:18:26.9
+that money, whether it be at a coffee shop or a backbreaking labor in a forest or anything
+
+0:18:26.9 --> 0:18:27.9
+else.
+
+0:18:27.9 --> 0:18:33.8
+And so I think that through that, governments will have less money to fund wars.
+
+0:18:33.8 --> 0:18:39.9
+Capital will be allocated more efficiently, which leads to a better life.
+
+0:18:39.9 --> 0:18:43.5
+when it comes to social freedoms, people will be, it'll be very hard to take those away
+
+0:18:43.5 --> 0:18:46.5
+from you when they can't take away your money.
+
+0:18:46.5 --> 0:18:50.8
+Because if they try to take away your social freedoms, you can abstain from participating
+
+0:18:50.8 --> 0:18:52.6
+in that government.
+
+0:18:52.6 --> 0:18:57.2
+One of the newest narratives right now is that Bitcoin is an uncorrelated asset.
+
+0:18:57.2 --> 0:18:58.2
+What does that mean?
+
+0:18:58.2 --> 0:19:03.8
+Yeah, so this one's kind of fun because it doesn't require any belief in Bitcoin itself.
+
+0:19:03.5 --> 0:19:08.4
+asset managers don't really, you know, they allocate, say if you're a sovereign wealth
+
+0:19:08.4 --> 0:19:12.4
+fund and you have to allocate a trillion dollars, well, no individual person at that fund is
+
+0:19:12.4 --> 0:19:18.4
+going to totally understand each niche market of distressed real estate assets, US equities,
+
+0:19:18.4 --> 0:19:26.5
+German equities, German bonds, et cetera. And so what they do is, according to modern portfolio
+
+0:19:26.5 --> 0:19:32.7
+theory, you construct a portfolio of different assets that are uncorrelated, which gives you
+
+0:19:32.7 --> 0:19:38.5
+essentially the TLDR is better performance and less risk because the assets are uncorrelated.
+
+0:19:38.5 --> 0:19:44.2
+You're not subject to let's say if you were solely allocated in US real estate in the 2008
+
+0:19:44.2 --> 0:19:50.7
+financial crisis or real estate as a whole, you would have done very poorly. And so you're essentially
+
+0:19:50.7 --> 0:19:56.4
+allocating capital across multiple asset classes to better manage your risk and have a higher
+
+0:19:56.4 --> 0:20:01.9
+performance. And so with Bitcoin, it's uncorrelated with almost any other asset class.
+
+0:20:03.1 --> 0:20:10.2
+Its return has been phenomenal. That is the best investment anyone's ever made. Also,
+
+0:20:10.2 --> 0:20:17.5
+if you look at Bitcoin's returns since exchange listing, it actually beats out every other cryptocurrency
+
+0:20:17.5 --> 0:20:22.2
+by a couple of magnitudes. Yeah, people don't look at that. They just look at from 2016 to 2018,
+
+0:20:22.2 --> 0:20:23.9
+and I'm number 29 saying, I'm like, well, that's bull
+
+0:20:23.9 --> 0:20:27.3
+that you're cherry picking three years of like a giant bull
+
+0:20:27.3 --> 0:20:31.6
+cycle. How about the 2014 Alt Boom? Like, if you wanted to be
+
+0:20:31.6 --> 0:20:34.0
+data driven, you would include the oldest set of altcoins in
+
+0:20:34.0 --> 0:20:36.2
+the largest, you know, good sample size as well, which is the
+
+0:20:36.2 --> 0:20:40.0
+2014 boom. But no one does that, of course. You want to cherry
+
+0:20:40.0 --> 0:20:42.5
+pick a narrative and certainly people go, well, that's not fair
+
+0:20:42.5 --> 0:20:45.4
+Bitcoin has been around for longer. And that's a very valid
+
+0:20:45.4 --> 0:20:49.1
+concern. I would be happy to come together on a conclusion, except
+
+0:20:49.1 --> 0:20:51.3
+they get started one extreme. And I'm like, sure, well, let's
+
+0:20:51.3 --> 0:20:53.3
+choose another and it's somewhere in between.
+
+0:20:53.3 --> 0:20:56.9
+And so, you know, when they allocate capital
+
+0:20:56.9 --> 0:20:58.8
+across multiple asset classes,
+
+0:20:58.8 --> 0:21:02.8
+if they allocate a very minuscule percentage
+
+0:21:02.8 --> 0:21:04.5
+of their portfolio, which they honestly
+
+0:21:04.5 --> 0:21:06.6
+would be negligent if they didn't,
+
+0:21:08.2 --> 0:21:09.8
+if they allocate a tiny percent,
+
+0:21:09.8 --> 0:21:13.7
+we're talking like 0.05 of all the institutional money
+
+0:21:13.7 --> 0:21:15.4
+in the world, if they do that,
+
+0:21:15.4 --> 0:21:19.1
+Bitcoin's going to like $100,000 or $1 million a coin.
+
+0:21:19.1 --> 0:21:23.3
+And so that narrative, I think, is very potent for the institutional side.
+
+0:21:23.3 --> 0:21:27.7
+I think Bitcoin is the best positioned asset for institutions.
+
+0:21:27.7 --> 0:21:30.5
+They can understand Gold 2.0.
+
+0:21:30.5 --> 0:21:33.5
+Ethereum's narrative has never really been concrete.
+
+0:21:33.5 --> 0:21:38.2
+They started with world computer, then pivoted to DeFi, Dapps.
+
+0:21:38.2 --> 0:21:43.5
+And now they're trying to pivot back to like DeFi somehow enables a better store of value.
+
+0:21:43.5 --> 0:21:46.7
+I don't really understand how they can possibly do that.
+
+0:21:46.7 --> 0:21:48.4
+and neither do they have the social construct
+
+0:21:48.4 --> 0:21:50.3
+or the code to enable that.
+
+0:21:50.3 --> 0:21:54.0
+So what makes all these narratives quantum narratives?
+
+0:21:54.0 --> 0:21:57.3
+With quantum mechanics, there's a classic thought experiment
+
+0:21:57.3 --> 0:22:01.1
+called Shroovingers Cat, which is that,
+
+0:22:01.1 --> 0:22:04.7
+if there's a cat in a box with a radioactive material,
+
+0:22:04.7 --> 0:22:07.9
+that the cat is both alive and dead until the observer
+
+0:22:07.9 --> 0:22:11.6
+or an external observer observes it in that state.
+
+0:22:11.6 --> 0:22:13.7
+And then upon that observation,
+
+0:22:13.7 --> 0:22:20.7
+essentially, there's like multiple states that the cat can be in, but upon observation,
+
+0:22:20.7 --> 0:22:23.0
+those states collapse into one reality.
+
+0:22:23.0 --> 0:22:29.4
+And so I felt that was a good analogy for crypto and narratives because largely all, most of
+
+0:22:29.4 --> 0:22:33.3
+these cryptos are alive because of narratives, including Bitcoin.
+
+0:22:33.3 --> 0:22:37.3
+It's the shared cohesive glue that brings everyone together.
+
+0:22:37.3 --> 0:22:42.7
+And for Ethereum, that was DeFi, world computer, everything else for Bitcoin, it's payments
+
+0:22:42.7 --> 0:22:49.8
+in Gold 2.0 and luckily Bitcoin's cohesiveness and integrity of the narrative has maintained
+
+0:22:49.8 --> 0:22:55.5
+intact and the ones that didn't believe that forked off into Bcash and subsequently got
+
+0:22:55.5 --> 0:22:59.3
+crushed.
+
+0:22:59.3 --> 0:23:05.9
+The continuity of the narrative is important and so we saw the frothiness of these narratives
+
+0:23:05.9 --> 0:23:12.1
+really peak and that's where the video I have at the end really shows that is the rise and
+
+0:23:12.1 --> 0:23:19.3
+fall of narratives. So you've got all these narratives, ebbing and flowing in this state
+
+0:23:19.3 --> 0:23:25.6
+that isn't critically observed. But the bear market is the critical observation that we need.
+
+0:23:25.6 --> 0:23:30.6
+And so all of these narratives, whether it be privacy coins, more scalable blockchains,
+
+0:23:30.6 --> 0:23:36.7
+DeFi, DAPs, world computer, all of these are ebbing and flowing until they're critically observed
+
+0:23:36.7 --> 0:23:39.7
+and then they collapse upon reality.
+
+0:23:39.7 --> 0:23:42.7
+And so I wanted to touch on what narratives have
+
+0:23:42.7 --> 0:23:44.4
+have been flowed, and then as well,
+
+0:23:44.4 --> 0:23:46.9
+what's the real narrative that's still there?
+
+0:23:46.9 --> 0:23:51.8
+And to none of us are using VAPs, DeFi is largely just
+
+0:23:51.8 --> 0:23:55.0
+going long levered ethereum, which I don't consider
+
+0:23:55.0 --> 0:23:58.3
+that exactly a great innovation.
+
+0:23:58.3 --> 0:24:00.9
+And it's also on a shaky foundation.
+
+0:24:01.4 --> 0:24:06.8
+So, I think one of the only remaining narratives is a store of value.
+
+0:24:06.8 --> 0:24:13.8
+And it's crazy, you just apply a basic product mindset to the crypto space and you go, well,
+
+0:24:13.8 --> 0:24:16.2
+what protocols have protocol market fit?
+
+0:24:16.2 --> 0:24:22.0
+What narratives will survive this wave function collapse when things are critically observed?
+
+0:24:22.0 --> 0:24:27.8
+And it's hard not to see Bitcoin and I think Litecoin is a store of value narrative essentially,
+
+0:24:27.8 --> 0:24:29.6
+but they kind of highlight the payments narrative,
+
+0:24:29.6 --> 0:24:39.7
+but really store value is the only thing that works here.
+
+0:24:39.7 --> 0:24:41.1
+If you like this episode,
+
+0:24:41.1 --> 0:24:42.4
+we'll be having Dan back soon
+
+0:24:42.4 --> 0:24:45.0
+to discuss his new article on Bitcoin security.
+
+0:24:46.6 --> 0:24:48.2
+The Bitcoin Magazine podcast
+
+0:24:48.2 --> 0:24:50.3
+is a BTC media produced podcast
+
+0:24:50.3 --> 0:24:52.5
+on the Let's Talk Bitcoin network.
+
+0:24:52.5 --> 0:24:56.0
+Today's episode was produced and edited by myself and Dave.
+
+0:24:56.0 --> 0:24:57.9
+Stories this episode come from articles
+
+0:24:57.9 --> 0:24:59.6
+written by Bitcoin Magazine staff,
+
+0:24:59.6 --> 0:25:03.0
+including Peter Chihuaga, Colin Harper, Jimmy O'Kee,
+
+0:25:03.0 --> 0:25:05.2
+Landon Manning and Aaron Van Wertum.
+
+0:25:05.2 --> 0:25:08.8
+Theme music provided by Billy Sly from the Crypto Cantina.
+
+0:25:08.8 --> 0:25:11.3
+A very special thanks to our guest Dan Held.
+
+0:25:11.3 --> 0:25:14.7
+And of course, Satoshi Nakamoto, we are eternally grateful.
+
+0:25:14.7 --> 0:25:18.1
+Visit bitcoinmagazine.com for more in-depth news, analysis,
+
+0:25:18.1 --> 0:25:21.4
+and resources about the most successful peer-to-peer currency.
+
+0:25:21.4 --> 0:25:22.9
+And make sure to follow us on Twitter,
+
+0:25:22.9 --> 0:25:26.6
+at bitcoinmagazine for all the latest news and articles.
+
+0:25:26.6 --> 0:25:28.6
+You can find more engaging crypto podcast
+
+0:25:28.6 --> 0:25:30.5
+over at letstalkbittcoin.com.
+
+0:25:30.5 --> 0:25:31.6
+And you can follow them on Twitter,
+
+0:25:31.6 --> 0:25:34.6
+at the LTB Network for all the latest episodes.
+
+0:25:34.6 --> 0:25:37.1
+Be sure to subscribe to the show on the Apple podcast app,
+
+0:25:37.1 --> 0:25:40.0
+Spotify, or wherever else you get your podcast.
+
+0:25:40.0 --> 0:25:42.2
+And if you got the time, please leave us a review.
+
+0:25:42.2 --> 0:25:43.5
+It really helps us improve the show
+
+0:25:43.5 --> 0:25:45.2
+and reach new listeners.
+
+0:25:45.2 --> 0:25:46.5
+Thanks for tuning in, guys.
+
+0:25:46.5 --> 0:25:48.3
+And until next time, hodl on.

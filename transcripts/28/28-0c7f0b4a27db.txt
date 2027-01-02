@@ -1,0 +1,4445 @@
+0:00:06.4 --> 0:00:09.8
+What's up everyone welcome back to the show it's me
+
+0:00:10.0 --> 0:00:15.4
+Gramey Graham and of course over there is my main man Davey Dave. What's up everybody? What's up?
+
+0:00:15.5 --> 0:00:17.5
+Gramey Graham not much buddy
+
+0:00:18.2 --> 0:00:23.1
+We have got a really fun episode today that we recorded back in June at Bitcoin
+
+0:00:23.6 --> 0:00:24.7
+2019 yeah
+
+0:00:24.7 --> 0:00:32.7
+We sat down with fellow podcasters Gary Leland of crypto cousins and the four minute crypto show and Joel calm from the bad crypto podcast
+
+0:00:32.7 --> 0:00:38.8
+Yep, they took precious time away from the conference to come shoot the breeze of us about
+
+0:00:39.3 --> 0:00:46.7
+Well everything really pretty much. Yeah, we talked a lot about just podcasting in this base our introductions in a crypto
+
+0:00:47.2 --> 0:00:49.1
+bit about regulation
+
+0:00:49.1 --> 0:00:53.4
+And even a little bit about the great scooter debate happening across the world right now
+
+0:00:53.4 --> 0:01:00.3
+Yeah, I've been following some of the laws that are being proposed in Nashville and it's quite interesting. Yeah
+
+0:01:00.3 --> 0:01:07.3
+Yeah, I heard something on NPR yesterday about how Paris is losing their minds because
+
+0:01:07.3 --> 0:01:09.7
+scooters are littering the loove.
+
+0:01:09.7 --> 0:01:10.7
+Oh, really?
+
+0:01:10.7 --> 0:01:14.5
+Yeah, all these great monuments are scooters are laying everywhere.
+
+0:01:14.5 --> 0:01:15.5
+Oh, yeah.
+
+0:01:15.5 --> 0:01:17.1
+So they're not too happy about it.
+
+0:01:17.1 --> 0:01:19.8
+As a bike meter, I hate birds.
+
+0:01:19.8 --> 0:01:22.5
+I think most people hate them.
+
+0:01:22.5 --> 0:01:24.5
+If you're not a writer of them, you probably hate them.
+
+0:01:24.5 --> 0:01:25.5
+It's true.
+
+0:01:25.5 --> 0:01:26.5
+Yeah.
+
+0:01:26.5 --> 0:01:31.1
+advice of the day, Dave, Davey Dave, always wear a helmet buddy.
+
+0:01:31.1 --> 0:01:37.7
+Anyway, if you're out there listening, Gary and Joel, thanks so much for talking and taking
+
+0:01:37.7 --> 0:01:40.9
+the time to get away from the conference to shoot the breeze with us.
+
+0:01:40.9 --> 0:01:45.6
+Yeah, it was really great having you on guys and to all of our listeners out there, enjoy
+
+0:01:45.6 --> 0:01:52.5
+the show.
+
+0:01:52.5 --> 0:01:54.3
+If you want a podcast in this space.
+
+0:01:54.3 --> 0:01:55.3
+Now there is.
+
+0:01:55.3 --> 0:01:56.3
+Yeah, now it's saturated.
+
+0:01:56.3 --> 0:01:57.3
+Yeah.
+
+0:01:57.3 --> 0:02:00.1
+I think I started, I started in September, so I was like two.
+
+0:02:00.1 --> 0:02:01.1
+Two thousand seven, yeah.
+
+0:02:01.1 --> 0:02:07.3
+No, 2008. No, 2007. Yeah. Yeah, September. So I was just a couple of months after you. I guess when I started didn't take me
+
+0:02:07.3 --> 0:02:10.1
+long. I was listening to your show say, well, how that was pretty bad. I can do this.
+
+0:02:11.7 --> 0:02:12.4
+Well, that was the thing.
+
+0:02:12.4 --> 0:02:13.4
+We were a literal man.
+
+0:02:13.4 --> 0:02:14.7
+Not that we're not that bad.
+
+0:02:14.7 --> 0:02:17.5
+We were the first ones to come along and say, Hey, we're clueless.
+
+0:02:17.5 --> 0:02:20.0
+And we just want to figure this out. So come along with us.
+
+0:02:20.0 --> 0:02:26.5
+And that's what resonated with people is like, Hey, these are just two dudes, you know, talking crypto and they're not pretending to be experts.
+
+0:02:26.5 --> 0:02:27.5
+They're not experts.
+
+0:02:28.0 --> 0:02:29.9
+You know the song that's so awesome.
+
+0:02:31.1 --> 0:02:40.1
+So outside of crypto, like what was the podcast space like then when I'm just trying to get a frame of like when did cereal come out?
+
+0:02:40.1 --> 0:02:43.0
+Because I kind of like boosted podcast.
+
+0:02:43.0 --> 0:02:44.7
+Before before then.
+
+0:02:44.7 --> 0:02:46.3
+Yeah, I think that's good.
+
+0:02:46.3 --> 0:02:47.7
+2016 or two.
+
+0:02:47.7 --> 0:02:48.3
+OK, got it.
+
+0:02:48.3 --> 0:02:50.2
+Rogan's been going since 2009.
+
+0:02:50.2 --> 0:02:51.5
+Yeah, animal.
+
+0:02:51.5 --> 0:02:54.8
+Yeah, so he shows her long to super long.
+
+0:02:54.8 --> 0:02:56.7
+Did you listen to Alex Jones?
+
+0:02:56.7 --> 0:03:01.1
+Dude, that is entertaining for hours of podcasting ever.
+
+0:03:01.1 --> 0:03:05.3
+We eat that was the four hour episode. Yes, actually they were closer to five
+
+0:03:05.8 --> 0:03:11.3
+He was super entertaining. I just watched like the little like highlights, you know that he posts on YouTube
+
+0:03:11.3 --> 0:03:17.0
+So I was I don't think I can dedicate four hours to just pure alich Jones. It goes by quickly
+
+0:03:19.0 --> 0:03:21.5
+Let me ask you guys. What do you think about Joe Rogan?
+
+0:03:21.5 --> 0:03:26.7
+Why do you think he's like becomes so successful other than the fact that you know he had like a prior name?
+
+0:03:26.7 --> 0:03:28.7
+Like what do you think it shows?
+
+0:03:28.7 --> 0:03:32.7
+I don't know if you go first because I was watching it the other day and I don't know why he says that.
+
+0:03:32.7 --> 0:03:35.7
+Yeah, so I was actually having this conversation with my friend.
+
+0:03:35.7 --> 0:03:36.7
+I can't answer your question.
+
+0:03:36.7 --> 0:03:40.7
+Over dinner yesterday and I think it's a couple things. One, it's longevity.
+
+0:03:40.7 --> 0:03:44.7
+Two, he's dabbled in a lot of other areas, right? He was an actor.
+
+0:03:44.7 --> 0:03:47.7
+He was on Talk Radio, the show with Phil Hartman.
+
+0:03:47.7 --> 0:03:48.7
+He was headed.
+
+0:03:48.7 --> 0:03:50.7
+Years, years ago.
+
+0:03:50.7 --> 0:03:51.7
+Very young.
+
+0:03:51.7 --> 0:03:52.7
+Very young Joe Rogan.
+
+0:03:52.7 --> 0:03:59.6
+You know, he's done stand-up comedy. He's the UFC guy, right? He's been podcasting for 10 years now and
+
+0:04:00.5 --> 0:04:06.7
+He smokes dope, right? He's this laid-back chill guy. I'm not endorsing, you know smoking weed
+
+0:04:06.7 --> 0:04:14.4
+I'm just saying people are like this dude's real and he has these real conversations frankly. I also don't understand
+
+0:04:14.8 --> 0:04:15.8
+listening
+
+0:04:15.8 --> 0:04:19.6
+That long to a show. I mean we try and keep ours under an hour
+
+0:04:19.6 --> 0:04:20.8
+I drive five minutes to work.
+
+0:04:20.8 --> 0:04:22.5
+You would take me a month to listen to one episode.
+
+0:04:22.5 --> 0:04:24.3
+I mean, you know.
+
+0:04:24.3 --> 0:04:25.3
+That's a massive thing.
+
+0:04:25.3 --> 0:04:26.5
+That's a good thing about podcasting.
+
+0:04:26.5 --> 0:04:27.8
+It's not like watching video.
+
+0:04:27.8 --> 0:04:28.7
+You just hit play.
+
+0:04:28.7 --> 0:04:30.6
+You can be working.
+
+0:04:30.6 --> 0:04:31.0
+Right.
+
+0:04:31.0 --> 0:04:32.2
+And you're kind of listening.
+
+0:04:32.2 --> 0:04:33.0
+You're kind of not.
+
+0:04:33.0 --> 0:04:35.2
+You know, I often wonder when people listen to our shows,
+
+0:04:35.2 --> 0:04:35.4
+right?
+
+0:04:35.4 --> 0:04:36.4
+Your shows, your shows.
+
+0:04:36.4 --> 0:04:40.4
+Like, are you guys listening right now or are you zoning out?
+
+0:04:40.4 --> 0:04:40.6
+Yeah.
+
+0:04:40.6 --> 0:04:41.5
+Hello.
+
+0:04:41.5 --> 0:04:41.9
+Tune in.
+
+0:04:41.9 --> 0:04:43.7
+We're talking here.
+
+0:04:43.7 --> 0:04:48.3
+But I think it's always that one, you know, outlier.
+
+0:04:48.3 --> 0:04:49.4
+And he's it.
+
+0:04:49.4 --> 0:04:53.1
+Yeah, he's just well his great guests too that are really
+
+0:04:53.1 --> 0:04:54.1
+know you guys have your day.
+
+0:04:54.8 --> 0:05:00.6
+I mean, you're probably right. It's like just a longevity. It's like, I don't know. You think of podcast like okay cereal do a Rogan
+
+0:05:00.6 --> 0:05:03.6
+But you know I found that though a lot of women hate
+
+0:05:04.4 --> 0:05:11.6
+Yeah, I was in a conference at a podcasting conference a month ago in Austin and like these these gals who were like really
+
+0:05:13.6 --> 0:05:15.6
+Independent women
+
+0:05:15.6 --> 0:05:22.3
+They were real strong women as far as being women, you know, rights and stuff. They were like I like every man except Joe Rogan
+
+0:05:22.3 --> 0:05:24.5
+So what was that about?
+
+0:05:24.5 --> 0:05:25.5
+What is that about?
+
+0:05:25.5 --> 0:05:26.0
+Yeah.
+
+0:05:26.0 --> 0:05:28.0
+So I'm not saying anything.
+
+0:05:28.0 --> 0:05:29.8
+I'm just saying for some reason, some women hate him.
+
+0:05:29.8 --> 0:05:32.1
+I don't watch enough of the show to know what their deal is.
+
+0:05:32.1 --> 0:05:32.6
+I don't know.
+
+0:05:32.6 --> 0:05:34.4
+Yeah, I got a mostly male audience.
+
+0:05:34.4 --> 0:05:37.9
+I think last I was listening to him on Monday or Sunday.
+
+0:05:37.9 --> 0:05:39.2
+And he actually admitted that.
+
+0:05:39.2 --> 0:05:41.5
+So yeah, he's not like Howard Stern.
+
+0:05:41.5 --> 0:05:44.2
+You know, Stern was a shock jock and deliberately
+
+0:05:44.2 --> 0:05:46.0
+was offensive to women.
+
+0:05:46.0 --> 0:05:47.0
+Inside women.
+
+0:05:47.0 --> 0:05:47.6
+Yeah, for sure.
+
+0:05:47.6 --> 0:05:47.9
+Right.
+
+0:05:47.9 --> 0:05:49.8
+I mean, he's turned around a little bit.
+
+0:05:49.8 --> 0:05:55.7
+And Stern's like, he's been welcomed by the feminist movement
+
+0:05:55.7 --> 0:05:58.7
+by how he does interviews, which is kind of interesting.
+
+0:05:58.7 --> 0:06:00.8
+I've read like, article about it recently.
+
+0:06:00.8 --> 0:06:01.3
+It's amazing.
+
+0:06:01.3 --> 0:06:04.4
+Some people, they can go back 30 years in your history
+
+0:06:04.4 --> 0:06:07.3
+and say, you said this horrible thing 30 years ago
+
+0:06:07.3 --> 0:06:10.4
+when you're a horrible person, but Stern gets a bite.
+
+0:06:10.4 --> 0:06:11.3
+It was.
+
+0:06:11.3 --> 0:06:12.5
+Right.
+
+0:06:12.5 --> 0:06:14.1
+How much do you change in like two years?
+
+0:06:14.1 --> 0:06:15.1
+Yeah, like three years.
+
+0:06:15.1 --> 0:06:18.7
+But it's not really a fair way to scale that.
+
+0:06:18.7 --> 0:06:19.7
+But I don't know.
+
+0:06:19.7 --> 0:06:22.6
+I feel like Joe Rogan just honest in a comedian way.
+
+0:06:22.6 --> 0:06:24.1
+Like Bill Burr's that way too.
+
+0:06:24.1 --> 0:06:25.4
+It just Bill Burr's like, I'm just
+
+0:06:25.4 --> 0:06:26.2
+going to tell you what I think.
+
+0:06:26.2 --> 0:06:27.9
+And I'm not trying to offend you.
+
+0:06:27.9 --> 0:06:29.2
+That's probably what Joe Rogan.
+
+0:06:29.2 --> 0:06:32.4
+Comedy's the last bastion of free speech, I think.
+
+0:06:32.4 --> 0:06:34.0
+Like almost not anymore.
+
+0:06:34.0 --> 0:06:37.6
+Because people get offended by the silliest stuff.
+
+0:06:37.6 --> 0:06:40.8
+And I don't think people realize that being offended
+
+0:06:40.8 --> 0:06:42.2
+is a weakness.
+
+0:06:42.2 --> 0:06:48.1
+It is the sign of a person unable to deal with reality.
+
+0:06:48.1 --> 0:06:49.2
+what we get offended.
+
+0:06:49.2 --> 0:06:51.2
+It's like, you know what, tune it out.
+
+0:06:51.2 --> 0:06:53.7
+Switch the channel, don't listen.
+
+0:06:53.7 --> 0:06:55.1
+Don't whine like a little baby
+
+0:06:55.1 --> 0:06:57.2
+because you don't like what somebody said.
+
+0:06:58.5 --> 0:06:59.4
+I don't know.
+
+0:06:59.4 --> 0:07:00.2
+I totally agree.
+
+0:07:00.2 --> 0:07:02.0
+People talk about outrage culture.
+
+0:07:02.0 --> 0:07:04.7
+Like on the internet, people love,
+
+0:07:04.7 --> 0:07:07.2
+there's a culture of people loving to get outraged
+
+0:07:07.2 --> 0:07:08.7
+about something going on.
+
+0:07:08.7 --> 0:07:09.5
+Just anything.
+
+0:07:09.5 --> 0:07:11.5
+And it's like, it's kind of crazy
+
+0:07:11.5 --> 0:07:12.7
+that sort of like happened.
+
+0:07:12.7 --> 0:07:13.6
+It's like a,
+
+0:07:13.6 --> 0:07:16.0
+You know, Jerry Seinfeld won't speak on college campuses.
+
+0:07:16.0 --> 0:07:17.6
+You won't do a show on college campuses anymore.
+
+0:07:17.6 --> 0:07:26.1
+anymore because of the PC is like college campuses used to be the the bastion of free speech where all ideas were
+
+0:07:26.1 --> 0:07:34.1
+explored and now they have safe spaces safe spaces seriously so coddle you need a space you know what you're not
+
+0:07:34.1 --> 0:07:41.3
+going to be ready for the real world if you need a safe space you right are not able to cope with the harsh realities
+
+0:07:41.3 --> 0:07:47.0
+of life if you need a safe space for anything and the fact that our unit i'm going off now no no i love
+
+0:07:47.0 --> 0:07:50.0
+I'll bring to give myself box to him. It's gonna be Gary's time
+
+0:07:50.0 --> 0:07:51.5
+I've been saying the same thing for a long time
+
+0:07:51.5 --> 0:07:54.4
+I've been saying the same thing though. I think it goes even further than that
+
+0:07:54.4 --> 0:08:00.4
+I think goes back to these kids, you know when they're seven or eight ten twelve fourteen and they all get a damn trophy
+
+0:08:00.4 --> 0:08:02.6
+And they never lose anything to get a trophy the whole life
+
+0:08:02.8 --> 0:08:05.4
+They go through that and then they go to college, you know
+
+0:08:05.4 --> 0:08:10.2
+And they've had a safe space now they've moved in from the territory I complain about they all get an award
+
+0:08:10.2 --> 0:08:14.0
+They never lose they go to the safe space and they go to the real world and it boss goes
+
+0:08:14.0 --> 0:08:18.7
+Yeah loser buddy you do terrible job. I can't be a loser. I've been a winner my whole life
+
+0:08:20.7 --> 0:08:22.7
+They made me a man
+
+0:08:23.7 --> 0:08:25.7
+Justice yeah, yeah
+
+0:08:26.3 --> 0:08:33.4
+They can't handle it because they've never been told they were loser justice is you get nothing sir you lose good day
+
+0:08:34.3 --> 0:08:36.3
+Thank you, Willie
+
+0:08:38.4 --> 0:08:43.8
+It's like I don't know if you know any like with the whole like scooter debate going on
+
+0:08:43.8 --> 0:08:46.2
+right now, like all these like bird scooters and everything.
+
+0:08:46.2 --> 0:08:47.0
+What about them?
+
+0:08:47.0 --> 0:08:48.6
+Well, it's like people are getting hurt
+
+0:08:48.6 --> 0:08:51.6
+because they get on them all wasted and then they wreck them
+
+0:08:51.6 --> 0:08:54.2
+and they're like, oh, scooters are dangerous.
+
+0:08:54.2 --> 0:08:55.8
+You hurt me, it's your fault.
+
+0:08:55.8 --> 0:08:58.7
+It's like there's no fucking need to build a control.
+
+0:08:58.7 --> 0:09:01.2
+They tell you, at least in Lime,
+
+0:09:01.2 --> 0:09:03.2
+which they have Lime by me in Denver,
+
+0:09:03.2 --> 0:09:05.5
+that I agree to wear a helmet, right?
+
+0:09:05.5 --> 0:09:07.8
+And if you don't have one, we'll send you one.
+
+0:09:07.8 --> 0:09:09.3
+Right. They'll send you a helmet.
+
+0:09:09.3 --> 0:09:10.2
+Right. Right.
+
+0:09:10.2 --> 0:09:13.0
+And so you got nobody to blame but yourself
+
+0:09:13.0 --> 0:09:14.5
+for stupid stuff you do.
+
+0:09:14.5 --> 0:09:17.1
+No, but nobody wants to be responsible for anything
+
+0:09:17.1 --> 0:09:18.0
+that they do wrong.
+
+0:09:18.0 --> 0:09:19.0
+It's like crypto, right?
+
+0:09:19.0 --> 0:09:20.5
+Let's go, let's talk about crypto.
+
+0:09:20.5 --> 0:09:21.5
+Yeah.
+
+0:09:21.5 --> 0:09:23.0
+Oh, is that what it shows about?
+
+0:09:23.0 --> 0:09:28.2
+You got people investing because they read something on Reddit,
+
+0:09:28.2 --> 0:09:30.3
+that some coins get a moon.
+
+0:09:30.3 --> 0:09:32.6
+And then they get all bent out of shape
+
+0:09:32.6 --> 0:09:35.3
+when they lose their money and they want to blame
+
+0:09:35.3 --> 0:09:37.7
+the founders of the company or whatever.
+
+0:09:37.7 --> 0:09:39.0
+Right, it's a scam.
+
+0:09:39.0 --> 0:09:40.0
+It's a scam.
+
+0:09:40.0 --> 0:09:41.0
+It's got to be a scam.
+
+0:09:41.0 --> 0:09:42.2
+I would make a mistake.
+
+0:09:42.2 --> 0:09:45.2
+I'm way too smart to make everything because I've never lost.
+
+0:09:45.2 --> 0:09:51.5
+How do you guys feel about regulation around the space in having the government tell us?
+
+0:09:51.5 --> 0:09:56.0
+In particular, I'm thinking of qualified investors, right?
+
+0:09:56.0 --> 0:09:59.0
+You need to have a million dollars in net worth.
+
+0:09:59.0 --> 0:10:03.0
+And the government says in order to invest in certain securities and stuff.
+
+0:10:03.0 --> 0:10:06.2
+I'm not taking on that because that's the way it is now in stocks and securities.
+
+0:10:06.2 --> 0:10:09.0
+And a lot of people can't get on the action.
+
+0:10:09.0 --> 0:10:10.6
+Right, but do you feel that they should be able to?
+
+0:10:10.6 --> 0:10:11.6
+Do you feel like?
+
+0:10:11.6 --> 0:10:12.6
+I feel they should get to get in on the action.
+
+0:10:12.6 --> 0:10:13.6
+Right.
+
+0:10:13.6 --> 0:10:14.6
+Nobody else wants you.
+
+0:10:14.6 --> 0:10:17.8
+I think it should be left for just these certain people to take advantage of.
+
+0:10:17.8 --> 0:10:19.1
+So the rich can get richer.
+
+0:10:19.1 --> 0:10:20.1
+Yeah.
+
+0:10:20.1 --> 0:10:24.5
+Somebody that's just got a couple brand they want to throw in the center going man. I know this is coming out
+
+0:10:24.5 --> 0:10:26.9
+I know this is gonna be a winner demo. Oh, I can't I can't
+
+0:10:26.9 --> 0:10:35.0
+That's when they start losing control. Yeah, so I I feel like back in 2017 when the IC is like took off
+
+0:10:35.4 --> 0:10:39.7
+Like at that point I could understand I was like thinking you know
+
+0:10:39.7 --> 0:10:44.2
+I see a need for regulation because there's so much crap out there
+
+0:10:44.2 --> 0:10:46.2
+Well why?
+
+0:10:46.2 --> 0:10:49.0
+Well, because I feel like after a while,
+
+0:10:49.0 --> 0:10:52.2
+there's no sort of discernibility.
+
+0:10:52.2 --> 0:10:55.5
+Nobody can read what is good and what is bad.
+
+0:10:55.5 --> 0:10:57.2
+OK, I'm going to argue with you on this.
+
+0:10:57.2 --> 0:11:00.7
+By the way, James Altutra would be really proud of your hair.
+
+0:11:00.7 --> 0:11:01.6
+Yes.
+
+0:11:01.6 --> 0:11:03.2
+Oh, when I'm by, I thought it was James.
+
+0:11:03.2 --> 0:11:08.5
+I just want to say, your hair is totally mimicking James.
+
+0:11:08.5 --> 0:11:10.4
+And he would be down with it.
+
+0:11:10.4 --> 0:11:11.7
+OK, so regulation.
+
+0:11:11.7 --> 0:11:12.7
+OK.
+
+0:11:12.7 --> 0:11:34.7
+I don't think people are smart enough or responsible enough to do their own due diligence to make their investments. We need government to come in and say, no, no, no, no, you shouldn't do this.
+
+0:11:34.7 --> 0:11:51.7
+No. So what I'm saying is there's so much stuff out there in that early stage that when regulation came in, when the SEC came in and they cracked down on some that were not most.
+
+0:11:51.7 --> 0:11:52.8
+I was just thinking.
+
+0:11:52.8 --> 0:11:53.8
+It's more so.
+
+0:11:53.8 --> 0:11:59.0
+When they make examples out of like in the past,
+
+0:11:59.0 --> 0:12:01.7
+when they made examples out of like there's like this one
+
+0:12:01.7 --> 0:12:05.8
+there was a diamond, it was like a diamond oil scam
+
+0:12:05.8 --> 0:12:07.4
+where they were saying it was backed by diamond.
+
+0:12:07.4 --> 0:12:08.5
+Diamond oil coin.
+
+0:12:08.5 --> 0:12:09.4
+That's a diamond.
+
+0:12:09.4 --> 0:12:10.6
+They're backed by diamond and oils.
+
+0:12:10.6 --> 0:12:13.6
+You know, Bitcoin oil is coming out of the market.
+
+0:12:13.6 --> 0:12:16.7
+I thought it was Bitcoin oil, diamond platinum plus
+
+0:12:16.7 --> 0:12:18.5
+super supreme pizza coin.
+
+0:12:18.5 --> 0:12:19.9
+Isn't that the one coming?
+
+0:12:19.9 --> 0:12:20.7
+New fork.
+
+0:12:20.7 --> 0:12:22.2
+Yeah, I need it with a fork.
+
+0:12:22.2 --> 0:12:23.7
+Get a move.
+
+0:12:23.7 --> 0:12:25.7
+So I want something more realistic, like say,
+
+0:12:25.7 --> 0:12:27.0
+spank chain.
+
+0:12:27.0 --> 0:12:28.0
+Yeah.
+
+0:12:28.0 --> 0:12:29.4
+No, but no, no, no.
+
+0:12:29.4 --> 0:12:30.5
+So I'm just curious.
+
+0:12:30.5 --> 0:12:33.0
+So how did you feel about SoC Road?
+
+0:12:33.0 --> 0:12:35.0
+Did you feel like people should be the buy whatever they
+
+0:12:35.0 --> 0:12:37.5
+want to do from SoC Road putting their own body?
+
+0:12:37.5 --> 0:12:38.0
+Yeah.
+
+0:12:38.0 --> 0:12:40.0
+So you feel like they're like new what they want to.
+
+0:12:40.0 --> 0:12:42.1
+I had no problem with SoC Road.
+
+0:12:42.1 --> 0:12:44.9
+I had a problem with the ICOs at the time
+
+0:12:44.9 --> 0:12:50.7
+because it felt like the whole purpose of what Bitcoin
+
+0:12:50.7 --> 0:12:54.4
+in these other larger crypto currency projects
+
+0:12:54.4 --> 0:12:55.3
+we're trying to achieve.
+
+0:12:55.3 --> 0:12:57.4
+And even new ones, some new ones that were coming out
+
+0:12:57.4 --> 0:13:01.5
+that were completely overshadowed by the crap,
+
+0:13:01.5 --> 0:13:04.2
+it felt like it was just an obstacle for them
+
+0:13:04.2 --> 0:13:06.0
+to actually do what they were trying to do
+
+0:13:06.0 --> 0:13:08.1
+because there were people who were out there
+
+0:13:08.1 --> 0:13:09.4
+and they're basically just,
+
+0:13:09.4 --> 0:13:11.3
+they're just trying to steal people's money.
+
+0:13:11.3 --> 0:13:14.8
+Okay, but you can literally walk down to the corner store
+
+0:13:14.8 --> 0:13:17.5
+and plug down as much of your paycheck
+
+0:13:17.5 --> 0:13:19.6
+as you want on lottery tickets.
+
+0:13:19.6 --> 0:13:20.4
+Right, sure.
+
+0:13:20.4 --> 0:13:22.9
+The absolute, like I'll tell you what,
+
+0:13:22.9 --> 0:13:25.7
+you give me $1,000 and spread it out
+
+0:13:25.7 --> 0:13:28.6
+amongst a thousand different shitcoins.
+
+0:13:28.6 --> 0:13:30.7
+Or by $1,000 in lottery tickets,
+
+0:13:30.7 --> 0:13:33.8
+and I will come out ahead in the shitcoins.
+
+0:13:33.8 --> 0:13:36.1
+Yeah, so I have one or two of them will go somewhere.
+
+0:13:36.1 --> 0:13:38.5
+Yeah, so I have no issue with investors doing
+
+0:13:38.5 --> 0:13:40.7
+whatever the hell they want with their money.
+
+0:13:40.7 --> 0:13:43.8
+I just think there's some, like there should be
+
+0:13:43.8 --> 0:13:48.1
+some sort of barrier to entry for the scams.
+
+0:13:48.1 --> 0:13:53.6
+Well, I think what I would add onto that is I think humans, not all of us, but I think
+
+0:13:53.6 --> 0:14:02.6
+we have a tendency to take shortcuts and really smart CEOs are looking for that shortcut to,
+
+0:14:02.6 --> 0:14:05.5
+I'm going to do air quotes like scam people.
+
+0:14:05.5 --> 0:14:10.2
+And I think a lot of that early ICO stuff was like, how do we get $400 million in here
+
+0:14:10.2 --> 0:14:11.5
+and how do we just bail?
+
+0:14:11.5 --> 0:14:12.5
+Right.
+
+0:14:12.5 --> 0:14:15.2
+But isn't this where being adult comes in and you say...
+
+0:14:15.2 --> 0:14:16.2
+Totally.
+
+0:14:16.2 --> 0:14:18.7
+It looks great and it looks professional and I'm like, you know, honey
+
+0:14:18.7 --> 0:14:23.0
+I think we should put 10k in this thing and I bet they saw what cuz the website looks good
+
+0:14:23.0 --> 0:14:28.2
+I just like I don't know like sometimes the the resources are limited. When would you ever do that?
+
+0:14:28.2 --> 0:14:33.5
+I would never do that. When would you ever just go look at a website and guys say I'm gonna throw my life savings?
+
+0:14:33.8 --> 0:14:37.9
+that you wouldn't. Because in that boom, when it's like, this is changing the world,
+
+0:14:37.9 --> 0:14:40.6
+this like all these coins are going up, and you're like, you know what, this is like this
+
+0:14:40.6 --> 0:14:42.9
+woman need to get in. Even these guys are saying they're going to do this.
+
+0:14:42.9 --> 0:14:45.4
+Did this happen to you? Is that what you're saying? No.
+
+0:14:45.4 --> 0:14:54.2
+I'm just fine with doing this. Who's fault is that? It rests in the investors.
+
+0:14:54.2 --> 0:15:01.8
+Absolutely. And you know what, I think I become, they say when you're young, if you're not
+
+0:15:01.8 --> 0:15:06.6
+not a liberal, you have no heart when you get older, if you're not a conservative, you
+
+0:15:06.6 --> 0:15:10.1
+have no brain. Because you're in the real world, you understand what things work? But
+
+0:15:10.1 --> 0:15:17.0
+I feel like I lean more and more libertarian now than ever before. Maybe it's the McAfee
+
+0:15:17.0 --> 0:15:22.2
+influence. I don't know. I'm not moving to Cuba and I'm paying my taxes. So we're all
+
+0:15:22.2 --> 0:15:28.8
+good, Mr. IRS man. But I feel like personal risk, the more government comes in and says,
+
+0:15:28.8 --> 0:15:30.6
+is what you can and what you can't do,
+
+0:15:30.6 --> 0:15:33.5
+the more we are giving over our liberty
+
+0:15:34.7 --> 0:15:36.2
+to do what we want to do.
+
+0:15:36.2 --> 0:15:38.7
+And now, how has regulation worked out
+
+0:15:38.7 --> 0:15:40.4
+for the small investor?
+
+0:15:40.4 --> 0:15:42.8
+You can't play in a lot of these things
+
+0:15:42.8 --> 0:15:45.2
+unless you're accredited because of government.
+
+0:15:45.2 --> 0:15:46.6
+We want regulations.
+
+0:15:46.6 --> 0:15:48.7
+And now you can't do it.
+
+0:15:48.7 --> 0:15:52.0
+I'm always scared of this one step at a time.
+
+0:15:52.0 --> 0:15:54.0
+Okay, so you're asking for this help here.
+
+0:15:54.0 --> 0:15:56.1
+So they come in to do what you want,
+
+0:15:56.1 --> 0:15:57.8
+but then now they've got their foot in the door.
+
+0:15:57.8 --> 0:15:58.7
+And guess what?
+
+0:15:58.7 --> 0:16:00.7
+Three years later, we need this more regulation.
+
+0:16:00.7 --> 0:16:02.3
+Three years later, we need some more.
+
+0:16:02.3 --> 0:16:03.4
+It's like the income taxes.
+
+0:16:03.4 --> 0:16:05.6
+I think income taxes, when they came out with federal income
+
+0:16:05.6 --> 0:16:08.3
+taxes, they promised they would never go over like 1.5%.
+
+0:16:08.3 --> 0:16:09.6
+Of course they did.
+
+0:16:09.6 --> 0:16:11.8
+And then it went up all the way into the 90s at one point in time.
+
+0:16:11.8 --> 0:16:13.6
+But they promised, never going to do it.
+
+0:16:13.6 --> 0:16:14.0
+That's the deal.
+
+0:16:14.0 --> 0:16:15.2
+They just change this stuff.
+
+0:16:15.2 --> 0:16:16.5
+Later, they can do what they want.
+
+0:16:16.5 --> 0:16:17.9
+I think that's the way regulation would do.
+
+0:16:17.9 --> 0:16:21.8
+Once you let them in the door, then you can't bar the door.
+
+0:16:21.8 --> 0:16:22.6
+Okay, you can't bar it.
+
+0:16:22.6 --> 0:16:25.5
+Because it's going to be things changing rapidly.
+
+0:16:25.5 --> 0:16:27.4
+But Joel, back to your point.
+
+0:16:27.4 --> 0:16:31.2
+So let's say regulation comes in and makes it
+
+0:16:31.2 --> 0:16:34.7
+so that only accredited investors can get in
+
+0:16:34.7 --> 0:16:36.5
+if they're in the United States,
+
+0:16:36.5 --> 0:16:38.8
+because the SEC is mandating that.
+
+0:16:38.8 --> 0:16:41.6
+In that scenario, you know,
+
+0:16:41.6 --> 0:16:44.0
+what in it also couldn't have responsible,
+
+0:16:44.0 --> 0:16:47.0
+intelligent investor figure out how to use it VPN
+
+0:16:47.0 --> 0:16:47.8
+and get around that.
+
+0:16:47.8 --> 0:16:49.7
+Exactly, and what it's really doing,
+
+0:16:49.7 --> 0:16:54.1
+here's the net effect that I think we all see happening
+
+0:16:54.1 --> 0:16:58.3
+in the crypto space, innovation is going elsewhere, right?
+
+0:16:58.3 --> 0:17:00.4
+They're going to Malta, they're going to Gibraltar,
+
+0:17:00.4 --> 0:17:03.1
+they're going to Singapore, they're going to, you know,
+
+0:17:03.1 --> 0:17:05.5
+Estonia, they're getting into these places.
+
+0:17:05.5 --> 0:17:07.0
+I want to get to Gibraltar or something.
+
+0:17:07.0 --> 0:17:10.4
+Yeah, they're going to the malls that are crypto friendly.
+
+0:17:10.4 --> 0:17:14.2
+And this crypto boom that is happening around the world,
+
+0:17:14.2 --> 0:17:17.2
+we are missing out here in America,
+
+0:17:17.2 --> 0:17:19.2
+because people who are creating are saying,
+
+0:17:19.2 --> 0:17:22.0
+all right, well, Uncle Sam, screw it,
+
+0:17:22.0 --> 0:17:24.8
+we're gonna go where it's friendly to us.
+
+0:17:24.8 --> 0:17:28.8
+And we're missing out on an economic boom here
+
+0:17:28.8 --> 0:17:30.2
+because regulation.
+
+0:17:30.2 --> 0:17:32.6
+And that's why all those crypto companies left New York.
+
+0:17:32.6 --> 0:17:35.0
+What was that back in like the 16, 17,
+
+0:17:35.0 --> 0:17:36.0
+so we're in there.
+
+0:17:36.0 --> 0:17:38.0
+Kraken and another company.
+
+0:17:38.0 --> 0:17:39.6
+Yeah, they're like, okay.
+
+0:17:39.6 --> 0:17:40.4
+Like five.
+
+0:17:40.4 --> 0:17:41.3
+Later, yeah.
+
+0:17:41.3 --> 0:17:44.2
+And if it really does keep booming, New York's gonna be like,
+
+0:17:44.2 --> 0:17:45.0
+maybe we need to work.
+
+0:17:45.0 --> 0:17:46.7
+I didn't know I had New York though.
+
+0:17:46.7 --> 0:17:48.5
+Attorney and whatever, just turn whatever from New York
+
+0:17:48.5 --> 0:17:51.0
+when everybody's sending their filings and information
+
+0:17:51.0 --> 0:17:52.6
+and they ask Kraken for it, Kraken goes,
+
+0:17:52.6 --> 0:17:53.9
+we're not New York, screw you.
+
+0:17:53.9 --> 0:17:55.5
+Yeah, that was pretty good.
+
+0:17:55.5 --> 0:17:58.3
+Yeah, we're not sending you Jack, we're not New York.
+
+0:17:58.3 --> 0:17:59.7
+That's him, New York.
+
+0:17:59.7 --> 0:18:03.0
+The big license is notoriously helpful.
+
+0:18:03.0 --> 0:18:03.8
+Yeah.
+
+0:18:03.8 --> 0:18:04.6
+Which is like-
+
+0:18:04.6 --> 0:18:05.9
+My question is, because this is what happens
+
+0:18:05.9 --> 0:18:08.9
+when people who don't understand what they're doing
+
+0:18:08.9 --> 0:18:10.1
+get involved in regulation.
+
+0:18:10.1 --> 0:18:12.1
+And just, you know, and now, you know,
+
+0:18:12.1 --> 0:18:15.2
+it's like, remember when Zuckerberg testified before Congress
+
+0:18:15.2 --> 0:18:18.2
+and he had to tell the Senator,
+
+0:18:18.2 --> 0:18:22.6
+When asked, how do you make money, we sell ads.
+
+0:18:22.6 --> 0:18:25.9
+Okay, you shouldn't even be testifying in front of these
+
+0:18:25.9 --> 0:18:28.6
+people if they don't understand the business model
+
+0:18:28.6 --> 0:18:33.6
+of advertising as a publisher online, 10 years after the fact.
+
+0:18:33.6 --> 0:18:36.0
+I don't think they understand much of anything.
+
+0:18:36.0 --> 0:18:37.9
+If we want them regulating crypto,
+
+0:18:37.9 --> 0:18:41.1
+I would rather stupid people lose money
+
+0:18:41.1 --> 0:18:43.2
+and learn their lessons like we all do, right?
+
+0:18:43.2 --> 0:18:44.5
+What happened when we were little?
+
+0:18:44.5 --> 0:18:46.4
+You learn to walk, you fall down,
+
+0:18:46.4 --> 0:18:50.4
+You ride your bike, you fall off, you skin your knee.
+
+0:18:50.4 --> 0:18:53.6
+You learn that, hey, that stove is hot.
+
+0:18:53.6 --> 0:18:58.0
+Don't throw your money into shit coins.
+
+0:18:58.0 --> 0:18:59.2
+You're lost.
+
+0:18:59.2 --> 0:19:01.7
+I think more of where I'm coming from
+
+0:19:01.7 --> 0:19:04.5
+is the regulation of the business itself
+
+0:19:04.5 --> 0:19:07.2
+and making sure you're doing checks and balances
+
+0:19:07.2 --> 0:19:09.8
+to make sure it's legitimate.
+
+0:19:09.8 --> 0:19:11.6
+Because I've heard stories of people
+
+0:19:11.6 --> 0:19:13.8
+just getting completely wrecked.
+
+0:19:13.8 --> 0:19:17.6
+So it's not a nice looking website with a picture of an actor on there.
+
+0:19:17.6 --> 0:19:19.0
+Let me ask you guys this.
+
+0:19:19.0 --> 0:19:21.1
+I'm curious in all your responses.
+
+0:19:21.1 --> 0:19:22.2
+Bitcoin's invented.
+
+0:19:22.2 --> 0:19:23.6
+Bitcoin is a thing.
+
+0:19:24.0 --> 0:19:27.6
+What does it need other than itself?
+
+0:19:27.6 --> 0:19:28.8
+Well, I'm not talking about Bitcoin.
+
+0:19:28.8 --> 0:19:30.3
+I'm talking about other utilities.
+
+0:19:30.3 --> 0:19:34.3
+You tell these things that might serve another function.
+
+0:19:34.3 --> 0:19:37.6
+Well, if Bitcoin doesn't need it, why do these other coins?
+
+0:19:37.6 --> 0:19:39.5
+Because people are running it, people own it.
+
+0:19:39.5 --> 0:19:40.3
+It's centralized.
+
+0:19:40.3 --> 0:19:44.9
+Yeah, but if you, you know, we have laws, like if you steal from people, guess what?
+
+0:19:44.9 --> 0:19:47.1
+You can be prosecuted and you can go to prison.
+
+0:19:47.1 --> 0:19:48.8
+Yeah, I think that's great.
+
+0:19:48.8 --> 0:19:49.6
+I think that's great.
+
+0:19:49.6 --> 0:19:53.6
+And I think just like if we're even dipping in our toes into the regulation,
+
+0:19:53.6 --> 0:19:59.1
+argument it's like maybe there should be something in place to prevent that much
+
+0:19:59.1 --> 0:20:03.7
+money just getting like just disappearing I mean look at Rodriguez EX like those
+
+0:20:03.7 --> 0:20:07.9
+people just got brilliant I don't know what happened to that one ever that's
+
+0:20:07.9 --> 0:20:11.2
+the one where they suppose the way that the guy dies I don't want to die
+
+0:20:11.2 --> 0:20:16.9
+yeah now it turns out he's expanding it and stuff yeah what was the final
+
+0:20:16.9 --> 0:20:18.1
+Did he die somewhere?
+
+0:20:18.1 --> 0:20:19.9
+It's like weird.
+
+0:20:19.9 --> 0:20:21.8
+Yeah, supposedly dying in India.
+
+0:20:21.8 --> 0:20:24.3
+Of an eye immune disease and disappeared.
+
+0:20:24.3 --> 0:20:26.0
+What was like $450 million?
+
+0:20:26.0 --> 0:20:26.8
+Yeah, crazy.
+
+0:20:26.8 --> 0:20:28.9
+Yeah, just like his wife was doing
+
+0:20:28.9 --> 0:20:31.8
+helping him out trying to find the wallet keys and stuff.
+
+0:20:31.8 --> 0:20:32.3
+Yeah, yeah.
+
+0:20:32.3 --> 0:20:33.9
+Well, let's pretend for a moment
+
+0:20:33.9 --> 0:20:38.7
+that the world has always had thieves,
+
+0:20:38.7 --> 0:20:41.9
+a way it has before crypto,
+
+0:20:41.9 --> 0:20:46.3
+people have been stealing fiat and material goods
+
+0:20:46.3 --> 0:20:49.4
+and finding a running drugs and you know,
+
+0:20:49.4 --> 0:20:50.9
+scamming people for years.
+
+0:20:50.9 --> 0:20:52.4
+This is nothing new.
+
+0:20:52.4 --> 0:20:53.9
+And we want to regulate,
+
+0:20:53.9 --> 0:20:56.7
+meanwhile the biggest scammers of all, the banks.
+
+0:20:56.7 --> 0:20:57.6
+Oh God, yeah.
+
+0:20:57.6 --> 0:21:00.4
+Get away with the ongoing scam, right?
+
+0:21:00.4 --> 0:21:03.3
+And the federal reserve, which of course we all know
+
+0:21:03.3 --> 0:21:05.4
+is neither federal nor reserve,
+
+0:21:05.4 --> 0:21:07.7
+just prints more money, just hit the button,
+
+0:21:07.7 --> 0:21:10.0
+run the presses, let's throw more in the supplies
+
+0:21:10.0 --> 0:21:13.5
+that $1 not worth three cents.
+
+0:21:13.5 --> 0:21:14.4
+Are you gonna tear up a-
+
+0:21:14.4 --> 0:21:15.7
+I was saying to a couple of these.
+
+0:21:15.7 --> 0:21:18.7
+We got all of our listeners in some boulevards here.
+
+0:21:18.7 --> 0:21:20.2
+Can I have one of these?
+
+0:21:20.2 --> 0:21:22.2
+Yeah, we'll take those.
+
+0:21:22.2 --> 0:21:23.2
+Awesome.
+
+0:21:23.2 --> 0:21:24.2
+I've always wanted that money.
+
+0:21:24.2 --> 0:21:25.2
+Is that what we just did?
+
+0:21:25.2 --> 0:21:27.2
+I just gave you two thousand boulevards.
+
+0:21:27.2 --> 0:21:28.2
+Yeah, but it's worth what?
+
+0:21:28.2 --> 0:21:29.2
+I'm like, yeah, sure.
+
+0:21:29.2 --> 0:21:30.2
+It's worth what?
+
+0:21:30.2 --> 0:21:31.2
+A penny?
+
+0:21:31.2 --> 0:21:32.2
+I don't know what it's made.
+
+0:21:32.2 --> 0:21:35.2
+I heard they now, baseball games use this because it's cheaper than confetti.
+
+0:21:35.2 --> 0:21:36.2
+You know, they use money.
+
+0:21:36.2 --> 0:21:37.2
+Seriously?
+
+0:21:37.2 --> 0:21:41.2
+We ordered that on eBay and like it's just a huge just cardboard box.
+
+0:21:41.2 --> 0:21:42.2
+How'd you get this in?
+
+0:21:42.2 --> 0:21:43.2
+Because this is like illegal.
+
+0:21:43.2 --> 0:21:44.2
+Is this illegal?
+
+0:21:44.2 --> 0:21:46.2
+Bring it in the country
+
+0:21:59.8 --> 0:22:03.7
+Guy don't miss gender the native on here. I don't know what this is
+
+0:22:04.8 --> 0:22:08.4
+Movie that's in a foreign language about South America that
+
+0:22:08.4 --> 0:22:10.4
+It's guava.
+
+0:22:10.4 --> 0:22:12.4
+Yeah, but you're just talking about a puculata.
+
+0:22:12.4 --> 0:22:14.4
+I thought this was the guy in a puculata.
+
+0:22:14.4 --> 0:22:16.4
+That's really a good movie.
+
+0:22:16.4 --> 0:22:20.4
+Oh yeah, dude, the voices of the dark frog thing, where he uses the voices of dark frog.
+
+0:22:20.4 --> 0:22:24.4
+Yeah, and he gets the panther to go in.
+
+0:22:24.4 --> 0:22:26.4
+He's like crafty.
+
+0:22:26.4 --> 0:22:30.4
+And he says, I want to describe this to people so they can see this build.
+
+0:22:30.4 --> 0:22:32.4
+It's colorful.
+
+0:22:32.4 --> 0:22:35.4
+They've got all kinds of weird stuff on here.
+
+0:22:35.4 --> 0:22:36.9
+sort of metallic thing on here,
+
+0:22:36.9 --> 0:22:39.0
+Republica Bolivar Liana.
+
+0:22:39.0 --> 0:22:42.4
+Which probably costs more than what it's worth.
+
+0:22:42.4 --> 0:22:44.3
+Got you. To do that metallic print.
+
+0:22:44.3 --> 0:22:45.2
+And there's an Audi on the back.
+
+0:22:45.2 --> 0:22:46.8
+Is that B-S-V on there?
+
+0:22:46.8 --> 0:22:48.4
+No B-C-V, sorry.
+
+0:22:48.4 --> 0:22:49.2
+Please take it.
+
+0:22:49.2 --> 0:22:52.3
+I thought it was B-S-V, it's B-C-V.
+
+0:22:52.3 --> 0:22:56.1
+This is a fork of the Bolivar Satoshi's vision
+
+0:22:56.1 --> 0:22:58.0
+of the Bolivar.
+
+0:22:58.0 --> 0:22:58.9
+Thanks, man.
+
+0:22:58.9 --> 0:23:00.5
+I'm walking with 2000 Bolivars.
+
+0:23:00.5 --> 0:23:01.3
+This is great.
+
+0:23:01.3 --> 0:23:02.2
+Hey, man.
+
+0:23:02.2 --> 0:23:03.6
+It's something that's going to be worth.
+
+0:23:03.6 --> 0:23:04.6
+I'd give you a dollar.
+
+0:23:04.6 --> 0:23:09.2
+I give you a dollar bill in exchange for it, but the dollar is worth more. I mean some money, man
+
+0:23:09.2 --> 0:23:15.2
+Oh shit, you know buy some little mini twigs at the that's a trillion dollars and that way bills
+
+0:23:15.6 --> 0:23:20.5
+Also virtually worthless. Yeah, that's crazy. It's just I give those out to people
+
+0:23:20.5 --> 0:23:22.5
+I go as a great at your trillion dollars
+
+0:23:22.5 --> 0:23:24.5
+You go what the several
+
+0:23:25.8 --> 0:23:31.3
+Oh, Gary Lee don't get me give me anything. It's really cool when they posted you know, I should go in and make Donald's with that
+
+0:23:31.3 --> 0:23:33.1
+They wouldn't know it.
+
+0:23:33.1 --> 0:23:34.0
+I want the whole place.
+
+0:23:34.0 --> 0:23:34.6
+There's a trillion.
+
+0:23:34.6 --> 0:23:35.8
+They wouldn't know what to do with it.
+
+0:23:35.8 --> 0:23:36.6
+What do we just do?
+
+0:23:36.6 --> 0:23:38.0
+I mean, we're San Francisco's called.
+
+0:23:38.0 --> 0:23:40.8
+We just gave them all like stacks of bouquets.
+
+0:23:40.8 --> 0:23:42.8
+We just flood San Francisco with bouquets.
+
+0:23:42.8 --> 0:23:45.6
+People are so invested.
+
+0:23:45.6 --> 0:23:48.6
+Did you ever see the video Mike Mark Dicedid years ago,
+
+0:23:48.6 --> 0:23:53.3
+Huntington Beach, he walked out with a stack of Hershey bars
+
+0:23:53.3 --> 0:23:57.8
+and a 10 ounce silver bullion.
+
+0:23:57.8 --> 0:24:00.2
+And he walked up to people and filmmakers said,
+
+0:24:00.2 --> 0:24:01.8
+Hey, I'm doing a giveaway today.
+
+0:24:01.8 --> 0:24:05.4
+Would you rather have this 10 ounce bullion bark
+
+0:24:05.4 --> 0:24:07.6
+or this delicious Hershey bar?
+
+0:24:07.8 --> 0:24:12.9
+The Hershey bars all went people like what am I gonna do it silver? They don't understand the value
+
+0:24:12.9 --> 0:24:19.0
+Right. They want a media seat. They want a candy bar. You're gonna get free candy bar. Yeah. I mean 10 outs of silver
+
+0:24:19.0 --> 0:24:21.0
+That's about 200
+
+0:24:24.6 --> 0:24:26.6
+Is
+
+0:24:31.0 --> 0:24:34.9
+Typically a one ounce coin is like the size of a you know fake Bitcoin
+
+0:24:34.9 --> 0:24:39.6
+I had some five-ounce bars. That's what I'm going to go. I had some five-ounce, so I'm kind of thinking it was twice the size of the brand-ounce.
+
+0:24:39.6 --> 0:24:40.6
+I'm going to go.
+
+0:24:40.6 --> 0:24:41.1
+Yeah.
+
+0:24:41.1 --> 0:24:44.4
+That's the same thing as this guy who's been walking around now. You see a lot of people doing take-off on this.
+
+0:24:44.4 --> 0:24:50.1
+He goes, do you want a dollar? Or do you want a Bitcoin?
+
+0:24:50.1 --> 0:24:57.0
+And a lot of people are $10 versus Bitcoin. I think that $10. I don't know about that Bitcoin crap, but I'll take that $10.
+
+0:24:57.0 --> 0:24:59.0
+I don't know that that's for criminals.
+
+0:24:59.0 --> 0:25:03.5
+everybody that are you know on the final edited cut version.
+
+0:25:03.5 --> 0:25:04.6
+It might be everybody.
+
+0:25:04.6 --> 0:25:07.6
+He might have only been on the fine one out of 30 this year.
+
+0:25:07.6 --> 0:25:08.6
+Yeah.
+
+0:25:08.6 --> 0:25:11.2
+But on the edited version, all he's going, I'll take that 10.
+
+0:25:11.2 --> 0:25:12.2
+I can't remember.
+
+0:25:12.2 --> 0:25:13.6
+Because I can get something to eat right now with that.
+
+0:25:13.6 --> 0:25:14.6
+I don't know how to get rid of that Bitcoin.
+
+0:25:14.6 --> 0:25:16.3
+I can't remember who tweeted it.
+
+0:25:16.3 --> 0:25:17.3
+It might have been Dan.
+
+0:25:17.3 --> 0:25:18.3
+It's good for you.
+
+0:25:18.3 --> 0:25:22.9
+But somebody did a survey with kids to like to the same sort of question.
+
+0:25:22.9 --> 0:25:26.9
+They're like, do you want it was like, I think you want like a dollar a week for the
+
+0:25:26.9 --> 0:25:27.9
+rest of your life.
+
+0:25:27.9 --> 0:25:34.6
+Or do you want it was like Fortnite bucks like for the game Fortnite and every single kill is like Fortnite bucks
+
+0:25:34.6 --> 0:25:40.4
+Yeah, like they get they get the currency thing they get that it has actually has a value
+
+0:25:41.0 --> 0:25:43.9
+They're like a dollar. I don't give a shit about that, but
+
+0:25:44.6 --> 0:25:49.1
+Mindset they're changing slowly by the way. I think it might pay to timestamp
+
+0:25:49.1 --> 0:25:52.6
+I don't know when you're gonna air this but it is Wednesday June 25th
+
+0:25:53.1 --> 0:25:55.6
+1130 in the morning Bitcoin is at 11,000
+
+0:25:57.9 --> 0:25:59.5
+Look at this, none of us thought of that.
+
+0:25:59.5 --> 0:26:02.2
+Well, you might be the best podcaster here.
+
+0:26:02.2 --> 0:26:03.1
+Let's do that.
+
+0:26:03.1 --> 0:26:04.6
+Making like these are bad podcasts.
+
+0:26:04.6 --> 0:26:07.1
+He said a very low standard and bad podcast.
+
+0:26:07.1 --> 0:26:08.2
+So I mean, he's-
+
+0:26:08.2 --> 0:26:09.4
+We time stamp all the time
+
+0:26:09.4 --> 0:26:11.3
+because sometimes we'll interview somebody
+
+0:26:11.3 --> 0:26:13.8
+a couple of weeks in advance and then people hear it
+
+0:26:13.8 --> 0:26:15.6
+and they're like, what do you mean, Bitcoin's 8,000?
+
+0:26:15.6 --> 0:26:17.1
+It's 12.
+
+0:26:17.1 --> 0:26:19.2
+And like, so we try and let people know
+
+0:26:19.2 --> 0:26:20.7
+this is one more recording.
+
+0:26:20.7 --> 0:26:21.5
+This is what we do.
+
+0:26:21.5 --> 0:26:23.1
+Yeah, I just tell people the price of Bitcoin
+
+0:26:23.1 --> 0:26:25.0
+and how much you went up in the last seven days.
+
+0:26:25.0 --> 0:26:25.8
+We just always-
+
+0:26:25.8 --> 0:26:27.1
+Actually, that's a good point.
+
+0:26:27.1 --> 0:26:29.6
+As a first black guy, they listened to
+
+0:26:29.6 --> 0:26:33.2
+and they listened to episode 30 instead of episode 42.
+
+0:26:33.2 --> 0:26:34.5
+So this guy's all out of here.
+
+0:26:34.5 --> 0:26:36.2
+Yeah, they started with episode one for us.
+
+0:26:36.2 --> 0:26:38.4
+Bitcoin was $2,000 when we started.
+
+0:26:38.4 --> 0:26:39.3
+Wow.
+
+0:26:39.3 --> 0:26:44.3
+So yeah, I bought my first Bitcoin in May of 2017.
+
+0:26:45.9 --> 0:26:47.9
+The show started two months later,
+
+0:26:47.9 --> 0:26:52.9
+but you know, I didn't buy what I should have.
+
+0:26:52.9 --> 0:26:53.7
+Let's roll off of that.
+
+0:26:53.7 --> 0:26:54.6
+Let's back up.
+
+0:26:54.6 --> 0:26:57.0
+Like how did you get Andy crypto to begin?
+
+0:26:57.0 --> 0:26:58.6
+You know, it's really funny.
+
+0:26:58.6 --> 0:27:02.0
+I've made my career out of being a bit of a futurist.
+
+0:27:02.0 --> 0:27:04.0
+Not because I'm not like a futurist.
+
+0:27:04.0 --> 0:27:05.3
+That's like in five years,
+
+0:27:05.3 --> 0:27:06.6
+we're all gonna be on hoverboards.
+
+0:27:06.6 --> 0:27:07.4
+Like not like that.
+
+0:27:07.4 --> 0:27:10.2
+Like I just see all the new tech and toys
+
+0:27:10.2 --> 0:27:11.4
+and I wanna play with that.
+
+0:27:11.4 --> 0:27:13.0
+You know, so I'm like one of the first ones
+
+0:27:13.0 --> 0:27:14.4
+to have an Oculus Rift.
+
+0:27:14.4 --> 0:27:16.8
+I bought the first iPhone when it came out.
+
+0:27:16.8 --> 0:27:20.3
+You know, I paid the 600 bucks in 2007 for it.
+
+0:27:20.3 --> 0:27:23.1
+Like I just, I always have gravitated the stuff.
+
+0:27:23.1 --> 0:27:25.4
+and I built my first website in 1995.
+
+0:27:25.4 --> 0:27:26.5
+So I'm always like.
+
+0:27:26.5 --> 0:27:27.8
+And he's always been ahead of me.
+
+0:27:27.8 --> 0:27:29.4
+He was ahead of me by a year on that too.
+
+0:27:29.4 --> 0:27:32.2
+He's always been just a little bit ahead of me.
+
+0:27:32.2 --> 0:27:33.7
+It's okay here, you're still rocking it.
+
+0:27:33.7 --> 0:27:35.0
+You're a Hall of Famer.
+
+0:27:35.0 --> 0:27:36.6
+I'm a Hall of Famer in a different way.
+
+0:27:36.6 --> 0:27:38.7
+I'm in the guerrilla marketing hall of fame.
+
+0:27:38.7 --> 0:27:39.6
+Oh, there you go.
+
+0:27:39.6 --> 0:27:40.4
+I'm a guerrilla.
+
+0:27:40.4 --> 0:27:41.2
+Please explain.
+
+0:27:41.2 --> 0:27:42.1
+Because I'm hearing.
+
+0:27:42.1 --> 0:27:43.9
+Guerrilla marketing is,
+
+0:27:43.9 --> 0:27:46.4
+Jay Conrad Levinson wrote the book on it.
+
+0:27:46.4 --> 0:27:49.3
+And his widow,
+
+0:27:49.3 --> 0:27:50.9
+he passed a few years ago,
+
+0:27:50.9 --> 0:27:52.8
+left a great legacy of a guerrilla market.
+
+0:27:52.8 --> 0:27:57.7
+has just impacted so many people, the books have sold millions of copies.
+
+0:27:57.7 --> 0:28:02.6
+And guerrilla marketing essentially is non-traditional ways of getting your message out.
+
+0:28:02.6 --> 0:28:07.1
+And a couple of years ago at their annual event, I was the second person inducted into
+
+0:28:07.1 --> 0:28:10.0
+the guerrilla marketing hall of fame after Seth Godin.
+
+0:28:10.0 --> 0:28:10.9
+Oh, that's so cool.
+
+0:28:10.9 --> 0:28:13.1
+So I was I'm an interesting company.
+
+0:28:13.1 --> 0:28:16.6
+Anyway, enough tuning my own horn.
+
+0:28:16.6 --> 0:28:20.4
+Let me tune my own horn some more because you asked how I got in.
+
+0:28:20.4 --> 0:28:32.0
+So what's really interesting about this is I'm actually setting myself up to have missed the boat on this because I heard about Bitcoin from some of my peers probably 2013.
+
+0:28:32.8 --> 0:28:38.4
+And in my mind, I didn't understand this whole idea of mining.
+
+0:28:38.5 --> 0:28:42.8
+Like, you know, what is, is there a little man inside my computer with a, you know, like,
+
+0:28:42.8 --> 0:28:44.2
+ding, ding, ding, ding, ding, ding, ding, ding, ding, ding, ding, ding, ding, ding, ding,
+
+0:28:44.2 --> 0:28:45.2
+I didn't get it.
+
+0:28:45.2 --> 0:28:48.7
+And because I didn't make the connection there, I didn't think about it.
+
+0:28:48.7 --> 0:28:56.0
+And it wasn't until early 2017, I was at an internet marketing conference in Denver,
+
+0:28:56.0 --> 0:28:57.5
+actually, where I live.
+
+0:28:57.5 --> 0:29:04.0
+And David Michaels, who owns a massive outsourcing organization in Philippines, 123 employee.com.
+
+0:29:04.0 --> 0:29:05.0
+There you go.
+
+0:29:05.0 --> 0:29:06.8
+There's a shout out for you, David.
+
+0:29:06.8 --> 0:29:09.8
+For whatever reason, you know, when the student is ready,
+
+0:29:09.8 --> 0:29:11.6
+the teacher will appear.
+
+0:29:11.6 --> 0:29:14.6
+And my curiosity, all of a sudden, just was there,
+
+0:29:14.6 --> 0:29:16.0
+and I started asking questions, like,
+
+0:29:16.0 --> 0:29:17.7
+oh yeah, you should check this out.
+
+0:29:17.7 --> 0:29:19.4
+This is gonna be the future.
+
+0:29:19.4 --> 0:29:22.0
+I'm like, all right, I think I'm ready to start listening.
+
+0:29:22.0 --> 0:29:24.0
+And Travis Wright and I have been friends
+
+0:29:24.0 --> 0:29:26.7
+for a number of years, and during the election season,
+
+0:29:26.7 --> 0:29:30.3
+we had discussions every day on Messenger, you know,
+
+0:29:30.3 --> 0:29:32.5
+about Trump and Hillary and elections.
+
+0:29:32.5 --> 0:29:34.5
+And of course, that ended up, as it did,
+
+0:29:34.5 --> 0:29:37.7
+and our conversations started turning towards crypto.
+
+0:29:37.7 --> 0:29:39.1
+He was interested in it too.
+
+0:29:39.1 --> 0:29:42.1
+In fact, he mined some, he took,
+
+0:29:42.1 --> 0:29:47.1
+he got 50 Bitcoin off of a faucet like in 2011.
+
+0:29:47.6 --> 0:29:50.8
+And he figured, he got a new computer
+
+0:29:50.8 --> 0:29:53.6
+and they were on the hard drive and they're gone forever.
+
+0:29:53.6 --> 0:29:54.5
+So one point.
+
+0:29:54.5 --> 0:29:56.3
+That's part of that 4,000 that are lost.
+
+0:29:56.3 --> 0:29:57.1
+Yeah.
+
+0:29:57.1 --> 0:29:57.9
+This is, this 50.
+
+0:29:57.9 --> 0:29:58.9
+Yep.
+
+0:29:58.9 --> 0:30:00.7
+Trying to figure out who all those people are.
+
+0:30:00.7 --> 0:30:01.6
+Making a list.
+
+0:30:01.6 --> 0:30:02.4
+Yeah.
+
+0:30:02.4 --> 0:30:03.4
+We can get them lost.
+
+0:30:03.4 --> 0:30:04.3
+So he like,
+
+0:30:04.3 --> 0:30:05.1
+I'm off.
+
+0:30:05.1 --> 0:30:06.4
+We have it at my spreadsheet.
+
+0:30:06.4 --> 0:30:07.6
+He likes to tell that story now,
+
+0:30:07.6 --> 0:30:09.0
+but I like to tell him more
+
+0:30:09.0 --> 0:30:10.7
+because I always point out how he's, you know,
+
+0:30:10.7 --> 0:30:11.8
+lost his million dollars
+
+0:30:11.8 --> 0:30:13.0
+because it was worth a million dollars.
+
+0:30:13.0 --> 0:30:14.9
+It, you know, went to Bitcoin at 20.
+
+0:30:14.9 --> 0:30:17.0
+And who knows when it'll be worth one day.
+
+0:30:17.0 --> 0:30:20.1
+Anyway, our conversations turned to crypto
+
+0:30:20.1 --> 0:30:22.8
+and it was a daily thing.
+
+0:30:22.8 --> 0:30:24.5
+I mean, we're on messenger back.
+
+0:30:24.5 --> 0:30:26.0
+What do you think of this Ethereum thing?
+
+0:30:26.0 --> 0:30:29.2
+And I started, once I understood mining click,
+
+0:30:29.2 --> 0:30:32.4
+I got it and I became fascinated with it.
+
+0:30:32.4 --> 0:30:36.2
+And again, it was every day we're talking about stuff.
+
+0:30:36.2 --> 0:30:39.9
+And it was July 16th that we're talking so much
+
+0:30:39.9 --> 0:30:41.5
+that he sends me a message and he says,
+
+0:30:41.5 --> 0:30:44.2
+when are we gonna start the Joel and T.W. Crypto Show
+
+0:30:44.2 --> 0:30:46.1
+with a little winky emoji?
+
+0:30:46.1 --> 0:30:49.9
+And the moment he said that, it was like boom.
+
+0:30:49.9 --> 0:30:52.0
+I said, I'm calling you right now.
+
+0:30:52.0 --> 0:30:53.6
+I mean, instantly I responded to the picture,
+
+0:30:53.6 --> 0:30:56.8
+and I said, we're gonna do this, we're gonna do this show.
+
+0:30:56.8 --> 0:31:01.3
+And I was inspired that the name came from another show
+
+0:31:01.3 --> 0:31:04.9
+that I listened to called the Bad Christian podcast.
+
+0:31:04.9 --> 0:31:09.2
+It's these recovering religious pastor, a couple others.
+
+0:31:09.2 --> 0:31:11.4
+They still have their faith,
+
+0:31:11.4 --> 0:31:14.4
+but they've really come out of the indoctrination
+
+0:31:14.4 --> 0:31:18.0
+that a lot of mainstream religions put upon people.
+
+0:31:18.0 --> 0:31:20.0
+And I'm a person of faith.
+
+0:31:20.0 --> 0:31:23.0
+And so listen to these guys, I felt liberated.
+
+0:31:23.0 --> 0:31:23.9
+And I thought, you know what?
+
+0:31:23.9 --> 0:31:25.6
+They're bad Christian.
+
+0:31:26.9 --> 0:31:28.4
+We can be bad cryptos.
+
+0:31:28.4 --> 0:31:30.3
+We don't know what the heck we're talking about.
+
+0:31:30.3 --> 0:31:32.5
+We're just inviting people to go on this journey.
+
+0:31:32.5 --> 0:31:33.4
+And that's it now.
+
+0:31:33.4 --> 0:31:35.2
+But that's how everyone needs a start.
+
+0:31:35.2 --> 0:31:38.4
+No, we actually know a thing or two, which is,
+
+0:31:38.4 --> 0:31:41.3
+we might have to rename the show that not so bad
+
+0:31:41.3 --> 0:31:43.3
+or the meh crypto podcast.
+
+0:31:43.3 --> 0:31:45.6
+And it was a good thing about starting a podcast
+
+0:31:45.6 --> 0:31:48.2
+because our podcast started basically the same way
+
+0:31:48.2 --> 0:31:50.0
+we wanted to get information and learn.
+
+0:31:50.0 --> 0:31:51.9
+But the thing about starting a podcast
+
+0:31:51.9 --> 0:31:54.8
+is like you can get like Tim Draper to come on your show
+
+0:31:54.8 --> 0:31:56.6
+and asking questions in person.
+
+0:31:56.6 --> 0:31:58.1
+Or John McAfee, you can get like,
+
+0:31:58.1 --> 0:32:00.4
+You're not like just reading or listening to stuff.
+
+0:32:00.4 --> 0:32:03.0
+You can get people to come on and ask them personally,
+
+0:32:03.0 --> 0:32:04.7
+you know, hey, how's this work?
+
+0:32:04.7 --> 0:32:07.6
+And stuff and hear from experts, you know, one on one.
+
+0:32:07.6 --> 0:32:10.6
+So to me, yeah, it's great people can learn with you,
+
+0:32:10.6 --> 0:32:13.6
+but your learning curve moves at such a much faster rate
+
+0:32:13.6 --> 0:32:15.8
+because you're talking to people one on one.
+
+0:32:15.8 --> 0:32:17.2
+And you got the before show stuff,
+
+0:32:17.2 --> 0:32:18.6
+you talk about in the after show stuff,
+
+0:32:18.6 --> 0:32:23.6
+and then, you know, it really is like learning on steroids
+
+0:32:23.7 --> 0:32:25.3
+when you can do a podcast.
+
+0:32:25.3 --> 0:32:26.1
+Absolutely.
+
+0:32:26.1 --> 0:32:30.4
+first things I learned podcasting was that people love to talk because before I
+
+0:32:30.4 --> 0:32:34.1
+got into it was like man how do they get those like how you get people do that
+
+0:32:34.1 --> 0:32:38.0
+it's like no people love to talk especially in crypto space. I hate talking.
+
+0:32:38.0 --> 0:32:42.7
+I have no words left. Sometimes you get someone on there and you really have to drag you to
+
+0:32:42.7 --> 0:32:47.8
+share. It's true. Don't you hate when you have the guests on and they give you
+
+0:32:47.8 --> 0:32:51.8
+these really short answers and you're like all right well that's all the time we've been
+
+0:32:51.8 --> 0:32:55.8
+You can get into crypto at 19, you know, 2014.
+
+0:32:55.8 --> 0:32:56.8
+That's all they say.
+
+0:32:56.8 --> 0:32:57.8
+Okay.
+
+0:32:57.8 --> 0:32:58.8
+What was the light?
+
+0:32:58.8 --> 0:32:59.8
+It's okay.
+
+0:32:59.8 --> 0:33:00.8
+Yeah.
+
+0:33:00.8 --> 0:33:01.8
+All right, then.
+
+0:33:01.8 --> 0:33:02.8
+That happens just in real life too.
+
+0:33:02.8 --> 0:33:03.8
+Like creative party.
+
+0:33:03.8 --> 0:33:05.8
+And it's like, so what's up, man?
+
+0:33:05.8 --> 0:33:06.8
+Nothing.
+
+0:33:06.8 --> 0:33:08.8
+Where you from?
+
+0:33:08.8 --> 0:33:09.8
+Down street.
+
+0:33:09.8 --> 0:33:14.8
+Don't you love when you have somebody from crypto project on the show that is like this.
+
+0:33:14.8 --> 0:33:16.8
+They're the brainchild.
+
+0:33:16.8 --> 0:33:23.8
+Right they understand the tech but they're not charismatic and they're not the marketing or PR person we had a guy on
+
+0:33:24.6 --> 0:33:31.6
+Recently and we actually had to stop after we did the interview and said this isn't gonna work. He had we've done this heavy
+
+0:33:32.0 --> 0:33:37.3
+Thick Russian accent, which is fine, but it sounded like it sounded like this
+
+0:33:38.0 --> 0:33:40.0
+And so we have the multi chain
+
+0:33:40.0 --> 0:33:43.9
+who did the whole chain and you had the, you know, eat the blokes.
+
+0:33:43.9 --> 0:33:46.6
+I mean, this is how we are able to.
+
+0:33:46.6 --> 0:33:49.8
+And we're like, oh my gosh, I want to blow my brains out.
+
+0:33:49.8 --> 0:33:52.8
+And our listeners, they'll be gone.
+
+0:33:52.8 --> 0:33:54.7
+They are going to tune this out.
+
+0:33:54.7 --> 0:33:58.5
+And so we had to, we said, do you have anybody on your team
+
+0:33:58.5 --> 0:34:02.0
+that is more charismatic?
+
+0:34:02.0 --> 0:34:05.2
+And so we recorded it with somebody and we put, you know,
+
+0:34:05.2 --> 0:34:07.3
+but these people, some have no business
+
+0:34:07.3 --> 0:34:09.0
+being in front of a microphone.
+
+0:34:09.0 --> 0:34:15.6
+like me. Yeah, I was doing the best self-deprecators.
+
+0:34:15.6 --> 0:34:18.6
+I feel confident that I can cut myself down more than anything.
+
+0:34:21.6 --> 0:34:27.6
+I think that's a great point. Just about how a podcast is really just an opportunity to just like learn whatever the hell you want.
+
+0:34:27.6 --> 0:34:28.1
+Totally.
+
+0:34:28.7 --> 0:34:29.6
+We can't stand it.
+
+0:34:29.6 --> 0:34:36.0
+Actually, on the podcast I used to do the Gary Leland show, I decided I wanted to think my stores because I brick and mortar stores.
+
+0:34:36.0 --> 0:34:39.8
+I decided for an example, I wanted to learn about being on Amazon.
+
+0:34:39.8 --> 0:34:41.7
+And I knew nothing about having Amazon store.
+
+0:34:41.7 --> 0:34:43.2
+And there's this guy named Chris Green.
+
+0:34:43.2 --> 0:34:44.0
+I don't know if you know.
+
+0:34:44.0 --> 0:34:44.6
+Yes.
+
+0:34:44.6 --> 0:34:46.6
+And he has a book, this real expensive book.
+
+0:34:46.6 --> 0:34:49.9
+And he does hundreds of thousands a month on Amazon.
+
+0:34:49.9 --> 0:34:51.7
+And so I called, I contacted him and said, hey,
+
+0:34:51.7 --> 0:34:53.0
+would you come on my podcast?
+
+0:34:53.0 --> 0:34:54.0
+He was sure.
+
+0:34:54.0 --> 0:34:56.7
+So I spent the entire hour asking him questions
+
+0:34:56.7 --> 0:34:58.8
+that I needed to know to set up.
+
+0:34:58.8 --> 0:35:00.4
+And he said, good questions.
+
+0:35:00.4 --> 0:35:01.0
+They were.
+
+0:35:01.0 --> 0:35:02.7
+They were good questions that someone starting out
+
+0:35:02.7 --> 0:35:03.6
+would want to know.
+
+0:35:03.6 --> 0:35:05.6
+And so he answered all my questions.
+
+0:35:05.6 --> 0:35:07.4
+and he's like, when it was over, we were talking,
+
+0:35:07.4 --> 0:35:08.7
+that was fantastic.
+
+0:35:08.7 --> 0:35:09.8
+Let's do it again.
+
+0:35:09.8 --> 0:35:10.7
+I said, what about a month?
+
+0:35:10.7 --> 0:35:12.0
+I'm gonna ask more questions, probably.
+
+0:35:12.0 --> 0:35:12.8
+We sure will.
+
+0:35:12.8 --> 0:35:13.6
+That is, you know?
+
+0:35:13.6 --> 0:35:15.2
+So that was a perfect example though.
+
+0:35:15.2 --> 0:35:16.9
+If I've called Chris up and said,
+
+0:35:16.9 --> 0:35:19.4
+you know, I'm wanting to set up an Amazon page.
+
+0:35:19.4 --> 0:35:21.4
+Could I talk to you for about an hour
+
+0:35:21.4 --> 0:35:22.9
+and explain how to do this?
+
+0:35:22.9 --> 0:35:25.8
+And yeah, by my book, 500 bucks or whatever.
+
+0:35:25.8 --> 0:35:26.7
+Yeah.
+
+0:35:26.7 --> 0:35:28.6
+Because I had a show, he was spending the time
+
+0:35:28.6 --> 0:35:30.3
+and it's the same principle as what I'm getting at.
+
+0:35:30.3 --> 0:35:31.2
+Yeah.
+
+0:35:31.2 --> 0:35:32.6
+So a different genre, but it's the same principle.
+
+0:35:32.6 --> 0:35:34.2
+You can have a show.
+
+0:35:34.2 --> 0:35:36.1
+Do you have anyone that you've ever called
+
+0:35:36.1 --> 0:35:38.3
+just to have on your show that said,
+
+0:35:38.3 --> 0:35:40.5
+and you have, you all, that said,
+
+0:35:40.5 --> 0:35:41.8
+you know, I might come on your show,
+
+0:35:41.8 --> 0:35:43.7
+but how many listeners you get?
+
+0:35:43.7 --> 0:35:45.6
+I've never had anyone ask me that.
+
+0:35:45.6 --> 0:35:46.8
+That's happened to us.
+
+0:35:46.8 --> 0:35:49.8
+I've never had, and now of advertisers I have,
+
+0:35:49.8 --> 0:35:51.0
+but not just someone to be on my show.
+
+0:35:51.0 --> 0:35:52.6
+It makes advertisers, I mean, yeah.
+
+0:35:52.6 --> 0:35:53.8
+Yeah, just talking about someone that you said,
+
+0:35:53.8 --> 0:35:55.0
+hey, I want to have you on my show,
+
+0:35:55.0 --> 0:35:57.1
+I'm not charging you, I just want you on my show.
+
+0:35:57.1 --> 0:35:59.1
+Have you had that person say?
+
+0:35:59.1 --> 0:36:00.4
+I've never had that person.
+
+0:36:00.4 --> 0:36:02.7
+So one thing we've had is,
+
+0:36:02.7 --> 0:36:04.4
+We'll have them just not respond to us
+
+0:36:04.4 --> 0:36:07.4
+and then we'll tell them how many downloads we have.
+
+0:36:07.4 --> 0:36:08.7
+And then they'll come and drink it.
+
+0:36:08.7 --> 0:36:10.6
+We want them to play.
+
+0:36:10.6 --> 0:36:13.1
+We just had a couple of people saying no.
+
+0:36:13.1 --> 0:36:15.0
+Nick Zabo said no.
+
+0:36:15.0 --> 0:36:16.3
+Yeah, he's the hard one to get.
+
+0:36:16.3 --> 0:36:17.2
+He was the hard one.
+
+0:36:17.2 --> 0:36:18.0
+You know why?
+
+0:36:18.0 --> 0:36:18.8
+He said no.
+
+0:36:18.8 --> 0:36:21.8
+He looked at the roster and he saw,
+
+0:36:21.8 --> 0:36:24.0
+well, you have McAfee on, you have brought Pearson,
+
+0:36:24.0 --> 0:36:26.6
+you know, like, he's like, I won't be on a show
+
+0:36:26.6 --> 0:36:30.2
+that interviews, you know, and he called them names.
+
+0:36:30.2 --> 0:36:32.5
+And I'm like, all right then.
+
+0:36:32.5 --> 0:36:41.8
+Okay. Aren't you a special little snowflake? Yeah. So Nick, too bad. Yeah. Yeah. I get it. You know,
+
+0:36:41.8 --> 0:36:46.8
+we don't think you're gonna reply from them. So you got to reply. We didn't get a reply. There's
+
+0:36:46.8 --> 0:36:50.8
+a lot of others that we still want on you. Tell me if you guys have had them yet. Have you had
+
+0:36:51.4 --> 0:36:57.0
+either the Winklevi? No, we'd love to get the wink. No replies either. Trying to get the Winklevi.
+
+0:36:57.0 --> 0:37:03.7
+And Rachel Wilson, who's our crypto chick, got two minutes with with
+
+0:37:03.7 --> 0:37:06.0
+Vitalik at a conference that we included in a show.
+
+0:37:06.0 --> 0:37:09.5
+So we were able to say we haven't got Vitalik on yet either.
+
+0:37:09.6 --> 0:37:10.8
+I've heard it's hard to get to.
+
+0:37:11.5 --> 0:37:12.9
+He talks to Laura Shinn a lot.
+
+0:37:13.5 --> 0:37:14.4
+He does talk to Laura Shinn.
+
+0:37:14.5 --> 0:37:14.7
+Yeah.
+
+0:37:15.2 --> 0:37:21.4
+See, Laura is like the perfect podcaster or podcast dress, right?
+
+0:37:21.7 --> 0:37:24.3
+Because she's got the bona fides, right?
+
+0:37:24.3 --> 0:37:28.1
+She's got the credentials, you know, having written for Forbes all these years.
+
+0:37:28.1 --> 0:37:31.8
+She is what I consider a serious journalist.
+
+0:37:32.4 --> 0:37:35.9
+And so I think that she has that in.
+
+0:37:36.2 --> 0:37:40.1
+She's probably talked to one or both in the Winklevi I would assume.
+
+0:37:41.1 --> 0:37:45.6
+So there's Rachel, like really hurt your show because she's kind of like a seasoned
+
+0:37:45.6 --> 0:37:46.3
+pro at this.
+
+0:37:46.3 --> 0:37:49.8
+And you know, your show's getting, it's not saying bad because you have a pro on
+
+0:37:49.8 --> 0:37:50.3
+there.
+
+0:37:50.3 --> 0:37:51.3
+Was that in that episode?
+
+0:37:51.3 --> 0:37:51.9
+It's kind of good.
+
+0:37:52.1 --> 0:37:52.3
+Yeah.
+
+0:37:52.3 --> 0:37:54.9
+And we spun her off into her own shows.
+
+0:37:54.9 --> 0:37:57.6
+You know, she does the crypto check with Rachel Wilson,
+
+0:37:57.6 --> 0:38:02.0
+which by the way, you know, we most women are not offended.
+
+0:38:02.0 --> 0:38:07.9
+You know, we think it's a term of endearment, but there's there's a couple they're like, oh, we don't like you to call it
+
+0:38:07.9 --> 0:38:12.5
+Yeah, I remember one show you said that and the person was like, oh no
+
+0:38:12.7 --> 0:38:17.5
+Yeah, she wasn't happy. Yeah, we don't we don't mean it in a negative way
+
+0:38:17.5 --> 0:38:21.8
+I heard you saying that you were just like joking around like you always do go. Hey, we got a crypto check on the girl
+
+0:38:21.8 --> 0:38:28.4
+Yeah, yeah on the show. No, I'm a lady. Okay, I'm a dude. I mean, you know, whatever
+
+0:38:29.0 --> 0:38:31.0
+Whatever I'm offended. Okay
+
+0:38:31.0 --> 0:38:33.5
+I cooked the dude.
+
+0:38:33.5 --> 0:38:36.4
+We're in the world's largest safe space in San Francisco.
+
+0:38:36.4 --> 0:38:40.7
+So this room could be the world's smallest safe space.
+
+0:38:40.7 --> 0:38:44.3
+There's a safe box in the next room ever, still.
+
+0:38:44.3 --> 0:38:45.3
+Yeah.
+
+0:38:45.3 --> 0:38:48.6
+Yeah, I feel very unsafe in here right now.
+
+0:38:48.6 --> 0:38:51.4
+Well, you know, it's only going to get worse.
+
+0:38:51.4 --> 0:38:53.7
+If you're listening at home and you're not here,
+
+0:38:53.7 --> 0:38:55.7
+or in your car, or wherever, they've
+
+0:38:55.7 --> 0:38:57.2
+got a ton of neat stickers here.
+
+0:38:57.2 --> 0:38:58.3
+I mean, they really do.
+
+0:38:58.3 --> 0:38:59.4
+We do a lot of crushes.
+
+0:38:59.4 --> 0:39:00.5
+I like your stickers.
+
+0:39:00.5 --> 0:39:02.1
+We should put some up in the store.
+
+0:39:03.9 --> 0:39:05.6
+I do want to switch gears
+
+0:39:05.6 --> 0:39:07.8
+and I'm really interested in this topic, Gary.
+
+0:39:07.8 --> 0:39:08.6
+Yes.
+
+0:39:08.6 --> 0:39:09.5
+You own a wallpaper store.
+
+0:39:09.5 --> 0:39:11.2
+We're largest walk-over store in Texas.
+
+0:39:11.2 --> 0:39:12.4
+In Texas.
+
+0:39:12.4 --> 0:39:13.5
+The Texas is really big.
+
+0:39:13.5 --> 0:39:16.7
+I think you're the largest softball equipment store.
+
+0:39:16.7 --> 0:39:18.1
+I have that too.
+
+0:39:18.1 --> 0:39:19.5
+We're in Texas, we do everything hard.
+
+0:39:19.5 --> 0:39:20.5
+Hall of Fame.
+
+0:39:20.5 --> 0:39:21.3
+All right.
+
+0:39:21.3 --> 0:39:22.2
+We do everything.
+
+0:39:22.2 --> 0:39:23.3
+Now, I don't know that I have the biggest,
+
+0:39:23.3 --> 0:39:26.2
+I've never claimed I have the biggest softball store.
+
+0:39:26.2 --> 0:39:27.5
+I do claim I have the biggest.
+
+0:39:27.5 --> 0:39:29.6
+I put that sign on my door 20 years ago
+
+0:39:29.6 --> 0:39:31.5
+No one's coming yet to prove me wrong.
+
+0:39:31.5 --> 0:39:33.5
+Sales rep, many buddies.
+
+0:39:33.5 --> 0:39:35.0
+Large wallpaper store in Texas.
+
+0:39:35.0 --> 0:39:36.8
+And I'm sticking with it until someone proves me wrong.
+
+0:39:36.8 --> 0:39:38.7
+So it's like the best cup of coffee, son.
+
+0:39:38.7 --> 0:39:39.2
+Yeah.
+
+0:39:39.2 --> 0:39:39.7
+OK.
+
+0:39:39.7 --> 0:39:40.2
+Yeah, it's big.
+
+0:39:40.2 --> 0:39:42.5
+Yeah, it also has the biggest mouth.
+
+0:39:42.5 --> 0:39:43.9
+Yeah, I do have a big mouth.
+
+0:39:43.9 --> 0:39:46.7
+You know, when I was a kid, I used to yell so much in my mouth,
+
+0:39:46.7 --> 0:39:48.7
+I would rip my hair out.
+
+0:39:48.7 --> 0:39:49.2
+No.
+
+0:39:49.2 --> 0:39:50.6
+You know, right where you're bottom line.
+
+0:39:50.6 --> 0:39:51.1
+Don't do that.
+
+0:39:51.1 --> 0:39:52.1
+I don't do it now.
+
+0:39:52.1 --> 0:39:52.9
+That's what should happen.
+
+0:39:52.9 --> 0:39:54.9
+I don't yell have much anymore as a kid.
+
+0:39:54.9 --> 0:39:56.0
+But, you know, I do.
+
+0:39:56.0 --> 0:39:59.1
+We take Bitcoin at the most.
+
+0:39:59.1 --> 0:40:00.4
+How often does somebody remember?
+
+0:40:00.4 --> 0:40:00.9
+Never.
+
+0:40:00.9 --> 0:40:01.4
+Never.
+
+0:40:01.4 --> 0:40:05.4
+I spent more time paying employees to tell people what Bitcoin is.
+
+0:40:05.4 --> 0:40:08.1
+Because they came in and go, hey, everybody's back.
+
+0:40:08.1 --> 0:40:09.6
+What net does that Bitcoin?
+
+0:40:09.6 --> 0:40:12.3
+And I got an employee trying to spend 15 minutes explaining to them,
+
+0:40:12.3 --> 0:40:14.4
+going, well, that just cost me $5.
+
+0:40:14.4 --> 0:40:15.8
+Is it because of where you're at?
+
+0:40:15.8 --> 0:40:18.2
+You feel like where's the store at?
+
+0:40:18.2 --> 0:40:19.4
+It's in Arlington, Texas.
+
+0:40:19.4 --> 0:40:19.8
+OK.
+
+0:40:19.8 --> 0:40:22.1
+Well, that's an urban area.
+
+0:40:22.1 --> 0:40:24.0
+I don't know if it's because where it's at.
+
+0:40:24.0 --> 0:40:25.3
+I mean, I have clients.
+
+0:40:25.3 --> 0:40:27.0
+I mean, it's not like an armarella.
+
+0:40:27.0 --> 0:40:28.6
+Let's just trace it this way.
+
+0:40:28.6 --> 0:40:31.8
+I got the biggest store in Texas.
+
+0:40:31.8 --> 0:40:34.4
+And Dallas, Fort Worth, where I'm at is 5 million people
+
+0:40:34.4 --> 0:40:36.1
+and there's three wallpaper stores.
+
+0:40:36.1 --> 0:40:37.9
+So it doesn't matter if I'm in the suburb or not.
+
+0:40:37.9 --> 0:40:40.9
+I mean, chances are, it might be in the bigger one,
+
+0:40:40.9 --> 0:40:42.2
+you're gonna come whether you're in Dallas,
+
+0:40:42.2 --> 0:40:43.9
+Fort Worth, wherever, to my store.
+
+0:40:43.9 --> 0:40:44.7
+It might be the same.
+
+0:40:44.7 --> 0:40:46.0
+Because if you're in the wallpaper,
+
+0:40:46.0 --> 0:40:48.1
+you're just not really into technology.
+
+0:40:48.1 --> 0:40:49.9
+Does it visit the wallpaper?
+
+0:40:49.9 --> 0:40:50.7
+It could be.
+
+0:40:50.7 --> 0:40:52.0
+Maybe have you offered a discount?
+
+0:40:52.0 --> 0:40:54.9
+So if there's a Bitcoin, they get a couple percent off.
+
+0:40:54.9 --> 0:40:56.3
+What do you want me to do that for?
+
+0:40:56.3 --> 0:40:57.1
+Why would someone ask for that?
+
+0:40:57.1 --> 0:41:02.1
+Okay, so I can have your fee at my average in Bitcoin.
+
+0:41:03.2 --> 0:41:05.0
+Yeah, but don't you have adoption?
+
+0:41:05.0 --> 0:41:07.7
+No, no, I don't want the money.
+
+0:41:07.7 --> 0:41:09.1
+I mean, the money.
+
+0:41:09.1 --> 0:41:10.3
+This is a big coin.
+
+0:41:10.3 --> 0:41:12.8
+I'll just take the cash and I can get a little more Bitcoin.
+
+0:41:12.8 --> 0:41:15.0
+I can take a percent more, so I give it a 10% discount.
+
+0:41:15.0 --> 0:41:16.9
+And they still get their wallpaper.
+
+0:41:16.9 --> 0:41:20.5
+And then I'll have their fine doom, what the coin is.
+
+0:41:20.5 --> 0:41:22.5
+As someone from earlier, some guy came in one day.
+
+0:41:22.5 --> 0:41:24.3
+Soon we went to sign up the same day,
+
+0:41:24.3 --> 0:41:25.9
+He got his wife and he goes,
+
+0:41:25.9 --> 0:41:27.1
+I got some Bitcoin with me.
+
+0:41:27.1 --> 0:41:29.6
+I got 4,000 Bitcoin in this bag.
+
+0:41:29.6 --> 0:41:31.5
+And he had no idea what a Bitcoin was.
+
+0:41:31.5 --> 0:41:32.6
+He goes, what did I buy with that?
+
+0:41:32.6 --> 0:41:34.7
+And I said, you can have the entire building
+
+0:41:34.7 --> 0:41:36.3
+and all the inventory, sir.
+
+0:41:36.3 --> 0:41:37.3
+Right.
+
+0:41:37.3 --> 0:41:39.0
+Let me see that bag right now.
+
+0:41:39.0 --> 0:41:43.2
+I got no Bitcoin.
+
+0:41:43.2 --> 0:41:44.8
+Yeah, I get fooled.
+
+0:41:44.8 --> 0:41:47.1
+I just chossed, choking you.
+
+0:41:47.1 --> 0:41:48.5
+I don't have chocolate.
+
+0:41:48.5 --> 0:41:49.9
+I get golden coins.
+
+0:41:49.9 --> 0:41:51.8
+I don't have, I don't even have a bag.
+
+0:41:51.8 --> 0:41:52.4
+I was joking.
+
+0:41:52.4 --> 0:41:55.9
+I bought a Bitcoin on eBay is around and they sent it to me.
+
+0:41:55.9 --> 0:41:57.0
+I got for 10 bucks.
+
+0:41:58.4 --> 0:42:00.1
+Sir, that is not a Bitcoin.
+
+0:42:00.2 --> 0:42:01.4
+It looked like a Bitcoin.
+
+0:42:01.6 --> 0:42:02.9
+It's only worth a dollar.
+
+0:42:04.1 --> 0:42:06.5
+If you find someone to pay that word, I have to not hold these four.
+
+0:42:08.3 --> 0:42:10.4
+Well, you can buy boulevards on eBay at least.
+
+0:42:10.5 --> 0:42:11.5
+Yeah, I'm still kind of a spry.
+
+0:42:11.5 --> 0:42:12.5
+You can get those in the country.
+
+0:42:12.5 --> 0:42:13.2
+I'm not joking.
+
+0:42:13.2 --> 0:42:16.3
+I would think that that would be something I'm serious.
+
+0:42:16.3 --> 0:42:16.6
+I don't know.
+
+0:42:16.7 --> 0:42:17.9
+I think they're so worthless.
+
+0:42:17.9 --> 0:42:20.0
+No one cares yet, but that could be true.
+
+0:42:20.0 --> 0:42:22.0
+But I would imagine that anything from
+
+0:42:22.0 --> 0:42:25.3
+You can't get the metro, right? You can't it's illegal to
+
+0:42:26.1 --> 0:42:30.1
+They're bringing I tried and I say this they this money is so
+
+0:42:30.6 --> 0:42:34.1
+Valueless has no value people actually take it and they weave
+
+0:42:34.9 --> 0:42:38.6
+Out of boulevard's purses like the you carry like a person
+
+0:42:38.6 --> 0:42:44.2
+It's made out of boulevards and I tried to get one of those and I couldn't get it the guy wouldn't ship it to the US
+
+0:42:44.2 --> 0:42:46.6
+Oh, I thought maybe you couldn't find one that match
+
+0:42:47.4 --> 0:42:49.4
+That's three or four one one perfect. Yeah
+
+0:42:50.5 --> 0:42:55.4
+But I couldn't get anyone to ship it to the US out of the guys I found online not that I found a ton of people
+
+0:42:55.4 --> 0:43:00.0
+Selling them I found a couple people with Etsy stores, you know that were down there and they wouldn't ship it
+
+0:43:00.0 --> 0:43:02.9
+They said no you won't get it. You know that's just that you won't get it
+
+0:43:02.9 --> 0:43:08.8
+They said actually what I'm said, there's so much cocaine down here that every Venezuelan bull horn's got a little cocaine on it
+
+0:43:08.8 --> 0:43:14.7
+So the dogs usually significant coming through and stop the packages as they smell the cocaine on the
+
+0:43:16.2 --> 0:43:18.2
+Extra was there any of that?
+
+0:43:21.9 --> 0:43:24.3
+I mean I did some of her Charlie Sheen's on he's just
+
+0:43:25.7 --> 0:43:28.6
+Going up the town their border find an all the bull
+
+0:43:32.9 --> 0:43:35.8
+Even more than sweet boulevard.
+
+0:43:35.8 --> 0:43:36.8
+Yeah.
+
+0:43:36.8 --> 0:43:39.7
+So, you were searching for anything out on that?
+
+0:43:39.7 --> 0:43:42.4
+Yeah, it didn't come up immediately.
+
+0:43:42.4 --> 0:43:48.7
+They're just talking about the boulevard and how basically utterly worthless it is.
+
+0:43:48.7 --> 0:43:53.2
+But I would think if there's sanctions on it, we can't be using it.
+
+0:43:53.2 --> 0:43:58.8
+Now what would happen if we have a dollar collapse, right?
+
+0:43:58.8 --> 0:44:02.0
+these dollar dollar bills that we carry
+
+0:44:02.0 --> 0:44:04.2
+were to become equally worthless.
+
+0:44:04.2 --> 0:44:09.2
+That's, I think we would see crypto adoption faster than,
+
+0:44:09.4 --> 0:44:11.4
+and we were, aren't we now in the timeline?
+
+0:44:11.4 --> 0:44:12.5
+Where do you guys think we are?
+
+0:44:12.5 --> 0:44:14.8
+We've been through the big boom, right?
+
+0:44:14.8 --> 0:44:17.0
+And I know you could say there's been multiple bull runs,
+
+0:44:17.0 --> 0:44:19.6
+but there was no bull run like the last bull run
+
+0:44:19.6 --> 0:44:23.0
+because the last bull run got mainstream media attention.
+
+0:44:23.0 --> 0:44:24.3
+And everybody knows what it is now.
+
+0:44:24.3 --> 0:44:25.6
+You ask him if you heard of Bitcoin,
+
+0:44:25.6 --> 0:44:26.8
+everybody just passes out.
+
+0:44:26.8 --> 0:44:27.6
+They don't necessarily know what it is.
+
+0:44:27.6 --> 0:44:28.6
+But they've heard of it.
+
+0:44:28.6 --> 0:44:29.6
+They've heard of it.
+
+0:44:29.6 --> 0:44:31.6
+But they have not heard of it before that run up.
+
+0:44:31.6 --> 0:44:32.6
+Right.
+
+0:44:32.6 --> 0:44:33.6
+Well really it was just the first boom.
+
+0:44:33.6 --> 0:44:34.6
+Really?
+
+0:44:34.6 --> 0:44:39.2
+I mean if you look at like gold over time it's done similar things as far as like you
+
+0:44:39.2 --> 0:44:41.0
+know chart analysis goes.
+
+0:44:41.0 --> 0:44:44.7
+So really it's just the first one it's like we just don't fucking know.
+
+0:44:44.7 --> 0:44:45.7
+Right?
+
+0:44:45.7 --> 0:44:46.7
+Just so early.
+
+0:44:46.7 --> 0:44:51.5
+What year, I mean this is I've been asking this for people for two years and I have
+
+0:44:51.5 --> 0:44:56.4
+my thoughts on it but you know we were there when the first websites were built you know
+
+0:44:56.4 --> 0:44:58.6
+I was in 1995, I set up my first site.
+
+0:44:58.6 --> 0:45:01.1
+There was 18,000 sites in the world that year.
+
+0:45:01.1 --> 0:45:03.3
+I don't know how many, there was 96.
+
+0:45:03.3 --> 0:45:06.0
+Probably about 40, I'm guessing.
+
+0:45:06.0 --> 0:45:09.8
+Which is still nothing compared to what there is now.
+
+0:45:09.8 --> 0:45:14.5
+And I remember writing the first dot com boom,
+
+0:45:14.5 --> 0:45:18.8
+and making crazy money back then up until 2000,
+
+0:45:18.8 --> 0:45:21.4
+and then boom, the bubble burst.
+
+0:45:21.4 --> 0:45:24.2
+Businesses that were never businesses in the first place
+
+0:45:24.2 --> 0:45:26.7
+went out of business and some hung on.
+
+0:45:26.7 --> 0:45:30.2
+I remember when I first read an article about this guy selling
+
+0:45:30.2 --> 0:45:32.8
+books out of his garage and people laughing at him.
+
+0:45:32.8 --> 0:45:36.2
+And I'm thinking, no, no, this, yeah, this is gonna happen.
+
+0:45:36.2 --> 0:45:37.7
+E-commerce is gonna happen.
+
+0:45:37.7 --> 0:45:40.8
+We're gonna be spending tons online.
+
+0:45:40.8 --> 0:45:43.5
+And so, when we look at crypto,
+
+0:45:43.5 --> 0:45:47.6
+where are we in terms of web years?
+
+0:45:47.6 --> 0:45:48.9
+What do you guys think?
+
+0:45:48.9 --> 0:45:50.6
+I don't think we're 96 yet.
+
+0:45:50.6 --> 0:45:51.5
+Really?
+
+0:45:51.5 --> 0:45:52.8
+Yeah, I don't think we're 96 yet, person.
+
+0:45:52.8 --> 0:45:56.6
+I think we're like 93, we're getting ready to hit 96.
+
+0:45:56.6 --> 0:45:58.7
+We still got people saying, we still got people saying,
+
+0:45:58.7 --> 0:46:01.8
+96 when I did my site, I contacted people,
+
+0:46:01.8 --> 0:46:04.2
+it was a wallpaper website, are you kind of surprised?
+
+0:46:04.2 --> 0:46:05.9
+Anyway, I contacted wallpaper vendors,
+
+0:46:05.9 --> 0:46:08.2
+they can add pictures from y'all,
+
+0:46:08.2 --> 0:46:09.6
+because we didn't have digital cameras or anything,
+
+0:46:09.6 --> 0:46:11.0
+they can put on my website,
+
+0:46:11.0 --> 0:46:12.4
+because they had catalogs, they can go,
+
+0:46:12.4 --> 0:46:13.4
+what for, and I told them they couldn't know,
+
+0:46:13.4 --> 0:46:14.4
+we're not gonna send me any pictures,
+
+0:46:14.4 --> 0:46:15.2
+because that's stupid as hell,
+
+0:46:15.2 --> 0:46:17.2
+no one's gonna buy all people on the internet.
+
+0:46:17.2 --> 0:46:18.7
+And so I think people will buy wallpaper.
+
+0:46:18.7 --> 0:46:20.6
+And I think we're there right now, people are dialed,
+
+0:46:20.6 --> 0:46:22.3
+they're not thinking it's real.
+
+0:46:22.3 --> 0:46:25.0
+You know, that's why I say we're not there to the 96 yet.
+
+0:46:25.0 --> 0:46:27.4
+People are acting like they did when I asked them for photos.
+
+0:46:27.4 --> 0:46:28.3
+No, that's stupid.
+
+0:46:28.3 --> 0:46:29.6
+We're not, you know, we're not getting any of that.
+
+0:46:29.6 --> 0:46:30.4
+We're not gonna do that.
+
+0:46:30.4 --> 0:46:31.2
+It's stupid.
+
+0:46:31.2 --> 0:46:32.1
+It's not gonna work.
+
+0:46:32.1 --> 0:46:33.4
+And I think that's what the masses are still like.
+
+0:46:33.4 --> 0:46:35.1
+Yeah, there's some people are saying yes.
+
+0:46:35.1 --> 0:46:38.5
+Like those 18,000 people who were on it when you started
+
+0:46:38.5 --> 0:46:40.8
+or the 40 when I started, they're saying it's a good idea.
+
+0:46:40.8 --> 0:46:42.5
+But the masses aren't.
+
+0:46:42.5 --> 0:46:45.1
+So that's why I say we're not at 96 even yet.
+
+0:46:45.1 --> 0:46:46.0
+Interesting.
+
+0:46:46.0 --> 0:46:47.0
+That's my thoughts.
+
+0:46:47.0 --> 0:46:49.1
+My question I ask people on time is,
+
+0:46:49.1 --> 0:46:51.0
+I hear all the time from people
+
+0:46:51.0 --> 0:46:53.1
+when that Netscape moment happens.
+
+0:46:53.1 --> 0:46:54.0
+It happened.
+
+0:46:54.0 --> 0:46:55.0
+What was the Netscape moment?
+
+0:46:55.0 --> 0:46:56.5
+Libro, it just happened.
+
+0:46:56.5 --> 0:46:57.8
+So that's the next game.
+
+0:46:57.8 --> 0:46:58.6
+The world doesn't know it.
+
+0:46:58.6 --> 0:47:02.5
+You guys explain the Netscape moment?
+
+0:47:02.5 --> 0:47:05.1
+Yeah, the Netscape, called the Netscape watershed moment
+
+0:47:05.1 --> 0:47:09.7
+because there was an internet for a decade before Netscape
+
+0:47:09.7 --> 0:47:13.0
+came out, but you had to have terminal programs
+
+0:47:13.0 --> 0:47:14.0
+and complicated.
+
+0:47:14.0 --> 0:47:19.0
+It was like using MS-DOS on your IBM PC.
+
+0:47:19.0 --> 0:47:21.5
+There was no easy way to browse the web.
+
+0:47:21.5 --> 0:47:24.2
+And so, out comes the web browser.
+
+0:47:24.2 --> 0:47:26.3
+And actually Netscape wasn't the first,
+
+0:47:26.3 --> 0:47:28.9
+but they were the first that successfully marketed
+
+0:47:28.9 --> 0:47:31.2
+a web browser that made it easy for you to go
+
+0:47:31.2 --> 0:47:33.4
+and www.whatever.com.
+
+0:47:33.4 --> 0:47:35.5
+And all of a sudden you had the world at your fingertips.
+
+0:47:35.5 --> 0:47:36.5
+And you can get pictures.
+
+0:47:36.5 --> 0:47:37.6
+And you can get pictures, right?
+
+0:47:37.6 --> 0:47:39.6
+Pretty pictures and image maps and all that.
+
+0:47:39.6 --> 0:47:42.4
+And that is when Netscape came out,
+
+0:47:42.4 --> 0:47:47.9
+the number of people online surged, millions of people were on the internet all of a sudden,
+
+0:47:47.9 --> 0:47:57.6
+on the web. So the comparison to crypto is what is that moment that we've been thinking of in terms
+
+0:47:57.6 --> 0:48:03.4
+of, I think, an application that would make it easy for people to get online. But I think we're
+
+0:48:03.4 --> 0:48:09.9
+wrong in looking for an app. I think it is Facebook announcing Libra, all of a sudden,
+
+0:48:09.9 --> 0:48:12.7
+and you're gonna have two and a half billion people
+
+0:48:12.7 --> 0:48:15.0
+that are gonna have access to their coin,
+
+0:48:15.0 --> 0:48:18.7
+which whatever I think about is a different story.
+
+0:48:18.7 --> 0:48:23.7
+But now the attention of the legitimacy is coming to crypto.
+
+0:48:23.9 --> 0:48:24.8
+I think that's a great point.
+
+0:48:24.8 --> 0:48:28.8
+I was still stuck on the, it being some kind of tool,
+
+0:48:28.8 --> 0:48:31.2
+you know, that we would be using to make it easier.
+
+0:48:31.2 --> 0:48:32.4
+Yeah, we all work.
+
+0:48:32.4 --> 0:48:33.2
+We all work.
+
+0:48:33.2 --> 0:48:35.4
+But this, I think, you know, I went into my dentist last week
+
+0:48:35.4 --> 0:48:36.2
+to get my teeth cleaned.
+
+0:48:36.2 --> 0:48:38.1
+I wanted to look pretty before I got out here.
+
+0:48:38.1 --> 0:48:39.6
+Let me say, you can cover a nice.
+
+0:48:39.6 --> 0:48:42.6
+And my dentist, I'm in the chair.
+
+0:48:42.6 --> 0:48:43.4
+Yes, it is.
+
+0:48:43.4 --> 0:48:44.3
+Or a Bitcoin.
+
+0:48:44.3 --> 0:48:45.1
+It's a Bitcoin too.
+
+0:48:45.1 --> 0:48:46.1
+It's a Bitcoin.
+
+0:48:46.1 --> 0:48:47.4
+It's a Mailman's down.
+
+0:48:47.4 --> 0:48:48.4
+Week.
+
+0:48:48.4 --> 0:48:50.1
+I have only two over here, one there.
+
+0:48:50.1 --> 0:48:51.8
+I got a wallet in my tooth.
+
+0:48:51.8 --> 0:48:53.0
+Wouldn't that be interesting?
+
+0:48:53.0 --> 0:48:54.9
+Like you take your wallet with you everywhere?
+
+0:48:54.9 --> 0:48:55.7
+It captured you.
+
+0:48:55.7 --> 0:48:58.4
+Anyway, my person who went to my teeth goes,
+
+0:48:58.4 --> 0:49:00.8
+Gary, can I ask you a question that's not about us?
+
+0:49:00.8 --> 0:49:03.4
+And I said, what do you think of Libra?
+
+0:49:03.4 --> 0:49:04.4
+I'm going, really?
+
+0:49:04.4 --> 0:49:05.7
+And she goes, I heard about it.
+
+0:49:05.7 --> 0:49:07.9
+And I don't know anything about Bitcoin.
+
+0:49:07.9 --> 0:49:09.3
+But I heard about this Libra.
+
+0:49:09.3 --> 0:49:10.1
+And I was like, really?
+
+0:49:10.1 --> 0:49:12.1
+You're like, wow, I was just really amazed
+
+0:49:12.1 --> 0:49:14.4
+that this person has nothing to do with it new about Libra.
+
+0:49:14.4 --> 0:49:15.7
+They're gonna hear about it everywhere.
+
+0:49:15.7 --> 0:49:17.0
+And because they're gonna hear about that,
+
+0:49:17.0 --> 0:49:19.5
+they're also gonna make the connection go with Bitcoin.
+
+0:49:19.5 --> 0:49:21.4
+And Bitcoin, it's in the news again,
+
+0:49:21.4 --> 0:49:23.7
+and the price is coming back and wait a second,
+
+0:49:23.7 --> 0:49:25.4
+I need to learn more about this.
+
+0:49:25.4 --> 0:49:26.4
+Yeah.
+
+0:49:26.4 --> 0:49:27.5
+So I think it's happened.
+
+0:49:27.5 --> 0:49:31.0
+I just think that most of the world doesn't know it yet,
+
+0:49:31.0 --> 0:49:33.1
+but we're gonna look back at it.
+
+0:49:33.1 --> 0:49:34.2
+That's my prediction.
+
+0:49:34.2 --> 0:49:35.2
+That's a good prediction.
+
+0:49:35.2 --> 0:49:37.8
+I think that's a good, I definitely didn't come up with it.
+
+0:49:37.8 --> 0:49:38.8
+You put your money on that one?
+
+0:49:38.8 --> 0:49:40.4
+Yeah, I think that's a good toy book.
+
+0:49:40.4 --> 0:49:43.0
+Yeah, I think it depends on if they actually
+
+0:49:43.0 --> 0:49:44.4
+are able to go out and wait through this.
+
+0:49:44.4 --> 0:49:45.2
+And they matter to me.
+
+0:49:45.2 --> 0:49:46.2
+They will.
+
+0:49:46.2 --> 0:49:47.2
+I mean, you've got Congress saying,
+
+0:49:47.2 --> 0:49:49.8
+we want you to put a moratorium on development of this.
+
+0:49:49.8 --> 0:49:52.0
+Yeah, Facebook's going to stop.
+
+0:49:52.0 --> 0:49:53.0
+Yeah.
+
+0:49:53.0 --> 0:49:54.3
+Because Senate wants them to.
+
+0:49:54.3 --> 0:49:57.1
+I think a lot of like hardcore Bitcoiners too,
+
+0:49:57.1 --> 0:49:59.4
+they look at like the Libra stuff and they're like,
+
+0:49:59.4 --> 0:50:04.0
+oh my god, this could be so terrifying like 1984.
+
+0:50:04.0 --> 0:50:08.2
+You know, they see it and they think it could also
+
+0:50:08.2 --> 0:50:15.6
+bring a lot of like, you know, it could also be great for Bitcoin, but really bad for the
+
+0:50:15.6 --> 0:50:16.6
+world.
+
+0:50:16.6 --> 0:50:20.0
+It's Zuckerberg's ploy to become a world bank.
+
+0:50:20.0 --> 0:50:21.0
+Yeah.
+
+0:50:21.0 --> 0:50:22.0
+And this is one in our nation.
+
+0:50:22.0 --> 0:50:23.0
+And this is why.
+
+0:50:23.0 --> 0:50:26.4
+I mean, look who all is investing in this, right?
+
+0:50:26.4 --> 0:50:31.7
+Visa or MasterCard or PayPal and eBay and Uber, they're all putting in their 10 million
+
+0:50:31.7 --> 0:50:33.0
+in the pot.
+
+0:50:33.0 --> 0:50:36.9
+They're basically bowing down to the throne.
+
+0:50:36.9 --> 0:50:37.9
+Yeah.
+
+0:50:37.9 --> 0:50:41.9
+writing on the wall they're like oh crap we need to be in here with these guys
+
+0:50:41.9 --> 0:50:46.4
+yeah I don't want to be on the outside right they are literally bending the
+
+0:50:46.4 --> 0:50:50.9
+knee yeah the altar of Zuckerberg right now and then there's some nonprofits in
+
+0:50:50.9 --> 0:50:56.3
+there so that make it look nice we don't know what it is oh in this but I think
+
+0:50:56.3 --> 0:50:59.5
+the awareness it's gonna bring to crypto what you're gonna have two big
+
+0:50:59.5 --> 0:51:03.1
+young people who have crypto wallets now yep I mean and they're going what is
+
+0:51:03.1 --> 0:51:07.0
+this and I actually think that's telling us when they I actually think they'll
+
+0:51:07.0 --> 0:51:08.6
+give everybody like five or 10 bucks.
+
+0:51:08.6 --> 0:51:10.2
+Well, I was thinking make as much as they want.
+
+0:51:10.2 --> 0:51:12.2
+I mean, they can give everybody a thousand bucks
+
+0:51:12.2 --> 0:51:13.0
+if they want to do this.
+
+0:51:13.0 --> 0:51:14.5
+They're just making it up.
+
+0:51:14.5 --> 0:51:16.5
+I tell you on board people to.
+
+0:51:16.5 --> 0:51:18.4
+Oh, some they got some, they got a wallet,
+
+0:51:18.4 --> 0:51:20.0
+they got some money and go, what do I do?
+
+0:51:20.0 --> 0:51:21.1
+Well, let me figure this out.
+
+0:51:21.1 --> 0:51:24.1
+And then they go, okay, I got a lot done this.
+
+0:51:24.1 --> 0:51:25.2
+I think I'll get some of that Bitcoin.
+
+0:51:25.2 --> 0:51:26.7
+I think you need a really good point there.
+
+0:51:26.7 --> 0:51:28.4
+I think that's the best thing you said all day.
+
+0:51:28.4 --> 0:51:29.2
+What a, what a, what a.
+
+0:51:29.2 --> 0:51:30.1
+What a.
+
+0:51:30.1 --> 0:51:30.9
+What a.
+
+0:51:30.9 --> 0:51:31.8
+What a.
+
+0:51:31.8 --> 0:51:32.6
+What a.
+
+0:51:32.6 --> 0:51:33.4
+That was good.
+
+0:51:33.4 --> 0:51:34.3
+That was all right.
+
+0:51:34.3 --> 0:51:35.3
+I, so just a timestamp that I think was two months ago
+
+0:51:35.3 --> 0:51:37.4
+where I had that aha moment.
+
+0:51:37.4 --> 0:51:40.1
+And I said before it came out on one of the shows
+
+0:51:40.1 --> 0:51:42.6
+and I think that this could be it,
+
+0:51:42.6 --> 0:51:46.3
+but now that it's out, I'm solid on.
+
+0:51:46.3 --> 0:51:47.3
+It's the real good enough.
+
+0:51:47.3 --> 0:51:49.7
+The earthquake has hit
+
+0:51:49.7 --> 0:51:52.5
+and we're already starting to feel
+
+0:51:52.5 --> 0:51:55.4
+the ripples of it throughout the world.
+
+0:51:55.4 --> 0:51:58.4
+And when they roll this thing out next year,
+
+0:51:58.4 --> 0:52:00.3
+instantly people are gonna.
+
+0:52:00.2 --> 0:52:05.2
+They're just, they're not going to see it as this complicated cryptocurrency.
+
+0:52:05.2 --> 0:52:07.7
+They're going to see it as this form of payment.
+
+0:52:07.7 --> 0:52:12.0
+I mean, you know, we take out our wallets and we've got these little credit cards with this
+
+0:52:12.0 --> 0:52:14.0
+chip on it, just stripe.
+
+0:52:14.0 --> 0:52:16.6
+I don't know how the damn thing works.
+
+0:52:16.6 --> 0:52:22.3
+I put it in and somehow I pay for my stuff and once a month I send, you know, dirty Fiat.
+
+0:52:22.3 --> 0:52:24.2
+It goes back to the Hershey bar thing.
+
+0:52:24.2 --> 0:52:27.6
+Like at the end of the day, do you care what the technology is or the fact that you've got
+
+0:52:27.6 --> 0:52:29.2
+your cup of coffee in the morning?
+
+0:52:29.2 --> 0:52:31.6
+That's really how email works, to be honest.
+
+0:52:31.6 --> 0:52:32.6
+I hate email.
+
+0:52:32.6 --> 0:52:34.2
+It's like people who want to media see,
+
+0:52:34.2 --> 0:52:35.7
+and this will lend immediacy.
+
+0:52:35.7 --> 0:52:39.2
+It'll make you can open that door to grandma or.
+
+0:52:39.2 --> 0:52:40.9
+Is that an investment coin?
+
+0:52:40.9 --> 0:52:42.5
+No, it's a stable coin.
+
+0:52:42.5 --> 0:52:46.0
+You're not going to, but here is the big question.
+
+0:52:46.0 --> 0:52:50.1
+All right, let's say the economy does go into recession.
+
+0:52:50.1 --> 0:52:53.2
+Let's say the dollar is worth even less.
+
+0:52:53.2 --> 0:52:54.0
+Guess what?
+
+0:52:54.0 --> 0:52:56.4
+Your stable coin won't buy what it used to buy.
+
+0:52:56.4 --> 0:52:57.4
+Yeah.
+
+0:52:57.4 --> 0:52:58.4
+Yeah.
+
+0:52:58.4 --> 0:53:03.7
+makes the case even more. It's only stable in that it's pegged directly to the US dollar.
+
+0:53:03.7 --> 0:53:10.3
+But we know that the US dollar has gone down in value 97 percent. So it will continue to
+
+0:53:10.3 --> 0:53:16.3
+right. So how what does that mean stable? You're not earning interest on that quote unquote stable
+
+0:53:16.3 --> 0:53:24.0
+coin. But where what do we know of that is deflationary that goes up in value that is limited in
+
+0:53:24.0 --> 0:53:28.8
+supply Hershey's butter to one tree. Yes.
+
+0:53:30.2 --> 0:53:33.7
+I do something. And those are getting burnt up all the time.
+
+0:53:33.7 --> 0:53:37.3
+They're less than less. They just make more of that. Oh, yeah.
+
+0:53:37.3 --> 0:53:39.8
+They're so we have on to something there. They're they're they're
+
+0:53:39.8 --> 0:53:43.2
+the guys heard of a Butterfinger was bought by like some European
+
+0:53:43.2 --> 0:53:46.4
+like chocolate company. Yeah. So the old Butterfinger apparently
+
+0:53:46.4 --> 0:53:48.9
+knew they've come out with a new Butterfinger. It's way better
+
+0:53:48.9 --> 0:53:51.2
+than the old one. Oh, it was pretty good. But people are like
+
+0:53:51.2 --> 0:53:53.2
+I like more kind of.
+
+0:53:53.2 --> 0:53:54.2
+I like better fingers.
+
+0:53:54.2 --> 0:53:56.2
+We're going to talk about butter fingers.
+
+0:53:56.2 --> 0:53:57.2
+That makes sense, right?
+
+0:53:57.2 --> 0:53:59.2
+Because it's a short supply.
+
+0:53:59.2 --> 0:54:00.2
+Yeah.
+
+0:54:00.2 --> 0:54:03.2
+People stopped incandescent light bulbs when the new ones were coming.
+
+0:54:03.2 --> 0:54:07.2
+Or when Coke came out with a new Coke debacle.
+
+0:54:07.2 --> 0:54:10.2
+We read a great book about that called The Other Guy Blanked.
+
+0:54:10.2 --> 0:54:15.2
+It was all about the Pepsi and Coke Wars probably read it 30 years ago when the whole thing happened.
+
+0:54:15.2 --> 0:54:20.2
+You guys probably too young to remember when they came out with the new Coke.
+
+0:54:20.2 --> 0:54:25.2
+It's a new Coke and people were furious.
+
+0:54:25.2 --> 0:54:28.2
+They weren't crypto furious.
+
+0:54:28.2 --> 0:54:35.2
+But they blinked because Pepsi was taking market share and Pepsi was reaching the younger generation that was their marketing.
+
+0:54:35.2 --> 0:54:37.2
+It was the pepsy generation or something.
+
+0:54:37.2 --> 0:54:38.2
+It's a pepsy generation.
+
+0:54:38.2 --> 0:54:41.2
+Yeah, they got, you know, Michael Jackson,
+
+0:54:41.2 --> 0:54:44.2
+to the commercials and his hair caught on fire doing it.
+
+0:54:44.2 --> 0:54:45.2
+are doing it.
+
+0:54:45.2 --> 0:54:46.2
+The commercial absolutely did.
+
+0:54:46.2 --> 0:54:47.2
+Yeah.
+
+0:54:47.2 --> 0:54:48.2
+Absolutely.
+
+0:54:48.2 --> 0:54:49.2
+Good piece of trivia there Gary.
+
+0:54:49.2 --> 0:54:50.2
+Nice job.
+
+0:54:50.2 --> 0:54:51.2
+And they blinked.
+
+0:54:51.2 --> 0:54:56.9
+Coat blinked and they said well we better you know if we're going to stay relevant and
+
+0:54:56.9 --> 0:54:58.9
+they changed their recipe.
+
+0:54:58.9 --> 0:55:01.0
+It's like KFC did too right?
+
+0:55:01.0 --> 0:55:02.0
+They changed the recipe.
+
+0:55:02.0 --> 0:55:04.3
+We're like no no we want the old.
+
+0:55:04.3 --> 0:55:05.3
+We like that.
+
+0:55:05.3 --> 0:55:07.3
+That's your best goal you know.
+
+0:55:07.3 --> 0:55:08.3
+I like that.
+
+0:55:08.3 --> 0:55:09.3
+It's easy stuff.
+
+0:55:09.3 --> 0:55:12.1
+But they're looking at their charts and if they plateau they're doing something wrong.
+
+0:55:12.1 --> 0:55:13.8
+So it's like oh we got to like shake it out.
+
+0:55:13.8 --> 0:55:15.2
+We should shake the cage.
+
+0:55:15.2 --> 0:55:17.2
+It's not always the right move.
+
+0:55:17.2 --> 0:55:18.3
+And Bitcoin's not good enough,
+
+0:55:18.3 --> 0:55:20.1
+so we need a new Bitcoin.
+
+0:55:20.1 --> 0:55:21.6
+Bitcoin oil.
+
+0:55:21.6 --> 0:55:23.6
+Hey, we'll work on you guys off.
+
+0:55:23.6 --> 0:55:26.4
+44% Bitcoin.
+
+0:55:26.4 --> 0:55:28.9
+And by the way, in case you guys hadn't heard,
+
+0:55:28.9 --> 0:55:30.0
+Bitcoin is dead.
+
+0:55:31.6 --> 0:55:33.0
+About 400 times now.
+
+0:55:33.0 --> 0:55:36.6
+It's a 400 bucks to be most resurrected thing.
+
+0:55:36.6 --> 0:55:37.4
+I think my phone's wrong,
+
+0:55:37.4 --> 0:55:39.5
+because it was $400 earlier.
+
+0:55:39.5 --> 0:55:40.3
+You sure?
+
+0:55:40.3 --> 0:55:41.2
+My phone, my app must be broken.
+
+0:55:41.2 --> 0:55:42.5
+I'm curious what's happened to it
+
+0:55:42.5 --> 0:55:45.8
+the last 30 minutes since I gave the last price update.
+
+0:55:45.8 --> 0:55:48.5
+We just have Edward Moncata,
+
+0:55:48.5 --> 0:55:49.7
+have you had him on your show yet?
+
+0:55:49.7 --> 0:55:50.5
+No, not.
+
+0:55:50.5 --> 0:55:51.4
+Bluff only.
+
+0:55:51.4 --> 0:55:52.2
+Yeah, yeah.
+
+0:55:52.2 --> 0:55:54.2
+Yeah, I think the episode just coming out
+
+0:55:54.2 --> 0:55:56.7
+and really fascinating how he stumbled into it.
+
+0:55:56.7 --> 0:55:59.9
+So Bitcoin is now at 11,379.
+
+0:55:59.9 --> 0:56:02.8
+So we're getting, we're gonna tip 400 soon.
+
+0:56:02.8 --> 0:56:05.6
+And I know.
+
+0:56:05.6 --> 0:56:06.7
+I love that money.
+
+0:56:06.7 --> 0:56:08.1
+Why is this playing 9-3?
+
+0:56:08.1 --> 0:56:08.9
+I like going back.
+
+0:56:08.9 --> 0:56:09.8
+This is better.
+
+0:56:09.8 --> 0:56:11.8
+I'm a head of the future.
+
+0:56:11.8 --> 0:56:14.8
+Well Gary, thanks a lot for coming on the show.
+
+0:56:14.8 --> 0:56:23.8
+You don't want this to turn into a Joe Rogan episode when we're going for hours.
+
+0:56:23.8 --> 0:56:25.8
+We've been here quite a while.
+
+0:56:25.8 --> 0:56:28.8
+We've got to stop it for a disc space.
+
+0:56:28.8 --> 0:56:32.8
+For our listeners, we are at the conference so we do have things to do.
+
+0:56:32.8 --> 0:56:34.8
+We're just filler.
+
+0:56:34.8 --> 0:56:35.8
+Before we sign off.
+
+0:56:35.8 --> 0:56:39.8
+I think I have people who paid to be here though, and we're taking up all the time.
+
+0:56:39.8 --> 0:56:43.8
+Before we go, Bitcoin price predictions for December 2019.
+
+0:56:43.8 --> 0:56:46.8
+That would be a good question.
+
+0:56:46.8 --> 0:56:48.8
+It will be held to this.
+
+0:56:48.8 --> 0:56:50.8
+2019, December, but in here.
+
+0:56:50.8 --> 0:56:52.8
+But where are we going to be at?
+
+0:56:52.3 --> 0:56:59.8
+I'm gonna go with 75,000. I'm serious. Well at the end of this year. Yeah, I know that's crazy
+
+0:57:00.6 --> 0:57:02.6
+Leiland's got some companies over here
+
+0:57:05.6 --> 0:57:07.4
+I just gave you 2000 bull
+
+0:57:11.7 --> 0:57:13.7
+I'm serious
+
+0:57:15.3 --> 0:57:20.6
+I would love to hear the rationale behind that because I think when this thing starts is happening right now
+
+0:57:20.6 --> 0:57:26.2
+I think this is going to happen way faster than anyone is even thinking that we're going to move in a pace
+
+0:57:26.2 --> 0:57:28.2
+It's going to multiply itself out this
+
+0:57:29.0 --> 0:57:32.2
+It's my feeling in the year is usually when the price gets crazy
+
+0:57:32.2 --> 0:57:37.3
+Well, you know if you really sit back and think about it last time we had this bull run on Thanksgiving
+
+0:57:37.5 --> 0:57:39.2
+It was about I'm gonna tell something yes
+
+0:57:39.2 --> 0:57:42.9
+Oh, they are from 75 hundred and in three weeks to four weeks up
+
+0:57:43.3 --> 0:57:48.1
+$19,000 so to move at that pace is not to be that much is not that big a deal
+
+0:57:48.1 --> 0:57:49.7
+not with this much time.
+
+0:57:49.7 --> 0:57:51.8
+Now we're talking June.
+
+0:57:51.8 --> 0:57:53.7
+So if we just did that bull run that we did
+
+0:57:53.7 --> 0:57:55.2
+from November to Christmas,
+
+0:57:55.2 --> 0:57:58.3
+if that continued from now till Christmas.
+
+0:57:58.3 --> 0:58:00.2
+Joel, if you're still thinking,
+
+0:58:00.2 --> 0:58:02.2
+I'll throw out a prize.
+
+0:58:02.2 --> 0:58:04.0
+I'm gonna say 25,000.
+
+0:58:04.0 --> 0:58:05.0
+Yeah, I think that's way better.
+
+0:58:05.0 --> 0:58:07.8
+That's actually what was closer to my mind.
+
+0:58:07.8 --> 0:58:11.2
+But here's, I'm looking at what we know.
+
+0:58:11.2 --> 0:58:14.0
+The next halving is the next May.
+
+0:58:14.0 --> 0:58:17.2
+And if we look historically at the last three halving,
+
+0:58:17.2 --> 0:58:22.8
+one year before that halving is when the bull run has started.
+
+0:58:22.8 --> 0:58:24.0
+For good reason, right?
+
+0:58:24.0 --> 0:58:25.8
+The difficulty level is going to double.
+
+0:58:25.8 --> 0:58:26.3
+Right.
+
+0:58:26.3 --> 0:58:31.4
+It's going to be twice as hard to get your hands on Bitcoin.
+
+0:58:31.4 --> 0:58:34.8
+And now if we look at Litecoin, the halving is coming up in August,
+
+0:58:34.8 --> 0:58:37.2
+August 45 days or so.
+
+0:58:37.2 --> 0:58:42.8
+And Litecoin has gone from about $30 at the low to what is it?
+
+0:58:42.8 --> 0:58:44.0
+About 140?
+
+0:58:44.0 --> 0:58:45.4
+About 133 today.
+
+0:58:45.4 --> 0:58:46.2
+133.
+
+0:58:46.2 --> 0:58:46.8
+OK.
+
+0:58:46.8 --> 0:58:50.2
+So I'm going to look at that as a model,
+
+0:58:50.2 --> 0:58:54.0
+and then I'm going to increase the percentage.
+
+0:58:54.0 --> 0:58:58.0
+So I'm working backwards from next May.
+
+0:58:58.0 --> 0:58:59.5
+If we go by that model,
+
+0:58:59.5 --> 0:59:04.2
+Bitcoin should be at around 50,000 by next May.
+
+0:59:04.2 --> 0:59:05.5
+I haven't run the formula,
+
+0:59:05.5 --> 0:59:07.5
+and I'm just pulling this out of my ass.
+
+0:59:07.5 --> 0:59:10.4
+But if it's 50,000 by May,
+
+0:59:10.4 --> 0:59:12.4
+and it's going to excel right going into the spring,
+
+0:59:12.4 --> 0:59:15.6
+I'm going to go with 22,000.
+
+0:59:15.6 --> 0:59:20.0
+I don't think either one of those worked though because if you're using the Litecoin as an example
+
+0:59:20.0 --> 0:59:22.9
+I don't think you have the companies in there caught getting from the
+
+0:59:23.5 --> 0:59:26.7
+Bitcoin Bitcoin only has the people that Litecoin has getting FOMO
+
+0:59:26.7 --> 0:59:32.7
+But you're gonna have corporations and companies getting FOMO that buy large amounts that you could be right about that
+
+0:59:32.7 --> 0:59:35.5
+Hope you're right. Yeah, I want you to be correct
+
+0:59:35.5 --> 0:59:40.9
+So that's what I think the difference is is the fact you're gonna have you know to at least mine stuff in there
+
+0:59:40.9 --> 0:59:42.9
+Well, right and
+
+0:59:42.9 --> 0:59:44.3
+The blockchain is in the news.
+
+0:59:44.3 --> 0:59:49.9
+Again, this watershed, we think watershed moment with Libra, I just read today that Walmart
+
+0:59:49.9 --> 0:59:51.3
+signed a deal with VeChain.
+
+0:59:51.3 --> 0:59:53.1
+No, I don't know.
+
+0:59:53.1 --> 0:59:54.1
+Yeah, really?
+
+0:59:54.1 --> 0:59:56.6
+Yeah, so the VeChain went up like 40%.
+
+0:59:56.6 --> 1:00:02.4
+Well, I hope you're right because then my three satoshis will be worth a lot more.
+
+1:00:02.4 --> 1:00:03.4
+Yeah, yeah.
+
+1:00:03.4 --> 1:00:04.4
+That'd be awesome.
+
+1:00:04.4 --> 1:00:08.7
+Yeah, and then I figure something's going to happen where they're going to decide to
+
+1:00:08.7 --> 1:00:13.4
+Forgive everybody's school debt or something and also they got a trillion dollars
+
+1:00:14.1 --> 1:00:16.1
+And that's gonna help I mean, you know
+
+1:00:16.1 --> 1:00:22.3
+Something's gonna happen in the world economy Brian is gonna help you. This is very easy to happen when I'm saying here
+
+1:00:22.3 --> 1:00:26.3
+It may sound crazy, but I think it's very can I ask one more follow up then
+
+1:00:27.7 --> 1:00:33.1
+I'm gonna ask it anyway. I know you guys want to show that's what happens to the alt coins
+
+1:00:33.1 --> 1:00:36.7
+And I don't mean those you know below the top 100
+
+1:00:36.7 --> 1:00:42.7
+I mean your standard, you know, stuff that have a decent sized market cap that some of
+
+1:00:42.7 --> 1:00:47.7
+them are purely peer-to-peer payments, you know, Dogecoin, Litecoin, whatever.
+
+1:00:47.7 --> 1:00:50.6
+Some of them are utility tokens.
+
+1:00:50.6 --> 1:00:58.1
+Are they going to follow like last time in Bitcoin's wake or are we going to see a consolidation
+
+1:00:58.1 --> 1:01:01.1
+of coins that survive?
+
+1:01:01.1 --> 1:01:06.2
+I personally am getting rid of almost all, I've almost gotten rid of all my altcoins.
+
+1:01:06.2 --> 1:01:08.2
+I'm putting everything I have in the Bitcoin.
+
+1:01:08.2 --> 1:01:09.6
+I'm a believer in Bitcoin.
+
+1:01:09.6 --> 1:01:11.6
+I am thinking that's where you're gonna make
+
+1:01:11.6 --> 1:01:12.6
+the maximum money at.
+
+1:01:12.6 --> 1:01:14.5
+I don't think he's gonna move like Bitcoin is.
+
+1:01:14.5 --> 1:01:15.8
+You're a Bitcoin Maximal.
+
+1:01:15.8 --> 1:01:16.8
+I kind of am right now.
+
+1:01:16.8 --> 1:01:17.6
+You're like Tone Vase.
+
+1:01:17.6 --> 1:01:18.8
+I kind of am right now.
+
+1:01:18.8 --> 1:01:19.8
+Cause I think that's,
+
+1:01:19.8 --> 1:01:21.5
+I don't know that I'm like Tone Vase.
+
+1:01:21.5 --> 1:01:24.1
+But I think that Bitcoin is where you wanna have your,
+
+1:01:24.1 --> 1:01:25.6
+I'm not a financial advisor either.
+
+1:01:25.6 --> 1:01:26.9
+Yeah, neither am I.
+
+1:01:26.9 --> 1:01:28.1
+Tone actually got it wrong.
+
+1:01:28.1 --> 1:01:32.9
+We had him on a panel at Inconsensus in New York
+
+1:01:32.9 --> 1:01:34.4
+at Ian Bellina's thing.
+
+1:01:34.4 --> 1:01:37.9
+And he was at that time, I think Bitcoin was about 5,500.
+
+1:01:37.9 --> 1:01:41.3
+And he was calling for 3,000 Bitcoin before the run back up.
+
+1:01:41.3 --> 1:01:43.8
+So, Tone, you missed that one, bro.
+
+1:01:43.8 --> 1:01:45.4
+All right, Dave, what's your prediction?
+
+1:01:45.4 --> 1:01:53.4
+I'm gonna go 25,000 25. I'm gonna I'm gonna blow ball everybody just to be that guy. I want to say 18 the bear
+
+1:02:01.0 --> 1:02:02.4
+I think it's gonna creep up there. I think it's gonna creep
+
+1:02:02.4 --> 1:02:07.1
+I'm just gone with 25 five next spring. I think it's gonna like really
+
+1:02:07.1 --> 1:02:11.7
+I think it's gonna happen before for having spam like I hope you're right. I do too. I hope you're right
+
+1:02:11.7 --> 1:02:16.0
+I'm too. All right guys. Well, we gotta cut you short. Thanks so much for talking to us really
+
+1:02:16.0 --> 1:02:19.0
+Yeah, it's really good. I appreciate it. Stay bad
+
+1:02:20.2 --> 1:02:22.2
+Wrong show. Sorry
+
+1:02:23.2 --> 1:02:26.8
+Yeah, we might say some state media bad
+
+1:02:30.0 --> 1:02:32.0
+Just stay stay stay
+
+1:02:33.4 --> 1:02:35.4
+I can't even get a dog this day
+
+1:02:37.1 --> 1:02:39.1
+I just think that.
+
+1:02:39.1 --> 1:02:49.6
+All right. Thanks, guys.
+
+1:02:49.6 --> 1:02:54.0
+The Bitcoin Magazine Podcast is a BTC Media Produced Podcast on the Let's Talk Bitcoin
+
+1:02:54.0 --> 1:02:55.0
+Network.
+
+1:02:55.0 --> 1:02:58.3
+Today's episode was produced and edited by myself and Dave.
+
+1:02:58.3 --> 1:03:01.5
+Deam music provided by Billy Sly from the Crypto CanXena.
+
+1:03:01.5 --> 1:03:04.9
+Please be sure to subscribe to the show on the Apple Podcast app, Spotify, or wherever
+
+1:03:04.9 --> 1:03:06.2
+else you get your podcast.
+
+1:03:06.2 --> 1:03:08.9
+And if you got the time, please leave us a review.
+
+1:03:08.9 --> 1:03:11.9
+It really helps us improve the show and reach new listeners.
+
+1:03:11.9 --> 1:03:12.9
+Thanks again for tuning in.
+
+1:03:12.9 --> 1:03:14.1
+We'll see you next week.

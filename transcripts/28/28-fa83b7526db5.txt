@@ -1,0 +1,2243 @@
+0:00:06.7 --> 0:00:15.9
+What's up everyone? Welcome back to the show. It's me, Graham. Dave, Dave where are you at buddy?
+
+0:00:17.4 --> 0:00:23.7
+Oh that's right Dave's on vacation and a well deserved one I might add. So you're stuck with me
+
+0:00:23.7 --> 0:00:30.2
+today, but you know what? It could be much, much worse guys. Alright I'm not gonna waste any more
+
+0:00:30.2 --> 0:00:35.9
+of your time than I have to. We have a really great show for you today. Alex Adamen, CEO of Lolly,
+
+0:00:35.9 --> 0:00:41.3
+The Rewards app that earns you Bitcoin when you shop online joins us to discuss the platform,
+
+0:00:41.3 --> 0:00:45.7
+changes in commerce, and to make an exclusive announcement that we know you're going to love.
+
+0:00:45.7 --> 0:00:49.3
+And we also talk a little bit about video games and the future VR.
+
+0:00:49.3 --> 0:00:52.1
+It's a really good episode, so make sure you stick around for it.
+
+0:00:52.1 --> 0:00:55.3
+And really quick, before we jump to the news, I just want to say that the shows
+
+0:00:55.3 --> 0:00:58.3
+were doing really great lately because of you guys.
+
+0:00:58.9 --> 0:01:02.7
+Thank you, thank you, thank you for rating the show and writing a review.
+
+0:01:02.7 --> 0:01:08.3
+I really don't know why it helps, but it does. However, Apple has written their algorithm.
+
+0:01:08.3 --> 0:01:14.7
+I don't know. It just improves the show where it stands in the charts and how people search for Bitcoin related topics.
+
+0:01:14.7 --> 0:01:20.9
+And ultimately helps new people find the show and get interested in Bitcoin, which is what we're all about here.
+
+0:01:20.9 --> 0:01:25.3
+Again, you guys rock. Thank you. Thank you. Thank you.
+
+0:01:25.3 --> 0:01:29.1
+And with that aside, let's take a quick look at the news.
+
+0:01:29.1 --> 0:01:40.9
+Paying your taxes is always complicated and often painful, and even more so for those who
+
+0:01:40.9 --> 0:01:44.3
+have cryptocurrency gains or losses to report.
+
+0:01:44.3 --> 0:01:47.4
+But just because it's hard, that doesn't mean the IRS will understand if you don't
+
+0:01:47.4 --> 0:01:48.7
+do it.
+
+0:01:48.7 --> 0:01:52.8
+To that end, the U.S. Internal Revenue Service has been sending those who have conducted cryptocurrency
+
+0:01:52.8 --> 0:01:56.7
+transactions reminders to pay the requisite taxes.
+
+0:01:56.7 --> 0:02:01.6
+These so-called soft notices have been circulating since June to more than 10,000 taxpayers and
+
+0:02:01.6 --> 0:02:04.8
+were reportedly continuing to be sent out through August.
+
+0:02:04.8 --> 0:02:08.7
+There are three tiers of such notices, but the first serving is a friendly reminder to
+
+0:02:08.7 --> 0:02:11.7
+double check your returns for any misreporting.
+
+0:02:11.7 --> 0:02:15.7
+After sending the second tier of notice, the IRS may follow up with enforcement.
+
+0:02:15.7 --> 0:02:20.8
+And finally, the third tier of notice alleges actual noncompliance.
+
+0:02:20.8 --> 0:02:26.0
+Speaking of noncompliance, while the US government is attempting to stay on top of how its taxpayers
+
+0:02:26.0 --> 0:02:31.2
+use cryptocurrency, it may be struggling to do the same when it comes to foreign governments.
+
+0:02:31.2 --> 0:02:36.0
+ABC International has reported that the government of Venezuela is experimenting with a program
+
+0:02:36.0 --> 0:02:40.6
+that converts tax revenue into Bitcoin, then trades it for fiat currency through foreign
+
+0:02:40.6 --> 0:02:41.8
+exchanges.
+
+0:02:41.8 --> 0:02:46.3
+This is all in a bid to circumvent economic sanctions imposed by the US.
+
+0:02:46.3 --> 0:02:51.1
+As of now, the program is reportedly being tested at a major airport in the country.
+
+0:02:51.1 --> 0:02:55.3
+But there are plans to expand the experiment to more airports as well as the state-run
+
+0:02:55.3 --> 0:02:57.0
+oil company.
+
+0:02:57.0 --> 0:03:01.2
+And speaking of experiments, Blockstream is out of the stablecoin tether as an asset
+
+0:03:01.2 --> 0:03:06.7
+on liquid, its Bitcoin sidechain. Blockstream has been experimenting with liquid for some time now,
+
+0:03:06.7 --> 0:03:10.8
+designing it to be a secondary network that enables quick and cheap high-value transfers
+
+0:03:10.8 --> 0:03:16.0
+of Bitcoin from one exchange to another. Liquid assets hold one-to-one parity with on-chain assets
+
+0:03:16.0 --> 0:03:21.7
+like BTC. To peg their on-chain BTC to liquid assets, users can facilitate a swap through a
+
+0:03:21.7 --> 0:03:26.0
+liquid network member, who hosts the nodes that keep the network running and mint new assets.
+
+0:03:26.0 --> 0:03:34.2
+Blockstream previously launched L-BTC or liquid Bitcoin as the first asset on the network and the addition of Tether marks the second.
+
+0:03:34.2 --> 0:03:40.2
+That's it for the news. Let's jump into our interview with Alex Ataman from Lolly.
+
+0:03:40.2 --> 0:03:47.7
+Alex, thanks for hopping on a call with me today.
+
+0:03:47.7 --> 0:03:48.7
+Thanks for having me.
+
+0:03:48.7 --> 0:03:58.3
+So before we get started, you have a pretty interesting background. I've done a little sleuthing on you via other podcasts and media
+
+0:03:58.3 --> 0:04:02.4
+articles. Can you just sort of give our listeners a little bit of your background?
+
+0:04:02.4 --> 0:04:09.5
+Of course. So yeah, so I started, I guess, really in the Bitcoin space about five, six years ago,
+
+0:04:10.4 --> 0:04:16.8
+when I was building my last company, which was called Cosmic. And what Cosmic was really was
+
+0:04:16.8 --> 0:04:22.0
+trying to build is the democratization of commerce, or build towards the democratization of commerce.
+
+0:04:22.0 --> 0:04:26.4
+Right. We built this e-commerce gateway that let people sell their products anywhere, buy
+
+0:04:26.4 --> 0:04:31.2
+anywhere. It was a really cool technology that ended up getting acquired by a company
+
+0:04:31.2 --> 0:04:37.6
+called PopSugar to come in and power 1.2 billion in retail revenue at a subsidiary called ShopStyle.
+
+0:04:37.8 --> 0:04:44.3
+We got to meet a ton of top fashion merchants there, and we were there for about a year until
+
+0:04:44.3 --> 0:04:48.9
+we were acquired again by a bigger company called Ebates.
+
+0:04:48.9 --> 0:04:53.8
+And a lot of people know Ebates as the biggest cashback company in the US.
+
+0:04:53.8 --> 0:05:00.8
+And really incredible company that has done an amazing job of giving people cashback rewards.
+
+0:05:00.8 --> 0:05:06.2
+So we were there for about a year before parting ways and got to learn the model.
+
+0:05:06.2 --> 0:05:11.4
+And one of the things I was most excited about from being there is I kept seeing this opportunity
+
+0:05:11.4 --> 0:05:15.0
+to use the cashback model to give away Bitcoin.
+
+0:05:15.0 --> 0:05:18.4
+And when I proposed it to them, they weren't interested in doing it.
+
+0:05:18.4 --> 0:05:21.4
+They had a lot on their plate, a lot of other initiatives.
+
+0:05:21.4 --> 0:05:27.6
+And so after we parted ways, our team that had built Cosmic got back together and said
+
+0:05:27.6 --> 0:05:33.6
+how cool would it be is to use the eBay's model, use the rewards model to give people
+
+0:05:33.6 --> 0:05:36.2
+Bitcoin back when they shop online.
+
+0:05:36.2 --> 0:05:41.6
+And it came out of this point of frustration where in order to get into Bitcoin, you either
+
+0:05:41.6 --> 0:05:46.0
+had to be a miner, which no one was ever going to do, very few people were going to do, especially
+
+0:05:46.0 --> 0:05:50.2
+if you were new to the space, or you had to be an investor.
+
+0:05:50.2 --> 0:05:55.5
+And a very small percentage of the population is and will ever be an investor.
+
+0:05:55.5 --> 0:06:01.5
+So we kind of came into space where like, what is the best way to take Bitcoin to everybody?
+
+0:06:01.5 --> 0:06:05.1
+We looked at all these different rewards models and we decided, you know, let's do the one
+
+0:06:05.1 --> 0:06:10.8
+that we know best and is one of the biggest companies in the space and do it for Bitcoin
+
+0:06:10.8 --> 0:06:15.2
+and educate people on the power of Bitcoin and why it's so important and give people
+
+0:06:15.2 --> 0:06:19.5
+Bitcoin when they're doing something they were already going to do, which is travel,
+
+0:06:19.5 --> 0:06:24.1
+groceries, shopping online, getting your essentials.
+
+0:06:24.1 --> 0:06:28.2
+So yeah, that's kind of the story of how we got started.
+
+0:06:28.2 --> 0:06:33.6
+I love the model. I can't help but think that I mean this is a great thing for
+
+0:06:33.6 --> 0:06:40.3
+Haudlers right like oh cool I can earn that fine. Where's the line drawn with I
+
+0:06:40.3 --> 0:06:43.6
+mean because some people might think that it's crazy that you're giving away
+
+0:06:43.6 --> 0:06:50.1
+Bitcoin so our biggest critique is it sounds too good to be true which I don't
+
+0:06:50.1 --> 0:06:55.1
+think is the bad thing I think eBay says trying to it's been trying to show that
+
+0:06:55.1 --> 0:06:58.4
+They're like a legit company for the last 20 years.
+
+0:06:58.4 --> 0:07:03.1
+But as soon as somebody earns, they realize that it's real,
+
+0:07:03.1 --> 0:07:05.3
+it works, there's no funny business.
+
+0:07:05.3 --> 0:07:08.8
+It's a very simple model if you actually dig into it.
+
+0:07:08.8 --> 0:07:10.3
+We partner with the merchants.
+
+0:07:10.3 --> 0:07:16.2
+They give us US dollars when we send our users to their site.
+
+0:07:16.2 --> 0:07:18.4
+So when the user shops the site, we get credit
+
+0:07:18.4 --> 0:07:19.6
+for driving that sale.
+
+0:07:19.6 --> 0:07:23.2
+And instead of us just taking all of the commission,
+
+0:07:23.2 --> 0:07:28.6
+We share that with the consumer, you know, our users, giving them Bitcoin and sending it
+
+0:07:28.6 --> 0:07:30.6
+to their Bitcoin lolly wallets.
+
+0:07:31.4 --> 0:07:31.7
+Right.
+
+0:07:31.7 --> 0:07:37.0
+So when when the sale is made, so you take part of the commission, do you use that
+
+0:07:37.0 --> 0:07:41.0
+commission to buy Bitcoin or do you already have like a reserve of Bitcoin that you
+
+0:07:41.0 --> 0:07:43.4
+use to dole out those incentives?
+
+0:07:43.9 --> 0:07:44.1
+Yeah.
+
+0:07:44.1 --> 0:07:47.8
+So we're buying Bitcoin on on top OTCs.
+
+0:07:48.4 --> 0:07:52.4
+So we're actually getting like a really incredible prices for the users.
+
+0:07:52.4 --> 0:07:57.6
+these are like better prices than they'd be getting on exchanges in almost every case. So,
+
+0:07:58.8 --> 0:08:01.2
+I think that's one thing that a lot of people don't realize, like we're
+
+0:08:02.0 --> 0:08:10.9
+we're passing those savings and those that price back to the consumer for them to earn the maximum
+
+0:08:10.9 --> 0:08:16.6
+amount back for all their purchases. Gotcha. Okay. And you mentioned earlier,
+
+0:08:16.6 --> 0:08:22.5
+you wanted to democratize commerce. I'd really love to hear your thoughts on the current issues
+
+0:08:22.5 --> 0:08:29.8
+with just, you know, our regular commerce base that we're using right now and why you felt the need
+
+0:08:29.8 --> 0:08:34.8
+to sort of shift it. Yeah, so I kind of, I've been building technology since I was around 16,
+
+0:08:34.8 --> 0:08:42.4
+so last 14 years, like building technology, you know, professionally. And I've always had these like,
+
+0:08:42.4 --> 0:08:51.1
+I have way more than 10 experiences where I've just been crushed by the current fiat rails,
+
+0:08:51.1 --> 0:08:56.4
+where it was like I couldn't get approved for a banking partnership. I couldn't get approved
+
+0:08:56.4 --> 0:09:03.6
+by PayPal because of my age, because of what I was building or who I was building for.
+
+0:09:04.5 --> 0:09:10.0
+And so I've just had all of these experiences of not being able to do something as simple as
+
+0:09:10.0 --> 0:09:12.0
+communicate through.
+
+0:09:11.5 --> 0:09:18.9
+payments. Anytime that you want to pay anybody, there's just this massive hassle of paying
+
+0:09:18.9 --> 0:09:23.0
+anybody. When you start to pay people cross border, which I've done a lot over the last
+
+0:09:23.0 --> 0:09:30.9
+14 years and working with engineers all over the world and never really being, there's
+
+0:09:30.9 --> 0:09:36.3
+great, there's like talent everywhere, opportunity is not. I always look for the best person to
+
+0:09:36.3 --> 0:09:39.3
+to build each individual job.
+
+0:09:39.3 --> 0:09:41.0
+And so over the years,
+
+0:09:41.0 --> 0:09:43.6
+as hiring all over the world,
+
+0:09:43.6 --> 0:09:45.1
+I always had this like issue
+
+0:09:45.1 --> 0:09:49.0
+where I couldn't pay somebody securely, easily.
+
+0:09:49.9 --> 0:09:52.2
+And it was just always this like point of frustration.
+
+0:09:52.2 --> 0:09:53.8
+And when I first learned about Bitcoin,
+
+0:09:53.8 --> 0:09:56.1
+I was just fascinated with its ability
+
+0:09:56.1 --> 0:09:59.4
+to democratize commerce native to a currency.
+
+0:09:59.4 --> 0:10:01.5
+And everything I had been building,
+
+0:10:01.5 --> 0:10:03.5
+like my life mission was like,
+
+0:10:03.5 --> 0:10:05.6
+how can we build for a better world
+
+0:10:05.6 --> 0:10:09.7
+connecting the entire world through Congress. And when I heard about Bitcoin, I was like,
+
+0:10:09.7 --> 0:10:14.8
+it's the first asset that does that. It's the first asset that gives everyone the power
+
+0:10:14.8 --> 0:10:23.1
+to be their own bank, to transact with anyone, any company in the world. And that really, really
+
+0:10:23.1 --> 0:10:29.4
+drew me in and just fascinated me as like a, it's almost like the perfect world currency
+
+0:10:30.1 --> 0:10:34.1
+to empower everyone. It's just, it's a really beautiful thing and it's still like,
+
+0:10:34.1 --> 0:10:35.7
+and wake up every day and I think about it.
+
+0:10:35.7 --> 0:10:37.8
+It's like, you know, we probably all do.
+
+0:10:37.8 --> 0:10:39.6
+Yeah, once you drink the Kool-Aid,
+
+0:10:39.6 --> 0:10:41.4
+you can never go back.
+
+0:10:41.4 --> 0:10:42.3
+Totally get it.
+
+0:10:42.3 --> 0:10:45.0
+It's like, I couldn't build anything else.
+
+0:10:45.0 --> 0:10:45.8
+Yeah.
+
+0:10:45.8 --> 0:10:47.0
+This is what I wanna build.
+
+0:10:47.0 --> 0:10:48.8
+Yeah, I mean, I do the same thing.
+
+0:10:48.8 --> 0:10:52.9
+I'll wake up, you know, my dog sleep in my bed.
+
+0:10:52.9 --> 0:10:55.1
+So I'm woken up constantly throughout the night.
+
+0:10:55.1 --> 0:10:58.5
+And sometimes I find myself just checking the price
+
+0:10:58.5 --> 0:11:00.6
+because I woke up randomly at 3.30 in the morning.
+
+0:11:00.6 --> 0:11:03.9
+And that's a huge contrast from, you know,
+
+0:11:03.9 --> 0:11:08.9
+even a year ago, but yeah.
+
+0:11:08.9 --> 0:11:12.9
+And that's so interesting because that is such a common thing.
+
+0:11:12.9 --> 0:11:18.9
+Like, you know, we've been in the space for a while now and we still like are fascinated by the price.
+
+0:11:18.9 --> 0:11:25.9
+It's like a very interesting thing because we're like, you know, our brains are like, okay, we know us dollars.
+
+0:11:25.9 --> 0:11:29.9
+We understand what that's worth. You don't even think about what is one dollar worth every day, right?
+
+0:11:29.9 --> 0:11:35.7
+right? It's just it just is. And now we're being introduced to this new money that has this new value
+
+0:11:35.7 --> 0:11:41.1
+that changes. And so price is just like this fascinating thing. And in our design in our UX,
+
+0:11:41.1 --> 0:11:47.2
+we've been using that as a mechanism for getting people to like come back and stack more staff.
+
+0:11:47.2 --> 0:11:50.8
+And like if you if you think about e-bades or any of these other cashback companies,
+
+0:11:50.8 --> 0:11:56.4
+they don't have that as a feature. Like they're not checking the price every day of like what,
+
+0:11:56.4 --> 0:12:03.1
+how much cash back you have. They get their cash back every quarter, every 90 days.
+
+0:12:04.3 --> 0:12:09.1
+You just get this big fat check and you're really excited and it's a nice reward. But when you couple,
+
+0:12:10.3 --> 0:12:17.1
+the feel-good experience of like sacking Sats and earning Bitcoin back and you're looking and
+
+0:12:17.1 --> 0:12:21.7
+changing your behavior to shop at all these merchants that are Bitcoin-friendly companies.
+
+0:12:21.7 --> 0:12:29.7
+And then you compound the fact that these Bitcoin-friendly companies are starting to see that they can actually make more money when they are Bitcoin-friendly.
+
+0:12:30.0 --> 0:12:36.2
+Before, it was just a hassle to deal with Bitcoin payments and everything that was involved in that.
+
+0:12:36.6 --> 0:12:48.8
+But with Lali and earning, it actually provides them an immediate incentive to bring in a whole new group of customers that keep sharing Bitcoin with more and more people.
+
+0:12:48.8 --> 0:12:54.6
+And it's just this like never ending compounding effect that starts with earning and then will eventually go into
+
+0:12:55.3 --> 0:13:02.6
+Spending and using with everyday lives and at some point I'm sure we'll stop you know checking the price every day because it will just be the standard
+
+0:13:02.9 --> 0:13:04.9
+Right, it'll just be the way it is sure
+
+0:13:06.1 --> 0:13:10.0
+Right, you know I want to I want to dig in on that a little more as far as your merchants go
+
+0:13:10.6 --> 0:13:17.6
+And how they're incentivized because I'm sure in this whole process where you're trying to build lolly and bring new people on
+
+0:13:17.6 --> 0:13:19.6
+And I mean by people I mean merchants
+
+0:13:20.5 --> 0:13:28.2
+Was there any pushback there like were they excited about Bitcoin or were they mostly just like interested in the traffic?
+
+0:13:28.2 --> 0:13:31.0
+I won't speak. I mean we have we've over
+
+0:13:31.4 --> 0:13:36.0
+950 marches on the platform to this day. So it's grown like crazy
+
+0:13:36.7 --> 0:13:42.8
+There's a ton and I in the early days if I'm being 100% honest
+
+0:13:43.2 --> 0:13:48.2
+I didn't sell the Bitcoin part super hard because it wasn't.
+
+0:13:48.2 --> 0:13:50.8
+I knew that if that was the focus,
+
+0:13:50.8 --> 0:13:55.2
+it would the perception because all these merchants had either,
+
+0:13:55.2 --> 0:14:00.6
+like 99% of them chose not to offer Bitcoin as a payment mechanism.
+
+0:14:00.6 --> 0:14:03.0
+And so if I focus on Bitcoin only,
+
+0:14:03.0 --> 0:14:05.8
+like Bitcoin, like as a payment mechanism,
+
+0:14:05.8 --> 0:14:08.4
+I felt like I would get a negative reaction.
+
+0:14:08.4 --> 0:14:10.4
+I was like, I know that this model works
+
+0:14:10.4 --> 0:14:12.6
+because I know how many people want Bitcoin
+
+0:14:12.6 --> 0:14:17.1
+and I know how big this market is, and I know that over time, the thing that will get them
+
+0:14:17.1 --> 0:14:21.0
+to pay attention to Bitcoin will be the sales.
+
+0:14:21.0 --> 0:14:29.7
+And so my biggest thing that I needed to convey to them is that there is a really big market
+
+0:14:29.7 --> 0:14:34.7
+of people who want Bitcoin more than cash and that we can drive these sales to these
+
+0:14:34.7 --> 0:14:35.7
+sites.
+
+0:14:35.7 --> 0:14:42.1
+And for a company like Walmart, who's one of our best merchants and best partners, they
+
+0:14:42.1 --> 0:14:44.2
+can drive sales away from Amazon.
+
+0:14:44.2 --> 0:14:46.8
+We're attracting this millennial tech savvy,
+
+0:14:47.7 --> 0:14:50.8
+male and female consumer away from Amazon
+
+0:14:50.8 --> 0:14:53.1
+in two Bitcoin friendly companies.
+
+0:14:53.1 --> 0:14:56.2
+So Walmart looked at that as an opportunity.
+
+0:14:56.2 --> 0:14:59.8
+They, at first they didn't really quite care about Bitcoin.
+
+0:14:59.8 --> 0:15:02.5
+Now what's really cool is they actually care about Bitcoin
+
+0:15:02.5 --> 0:15:05.7
+because we've forced them to pay attention to it.
+
+0:15:05.7 --> 0:15:10.7
+And how do you get a multi-hundred billion dollar company
+
+0:15:10.7 --> 0:15:17.8
+dollar company to pay attention to Bitcoin when they're not accepting it as a payment mechanism,
+
+0:15:17.8 --> 0:15:23.3
+you have to give them this incentive. So a lot of people talk about Lolly on the consumer side,
+
+0:15:23.3 --> 0:15:27.1
+and we're bringing all these new people into Bitcoin, and that's really exciting, and that is
+
+0:15:27.1 --> 0:15:32.1
+totally like one of our top, if not top initiative. But the thing that a lot of people don't talk about
+
+0:15:32.1 --> 0:15:39.2
+is the merchant adoption. And how many, I get at least once a week, someone asked, like on the
+
+0:15:39.2 --> 0:15:41.3
+on the merchant side asking me about Bitcoin
+
+0:15:41.3 --> 0:15:45.8
+and I send them digital gold, I send them the Bitcoin standard,
+
+0:15:45.8 --> 0:15:50.5
+and I engage them because they started to see our sales go up
+
+0:15:50.5 --> 0:15:51.8
+and they started to see all these new users
+
+0:15:51.8 --> 0:15:53.6
+in this incremental revenue and they're like,
+
+0:15:53.6 --> 0:15:55.3
+okay, I need to understand this
+
+0:15:55.3 --> 0:15:57.9
+because my job depends on me understanding this
+
+0:15:57.9 --> 0:15:58.9
+for the future.
+
+0:15:58.9 --> 0:16:02.4
+That's how I think you create real change.
+
+0:16:02.4 --> 0:16:07.2
+Right, that's crazy that Walmart is eyeballing Bitcoin
+
+0:16:07.2 --> 0:16:08.6
+a little more and why wouldn't they?
+
+0:16:08.6 --> 0:16:10.6
+I mean, if there's some sort of thing.
+
+0:16:10.6 --> 0:16:11.6
+Exactly.
+
+0:16:11.6 --> 0:16:12.4
+Why not?
+
+0:16:12.4 --> 0:16:14.4
+So now they're starting to think about,
+
+0:16:14.4 --> 0:16:18.0
+OK, so here's the coolest part in the big picture.
+
+0:16:18.0 --> 0:16:19.0
+So if we zoom out a little bit, we
+
+0:16:19.0 --> 0:16:25.1
+see that Walmart pays $5 billion in credit card fees every year.
+
+0:16:25.1 --> 0:16:26.7
+So they have to be thinking about that's
+
+0:16:26.7 --> 0:16:30.0
+one of their biggest fixed costs that to this day,
+
+0:16:30.0 --> 0:16:31.9
+they never thought that there was a way around.
+
+0:16:31.9 --> 0:16:33.6
+And now we're starting to say, well,
+
+0:16:33.6 --> 0:16:38.6
+what if you could decrease that by using a digital currency
+
+0:16:38.6 --> 0:16:41.2
+as a medium of exchange.
+
+0:16:41.2 --> 0:16:44.0
+That gets them really excited because they look at even
+
+0:16:44.0 --> 0:16:47.2
+more savings and cost advantages over the next five
+
+0:16:47.2 --> 0:16:48.0
+to 10 years.
+
+0:16:48.0 --> 0:16:50.9
+When all these other merchants see that Walmart's doing it,
+
+0:16:50.9 --> 0:16:54.0
+that Oberstach's doing it, that price line,
+
+0:16:54.0 --> 0:16:59.0
+and all of our other partners are using Lolly,
+
+0:16:59.0 --> 0:17:01.3
+then more and more come on board.
+
+0:17:01.3 --> 0:17:04.2
+Five, we started with 500 merchants to launch.
+
+0:17:04.2 --> 0:17:06.9
+I thought it was a good number to really get the community
+
+0:17:06.9 --> 0:17:09.3
+excited that we worked really hard to get.
+
+0:17:09.3 --> 0:17:16.0
+And then since then, we've had another 450 merchants join us.
+
+0:17:16.0 --> 0:17:19.6
+So there's just been a lot of excitement, I think,
+
+0:17:19.6 --> 0:17:23.6
+around just this idea of giving people Bitcoin back
+
+0:17:23.6 --> 0:17:24.7
+as a reward.
+
+0:17:24.7 --> 0:17:25.8
+Wow.
+
+0:17:25.8 --> 0:17:26.5
+That's crazy.
+
+0:17:26.5 --> 0:17:29.9
+I mean, outside of just getting new people,
+
+0:17:29.9 --> 0:17:31.6
+and that's sort of what I want to lead into next,
+
+0:17:31.6 --> 0:17:35.5
+is your new users and people just getting into Bitcoin.
+
+0:17:35.5 --> 0:17:42.3
+But having big merchants turning their ear on this now is huge.
+
+0:17:42.7 --> 0:17:49.6
+How far away, I mean, 900 partners on Mali is an astronomical number.
+
+0:17:49.7 --> 0:17:53.4
+That's, I mean, for where we are right now in the Bitcoin timeline, which is just
+
+0:17:53.4 --> 0:17:56.0
+a blip on the radar, that's crazy.
+
+0:17:56.0 --> 0:17:57.4
+So congratulations to you.
+
+0:17:57.6 --> 0:17:58.6
+That is awesome.
+
+0:17:58.7 --> 0:17:59.2
+Thank you.
+
+0:17:59.2 --> 0:18:03.7
+It's been a lot of hard work, but I mean, I honestly, I don't take, I don't take all
+
+0:18:03.7 --> 0:18:04.1
+the credit.
+
+0:18:04.1 --> 0:18:07.1
+It's like, if you, you know, if you follow us on Twitter,
+
+0:18:07.1 --> 0:18:10.2
+you know, our community, they get so excited
+
+0:18:10.2 --> 0:18:11.4
+about these new partners.
+
+0:18:11.4 --> 0:18:14.3
+And, you know, we do this little game where it's like,
+
+0:18:14.3 --> 0:18:15.5
+you know, who do you wanna see next?
+
+0:18:15.5 --> 0:18:16.9
+So like where, you know, where do you want,
+
+0:18:16.9 --> 0:18:18.7
+like who do you want us to talk with?
+
+0:18:18.7 --> 0:18:21.0
+And we've been doing that for nine months.
+
+0:18:21.0 --> 0:18:23.4
+And every, you know, every time we're like logging
+
+0:18:23.4 --> 0:18:26.1
+all of these demands for all these merchants.
+
+0:18:26.1 --> 0:18:27.8
+And every time I pitch these new merchants
+
+0:18:27.8 --> 0:18:29.3
+that are consumers.
+
+0:18:29.5 --> 0:18:34.5
+our users have requested, I send that to our merchants
+
+0:18:34.8 --> 0:18:37.5
+and our merchants see that this excitement
+
+0:18:37.5 --> 0:18:39.1
+and they're like, wait a second,
+
+0:18:39.1 --> 0:18:40.9
+people are gonna be talking about this organically
+
+0:18:40.9 --> 0:18:42.6
+and people are gonna be shopping at our site
+
+0:18:42.6 --> 0:18:44.1
+that normally wouldn't.
+
+0:18:44.1 --> 0:18:46.3
+And so, our users are unbelievable
+
+0:18:46.3 --> 0:18:49.2
+and really have just been incredible for us
+
+0:18:49.2 --> 0:18:53.0
+to use that voice and the Bitcoin community
+
+0:18:53.0 --> 0:18:54.9
+to bring on new merchants.
+
+0:18:54.9 --> 0:18:57.5
+And I think to this day, correct me if I'm wrong,
+
+0:18:57.5 --> 0:19:00.8
+but I think we have more merchant adoption than any other Bitcoin company,
+
+0:19:02.0 --> 0:19:07.4
+the Fortune 10,000, Fortune 5,000 merchants that are actually partnered,
+
+0:19:07.5 --> 0:19:10.6
+we're actually partnered with and we're working with to, you know,
+
+0:19:11.4 --> 0:19:12.9
+that are Bitcoin friendly companies.
+
+0:19:13.5 --> 0:19:15.2
+And when you say Bitcoin friendly,
+
+0:19:15.4 --> 0:19:20.7
+are these companies able to accept Bitcoin natively, like on their websites?
+
+0:19:20.7 --> 0:19:22.6
+Or is it mostly just partnering like through Lolly?
+
+0:19:23.0 --> 0:19:24.2
+Just through Lolly right now.
+
+0:19:24.2 --> 0:19:27.7
+But I think that payments will come in time and we can't force it.
+
+0:19:28.5 --> 0:19:31.8
+We clearly, you know, I think we have a really good shot of like when we're
+
+0:19:31.8 --> 0:19:35.9
+generating significant revenue for these merchants.
+
+0:19:36.3 --> 0:19:39.2
+I think we have a really good shot to bring them payments.
+
+0:19:39.2 --> 0:19:44.7
+I do think that, you know, Bitcoin has to, especially on, especially on like
+
+0:19:44.7 --> 0:19:49.4
+second layer solutions, Bitcoin has to advance a little bit.
+
+0:19:49.4 --> 0:19:53.8
+I love what Lightning Labs is doing on, you know, second, as a second layer solution.
+
+0:19:54.2 --> 0:19:59.7
+I think that's looking like a really good tool for merchants to start accepting Bitcoin
+
+0:20:00.5 --> 0:20:05.7
+and reducing the fees in which they accept it. And I think things like BACs are going to do an
+
+0:20:05.7 --> 0:20:09.8
+incredible job of letting people accept it and then exchange it for accounting purposes
+
+0:20:10.5 --> 0:20:17.9
+to whatever their preferred currency is at that time. Right now, I think that we have to also think
+
+0:20:17.9 --> 0:20:22.7
+about the consumer. Most consumers, even the hardcore Bitcoiners, a lot of people don't want
+
+0:20:22.7 --> 0:20:26.5
+to spend Bitcoin because it's so volatile because we're looking at the price.
+
+0:20:26.5 --> 0:20:35.2
+So I don't think that the world is ready right now to use Bitcoin as a meme of exchange.
+
+0:20:35.2 --> 0:20:39.5
+I think we have several more years to go of using Bitcoin as a store of value.
+
+0:20:39.5 --> 0:20:44.4
+And that's why earning is so exciting because people can just treat it as a store of value.
+
+0:20:44.4 --> 0:20:50.3
+We don't get hit with crazy fees because we're doing like batch purchasing of Bitcoin.
+
+0:20:50.3 --> 0:20:54.0
+So our business model isn't reliant on scaling Bitcoin.
+
+0:20:54.0 --> 0:20:55.9
+Bitcoin just can be Bitcoin.
+
+0:20:55.9 --> 0:20:59.0
+And we don't need to use any other side,
+
+0:20:59.0 --> 0:21:02.2
+we don't have to use any other altcoins.
+
+0:21:02.2 --> 0:21:04.1
+We don't have to use anything.
+
+0:21:04.1 --> 0:21:07.8
+We don't have to force the Bitcoin to fork or anything.
+
+0:21:07.8 --> 0:21:09.6
+We can just use Bitcoin.
+
+0:21:09.6 --> 0:21:11.2
+And it's been great.
+
+0:21:11.2 --> 0:21:16.0
+Like Bitcoin has gone up from 3,600 when we first launched
+
+0:21:16.0 --> 0:21:18.3
+to around 10,000 today.
+
+0:21:18.3 --> 0:21:25.1
+So our users have effectively seen about a 2.5 to 3x increase in the value of this store of value.
+
+0:21:25.4 --> 0:21:29.6
+And every time that they see this thing that they're earning go up,
+
+0:21:29.9 --> 0:21:35.8
+they get more and more interested in the possibilities of what Lolly is and what Bitcoin is
+
+0:21:36.4 --> 0:21:38.3
+and why they should be paying attention to it.
+
+0:21:38.8 --> 0:21:41.8
+So, I mean, obviously, Bitcoiners love this.
+
+0:21:41.8 --> 0:21:43.0
+They love earning Bitcoin.
+
+0:21:43.0 --> 0:21:45.0
+That's easy selling point right there.
+
+0:21:45.0 --> 0:21:48.5
+What have the numbers been like with new Bitcoin adopters?
+
+0:21:48.5 --> 0:21:50.0
+If you have any to share?
+
+0:21:50.0 --> 0:21:53.6
+Yeah, so it's like we get, you know, support channels,
+
+0:21:53.6 --> 0:21:56.1
+we get asked all the time about like, you know,
+
+0:21:56.1 --> 0:21:58.1
+one of the best resources, where, you know,
+
+0:21:58.1 --> 0:22:00.1
+where should we go to learn about it?
+
+0:22:00.1 --> 0:22:03.0
+And one of the most exciting things about today,
+
+0:22:03.0 --> 0:22:08.0
+we are announcing a new partner in that we're really excited
+
+0:22:08.0 --> 0:22:10.0
+about, we've been working really hard to bring on the right
+
+0:22:10.0 --> 0:22:12.8
+partner, we've talked to a lot of different partners about it.
+
+0:22:12.8 --> 0:22:17.0
+and we're really excited to announce that we just partnered with Udemy.
+
+0:22:17.0 --> 0:22:24.3
+Udemy is one of the biggest resources for quality education.
+
+0:22:24.3 --> 0:22:30.0
+A lot of people don't know this, but they have some incredible educators on the platform,
+
+0:22:30.0 --> 0:22:36.4
+and we're about to do a blog post today that highlights all of these incredible educators
+
+0:22:36.4 --> 0:22:40.6
+that are teaching about Bitcoin on every skill level.
+
+0:22:40.6 --> 0:22:46.9
+So if you're an expert, you've got you've got expert resources on getting deeper into learning about the power of Bitcoin
+
+0:22:46.9 --> 0:22:51.6
+If you're an absolute novice and just wanted to learn about Bitcoin 101 and want to just get started
+
+0:22:51.6 --> 0:22:53.6
+You can take very low-cost
+
+0:22:53.8 --> 0:22:58.4
+Classes and the same way reason you know the same way that we believe in the democratization of commerce
+
+0:22:58.5 --> 0:23:02.5
+You know that stems from the democratization of information that the internet brought us
+
+0:23:02.8 --> 0:23:09.9
+So, I think Udemy is one of the greatest companies on the internet, and I'm so excited to partner
+
+0:23:09.9 --> 0:23:11.0
+with them.
+
+0:23:11.0 --> 0:23:15.2
+And I hope that we've already been sending a lot of traffic their way just for the resources
+
+0:23:15.2 --> 0:23:16.2
+that they have.
+
+0:23:16.2 --> 0:23:21.5
+And now I'm really excited because when someone goes and gets like a $5 course, they can earn
+
+0:23:21.5 --> 0:23:25.4
+like a dollar back in Bitcoin when they go buy these courses.
+
+0:23:25.4 --> 0:23:29.4
+So it's sort of this compounding effect of teaching people about Bitcoin and then having
+
+0:23:29.4 --> 0:23:34.7
+them earn and be incentivized to learn more as they're learning.
+
+0:23:34.7 --> 0:23:40.4
+Wow, congratulations. Thank you. Thank you. And we're excited for them too. I think they're
+
+0:23:40.4 --> 0:23:45.9
+excited. We're excited to be a great partnership. That's great. And they don't just do Bitcoin
+
+0:23:45.9 --> 0:23:51.7
+stuff, right? I mean, they do other courses, correct? They do everything. So yeah, there's
+
+0:23:51.7 --> 0:23:58.2
+a class for everything. So I mean, you can learn how to cook ribs. And you can also learn
+
+0:23:58.2 --> 0:24:08.6
+how to go stack some more SAD. Learn about forks. You learn about Bitcoin core, the history.
+
+0:24:08.6 --> 0:24:14.2
+There's so many courses on there that are just absolutely incredible. Our team has taken
+
+0:24:14.2 --> 0:24:23.0
+a bunch. We send a lot of our new hires that are experienced in their particular line of
+
+0:24:23.0 --> 0:24:27.2
+work but are not maybe experienced in Bitcoin. We send them classes. We're about to share
+
+0:24:27.2 --> 0:24:31.1
+a lot of the classes that we're really excited about in this blog post.
+
+0:24:31.1 --> 0:24:32.1
+That's really cool.
+
+0:24:32.1 --> 0:24:35.6
+I did a little research on it and it seems sort of like a Linda.com.
+
+0:24:35.6 --> 0:24:37.6
+Are you familiar with Linda.com?
+
+0:24:37.6 --> 0:24:39.6
+Yeah, exactly.
+
+0:24:39.6 --> 0:24:40.6
+Yeah.
+
+0:24:40.6 --> 0:24:41.6
+So that's super cool.
+
+0:24:41.6 --> 0:24:48.3
+I mean, personally, since I got into this space, obviously we checked the price and
+
+0:24:48.3 --> 0:24:49.3
+you know, there's that.
+
+0:24:49.3 --> 0:24:54.2
+But like, I've always been on the side of like, we need to get more people adopting this.
+
+0:24:54.2 --> 0:24:56.5
+We need to like, we need to spread awareness.
+
+0:24:56.5 --> 0:25:00.2
+And I think what you're doing is really, really cool.
+
+0:25:00.2 --> 0:25:04.3
+And I mean, just like I was telling my fiancee at like
+
+0:25:04.3 --> 0:25:07.2
+at last week, I was like, hey, don't use Amazon
+
+0:25:07.2 --> 0:25:08.4
+to buy your next thing.
+
+0:25:08.4 --> 0:25:10.6
+You should like sign up for Lolly and see if it's on
+
+0:25:10.6 --> 0:25:12.3
+Lolly's site and then do it that way.
+
+0:25:12.3 --> 0:25:14.1
+And you can start earning Bitcoin.
+
+0:25:14.1 --> 0:25:16.7
+And she was like, I've been trying to sell it on her
+
+0:25:16.7 --> 0:25:18.6
+for like a year now.
+
+0:25:18.6 --> 0:25:20.7
+And just in like the past month or so,
+
+0:25:20.7 --> 0:25:23.3
+she's finally like started to get into it.
+
+0:25:23.3 --> 0:25:25.8
+And the Lolly thing was one of the big things that she was
+
+0:25:25.8 --> 0:25:29.0
+like, oh, this is kind of cool because I can get what I was already going to get.
+
+0:25:29.0 --> 0:25:30.8
+And then now I have a Bitcoin wallet.
+
+0:25:30.8 --> 0:25:31.6
+Exactly.
+
+0:25:31.6 --> 0:25:36.5
+I mean, that we've heard that so many times.
+
+0:25:36.5 --> 0:25:41.0
+And it's just so exciting to see the new people coming into the ecosystem that would
+
+0:25:41.0 --> 0:25:43.1
+have never have gotten into it.
+
+0:25:43.1 --> 0:25:50.1
+And you heard me from wrong, but she probably would not have gone on the Coinbase or the
+
+0:25:50.1 --> 0:25:55.7
+exchange and took her harder money and bought a meaningful amount of Bitcoin because you
+
+0:25:55.7 --> 0:26:01.8
+would have been basically giving her financial advice. And so this is like a really easy way
+
+0:26:01.8 --> 0:26:08.2
+just to share Bitcoin with everybody, to make it really easy, to make it passive, and to do like
+
+0:26:08.2 --> 0:26:11.7
+dollar cost average investing with how realizing you're investing.
+
+0:26:12.2 --> 0:26:16.2
+Right. And it's not intimidating because signing up for an exchange and going through the whole
+
+0:26:16.2 --> 0:26:21.8
+ID process and KYC everything, it can be really intimidating for someone who knows nothing about it.
+
+0:26:21.8 --> 0:26:22.8
+Exactly.
+
+0:26:22.8 --> 0:26:23.8
+Kudos to you.
+
+0:26:23.8 --> 0:26:26.0
+I think it's super cool.
+
+0:26:26.0 --> 0:26:31.0
+I did have a question from a Bitcoiners view.
+
+0:26:31.0 --> 0:26:36.2
+Can you kind of explain how the lolly wallet works within the extension on the browser?
+
+0:26:36.2 --> 0:26:37.2
+Yeah.
+
+0:26:37.2 --> 0:26:44.0
+So, for some of our merchants like Udemy, you go to lolly.com and we have our complete list
+
+0:26:44.0 --> 0:26:45.0
+of merchants.
+
+0:26:45.0 --> 0:26:50.0
+Some merchants don't want to be featured on the browser extension.
+
+0:26:50.0 --> 0:26:52.2
+There's two main chomp experiences.
+
+0:26:52.2 --> 0:26:54.5
+You go to lollie.com, the best shopping experience
+
+0:26:54.5 --> 0:26:56.6
+is actually downloading the extension.
+
+0:26:56.6 --> 0:27:00.2
+And for 99.5% of our merchants,
+
+0:27:00.2 --> 0:27:04.3
+you'll see the lollie notification pop up.
+
+0:27:04.3 --> 0:27:08.0
+And it'll say, hey, do you want to stack that?
+
+0:27:08.0 --> 0:27:10.3
+Earn like 7% back on this purchase.
+
+0:27:10.3 --> 0:27:11.8
+And you're like, yeah, I would love to.
+
+0:27:11.8 --> 0:27:13.0
+You activate it.
+
+0:27:13.0 --> 0:27:15.1
+And what we were doing in the background
+
+0:27:15.1 --> 0:27:17.9
+is we're communicating with Udemy, with Walmart,
+
+0:27:17.9 --> 0:27:28.3
+with Priceline and we're saying, hey, this user 1, 2, 3, 4, 5 is about to purchase.
+
+0:27:28.3 --> 0:27:33.8
+You make the purchase and then the merchant pays us and then we send the Bitcoin to your
+
+0:27:33.8 --> 0:27:35.3
+lolly wallet.
+
+0:27:35.3 --> 0:27:41.4
+The other experience where to earn the maximum out of its back is actually going to lolly.com
+
+0:27:41.4 --> 0:27:46.1
+and searching for merchants like Udemy or Hotels.com or Booking.com.
+
+0:27:46.1 --> 0:27:49.2
+when you click through and press shop,
+
+0:27:49.2 --> 0:27:51.2
+that's when you can go to the merchant site
+
+0:27:51.2 --> 0:27:52.6
+and it's activated there.
+
+0:27:52.5 --> 0:27:56.1
+So it takes 30 seconds to download the extension.
+
+0:27:56.1 --> 0:27:58.3
+It's super easy, safe.
+
+0:27:58.3 --> 0:28:00.5
+We don't collect your information.
+
+0:28:00.5 --> 0:28:01.3
+We're not.
+
+0:28:01.3 --> 0:28:04.7
+The only thing that we care about is when you're on a merchant site
+
+0:28:04.7 --> 0:28:06.0
+that we are partnered with.
+
+0:28:06.0 --> 0:28:08.3
+And that's the only thing that we want to know.
+
+0:28:08.3 --> 0:28:10.7
+It's only the only thing that we care about.
+
+0:28:10.7 --> 0:28:13.7
+We have to be able to communicate with a merchant and that's it.
+
+0:28:13.7 --> 0:28:14.3
+Awesome.
+
+0:28:14.3 --> 0:28:16.5
+And how does the withdrawal process work?
+
+0:28:16.5 --> 0:28:19.8
+Like if somebody wanted to cash out their Bitcoin from their lolly wallet,
+
+0:28:19.8 --> 0:28:23.8
+Like, is there an option to cash out directly with you guys or do you need to send it to
+
+0:28:23.8 --> 0:28:25.6
+like another exchange?
+
+0:28:25.6 --> 0:28:33.3
+So, yeah, after you hit $15 minimum, you can transfer the Bitcoin to any Bitcoin address.
+
+0:28:33.3 --> 0:28:34.7
+And it's really up to you.
+
+0:28:34.7 --> 0:28:36.5
+It's like, you know, your Bitcoin is your Bitcoin.
+
+0:28:36.5 --> 0:28:41.4
+The $15 threshold is really just to prevent fraud on our end.
+
+0:28:41.4 --> 0:28:47.4
+You know, we are still a company that, you know, has to look out for ourselves.
+
+0:28:47.4 --> 0:28:52.6
+And so we do have a $15 minimum, but most people hit that within two purchases, as you probably
+
+0:28:52.6 --> 0:28:53.6
+seen.
+
+0:28:53.6 --> 0:28:58.9
+Yeah, I've heard that the biggest seller is travel.
+
+0:28:58.9 --> 0:28:59.9
+Is that correct?
+
+0:28:59.9 --> 0:29:01.4
+It is correct.
+
+0:29:01.4 --> 0:29:05.1
+Yeah, travel has been a really great category for us.
+
+0:29:05.1 --> 0:29:11.2
+I think one thing that's nice is like you can earn quite a bit back because travel is a
+
+0:29:11.2 --> 0:29:12.9
+big purchase.
+
+0:29:12.9 --> 0:29:14.7
+And people are using it for work.
+
+0:29:14.7 --> 0:29:23.5
+travel for holidays. It's just a very active experience. And then grocery is big now. We
+
+0:29:23.5 --> 0:29:28.2
+just landed Safeway. And that's been an incredible partner. I think we announced them last week.
+
+0:29:30.2 --> 0:29:35.9
+We're going to be launching a lot more in that space. So food delivery has been great with caviar.
+
+0:29:36.7 --> 0:29:40.2
+We just landed a new merchant there that we're excited to announce in a couple of weeks.
+
+0:29:40.2 --> 0:29:48.2
+And yeah, there's a lot of momentum going in the like a central space like overstocks really good Walmart's great
+
+0:29:49.0 --> 0:29:51.7
+Yeah, a lot of great partners very cool, man
+
+0:29:52.7 --> 0:29:54.2
+That's all I really have on lollie
+
+0:29:54.2 --> 0:29:58.9
+So I just kind of wanted to jump back to you said you used to build a lot of technology
+
+0:29:58.9 --> 0:30:02.1
+And I think used to build games right I did yeah
+
+0:30:03.0 --> 0:30:07.1
+I guess you've listened to a few podcasts and then your research
+
+0:30:10.2 --> 0:30:16.2
+research. It's part of the part of what we have to do around here. So yeah, I used to build video
+
+0:30:16.2 --> 0:30:21.5
+games. I mean, you know, very simple ones like 2D ones, like sprites, if you remember like those
+
+0:30:21.5 --> 0:30:27.5
+sort of how you built like characters. I think I got a computer when I was like,
+
+0:30:28.3 --> 0:30:34.5
+I didn't, my family got a computer when I was like 12. And I just, I went from like making art
+
+0:30:34.5 --> 0:30:39.5
+and building things with wood, with connects,
+
+0:30:40.2 --> 0:30:44.0
+legas and making art to having a computer
+
+0:30:44.0 --> 0:30:46.2
+and realizing all these cool things I could do
+
+0:30:46.2 --> 0:30:48.7
+in the physical space, I could do in a digital space.
+
+0:30:48.7 --> 0:30:53.7
+And games were just this incredible outlet for me
+
+0:30:53.7 --> 0:30:57.2
+to take that creativity and put it into technology.
+
+0:30:57.2 --> 0:31:00.7
+And I think that having that being my first interaction
+
+0:31:00.7 --> 0:31:03.6
+with building in a digital space shaped the way
+
+0:31:03.6 --> 0:31:05.6
+that I look at technology as a whole.
+
+0:31:05.6 --> 0:31:07.3
+Like I look at Bitcoin as art.
+
+0:31:07.3 --> 0:31:09.5
+It just is unbelievably beautiful.
+
+0:31:09.5 --> 0:31:13.8
+And it just like everything about it just is like,
+
+0:31:13.8 --> 0:31:16.3
+it's just incredible.
+
+0:31:16.3 --> 0:31:18.7
+Like when I first found,
+
+0:31:18.7 --> 0:31:20.2
+or when I first like, you know,
+
+0:31:20.2 --> 0:31:21.8
+experience the internet, even, you know,
+
+0:31:21.8 --> 0:31:24.1
+albeit dial up, it was amazing.
+
+0:31:24.1 --> 0:31:26.3
+I could connect with anyone in the world
+
+0:31:26.3 --> 0:31:28.4
+and it just opened up the world.
+
+0:31:28.4 --> 0:31:30.1
+I was like, we're not, you know,
+
+0:31:30.1 --> 0:31:32.4
+broken down by borders anymore.
+
+0:31:32.4 --> 0:31:33.9
+We're not disconnected.
+
+0:31:33.9 --> 0:31:36.2
+Like every person can communicate,
+
+0:31:36.2 --> 0:31:38.6
+almost every person that has internet can communicate
+
+0:31:39.6 --> 0:31:42.1
+just with like a text message
+
+0:31:42.1 --> 0:31:44.2
+or like, I'm talking to you right now.
+
+0:31:44.2 --> 0:31:45.1
+It's nuts.
+
+0:31:45.1 --> 0:31:46.5
+It's totally nuts.
+
+0:31:46.5 --> 0:31:48.3
+You know, as being a dial up,
+
+0:31:48.3 --> 0:31:51.3
+I just had this conversation recently with a buddy
+
+0:31:51.3 --> 0:31:54.3
+where it was like, that was such a big moment
+
+0:31:54.3 --> 0:31:55.9
+with like messenger.
+
+0:31:55.9 --> 0:32:00.3
+And just, his thing was going through the marvel
+
+0:32:00.3 --> 0:32:01.7
+like character bios.
+
+0:32:01.7 --> 0:32:04.8
+in like it would just barely load, you know, per character.
+
+0:32:04.9 --> 0:32:07.1
+And you could go through A to Z and just click next.
+
+0:32:07.5 --> 0:32:13.3
+But yeah, I don't know about you, but it seems like everybody kind of in our age
+
+0:32:13.3 --> 0:32:17.9
+range, their parents would set like a cap on the time they could get on dial up.
+
+0:32:18.1 --> 0:32:19.8
+Cause it was like, what if somebody calls?
+
+0:32:20.1 --> 0:32:21.8
+It was always like, what if somebody calls?
+
+0:32:23.9 --> 0:32:24.5
+Exactly.
+
+0:32:25.7 --> 0:32:26.5
+You never know.
+
+0:32:26.6 --> 0:32:27.3
+You never know.
+
+0:32:27.5 --> 0:32:28.0
+Yeah.
+
+0:32:28.0 --> 0:32:29.0
+That was a crazy time.
+
+0:32:29.3 --> 0:32:29.8
+Yeah, man.
+
+0:32:29.8 --> 0:32:38.4
+I remember playing Quake multiplayer and oh my God. Yeah. Holy crap. This is so awesome.
+
+0:32:38.4 --> 0:32:42.6
+I'm never. Yeah. Oh dude. Doom was the best.
+
+0:32:43.4 --> 0:32:50.2
+Yeah, it was insane like it when I came out it just like blew my mind and that like I wanted to create all these like
+
+0:32:50.4 --> 0:32:57.7
+RPGs and like all the I just wanted to create like worlds and it was it was just so far and like I love I mean
+
+0:32:57.9 --> 0:33:00.3
+Clearly it's amazing what what exists today?
+
+0:33:01.2 --> 0:33:02.1
+with
+
+0:33:02.1 --> 0:33:04.1
+with you know how
+
+0:33:04.1 --> 0:33:06.1
+far video games have come
+
+0:33:06.1 --> 0:33:08.1
+but I do sort of miss the
+
+0:33:08.1 --> 0:33:16.9
+the ability for anyone to go make games and for it to not feel like the disparity between the games I was making and the games I was playing
+
+0:33:16.9 --> 0:33:29.5
+didn't seem so drastic. And I remember like my first thing that I learned, which is kind of like early, if you know, scratch that computer language for kids,
+
+0:33:29.5 --> 0:33:32.7
+It was this program called Game Maker.
+
+0:33:32.7 --> 0:33:35.9
+And I kind of, I remember like teaching myself
+
+0:33:35.9 --> 0:33:38.3
+how to code with Game Maker,
+
+0:33:38.3 --> 0:33:40.7
+but not realizing I was coding.
+
+0:33:40.7 --> 0:33:43.4
+And like, I didn't have any formal lessons.
+
+0:33:43.4 --> 0:33:45.4
+It was just like, here, this is what you need to do
+
+0:33:45.4 --> 0:33:46.3
+to make a game.
+
+0:33:46.3 --> 0:33:49.1
+And this is what, like, this is how you teach this computer
+
+0:33:49.1 --> 0:33:53.2
+to like, you know, go do the things like make this character,
+
+0:33:53.2 --> 0:33:57.3
+turn left, go four spaces, do, you know, shoot this thing.
+
+0:33:57.3 --> 0:34:02.0
+Like, it was just so fun and intuitive and easy,
+
+0:34:02.0 --> 0:34:04.6
+and you could make these games that your friends could play,
+
+0:34:04.6 --> 0:34:06.8
+and you could tell these stories through technology
+
+0:34:06.8 --> 0:34:09.3
+that just was such a cool medium.
+
+0:34:09.3 --> 0:34:11.9
+And I'm really excited.
+
+0:34:11.9 --> 0:34:16.6
+I love what Minecraft has done for open source gaming
+
+0:34:16.6 --> 0:34:19.0
+and giving everyone the ability to create these worlds
+
+0:34:19.0 --> 0:34:20.8
+and to teach people about servers.
+
+0:34:20.8 --> 0:34:23.9
+And it's the next best thing.
+
+0:34:23.9 --> 0:34:28.3
+But I'm really excited for whatever comes next of people
+
+0:34:28.3 --> 0:34:30.0
+being able to just design their own games
+
+0:34:30.0 --> 0:34:31.6
+and create their own world.
+
+0:34:31.6 --> 0:34:35.8
+I think that's something that we haven't quite figured out yet.
+
+0:34:35.8 --> 0:34:40.0
+And I haven't really seen a pervasive technology that
+
+0:34:40.0 --> 0:34:43.3
+exists that lets people just make their own worlds.
+
+0:34:43.3 --> 0:34:48.0
+Yeah, there's a little bit going on with augmented reality.
+
+0:34:48.0 --> 0:34:50.7
+Sort of like Pokemon Go.
+
+0:34:50.7 --> 0:34:51.8
+You mentioned Minecraft.
+
+0:34:51.8 --> 0:34:53.8
+I don't know if you saw Apple's presentation
+
+0:34:53.8 --> 0:34:56.2
+with their augmented reality platform,
+
+0:34:56.2 --> 0:34:57.2
+but that was pretty cool.
+
+0:34:57.2 --> 0:34:58.1
+No, I didn't.
+
+0:34:58.1 --> 0:34:59.7
+What it was.
+
+0:34:59.7 --> 0:35:03.3
+They were in Minecraft as a person,
+
+0:35:03.3 --> 0:35:05.4
+and you could actually interact with the world
+
+0:35:05.4 --> 0:35:08.3
+via their augmented reality platform.
+
+0:35:08.3 --> 0:35:09.2
+Oh, cool.
+
+0:35:09.2 --> 0:35:10.7
+Yeah, it was pretty cool.
+
+0:35:10.7 --> 0:35:12.1
+It was a little clunky.
+
+0:35:12.1 --> 0:35:14.8
+It was at one of their summits or whatever they do.
+
+0:35:14.8 --> 0:35:17.2
+But yeah, I've seen some cool stuff
+
+0:35:17.2 --> 0:35:19.0
+with augmented reality.
+
+0:35:19.0 --> 0:35:20.8
+But I'm old school, man.
+
+0:35:20.8 --> 0:35:27.1
+still fire up PS2 and play Grand Theft Auto 3 and you know I remember the
+
+0:35:27.1 --> 0:35:31.8
+Christmas that came out and I probably didn't sleep for like seven days. Oh yeah
+
+0:35:31.8 --> 0:35:36.1
+I mean that's like one of those things they just created a world and you could
+
+0:35:36.1 --> 0:35:41.2
+just have almost free reign and do whatever you wanted in that world. It was
+
+0:35:41.2 --> 0:35:46.8
+really cool. How does there's any connection between you know like we want
+
+0:35:46.8 --> 0:35:50.6
+live in these sort of like permissionless systems that let like everybody communicate
+
+0:35:51.6 --> 0:35:58.9
+with just freely. And then also the overlap with gaming and people just wanting to like build
+
+0:35:58.9 --> 0:36:05.6
+and create and interact in these like almost like worlds that have less rules than the one we listen.
+
+0:36:06.5 --> 0:36:12.4
+I wonder if it's sort of like a human, a natural human evolution of like that's our outlet.
+
+0:36:12.4 --> 0:36:20.4
+Yeah, it's pretty strange. I immediately think of, I don't know if you've seen that movie Minority Report.
+
+0:36:20.4 --> 0:36:28.4
+Are you seeing that? Yeah, and he walks through that gaming hallway and all those people are living in a different world.
+
+0:36:28.4 --> 0:36:33.4
+I feel like that's in 50 years, people just aren't going to leave their homes.
+
+0:36:33.4 --> 0:36:37.2
+We're probably not too far from that.
+
+0:36:37.2 --> 0:36:44.5
+And I hope that things come out that will encourage, I guess my augmented reality is
+
+0:36:44.5 --> 0:36:51.6
+it encourages us to be a part of the real world while also enhancing that world and helping
+
+0:36:51.6 --> 0:36:57.7
+us with education and giving us this ability to dream bigger by taking this space.
+
+0:36:57.7 --> 0:37:02.8
+If we want to go travel to space, teaching us about inside of the body, inside of the
+
+0:37:02.8 --> 0:37:08.4
+oceans taking us to places that we couldn't go or couldn't afford to go.
+
+0:37:08.4 --> 0:37:15.4
+Like there's all these incredible things that I think games will eventually look like education
+
+0:37:16.2 --> 0:37:20.2
+and how that will evolve. Like we're going to be learning and not even realizing it.
+
+0:37:21.0 --> 0:37:26.2
+Right. I'm waiting on Google to launch their Google Moon platform where they send a bunch
+
+0:37:26.2 --> 0:37:30.1
+of rovers to the moon and just map it out with their Google Earth technology.
+
+0:37:30.1 --> 0:37:32.1
+And then he can just log in like.
+
+0:37:32.5 --> 0:37:39.8
+Tour the moon on your computer. That would be amazing. That would be incredible. I love that sign me up. That's a copy
+
+0:37:39.8 --> 0:37:41.8
+That's copy written right now
+
+0:37:46.8 --> 0:37:49.4
+Yeah, and you know all this all this technology
+
+0:37:50.0 --> 0:37:56.3
+It always kind of circles back to having a digital currency that's native within these technologies
+
+0:37:56.3 --> 0:38:01.9
+And I think exactly it coin comes back to it where you're like hey people aren't leaving their homes
+
+0:38:01.9 --> 0:38:06.3
+I mean FinTech and digital currency is the natural progression.
+
+0:38:06.3 --> 0:38:09.4
+So I mean, it's happening.
+
+0:38:09.4 --> 0:38:12.2
+It's just, you know, when moon, we're waiting.
+
+0:38:12.2 --> 0:38:14.9
+It'll take time.
+
+0:38:14.9 --> 0:38:18.9
+I think great things take time and this is the biggest thing.
+
+0:38:18.9 --> 0:38:21.7
+I think that the world has seen since the internet.
+
+0:38:21.7 --> 0:38:29.2
+It's just this shift in the mechanics for how we communicate securely with each other
+
+0:38:29.2 --> 0:38:30.7
+through commerce.
+
+0:38:30.7 --> 0:38:32.7
+Yeah.
+
+0:38:32.7 --> 0:38:35.0
+So, you know, what's next on the horizon then?
+
+0:38:35.0 --> 0:38:37.9
+I mean, you mentioned your new partnership with you, Demi.
+
+0:38:37.9 --> 0:38:39.3
+Am I saying that correct?
+
+0:38:39.3 --> 0:38:40.3
+You, Demi?
+
+0:38:40.3 --> 0:38:43.6
+Yeah, I think a few different people will pronounce it different ways.
+
+0:38:43.6 --> 0:38:45.6
+They actually pronounce it you to me.
+
+0:38:45.6 --> 0:38:46.6
+Okay.
+
+0:38:46.6 --> 0:38:47.8
+And you to me, yeah.
+
+0:38:47.8 --> 0:38:48.8
+Cool.
+
+0:38:48.8 --> 0:38:52.7
+So, what's Alex's five year plan?
+
+0:38:52.7 --> 0:38:53.7
+Oh, man.
+
+0:38:53.7 --> 0:38:54.7
+Okay.
+
+0:38:54.7 --> 0:38:58.8
+So, the next thing that we're working on, if we're like zooming in a little bit, we just
+
+0:38:58.8 --> 0:39:04.7
+to work on our mobile app and that's going to let people just more freely earn Bitcoin when they
+
+0:39:05.7 --> 0:39:10.9
+when they want with the partners that they want that are more connected to their phone. So
+
+0:39:11.5 --> 0:39:16.6
+partners that you would think about, you know, adding would be like or like working with or
+
+0:39:16.6 --> 0:39:23.3
+earning Bitcoin back with would be like Uber and Lyft and these kind of partners that you use
+
+0:39:23.3 --> 0:39:26.8
+primarily you wouldn't use that on on web. And so it gives people more ways to stack
+
+0:39:26.8 --> 0:39:29.1
+that's more places that earn.
+
+0:39:29.1 --> 0:39:32.4
+It also makes Bitcoin a part of everyday life.
+
+0:39:32.4 --> 0:39:35.6
+And that gets really exciting to me personally
+
+0:39:35.6 --> 0:39:38.4
+because right now, what we were talking about earlier
+
+0:39:38.4 --> 0:39:43.1
+was that stacking SaaS as far as like Lolly goes
+
+0:39:43.1 --> 0:39:48.1
+is like a weekly or bi-weekly event.
+
+0:39:49.0 --> 0:39:51.3
+But if we can make Bitcoin a part of everyday life
+
+0:39:51.3 --> 0:39:55.5
+aside from the price, that gets really pervasive
+
+0:39:55.5 --> 0:39:59.3
+in society because you're thinking about Bitcoin all the time and you're not thinking
+
+0:39:59.3 --> 0:40:00.3
+about price.
+
+0:40:00.3 --> 0:40:04.5
+So play that out five years and how the perception changes of you're just stacking fat of this
+
+0:40:04.5 --> 0:40:06.7
+like limited 21 million.
+
+0:40:06.7 --> 0:40:11.7
+It's like scarcity of this like 21 million of this thing called Bitcoin and everyone's
+
+0:40:11.7 --> 0:40:16.9
+trying to stack fat and earn this Bitcoin and it becomes less about price and more about
+
+0:40:16.9 --> 0:40:22.4
+wanting more of this known quantity of Bitcoin.
+
+0:40:22.4 --> 0:40:24.9
+And I think that like changes the perception around it.
+
+0:40:24.9 --> 0:40:30.0
+So mobile is something that we're really excited about, giving people more ways to earn and
+
+0:40:30.0 --> 0:40:31.8
+more ways to get into Bitcoin.
+
+0:40:31.8 --> 0:40:36.0
+So one of the things that we want to do eventually is get people the ability to buy Bitcoin or
+
+0:40:36.0 --> 0:40:43.2
+do a subscription to Bitcoin, making it way easier and more intuitive to invest every
+
+0:40:43.2 --> 0:40:48.6
+day, every week into Bitcoin, thinking of it like a Netflix account.
+
+0:40:48.6 --> 0:40:51.7
+How do you get somebody to invest in Bitcoin?
+
+0:40:51.7 --> 0:40:53.1
+You have to make it easy.
+
+0:40:53.1 --> 0:40:57.7
+Those people don't want to do $10,000 one time into Bitcoin.
+
+0:40:57.7 --> 0:41:00.8
+They want to ease into it and see if they've made the right decision.
+
+0:41:00.8 --> 0:41:08.2
+So imagine you're using Lolly and you could do $5 a day, a dollar a day, and we could just
+
+0:41:08.2 --> 0:41:11.3
+make it really easy to subscribe to Bitcoin.
+
+0:41:11.3 --> 0:41:13.9
+The other thing that I'm really excited about is lending.
+
+0:41:13.9 --> 0:41:19.4
+I think that if the consumer is using Bitcoin as the bank of the future, you have to think
+
+0:41:19.4 --> 0:41:23.7
+Think about how a bank makes money and you have to let people opt in to other ways to make
+
+0:41:23.7 --> 0:41:30.4
+money from Bitcoin and how we all know that banks make so much money off of our money is
+
+0:41:30.4 --> 0:41:31.4
+lending.
+
+0:41:31.4 --> 0:41:36.2
+So when they're lending out, how do you create the subtraction layer to let everybody lend
+
+0:41:36.2 --> 0:41:43.2
+out Bitcoin on two other people that would want to pay interest on that?
+
+0:41:43.2 --> 0:41:44.9
+And how do you do that securely?
+
+0:41:44.9 --> 0:41:49.8
+So can you create this like mechanic of lending out Bitcoin on the behalf of consumers and
+
+0:41:49.8 --> 0:41:54.2
+making it really easy for people to opt in, opt out of that?
+
+0:41:54.2 --> 0:42:00.6
+So imagine you're on Mali and we launched this feature and you can check a box and for your
+
+0:42:00.6 --> 0:42:05.9
+hundreds of dollars of Bitcoin that you've stacked up and earned Bitcoin on, are you able
+
+0:42:05.9 --> 0:42:12.9
+to lend that out and earn 5% interest on that Bitcoin that you're sitting on?
+
+0:42:12.9 --> 0:42:16.8
+every month, every week, getting some of that and
+
+0:42:16.8 --> 0:42:21.2
+stacking more sats through that. So I'm really excited about that.
+
+0:42:21.2 --> 0:42:26.4
+And then in the future, after we've generated all of this revenue for all of these merchants
+
+0:42:26.4 --> 0:42:30.1
+and all of these consumers are really happy as they stack something fast.
+
+0:42:30.1 --> 0:42:33.9
+And we have this whole little ecosystem around earning and owning Bitcoin.
+
+0:42:33.9 --> 0:42:38.7
+The next logical step, and this is going to be more around like the ecosystem as a whole,
+
+0:42:38.7 --> 0:42:42.4
+giving people the ability to pay with Bitcoin at the right time.
+
+0:42:42.4 --> 0:42:48.3
+So going to Walmart and saying, look, Walmart, we've sent you $100 million in sales and we've
+
+0:42:48.3 --> 0:42:50.0
+been an incredible partner.
+
+0:42:50.0 --> 0:42:54.6
+We've driven sales, we've driven a loyal customer to you that has chosen you as a Bitcoin-friendly
+
+0:42:54.6 --> 0:42:56.6
+company.
+
+0:42:56.6 --> 0:43:04.8
+How do we work with you to let you accept Bitcoin for the masses with the incentive of decreasing
+
+0:43:04.8 --> 0:43:10.2
+the amount of fees that you're paying with credit card fees, with banking fees?
+
+0:43:10.2 --> 0:43:15.8
+How do we make it easier for all of our, at the time, thousands of merchants to accept
+
+0:43:15.8 --> 0:43:16.8
+Bitcoin?
+
+0:43:16.8 --> 0:43:20.5
+once one does it, it's going to be the exact same thing that we saw with what we're doing
+
+0:43:20.5 --> 0:43:21.5
+right now.
+
+0:43:21.5 --> 0:43:24.9
+Once one does it, the next one does it, the next one does it.
+
+0:43:24.9 --> 0:43:30.1
+And the more that we can prove out that Bitcoin as payment rails are a net good thing for the
+
+0:43:30.1 --> 0:43:31.1
+world.
+
+0:43:31.1 --> 0:43:36.8
+And that's when we start to increase the transaction volume, like, you know, by an order of magnitude
+
+0:43:36.8 --> 0:43:41.5
+greater because we have all of these wallets, all of these people that have Bitcoin in their
+
+0:43:41.5 --> 0:43:45.2
+or a lolly wallet and know us at the point of purchase.
+
+0:43:45.2 --> 0:43:47.9
+So it's this perfect moment to think about,
+
+0:43:47.9 --> 0:43:49.7
+okay, I should pay with Bitcoin.
+
+0:43:49.7 --> 0:43:52.6
+I, what if I could earn a percent back
+
+0:43:52.6 --> 0:43:53.9
+by paying with Bitcoin?
+
+0:43:53.9 --> 0:43:56.8
+How do you incentivize both parties to accept Bitcoin
+
+0:43:56.8 --> 0:43:58.3
+and you have this margin to play with,
+
+0:43:58.3 --> 0:44:00.4
+which is like one and a half to 2%
+
+0:44:00.4 --> 0:44:03.0
+that the credit card companies are getting right now for that?
+
+0:44:03.0 --> 0:44:04.7
+And if we can undercut that
+
+0:44:04.7 --> 0:44:06.6
+and both parties can be incentivized
+
+0:44:06.6 --> 0:44:09.4
+to accept Bitcoin over a fiat currency,
+
+0:44:09.4 --> 0:44:11.5
+That's not good for the world.
+
+0:44:11.5 --> 0:44:13.3
+Yeah, and that's music to emergency,
+
+0:44:13.3 --> 0:44:15.8
+merchants ears, especially someone as big as Walmart,
+
+0:44:15.8 --> 0:44:18.6
+who you know, pays out the button in taxes and fees,
+
+0:44:18.6 --> 0:44:20.1
+I'm sure to move their money around.
+
+0:44:20.1 --> 0:44:25.1
+So, you know, kudos to you, man, exciting stuff.
+
+0:44:25.2 --> 0:44:26.0
+Thank you so much.
+
+0:44:26.0 --> 0:44:28.6
+It's been a really fun ride so far
+
+0:44:28.6 --> 0:44:30.1
+and we're just getting started.
+
+0:44:30.1 --> 0:44:34.5
+Like we're nearing our year anniversary since our launch
+
+0:44:34.5 --> 0:44:36.6
+and I still feel like it's like day one
+
+0:44:36.6 --> 0:44:37.7
+where just getting started
+
+0:44:37.7 --> 0:44:40.4
+and there's like so many exciting things going on.
+
+0:44:40.4 --> 0:44:42.2
+And so many things that we like can't wait to share
+
+0:44:42.2 --> 0:44:43.0
+with the community.
+
+0:44:43.0 --> 0:44:45.4
+So yeah, thank you for having me on.
+
+0:44:45.4 --> 0:44:50.4
+And I've loved the work you guys have done
+
+0:44:50.4 --> 0:44:51.8
+to educate everyone.
+
+0:44:51.8 --> 0:44:55.6
+I kind of like, I think of Lolly as being the commerce side
+
+0:44:55.6 --> 0:44:58.5
+of what's needed for education.
+
+0:44:58.5 --> 0:45:00.8
+And we can teach people through stacking SAPS.
+
+0:45:00.8 --> 0:45:02.9
+We can teach people by getting real Bitcoin
+
+0:45:02.9 --> 0:45:04.2
+in people's wallets.
+
+0:45:04.2 --> 0:45:10.5
+But we really need like quality journalism, quality media to be continuing to share this
+
+0:45:10.5 --> 0:45:13.1
+message with the world.
+
+0:45:13.1 --> 0:45:14.6
+And you guys do an unbelievable job.
+
+0:45:14.6 --> 0:45:18.2
+I'm like so thankful for you guys and everything you all do.
+
+0:45:18.2 --> 0:45:21.9
+So thank you for having me on and thank you for everything you guys do completely aside
+
+0:45:21.9 --> 0:45:24.4
+from Wally, just for the Bitcoin community.
+
+0:45:24.4 --> 0:45:25.4
+Thank you so much.
+
+0:45:25.4 --> 0:45:28.1
+No, I really appreciate that.
+
+0:45:28.1 --> 0:45:31.9
+I mean, we have a great team of people and that's exactly what we're striving for is
+
+0:45:31.9 --> 0:45:36.5
+just the best journalism that you can find within the space because there can be a lot of fluff out there.
+
+0:45:37.5 --> 0:45:38.2
+Yeah, a lot of
+
+0:45:38.2 --> 0:45:38.4
+really
+
+0:45:38.4 --> 0:45:40.9
+negative too, which is not always good.
+
+0:45:41.2 --> 0:45:42.8
+So yeah, I really appreciate that.
+
+0:45:42.8 --> 0:45:46.0
+And you know, it was really great getting to meet you at Bitcoin 2019.
+
+0:45:46.0 --> 0:45:51.1
+We met very briefly, and I know you probably met a lot of people, but you stuck in my mind.
+
+0:45:51.1 --> 0:45:51.9
+You're a great dude.
+
+0:45:51.9 --> 0:45:52.9
+You're doing great work.
+
+0:45:52.9 --> 0:45:54.8
+And, you know, thanks so much for coming on.
+
+0:45:55.2 --> 0:45:56.3
+Thank you so much for having me.
+
+0:46:03.2 --> 0:46:07.5
+The Bitcoin magazine podcast is a BTC media produced podcast on the Let's Talk
+
+0:46:07.5 --> 0:46:09.3
+Bitcoin network.
+
+0:46:09.3 --> 0:46:13.3
+The stories in this episode come from articles written by Bitcoin magazine Rockstar's Peter
+
+0:46:13.3 --> 0:46:16.4
+Chihuaga, Landon Manning, and Colin Harper.
+
+0:46:16.4 --> 0:46:19.9
+The music provided by Billy Sly from the Crypto Cantina.
+
+0:46:19.9 --> 0:46:24.7
+Visit Bitcoin Magazine dot com for more in-depth news, analysis, and resources about the most
+
+0:46:24.7 --> 0:46:26.5
+successful peer-to-peer currency.
+
+0:46:26.5 --> 0:46:30.0
+And make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:46:30.0 --> 0:46:33.0
+Find and subscribe to the show wherever you get your podcast.
+
+0:46:33.0 --> 0:46:34.9
+And don't forget to rate and review us.
+
+0:46:34.9 --> 0:46:37.8
+Remember, it really helps the show grow.
+
+0:46:37.8 --> 0:46:40.0
+Thanks for tuning in guys, we'll see you next time.

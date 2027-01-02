@@ -1,0 +1,1928 @@
+0:00:00.0 --> 0:00:17.0
+The following content is for informational purposes only. You should not construe any such information or other material as legal, tax, investment, financial, or other advice. Nothing contained in this presentation constitutes a solicitation, recommendation, endorsement, or offer by BTC Media.
+
+0:00:17.0 --> 0:00:24.0
+The Let's Talk Bitcoin Network or any third-party service provider to buy or sell any securities or other financial instruments.
+
+0:00:24.0 --> 0:00:34.0
+Hey everyone, welcome back to the show.
+
+0:00:34.0 --> 0:00:37.4
+This is the Bitcoin Magazine podcast and I'm Graham.
+
+0:00:37.4 --> 0:00:39.4
+Today we've got an interview with Nathan Hadley.
+
+0:00:39.4 --> 0:00:43.3
+He's the man behind Bitcoin Magazine's price analysis and you probably know him best as
+
+0:00:43.3 --> 0:00:45.3
+Bitcoin Schmitcoin.
+
+0:00:45.3 --> 0:00:47.7
+Dave, what did you and Nathan have to talk about?
+
+0:00:47.7 --> 0:00:52.0
+Well, to be honest, I've never really tried to understand price analysis.
+
+0:00:52.0 --> 0:00:55.7
+It always just kind of seemed like, you know, astrology to me or something.
+
+0:00:55.7 --> 0:01:00.7
+And I've known about Bitcoin Schmitcoin since 2017 during the ICO bubble.
+
+0:01:00.7 --> 0:01:02.7
+A lot of people in projects have come and gone
+
+0:01:02.7 --> 0:01:04.3
+from the industry since then.
+
+0:01:04.3 --> 0:01:07.2
+And I think the fact that he's stuck around
+
+0:01:07.2 --> 0:01:09.7
+must be a testament to something
+
+0:01:09.7 --> 0:01:11.5
+that he's doing that is working.
+
+0:01:11.5 --> 0:01:13.1
+I also just really want to know
+
+0:01:13.1 --> 0:01:16.0
+what a day in the life of a price analyst is like.
+
+0:01:16.0 --> 0:01:17.1
+Cool man, sounds awesome.
+
+0:01:17.1 --> 0:01:25.8
+Let's hear the interview.
+
+0:01:25.8 --> 0:01:28.4
+My background is actually aerospace engineering.
+
+0:01:28.4 --> 0:01:30.0
+I did that for a few years.
+
+0:01:30.0 --> 0:01:33.2
+And while sitting in my cubicle one day,
+
+0:01:33.2 --> 0:01:36.3
+I heard Andreas Antonopoulos get on Joe Rogan's podcast
+
+0:01:36.3 --> 0:01:38.2
+back in like 2013 or something like that.
+
+0:01:38.2 --> 0:01:39.8
+And he started talking about Bitcoin
+
+0:01:39.8 --> 0:01:44.2
+and I was peripherally like keeping tabs on Bitcoin for years.
+
+0:01:44.2 --> 0:01:45.9
+I would see it fluctuate in price
+
+0:01:45.9 --> 0:01:48.3
+and I'm like, I have no idea what the hell is going on here.
+
+0:01:48.3 --> 0:01:49.7
+So I was just kind of steer clear.
+
+0:01:49.7 --> 0:01:53.1
+And then one day I just set a bunch of price alarms
+
+0:01:53.1 --> 0:01:55.6
+on some random, you know, like back in the day
+
+0:01:55.6 --> 0:01:58.3
+there was there were like no, I say back in the day loosely
+
+0:01:58.3 --> 0:01:59.8
+but like back in the day like four years ago,
+
+0:01:59.8 --> 0:02:02.0
+a fair of years ago, there weren't like good apps
+
+0:02:02.0 --> 0:02:03.1
+to track price.
+
+0:02:03.1 --> 0:02:04.6
+So I downloaded some sketchy app that was like,
+
+0:02:04.6 --> 0:02:08.0
+send me an SMS text message whenever Bitcoin hits X price.
+
+0:02:08.0 --> 0:02:10.3
+And I said it and like I forgot about it for like a couple of years.
+
+0:02:10.3 --> 0:02:10.5
+Yeah.
+
+0:02:10.5 --> 0:02:14.3
+And then Bitfinex got hacked and all of a sudden my phone started blowing up with price
+
+0:02:14.3 --> 0:02:16.3
+notifications that I didn't even know that I set.
+
+0:02:16.3 --> 0:02:20.2
+And I was like, I guess today's the day that I finally buy Bitcoin, I figure out
+
+0:02:20.2 --> 0:02:21.1
+what I'm doing here.
+
+0:02:21.1 --> 0:02:26.4
+So back in 2016, I started teaching myself how to just do basic stuff,
+
+0:02:26.4 --> 0:02:28.5
+like reading charts and all that stuff.
+
+0:02:28.5 --> 0:02:32.3
+You know, it's kind of hard to really like if you try to figure out how to how to
+
+0:02:32.3 --> 0:02:35.0
+sharp markets by yourself, it's pretty difficult.
+
+0:02:35.0 --> 0:02:37.0
+Most people are full of shit.
+
+0:02:37.0 --> 0:02:38.2
+Am I allowed to swear on this?
+
+0:02:38.2 --> 0:02:40.1
+Yeah, yeah, yeah, swear it away.
+
+0:02:40.1 --> 0:02:42.9
+Yeah, yeah, like 99% of people are just hucksters
+
+0:02:42.9 --> 0:02:44.1
+that are trying to steal your money
+
+0:02:44.1 --> 0:02:46.3
+or they have like one unique way of doing it.
+
+0:02:46.3 --> 0:02:48.9
+So I kind of like developed my own strategy
+
+0:02:48.9 --> 0:02:51.1
+which I think most people end up doing ultimately.
+
+0:02:51.1 --> 0:02:53.9
+Like no one really follows one particular school of thought
+
+0:02:53.9 --> 0:02:54.9
+like to the letter.
+
+0:02:54.9 --> 0:02:57.9
+So right around 2017 is really when I felt
+
+0:02:57.9 --> 0:02:59.7
+I had a decent enough grasp around it
+
+0:02:59.7 --> 0:03:03.3
+And I started posting it publicly to, to eat trader.
+
+0:03:03.3 --> 0:03:05.2
+And then that started getting a little bit more traction.
+
+0:03:05.2 --> 0:03:06.5
+And then people were telling me,
+
+0:03:06.5 --> 0:03:08.1
+I should put it post my stuff on Twitter.
+
+0:03:08.1 --> 0:03:09.2
+So I started posting it on Twitter.
+
+0:03:09.2 --> 0:03:10.6
+And then I forget who it was,
+
+0:03:10.6 --> 0:03:13.1
+but someone from Bitcoin Magazine reached out to me
+
+0:03:13.1 --> 0:03:15.3
+and they were like, hey, would you like to, you know,
+
+0:03:15.3 --> 0:03:18.0
+write a couple articles, you know, a week for us?
+
+0:03:18.0 --> 0:03:21.7
+And yeah, so I started writing articles back, you know,
+
+0:03:21.7 --> 0:03:24.1
+back when Bitcoin Magazine wasn't just Bitcoin.
+
+0:03:24.1 --> 0:03:25.9
+It was like, it would cover altcoins sometimes.
+
+0:03:25.9 --> 0:03:27.3
+But yeah, so I just started from there
+
+0:03:27.3 --> 0:03:29.3
+and kind of just taught myself along the way.
+
+0:03:29.3 --> 0:03:31.1
+Yeah, that was Elliot Feeney.
+
+0:03:31.1 --> 0:03:32.5
+Shout out to Elliot.
+
+0:03:32.5 --> 0:03:33.4
+Oh, nice. Cool.
+
+0:03:33.4 --> 0:03:35.6
+So back to the technical analysis.
+
+0:03:35.6 --> 0:03:38.0
+Did you start off working with Bitcoin
+
+0:03:38.0 --> 0:03:40.7
+or were you looking at like other coin markets?
+
+0:03:40.7 --> 0:03:43.0
+So I first started working through just Bitcoin.
+
+0:03:43.0 --> 0:03:46.1
+And I only like, when I first started trading Bitcoin,
+
+0:03:46.1 --> 0:03:48.1
+other alt's like Litecoin and Ether,
+
+0:03:48.1 --> 0:03:52.1
+they were severely like much lower than they are now.
+
+0:03:52.1 --> 0:03:53.7
+I know like some of the people that are listening now,
+
+0:03:53.7 --> 0:03:55.6
+probably even though it's only been like three years,
+
+0:03:55.6 --> 0:03:57.1
+like when I first started trading,
+
+0:03:57.1 --> 0:03:59.4
+Ether was worth like eight bucks.
+
+0:03:59.4 --> 0:04:03.6
+And so when I first went to go buy my first Bitcoin,
+
+0:04:03.6 --> 0:04:06.4
+you know, back in 2016, I saw it on the Coinbase app
+
+0:04:06.4 --> 0:04:08.1
+and I was like, what the hell is this?
+
+0:04:08.1 --> 0:04:10.4
+You know, so I started looking into it.
+
+0:04:10.4 --> 0:04:13.1
+And eventually after, you know, I think it was
+
+0:04:13.1 --> 0:04:16.6
+like January or February of 2017, there was like
+
+0:04:16.6 --> 0:04:19.2
+all these rumblings of like the Bitcoin ETF
+
+0:04:19.2 --> 0:04:20.0
+and all this stuff.
+
+0:04:20.0 --> 0:04:24.7
+Like the first batch of like news hype for ETF approval
+
+0:04:24.7 --> 0:04:29.5
+You know, rejection kind of stuff started, started hitting the market and Bitcoin started taking off.
+
+0:04:29.5 --> 0:04:33.1
+And after it got rejected, there was a humongous price.
+
+0:04:33.1 --> 0:04:35.8
+I think it retraced 50% in like an hour.
+
+0:04:35.8 --> 0:04:37.8
+It was just like an absurd correction.
+
+0:04:37.8 --> 0:04:41.5
+And once that happened, I was like, okay, I really need to figure out what I'm doing,
+
+0:04:41.5 --> 0:04:43.7
+because I should have had a plan for this.
+
+0:04:43.7 --> 0:04:46.6
+And part of my plan was I'm going to start looking into other coins.
+
+0:04:46.6 --> 0:04:48.9
+And so I started looking at the Ether chart.
+
+0:04:48.9 --> 0:04:52.9
+And I realized that this was like something that no one is really talking about.
+
+0:04:52.9 --> 0:04:56.9
+And the people who were talking about it were Bitcoin maximalists were saying it was a scam and all the stuff.
+
+0:04:56.9 --> 0:04:57.9
+So I was like...
+
+0:04:57.8 --> 0:05:00.4
+Of course, if everyone's saying this is a scam,
+
+0:05:00.4 --> 0:05:01.8
+I'm definitely gonna look into this
+
+0:05:01.8 --> 0:05:03.3
+because it sounds like,
+
+0:05:03.3 --> 0:05:04.2
+I was like, you know,
+
+0:05:04.2 --> 0:05:07.1
+this sounds like someone has to be wrong here
+
+0:05:07.1 --> 0:05:08.8
+because the chart looks really good
+
+0:05:08.8 --> 0:05:10.8
+and someone's really but heard about it.
+
+0:05:10.8 --> 0:05:12.5
+So I wanna be on the winning side of this.
+
+0:05:12.5 --> 0:05:13.5
+So I started looking into it
+
+0:05:13.5 --> 0:05:15.9
+and then I started dipping my toes into Ether
+
+0:05:15.9 --> 0:05:19.8
+shortly thereafter, like around March of 2017 or something.
+
+0:05:19.8 --> 0:05:24.4
+Yeah, and how much are you charting Ether these days?
+
+0:05:24.4 --> 0:05:25.8
+Oh, every day.
+
+0:05:25.8 --> 0:05:26.6
+Really?
+
+0:05:26.6 --> 0:05:29.2
+So one of the main things that I trade is either right now.
+
+0:05:29.2 --> 0:05:32.8
+I don't post about it or talk about it as much just because I think a lot of
+
+0:05:32.8 --> 0:05:35.0
+people are gun shy about trading alts.
+
+0:05:35.1 --> 0:05:36.4
+For a good reason.
+
+0:05:36.5 --> 0:05:37.0
+Yeah.
+
+0:05:37.0 --> 0:05:37.0
+Yeah.
+
+0:05:37.0 --> 0:05:37.4
+Yeah.
+
+0:05:37.4 --> 0:05:38.6
+Like they're highly volatile.
+
+0:05:38.6 --> 0:05:41.3
+And if you don't know what you're looking at, people get really
+
+0:05:41.3 --> 0:05:45.0
+married to their investments and they kind of just get a sore taste in their
+
+0:05:45.0 --> 0:05:46.2
+mouth about trading alts.
+
+0:05:46.2 --> 0:05:48.4
+But, you know, if you know what you're looking at and you're not married to
+
+0:05:48.4 --> 0:05:50.8
+your position and you're, and you're willing to only trade something over the
+
+0:05:50.8 --> 0:05:54.6
+course of like a week or two, rather than like a month or two or like a year or
+
+0:05:54.6 --> 0:05:56.3
+two, then it can be really profitable.
+
+0:05:56.3 --> 0:05:58.2
+So I primarily chart Bitcoin.
+
+0:05:58.2 --> 0:06:01.8
+You know, I trade it, but I use it to judge my,
+
+0:06:01.8 --> 0:06:03.9
+to gauge my bias on like other altcoins
+
+0:06:03.9 --> 0:06:06.8
+that I trade a little bit more frequently these days.
+
+0:06:06.8 --> 0:06:08.0
+If Bitcoin's in a bear market,
+
+0:06:08.0 --> 0:06:09.4
+I'm not even gonna touch altcoins,
+
+0:06:09.4 --> 0:06:10.7
+but if Bitcoin's in a bull market,
+
+0:06:10.7 --> 0:06:12.5
+then I'll be trading altcoins for sure.
+
+0:06:12.5 --> 0:06:14.6
+Yeah, and that was going to my next question is,
+
+0:06:14.6 --> 0:06:18.0
+how much does the Bitcoin price effect,
+
+0:06:18.0 --> 0:06:19.4
+or at least your predictions,
+
+0:06:19.4 --> 0:06:22.8
+affect your decisions that you make on other coins?
+
+0:06:22.8 --> 0:06:30.9
+So the best comparison I can make is the Bitcoin market is it is the equivalent of like the S&P 500.
+
+0:06:30.9 --> 0:06:31.4
+Yeah.
+
+0:06:31.4 --> 0:06:33.3
+Obviously, it's not an index.
+
+0:06:33.3 --> 0:06:36.4
+It is a single coin, but it functions much the same way.
+
+0:06:36.4 --> 0:06:39.6
+If Bitcoin's going up, then it's like kind of binary.
+
+0:06:39.6 --> 0:06:44.0
+It's like if Bitcoin's going up, then altcoins may go up, but they may also go down.
+
+0:06:44.0 --> 0:06:49.2
+There has never really been a point when altcoins go up and Bitcoin goes down and altcoins keep going up.
+
+0:06:49.2 --> 0:06:51.6
+So it's Bitcoin is really the gatekeeper.
+
+0:06:51.6 --> 0:06:54.2
+It's the highest liquidity, highest market cap.
+
+0:06:54.2 --> 0:06:58.4
+It's the name brand that most people know when Bitcoin's doing well,
+
+0:06:58.4 --> 0:07:00.1
+the entire crypto market does well.
+
+0:07:00.1 --> 0:07:02.4
+When Bitcoin does bad, it does poorly.
+
+0:07:02.4 --> 0:07:03.7
+The entire crypto market does poorly.
+
+0:07:03.7 --> 0:07:07.4
+So I'm always looking, even if I'm not even looking trade Bitcoin specifically,
+
+0:07:07.4 --> 0:07:11.0
+I'm always charting it because it is the gatekeeper for all of the other markets.
+
+0:07:11.0 --> 0:07:15.6
+Yeah. And real quick, Bitcoin's Bitcoin is how we all know you,
+
+0:07:15.6 --> 0:07:17.6
+but your real name's Nathan, right?
+
+0:07:17.6 --> 0:07:18.8
+Yeah, yeah. Nathan.
+
+0:07:18.8 --> 0:07:19.7
+Yeah. Yeah.
+
+0:07:19.7 --> 0:07:22.5
+So, Nathan, are you still working in aerospace?
+
+0:07:22.5 --> 0:07:23.1
+No, no, no.
+
+0:07:23.1 --> 0:07:30.0
+So back in July, June or July of 2017, I started doing this stuff full-time.
+
+0:07:30.6 --> 0:07:33.9
+You know, I write pretty regularly for Bitcoin magazine.
+
+0:07:33.9 --> 0:07:36.2
+When the markets are moving, obviously, I'm going to put out more content.
+
+0:07:36.2 --> 0:07:41.8
+But I at least used to do submissions a week doing video or text content.
+
+0:07:42.2 --> 0:07:45.6
+That I'm also trading and I run a trading group as well.
+
+0:07:45.6 --> 0:07:51.9
+So yeah, so Nathan what's your what's your day look like in terms of work? Like like how what do you do?
+
+0:07:51.9 --> 0:07:54.5
+I ask myself that every day. What am I doing?
+
+0:07:55.8 --> 0:07:57.8
+It really depends
+
+0:07:59.7 --> 0:08:07.1
+It really depends if if the markets are trending then I'm going to you know sit in front of my computer and try to
+
+0:08:08.0 --> 0:08:09.5
+capitalize on intraday stuff
+
+0:08:09.5 --> 0:08:21.6
+I'll be using intraday timeframes like hourly or four hour candles to gauge my bias on those
+
+0:08:21.6 --> 0:08:22.6
+trades.
+
+0:08:22.6 --> 0:08:25.7
+Usually I wake up around 9 or 9.30.
+
+0:08:25.7 --> 0:08:29.6
+If I'm really anxious about getting in front of the computer, maybe Bitcoin's at a really
+
+0:08:29.6 --> 0:08:31.3
+key level then I'll wake up around 8.
+
+0:08:31.3 --> 0:08:37.7
+But I try to wake up around 9 or 9.30 because the New York Open for stocks opens at 9.30
+
+0:08:37.7 --> 0:08:43.6
+Eastern time for those don't know what I'm talking about because you can see a lot of price movement for the day
+
+0:08:43.6 --> 0:08:51.2
+It kind of gets determined right at the opening hours of the New York open and vice versa at the New York close at 4 p.m. Eastern time
+
+0:08:51.5 --> 0:08:57.1
+Uh-huh a lot of price action either tends to take off like it's maybe it's been consolidating for the day
+
+0:08:57.1 --> 0:09:01.8
+And it'll break out once the New York close happens or you'll see it some sort reversal
+
+0:09:01.8 --> 0:09:06.7
+So there's like you know, there's there's pretty well anchored points in the day where I really need to focus
+
+0:09:06.7 --> 0:09:12.0
+and see what the market's doing, or just at minimum check on my positions.
+
+0:09:12.0 --> 0:09:15.4
+In between those periods, I'm really just killing time.
+
+0:09:15.4 --> 0:09:19.2
+There's a large portion of the day where if someone were just watching me, they would
+
+0:09:19.2 --> 0:09:22.8
+think I'm just the laziest person in the world and I'm just staring at the computer waiting
+
+0:09:22.8 --> 0:09:24.4
+for it to do something.
+
+0:09:24.4 --> 0:09:28.9
+So I'm just really just sitting there waiting to kill the time between those two chunks
+
+0:09:28.9 --> 0:09:29.9
+of time.
+
+0:09:29.9 --> 0:09:33.4
+And then in the evening, I've noticed that there tends to be right around the daily clothes
+
+0:09:33.4 --> 0:09:34.5
+at 8 p.m. Eastern time.
+
+0:09:34.5 --> 0:09:36.0
+It tends to be some activities.
+
+0:09:36.0 --> 0:09:39.5
+I mean, if anyone's been watching charts for any like the time, like...
+
+0:09:39.5 --> 0:09:44.7
+It's pretty well known that the daily clothes, for those who don't know what that means,
+
+0:09:44.7 --> 0:09:49.1
+if you use candles for your trading system, the daily clothes, the clothes of the candle
+
+0:09:49.1 --> 0:09:50.8
+happens at 8 p.m. Eastern time.
+
+0:09:50.8 --> 0:09:55.6
+So a lot of activity happens because people who trade large amounts of money don't trade
+
+0:09:55.6 --> 0:09:59.0
+on low time frames like the layman like I would do.
+
+0:09:59.0 --> 0:10:03.2
+They trade on very high time frames and they use their bias based on the high time frame.
+
+0:10:03.2 --> 0:10:07.1
+So there tends to be a lot of market activity in and around the daily clothes.
+
+0:10:07.1 --> 0:10:14.2
+Nathan, what you do, would you call yourself a professional candle watcher or more of a
+
+0:10:14.2 --> 0:10:20.9
+hedge fund stock trader for the new internet? Which one would you take or maybe neither?
+
+0:10:20.9 --> 0:10:28.7
+I don't know, man. I'm really hesitant to call myself anything just because I look at so many
+
+0:10:28.7 --> 0:10:33.5
+people that are so much better than me at what I claim to be a quote unquote professional at.
+
+0:10:33.5 --> 0:10:36.9
+I'm really hasn't called myself a professional, you know, trader.
+
+0:10:36.9 --> 0:10:41.1
+Uh, although I guess technically I would be considered a, quote unquote professional trader
+
+0:10:41.1 --> 0:10:43.7
+because it's, you know, how I pay some of my income.
+
+0:10:43.7 --> 0:10:48.8
+But yeah, I mean, I guess technically, uh, I would, I would probably prefer to say market
+
+0:10:48.8 --> 0:10:55.4
+analysts because it seems to be the least entitled, you know, the, the least entitled sounding,
+
+0:10:55.4 --> 0:10:56.7
+um, label.
+
+0:10:56.8 --> 0:11:01.3
+I, I feel like there's a lot of like, especially if you go on crypto Twitter specifically,
+
+0:11:01.3 --> 0:11:06.5
+There's a lot of people who are like, I'm a professional trader and those people may or may not have just
+
+0:11:06.7 --> 0:11:08.4
+struck gold on the
+
+0:11:08.4 --> 0:11:13.5
+2017 run, but really when you ask them day to day, you know, what is their view on market structure?
+
+0:11:13.8 --> 0:11:15.9
+What is their what is their outlook?
+
+0:11:16.1 --> 0:11:20.0
+They really can't give you a very good coherent thought out response
+
+0:11:20.0 --> 0:11:23.7
+And so you know as far as labels go, I mean you can call me whatever you want
+
+0:11:24.0 --> 0:11:29.4
+The candle watcher works. I spend most of my day watching candles rather than actually trading
+
+0:11:29.4 --> 0:11:31.9
+So I'll go with professional candle watcher.
+
+0:11:32.3 --> 0:11:34.9
+I always thought that would be at least in 2017.
+
+0:11:35.3 --> 0:11:37.1
+I always thought that would be a good TV show.
+
+0:11:37.1 --> 0:11:40.6
+It's just somebody watching the Bitcoin price candles.
+
+0:11:40.7 --> 0:11:41.9
+Yeah. Yeah.
+
+0:11:41.9 --> 0:11:44.7
+It's at least in 2017, the candles were moving.
+
+0:11:44.9 --> 0:11:45.8
+Yeah.
+
+0:11:45.9 --> 0:11:49.4
+The past like four months has just been like watching paint dry.
+
+0:11:49.4 --> 0:11:54.0
+You know, I watch your videos a lot, especially this last one, which
+
+0:11:54.4 --> 0:11:58.4
+looks like you were you've been pretty accurate about saying where at
+
+0:11:58.4 --> 0:12:03.4
+at least we'll bottom out, which is around the 7,700-ish area.
+
+0:12:05.7 --> 0:12:08.1
+And I was just curious, like, do you consider,
+
+0:12:08.1 --> 0:12:11.5
+like what you're doing to me looks like technical analysis?
+
+0:12:11.5 --> 0:12:12.8
+And I was wondering if,
+
+0:12:12.8 --> 0:12:15.7
+do you consider what you do technical analysis?
+
+0:12:15.7 --> 0:12:17.4
+Oh yeah, 100%.
+
+0:12:17.4 --> 0:12:22.3
+I'm of the opinion that fundamental analysis
+
+0:12:22.3 --> 0:12:24.7
+in crypto means nothing.
+
+0:12:24.7 --> 0:12:29.3
+Especially more than any other market out there,
+
+0:12:29.3 --> 0:12:32.3
+like whether you're trading commodities or equities
+
+0:12:32.3 --> 0:12:33.4
+or metals or whatever.
+
+0:12:33.4 --> 0:12:34.8
+More so than any other market,
+
+0:12:34.8 --> 0:12:37.0
+fundamentals don't really mean anything.
+
+0:12:37.0 --> 0:12:42.2
+Aside from something just devastating happen,
+
+0:12:42.2 --> 0:12:45.7
+like maybe SEC deems something to be illegal
+
+0:12:45.7 --> 0:12:48.0
+or they shut down and exchange or something,
+
+0:12:48.0 --> 0:12:49.6
+the fundamentals only get better.
+
+0:12:49.6 --> 0:12:52.0
+There's nothing happening with Bitcoin that's like,
+
+0:12:52.0 --> 0:12:54.7
+Oh, the fundamentals have really changed.
+
+0:12:54.7 --> 0:12:58.3
+It's like there's only more innovation taking place.
+
+0:12:58.3 --> 0:12:59.2
+Yeah, there's some hiccups.
+
+0:12:59.2 --> 0:13:00.7
+There's some arguments with like devs and stuff,
+
+0:13:00.7 --> 0:13:02.1
+but you know, all things considered,
+
+0:13:02.1 --> 0:13:03.7
+the fundamentals are only getting better.
+
+0:13:03.7 --> 0:13:06.5
+So to sit there and say that like fundamental analysis
+
+0:13:06.5 --> 0:13:08.8
+is something that you can apply to crypto.
+
+0:13:08.8 --> 0:13:10.2
+I just, I don't see it personally.
+
+0:13:10.2 --> 0:13:11.0
+So.
+
+0:13:11.0 --> 0:13:13.5
+And in fundamental analysis, essentially,
+
+0:13:13.5 --> 0:13:16.8
+is like how people look at stocks or companies?
+
+0:13:16.8 --> 0:13:18.0
+Yeah. Yeah, sure.
+
+0:13:18.0 --> 0:13:21.1
+So like one example of fundamental analysis,
+
+0:13:21.1 --> 0:13:25.6
+someone could do. Someone could say, you know, maybe they're watching a negotiation between Comcast
+
+0:13:25.6 --> 0:13:29.5
+and Disney. And they're like, man, they're going to have a really big negotiation. Someone's going
+
+0:13:29.5 --> 0:13:33.4
+to get acquired. Something's going to get acquired. Or maybe an earnings revenue is going to come up,
+
+0:13:33.4 --> 0:13:38.7
+you know, revenue reports going to come out. And based on news and not necessarily market structure,
+
+0:13:39.3 --> 0:13:43.5
+people will buy or sell based on those events alone, which is totally legit. Like there are
+
+0:13:43.5 --> 0:13:48.0
+people that have made fortunes doing that. But in terms of crypto, you know, maybe there's a way to
+
+0:13:48.0 --> 0:13:52.0
+to do it and I'm just not doing it. So I don't want to outright say that it's not possible
+
+0:13:52.0 --> 0:13:57.8
+to do it. I just know that for me personally, what I do is I would consider to be 100%
+
+0:13:57.8 --> 0:13:58.8
+technical analysis.
+
+0:13:58.8 --> 0:14:03.3
+Yeah. Can you explain what technical analysis is now? Because to me, it seems like it's somewhere
+
+0:14:03.3 --> 0:14:11.2
+between math and maybe, maybe BS. So like astrology forecasting. So like, can you please
+
+0:14:11.2 --> 0:14:12.2
+enlighten me?
+
+0:14:12.2 --> 0:14:16.5
+Yeah, sure. So it's 100% BS. No, I'm just kidding.
+
+0:14:16.5 --> 0:14:23.8
+Yeah. The general idea is that if I could sub it up into one or two sentences, technical
+
+0:14:23.8 --> 0:14:27.7
+analysis is just looking at past price behavior.
+
+0:14:27.8 --> 0:14:31.6
+to try to predict future price behavior based on where the price is bad.
+
+0:14:31.6 --> 0:14:37.1
+There are a lot of ways to come to these conclusions of like that's ultimately what we're doing.
+
+0:14:37.1 --> 0:14:43.7
+Some of them are BS or I shouldn't say BS, but some of them aren't as reliable in all market conditions.
+
+0:14:43.7 --> 0:14:47.9
+And so they kind of become self-fulfilling ideas.
+
+0:14:47.9 --> 0:14:53.0
+And I think a lot of people see people just drawing lines on charts and they're like,
+
+0:14:53.0 --> 0:14:56.2
+especially when people start drawing all these like shapes and stuff on charts.
+
+0:14:56.2 --> 0:15:00.5
+or like they don't understand it, they don't understand exactly what's going on.
+
+0:15:00.5 --> 0:15:07.1
+This is the best way that I've found to personally rationalize why technical analysis works.
+
+0:15:07.1 --> 0:15:11.5
+Back in 2017 when I first started doing it, or 2016 rather, in 2017 when I started publishing
+
+0:15:11.5 --> 0:15:16.7
+it, being an engineer and also just being kind of like a super skeptical asshole, I was
+
+0:15:16.7 --> 0:15:18.5
+like, this doesn't work.
+
+0:15:18.5 --> 0:15:22.4
+This looks like it literally looks like nonsense when you see someone try to explain.
+
+0:15:22.4 --> 0:15:25.0
+And I think the reason why it seems like nonsense to most people is because most people
+
+0:15:25.0 --> 0:15:27.5
+or bad at explaining why technical analysis works,
+
+0:15:27.5 --> 0:15:29.6
+why support and resistance levels work.
+
+0:15:29.6 --> 0:15:31.4
+But if you can just think about it like this,
+
+0:15:31.4 --> 0:15:35.1
+from like a psychological and just a human being level,
+
+0:15:35.1 --> 0:15:39.9
+if you and a bunch of people you know all go long,
+
+0:15:39.9 --> 0:15:41.5
+say they bought a bunch of Bitcoin,
+
+0:15:41.5 --> 0:15:44.1
+I'm just gonna make up some number at $10,000, right?
+
+0:15:44.1 --> 0:15:46.5
+There is going to be, and especially if you buy it on margin,
+
+0:15:46.5 --> 0:15:48.8
+the big difference between buying something on margin
+
+0:15:48.8 --> 0:15:52.0
+or for buying it spot is that there is quite literally
+
+0:15:52.0 --> 0:15:54.2
+a line in the sand where the exchange will confiscate
+
+0:15:54.2 --> 0:15:59.8
+position once the price reaches a certain threshold, especially if people use things like BitMax,
+
+0:15:59.8 --> 0:16:02.0
+which has insane leverage up to 100x.
+
+0:16:02.0 --> 0:16:04.0
+Yeah, I've heard stories.
+
+0:16:04.0 --> 0:16:05.1
+Yeah, yeah.
+
+0:16:05.1 --> 0:16:10.5
+People will just, they'll, rather than using proper risk management, they'll rely on their
+
+0:16:10.5 --> 0:16:15.9
+liquidation, which means that, say, for example, you went long at $10,000 for Bitcoin.
+
+0:16:15.9 --> 0:16:20.7
+If the price reaches $9,800, so that means the price dropped 200 bucks, then you'll be
+
+0:16:20.7 --> 0:16:25.1
+liquidated, which means that the exchange will then confiscate your position and they'll sell
+
+0:16:25.1 --> 0:16:26.3
+it at market value.
+
+0:16:26.3 --> 0:16:31.2
+So if you look at it in terms of where people's thresholds will be, where their maximum point
+
+0:16:31.2 --> 0:16:36.2
+of pain will be, support and resistance makes perfect sense if you're on the other side of
+
+0:16:36.2 --> 0:16:39.2
+the coin, no pun intended.
+
+0:16:39.2 --> 0:16:45.8
+If you're a big player and you're trying to move large size, meaning like seven figure,
+
+0:16:45.8 --> 0:16:49.5
+eight figure dollar positions, you're not going to be doing what everyone else is doing.
+
+0:16:49.5 --> 0:16:53.5
+what you're going to do is you're going to push the market to liquidate the people at 9800
+
+0:16:53.5 --> 0:16:55.9
+so that they market sell into you.
+
+0:16:55.9 --> 0:17:00.7
+And that threshold is what creates support and resistance levels.
+
+0:17:00.7 --> 0:17:05.0
+It's where the large market makers are saying, this is the level at which we will be buying
+
+0:17:05.0 --> 0:17:09.6
+and selling and all the zigzaggy noise in between is irrelevant.
+
+0:17:09.6 --> 0:17:14.4
+So if you can look at the market from the lens of if I had a bunch of money, what is the most
+
+0:17:14.4 --> 0:17:16.4
+efficient way to move it?
+
+0:17:16.4 --> 0:17:21.1
+analysis makes perfect sense because it's the most efficient way to move large amounts of money
+
+0:17:21.1 --> 0:17:25.2
+without crashing the market so that you can also make a profit. I hope that made any sense whatsoever.
+
+0:17:26.4 --> 0:17:30.7
+Hey, real quick, we're going to pause the interview to tell you about Haven. Have you downloaded it yet?
+
+0:17:30.7 --> 0:17:35.6
+It's one of the coolest shopping apps on the market. Haven is the world's first privacy
+
+0:17:35.6 --> 0:17:40.2
+focus shopping app for iOS and Android. To use several advanced technologies to keep your
+
+0:17:40.2 --> 0:17:44.9
+information private while remaining easy to use. You don't need to know how advanced technologies
+
+0:17:44.9 --> 0:17:49.9
+like crypto and indian encryption work to keep your data private on haven all you need to know is
+
+0:17:49.9 --> 0:17:56.4
+that it just works you can buy and sell goods on haven with crypto we're talking like coin zcash
+
+0:17:56.4 --> 0:18:01.7
+and even bitcoin if you're willing to spend it on haven you can even shop and chat with other
+
+0:18:01.7 --> 0:18:06.5
+users with the added comfort of indian encryption which basically means that all of your data messaging
+
+0:18:06.5 --> 0:18:12.4
+and personal identification all that stuff is stored locally on your device haven is like the
+
+0:18:12.4 --> 0:18:14.4
+Craigslist for Cypherpunks.
+
+0:18:42.4 --> 0:18:50.4
+moments, days where you're, you know, watching the Bitcoin candles, like in the past that
+
+0:18:50.4 --> 0:18:54.6
+have have stood out to you as like one of the craziest days of Bitcoin.
+
+0:18:54.6 --> 0:18:55.2
+Oh, yeah.
+
+0:18:56.0 --> 0:18:57.9
+You're just talking about like anything, man.
+
+0:18:58.4 --> 0:18:58.8
+Oh, yeah.
+
+0:18:59.3 --> 0:19:05.0
+Um, the one that immediately comes to mind is when Bitcoin cash rose.
+
+0:19:05.5 --> 0:19:16.8
+to 50%. I forget what month it was. It was like back in late 2017, Bitcoin Cash, the Bitcoin Cash
+
+0:19:16.8 --> 0:19:24.8
+to Bitcoin market reached almost half, which is unheard of, which for those who don't know what
+
+0:19:24.8 --> 0:19:30.8
+that means, the value of Bitcoin Cash reached half the value of Bitcoin, which is unheard of for
+
+0:19:30.8 --> 0:19:34.7
+any coin ever, it all took place over the span of like two weeks.
+
+0:19:35.5 --> 0:19:39.9
+Um, I don't know if you recall that, but like it was one of the few times when
+
+0:19:39.9 --> 0:19:46.3
+Bitcoin was just dropping in price and all in an altcoin was being very
+
+0:19:46.3 --> 0:19:48.4
+blatantly pump and dumped.
+
+0:19:48.9 --> 0:19:54.3
+Um, and that led into, I think the coinbase listing of Bitcoin cash and a
+
+0:19:54.3 --> 0:19:58.5
+couple of other news events that ended up concluding the pump.
+
+0:19:58.5 --> 0:20:04.2
+But like that was by far the craziest, the craziest, like few days of trading that I can,
+
+0:20:04.5 --> 0:20:06.5
+that I can remember at least.
+
+0:20:06.6 --> 0:20:11.1
+I remember this specifically because I was watching some video with, I'll never
+
+0:20:11.1 --> 0:20:11.6
+forget this.
+
+0:20:11.9 --> 0:20:17.2
+I was watching some video of like tone vase and he was talking about how if you own
+
+0:20:17.2 --> 0:20:21.8
+Bitcoin cash, you deserve to be homeless as the exact quote he said.
+
+0:20:22.2 --> 0:20:26.9
+And within a week, it just took off on the most epic bull run I've ever seen in my
+
+0:20:26.9 --> 0:20:33.3
+life. And he just kept saying that everyone's going to be homeless. And they just kept going and
+
+0:20:33.3 --> 0:20:38.9
+kept going. So it just goes to show you that like, you know, crypto is a crazy place. And even if you,
+
+0:20:39.7 --> 0:20:45.8
+you know, have credentials in the market, sometimes you can be biased and not look at what the charts
+
+0:20:45.8 --> 0:20:51.2
+are actually telling you, you know, yeah, yeah. So you basically resist news at all costs.
+
+0:20:51.2 --> 0:20:57.5
+I don't resist it because I'm not going to be completely naive and say that news doesn't
+
+0:20:57.5 --> 0:21:01.9
+move the market. But to say that, you know, how it's going to move the market is,
+
+0:21:03.5 --> 0:21:06.6
+I don't think anyone can confidently say whether, I mean, case in point,
+
+0:21:08.0 --> 0:21:15.6
+the futures market backed, you know, that that is probably one of the most bullish things that
+
+0:21:15.6 --> 0:21:19.9
+Bitcoin could ask for if you're if you're a trader, maybe not tech wise, but you know,
+
+0:21:19.9 --> 0:21:22.2
+Obviously, it's one of the few.
+
+0:21:22.2 --> 0:21:28.2
+For those who don't know, BACKKT, I think is the full acronym,
+
+0:21:28.2 --> 0:21:31.7
+they have a Bitcoin settled futures market, which
+
+0:21:31.7 --> 0:21:37.3
+is the first time that we've had a large credited institution
+
+0:21:37.3 --> 0:21:40.3
+have a Bitcoin settled versus a cash settled futures market.
+
+0:21:40.3 --> 0:21:43.4
+So what that means is that when Bitcoin futures settle,
+
+0:21:43.4 --> 0:21:46.8
+typically the price of the contract gets settled in US dollars.
+
+0:21:46.8 --> 0:21:51.1
+But with this exchange, when you settle the futures contract, it gets settled in Bitcoin,
+
+0:21:51.1 --> 0:21:55.6
+which means that if you're on the other end of the contract, you have to buy the Bitcoin
+
+0:21:55.6 --> 0:21:56.8
+to pay the contract.
+
+0:21:56.8 --> 0:22:01.8
+So the very nature of this thing being a live exchange or a live product is inherently
+
+0:22:01.8 --> 0:22:05.8
+bullish because it creates demand just by the very nature of settling the contract itself.
+
+0:22:05.8 --> 0:22:08.8
+And the market reaction was the next day to drop $1,000.
+
+0:22:08.8 --> 0:22:12.4
+Does that mean that everyone's trying to short, trying to short Bitcoin?
+
+0:22:12.4 --> 0:22:16.6
+This is the tricky thing of playing news events is that you develop a narrative in
+
+0:22:16.6 --> 0:22:20.8
+your head and then the market does something and then so you try to understand why the market
+
+0:22:20.8 --> 0:22:25.1
+did it through the lens of the news event rather than looking at the chart and saying
+
+0:22:25.1 --> 0:22:27.3
+this was a possibility all along.
+
+0:22:27.3 --> 0:22:32.5
+I mean, like for example, when I put out my video last week or whatever it was, I talked
+
+0:22:32.5 --> 0:22:42.0
+about these price levels having no foreknowledge of the settlements or anything with back
+
+0:22:42.0 --> 0:22:45.8
+And the chart itself is going to tell you where it's going to go.
+
+0:22:45.8 --> 0:22:49.2
+The only thing that a news event is really good for is starting movement.
+
+0:22:49.2 --> 0:22:51.1
+It's not going to tell you where the movement's going to go.
+
+0:22:51.1 --> 0:22:53.1
+It's not going to tell you where it's going to go up or it's going to go down.
+
+0:22:53.1 --> 0:22:55.9
+It's just going to say, the market's a powder keg.
+
+0:22:55.9 --> 0:22:58.5
+Here's the light and the cars will fall where they may.
+
+0:22:58.5 --> 0:23:02.1
+But when you look at the charts, they're going to tell you the most likely scenario.
+
+0:23:02.1 --> 0:23:03.6
+If it goes up, this is where it's going to go.
+
+0:23:03.6 --> 0:23:05.1
+And if it goes down, this is where it's going to go.
+
+0:23:05.1 --> 0:23:09.0
+So leading into that, what do you do when you have friends?
+
+0:23:09.0 --> 0:23:10.6
+You must have a lot of special.
+
+0:23:10.6 --> 0:23:15.0
+I had this in 2017 and I'm like a very average like Bitcoin user.
+
+0:23:15.0 --> 0:23:19.9
+It was like, all my friends started coming out of the woodwork asking me about what's
+
+0:23:19.9 --> 0:23:23.5
+going to happen with Bitcoin, you know, in the next, you know, by the end of the year
+
+0:23:23.5 --> 0:23:24.5
+or something like that.
+
+0:23:24.5 --> 0:23:29.0
+And I imagine you have a lot of people coming at you asking you that like, how do you deal
+
+0:23:29.0 --> 0:23:30.0
+with that?
+
+0:23:30.0 --> 0:23:31.0
+Yeah.
+
+0:23:31.0 --> 0:23:34.4
+So it's a lot less so now than it was in 2017.
+
+0:23:34.4 --> 0:23:35.4
+Yeah.
+
+0:23:35.4 --> 0:23:40.1
+I had people asking me October or November of 2017 if they should be.
+
+0:23:40.1 --> 0:23:48.9
+And this is like after I've been evangelizing Bitcoin for months and months and months, finally, at the tail end of this parabolic move, people are asking me, should I be buying?
+
+0:23:48.9 --> 0:23:52.7
+I'm like, no, he shouldn't be buying. And they see the price keep going up and like, should I be buying?
+
+0:23:52.7 --> 0:23:56.0
+I'm like, no, you shouldn't be buying. And the price doubles again. They say, no, should I be buying?
+
+0:23:56.0 --> 0:24:00.0
+And then now none of those people are asking. None of them are interested.
+
+0:24:00.0 --> 0:24:00.3
+Yeah.
+
+0:24:00.3 --> 0:24:04.2
+And so I don't actually deal with it as much as I did.
+
+0:24:04.2 --> 0:24:07.8
+But in general, my answer is that I don't know.
+
+0:24:07.8 --> 0:24:10.6
+When people ask me where the market's gonna be in a year,
+
+0:24:10.6 --> 0:24:13.2
+I do not know because so much hinges
+
+0:24:13.2 --> 0:24:16.1
+on what the US economy is gonna look like in a year,
+
+0:24:16.1 --> 0:24:19.7
+what hedging strategies, hedge fund managers will be using
+
+0:24:19.7 --> 0:24:23.2
+and the event of an economic downturn,
+
+0:24:23.2 --> 0:24:26.3
+say maybe the US economy and the global economy
+
+0:24:26.3 --> 0:24:27.1
+goes into a recession.
+
+0:24:27.1 --> 0:24:28.8
+How will Bitcoin handle during recession?
+
+0:24:28.8 --> 0:24:30.9
+I don't know, no one knows.
+
+0:24:30.9 --> 0:24:32.9
+The Bitcoin hasn't been around long enough to know
+
+0:24:32.9 --> 0:24:34.4
+what it looks like in a recession.
+
+0:24:34.4 --> 0:24:37.6
+But based on the charts, it doesn't look half bad,
+
+0:24:37.6 --> 0:24:39.8
+but it could easily go south.
+
+0:24:39.8 --> 0:24:41.4
+I know that's such a non-answer
+
+0:24:41.4 --> 0:24:43.4
+and I know like the biggest meme on the internet is like,
+
+0:24:43.4 --> 0:24:45.6
+whenever you post a chart and you say something
+
+0:24:45.6 --> 0:24:47.3
+and determinate people always say,
+
+0:24:47.3 --> 0:24:49.6
+oh, so you're saying it could go up or it could go down.
+
+0:24:49.6 --> 0:24:50.4
+Gotcha.
+
+0:24:50.4 --> 0:24:51.2
+You know, people think they're very clever
+
+0:24:51.2 --> 0:24:52.4
+with this sort of stuff, but.
+
+0:24:52.4 --> 0:24:53.6
+Yeah, yeah.
+
+0:24:53.6 --> 0:24:55.7
+Right now it's like pre-bull market conditions.
+
+0:24:55.7 --> 0:24:57.4
+If the market is going to break out,
+
+0:24:57.4 --> 0:24:59.0
+this is a really great time to do it.
+
+0:24:59.0 --> 0:25:00.0
+And if it did break out,
+
+0:25:00.0 --> 0:25:05.0
+All of the charts are pointing toward a healthy, sustained move, you know, possibly a year or
+
+0:25:05.0 --> 0:25:06.0
+two.
+
+0:25:06.0 --> 0:25:07.0
+Really?
+
+0:25:07.0 --> 0:25:08.0
+Yeah.
+
+0:25:08.0 --> 0:25:09.0
+Yeah, yeah, for sure.
+
+0:25:09.0 --> 0:25:10.0
+Like it would not surprise me to see that happen.
+
+0:25:10.0 --> 0:25:14.4
+But if Bitcoin for whatever reason, because it's, you know, the gatekeeper, as I said earlier,
+
+0:25:14.4 --> 0:25:19.3
+if Bitcoin isn't, doesn't get the interest that the, that the market needs from bigger
+
+0:25:19.3 --> 0:25:23.6
+players, if the economy takes a shit, well, then Bitcoin's definitely going to go down.
+
+0:25:23.6 --> 0:25:27.6
+Because if you're looking at, yeah, yeah, I know, I know that's like kind of not what
+
+0:25:27.6 --> 0:25:28.6
+people want to hear.
+
+0:25:28.6 --> 0:25:35.4
+Well, I know I just always saw Bitcoin as sort of doing the opposite of what the US economy does, for instance.
+
+0:25:35.4 --> 0:25:36.0
+Sure, yeah.
+
+0:25:37.1 --> 0:25:40.1
+I think it's really nice to think that.
+
+0:25:40.2 --> 0:25:46.1
+But if you're looking at it from a logical perspective, if you're a hedge fund manager and you're in charge of managing
+
+0:25:46.1 --> 0:25:49.6
+just swaths of people's money, and it's just large amounts of money, right?
+
+0:25:49.6 --> 0:25:52.6
+And the US economy is tanking logically.
+
+0:25:52.6 --> 0:25:57.8
+The last thing you would want to invest in is a hyper volatile asset with low liquidity.
+
+0:25:57.8 --> 0:26:00.8
+because if the US economy is going to, you know,
+
+0:26:00.8 --> 0:26:02.6
+say the stock market starts going down
+
+0:26:02.6 --> 0:26:03.8
+for a sustained period of time
+
+0:26:03.8 --> 0:26:05.1
+and you have investors that are like,
+
+0:26:05.1 --> 0:26:06.7
+I'm getting the hell out of dodge,
+
+0:26:06.7 --> 0:26:07.7
+I wanna be in cash.
+
+0:26:07.7 --> 0:26:10.0
+The last thing you wanna be in is crypto
+
+0:26:10.0 --> 0:26:11.5
+and especially in alts.
+
+0:26:11.5 --> 0:26:13.8
+That's why alts have been doing so poorly this past year
+
+0:26:13.8 --> 0:26:16.0
+is because, you know, although bitcoins,
+
+0:26:16.0 --> 0:26:18.2
+this is kind of where my original idea
+
+0:26:18.2 --> 0:26:20.1
+of I don't know comes from,
+
+0:26:20.1 --> 0:26:21.7
+is because Bitcoin looks good.
+
+0:26:21.7 --> 0:26:23.3
+It's doing all the things that we wanna see
+
+0:26:23.3 --> 0:26:24.4
+on a healthy market.
+
+0:26:24.4 --> 0:26:26.0
+The missing piece is the altcoins.
+
+0:26:26.0 --> 0:26:29.2
+And what we want to see is in it as a market as a whole thrive.
+
+0:26:29.2 --> 0:26:31.7
+And that is a sign of investor confidence.
+
+0:26:31.7 --> 0:26:35.0
+That's a sign that large hedge funds aren't pulling out of the market.
+
+0:26:35.0 --> 0:26:36.3
+They're digging into the market.
+
+0:26:36.3 --> 0:26:40.5
+And right now we're kind of at this turning point where it could really,
+
+0:26:40.5 --> 0:26:44.0
+really thrive or it could be very devastating for the crypto market.
+
+0:26:44.1 --> 0:26:48.0
+And so I think a lot of people are like, when we look at daily trade volume,
+
+0:26:48.0 --> 0:26:49.3
+it's just, it's just abysmal.
+
+0:26:49.3 --> 0:26:53.6
+You know, it's, it's been, it's been trending downward for months and months and months.
+
+0:26:53.6 --> 0:27:03.2
+And that can be potentially a good thing, or it can be an overall market overall disinterest in the market as a whole, because people are scared of a potential recession.
+
+0:27:03.2 --> 0:27:07.2
+People are scared of insert fear, mongering idea here.
+
+0:27:07.2 --> 0:27:08.0
+Right. Yeah.
+
+0:27:08.0 --> 0:27:08.7
+Whatever it is.
+
+0:27:08.7 --> 0:27:10.2
+And so, yeah.
+
+0:27:10.3 --> 0:27:10.6
+Yeah.
+
+0:27:10.6 --> 0:27:21.4
+So, you know, if I, if I were to have to say is Bitcoin going to be worth more in a year than it is now, I don't know that I could confidently answer one way or the or the other.
+
+0:27:21.4 --> 0:27:24.9
+whether it's gonna be less or worth more.
+
+0:27:24.9 --> 0:27:26.3
+I would like to say it's worth more.
+
+0:27:26.3 --> 0:27:27.7
+I see an isolation.
+
+0:27:27.7 --> 0:27:30.4
+I see a very strong bull market emerging,
+
+0:27:30.4 --> 0:27:32.4
+but given the other factors,
+
+0:27:32.4 --> 0:27:33.6
+we don't know how Bitcoin handles.
+
+0:27:33.6 --> 0:27:36.4
+So I don't feel confident in saying one way or the other.
+
+0:27:36.4 --> 0:27:37.2
+And that's what I've been telling you
+
+0:27:37.2 --> 0:27:40.1
+in my family members that have been asking me,
+
+0:27:40.1 --> 0:27:43.6
+like should I be getting out of stock market in a crypto?
+
+0:27:43.6 --> 0:27:45.2
+I'm like, I don't know, man.
+
+0:27:46.8 --> 0:27:48.2
+The safest thing I can say to someone
+
+0:27:48.2 --> 0:27:50.6
+that's maybe sitting on the sidelines
+
+0:27:50.6 --> 0:27:53.4
+is just wait, you know, if crypto is gonna,
+
+0:27:53.4 --> 0:27:56.8
+gonna break out and gonna go into this sustained bull run,
+
+0:27:56.8 --> 0:27:58.2
+it's not gonna be a flash in the pan.
+
+0:27:58.2 --> 0:28:00.4
+It's gonna be a sustained multi month bull run.
+
+0:28:00.4 --> 0:28:03.7
+And there's no reason to like over expose yourself now.
+
+0:28:03.7 --> 0:28:06.8
+If you don't feel confident and you're putting a large portion
+
+0:28:06.8 --> 0:28:09.5
+of your personal income and your personal savings
+
+0:28:09.5 --> 0:28:11.6
+into the crypto market, you know, maybe it pays off,
+
+0:28:11.6 --> 0:28:14.0
+but you know, maybe you'll be wishing
+
+0:28:14.0 --> 0:28:15.4
+that you'd been a little bit more patient.
+
+0:28:15.4 --> 0:28:16.9
+And instead of buying it 8,300,
+
+0:28:16.9 --> 0:28:17.9
+which is currently sitting on it,
+
+0:28:17.9 --> 0:28:23.1
+you wait until it gets a bullish confirmation at like 10k or 14k. Like, yeah, you don't catch
+
+0:28:23.1 --> 0:28:28.8
+the bottom. But man, that, that degree of confidence make you sleep a lot better and I guarantee
+
+0:28:28.8 --> 0:28:35.9
+you. Yeah, that's actually not, not, not really what I expected you to say. But I wanted to
+
+0:28:35.9 --> 0:28:36.9
+touch on.
+
+0:28:37.5 --> 0:28:45.6
+What you keep saying about Alt's, which coming from somebody who I got involved working in
+
+0:28:45.6 --> 0:28:52.3
+this industry for Bitcoin Magazine back in early 2017, and I saw the whole alt battle,
+
+0:28:52.3 --> 0:28:55.0
+we'll call it play out.
+
+0:28:55.0 --> 0:29:02.5
+So much of it I was disgusted by, so I personally, I stay away from anything but Bitcoin.
+
+0:29:02.5 --> 0:29:08.1
+You're saying, I hear what you're saying about, I mean, I'm not really bringing up the discussion
+
+0:29:08.1 --> 0:29:11.5
+about whether or not other coins have value.
+
+0:29:11.5 --> 0:29:15.7
+I mean, I think that's, but it sounds to me like you're saying for a healthy price
+
+0:29:15.7 --> 0:29:20.7
+ecosystem in general, there needs to be altcoin action and I wanted to know if you could
+
+0:29:20.7 --> 0:29:21.7
+explain that more.
+
+0:29:21.7 --> 0:29:22.7
+Yeah, sure.
+
+0:29:22.7 --> 0:29:24.3
+So before I do, do you mind if I ask you a question?
+
+0:29:24.3 --> 0:29:29.2
+So what specifically were you disgusted by blatant scams with like the US tokens?
+
+0:29:29.2 --> 0:29:35.5
+I say scams and I think in general just like the promise of it, which like, you know, I,
+
+0:29:35.5 --> 0:29:41.3
+I think is, is great that you can have that we can have like that kind of innovation with
+
+0:29:41.3 --> 0:29:42.3
+the promise of it.
+
+0:29:42.3 --> 0:29:47.6
+And then just how much of it at least right now seems totally unrealized.
+
+0:29:47.6 --> 0:29:52.0
+And you know, maybe I'm just too close at one point, one point in the chart.
+
+0:29:52.0 --> 0:29:53.0
+I got you.
+
+0:29:53.0 --> 0:29:54.0
+Yeah.
+
+0:29:54.0 --> 0:29:56.9
+So I'll, I'll just clarify what, what I was saying.
+
+0:29:56.9 --> 0:30:03.1
+So in terms of when I say a healthy market needs alts to thrive, I don't mean that they
+
+0:30:03.1 --> 0:30:07.1
+all of a sudden have use cases and I don't mean from a fundamental standpoint that they're
+
+0:30:07.1 --> 0:30:08.1
+even worth a shit.
+
+0:30:08.1 --> 0:30:09.1
+Yeah.
+
+0:30:09.1 --> 0:30:15.9
+Like I there's nothing about the alt coins that I'm saying is bringing intrinsic value
+
+0:30:15.9 --> 0:30:20.6
+regarding their tech or use cases or anything of the sort.
+
+0:30:20.6 --> 0:30:29.2
+What I mean is that if we're looking at a healthy, let's call this like a little crypto economy,
+
+0:30:29.2 --> 0:30:33.5
+if we're looking at a healthy crypto economy, in the most bullish of situations, you want
+
+0:30:33.5 --> 0:30:38.3
+to see people venturing into more into into more volatile assets that have higher risk
+
+0:30:38.3 --> 0:30:40.5
+associated with them.
+
+0:30:40.5 --> 0:30:44.1
+Because that means that they're confident in the baseline health of the market.
+
+0:30:44.1 --> 0:30:49.4
+The last thing that someone's going to do is invest in like, I don't know, insert shit
+
+0:30:49.4 --> 0:30:54.1
+Bitcoin here, they're not going to invest in that if they think Bitcoin's not going to
+
+0:30:54.1 --> 0:30:55.1
+do well.
+
+0:30:55.1 --> 0:31:03.1
+When we see sustained bull markets and all coins, that just means that that is one extra check
+
+0:31:03.1 --> 0:31:05.5
+in the bull column for Bitcoin itself.
+
+0:31:05.5 --> 0:31:10.6
+Just crypto across the board is strong because we see other people boosting up the market.
+
+0:31:10.6 --> 0:31:13.5
+It means fresh capitals coming into the market as a whole.
+
+0:31:13.5 --> 0:31:18.5
+We're seeing sector growth in terms of if you want to call coin sectors, whatever you want
+
+0:31:18.5 --> 0:31:25.7
+to call it. Things are starting to grow. Money's coming into the ecosystem. People are starting
+
+0:31:25.7 --> 0:31:29.6
+to invest. People are starting to innovate because they want funding. All this stuff starts
+
+0:31:29.6 --> 0:31:35.6
+to flourish because people, and this is going to be forecasted when we see things like the
+
+0:31:35.6 --> 0:31:41.1
+crypto market cap start to trend upward. And specifically the altcoin market cap. When
+
+0:31:41.1 --> 0:31:45.3
+we look at that in isolation, so it would be the total market cap minus Bitcoin, so we
+
+0:31:45.3 --> 0:31:46.8
+you get the altcoin market cap.
+
+0:31:46.8 --> 0:31:48.4
+When we look at trends like that,
+
+0:31:48.4 --> 0:31:51.1
+and we see a strong upward trending market,
+
+0:31:51.1 --> 0:31:53.4
+that's when we know we're in a real bull market.
+
+0:31:53.4 --> 0:31:56.1
+When we know that capital is just continuing
+
+0:31:56.1 --> 0:31:57.3
+to come into the market,
+
+0:31:58.5 --> 0:31:59.9
+and it's not leaving the market.
+
+0:31:59.9 --> 0:32:01.8
+We don't want to see money leaving the market.
+
+0:32:01.8 --> 0:32:03.3
+There's a big difference between taking profit
+
+0:32:03.3 --> 0:32:05.6
+on a position and seeing a correction
+
+0:32:05.6 --> 0:32:08.0
+versus capital just bleeding out of the market.
+
+0:32:08.0 --> 0:32:09.6
+And that's what we don't want to see.
+
+0:32:09.6 --> 0:32:10.4
+Right.
+
+0:32:10.4 --> 0:32:15.2
+So before we go, Nathan, can you just tell me
+
+0:32:15.2 --> 0:32:17.2
+what's going to happen in the next two weeks.
+
+0:32:17.4 --> 0:32:18.4
+Next two weeks.
+
+0:32:20.9 --> 0:32:21.5
+Let's see.
+
+0:32:23.3 --> 0:32:25.0
+I know you got a video coming, dude.
+
+0:32:27.1 --> 0:32:27.8
+So.
+
+0:32:29.1 --> 0:32:30.5
+If I had to guess.
+
+0:32:33.4 --> 0:32:42.0
+In the next two weeks, we will most like, let me, I'm pulling on my chart here so I can give you some, some dollar values.
+
+0:32:42.1 --> 0:32:42.5
+Yeah.
+
+0:32:42.5 --> 0:32:42.9
+Yeah.
+
+0:32:42.9 --> 0:32:52.0
+If I had to guess, I would guess we, in the next two weeks, see a retest of 9,400.
+
+0:32:52.0 --> 0:33:02.6
+9,400 was the level that we broke and the market just absolutely just dropped and fell down to 7,750.
+
+0:33:02.6 --> 0:33:06.7
+The level I was talking about in my last video.
+
+0:33:06.7 --> 0:33:11.1
+If I had to guess, I would say, we're going to see a retest of 9,400.
+
+0:33:11.6 --> 0:33:14.2
+And from there, we'll have to see where it goes.
+
+0:33:15.5 --> 0:33:21.1
+You know, like right now it's looking pretty good for a little reversal on the
+
+0:33:21.1 --> 0:33:26.2
+intraday charts, the higher timeframe stuff, like the monthly charts, the weekly
+
+0:33:26.2 --> 0:33:28.4
+candles, you know, they're not looking half bad.
+
+0:33:28.8 --> 0:33:35.0
+But we really need to, if we want to see a bullish reversal, a strong bullish reversal,
+
+0:33:35.0 --> 0:33:39.2
+we really need to come back up and conquer, reconquer this $9,400 level.
+
+0:33:39.2 --> 0:33:45.0
+I'm seeing a lot of strength on altcoins right now and they're altcoin Bitcoin ratios, specifically
+
+0:33:45.0 --> 0:33:46.9
+with Ether.
+
+0:33:46.9 --> 0:33:56.2
+And it's up to bat, it's teeing up the ball and it's set up for success.
+
+0:33:56.2 --> 0:34:00.2
+All we need to do is just see Bitcoin thrive.
+
+0:34:00.2 --> 0:34:02.3
+And if Bitcoin thrives, we're going to see altcoins thrive.
+
+0:34:02.3 --> 0:34:05.6
+And when altcoins thrive, the entire crypto economy is going to go up.
+
+0:34:05.6 --> 0:34:11.2
+So as long as Bitcoin holds and it doesn't keep dropping down to lower lows, I think we're
+
+0:34:11.2 --> 0:34:14.9
+going to see some pretty strong pumps on the altcoin scene.
+
+0:34:14.9 --> 0:34:18.7
+I think a lot of people have their gaze cast on Bitcoin because they were previously in
+
+0:34:18.7 --> 0:34:19.7
+alt's.
+
+0:34:19.7 --> 0:34:21.7
+They were looking at, you know, they were ignoring Bitcoin.
+
+0:34:21.7 --> 0:34:24.5
+They were getting greedy back earlier on in the year.
+
+0:34:24.5 --> 0:34:29.8
+And I think this next pump, I'd say pump kind of tongue in cheek, but like the next rally,
+
+0:34:29.8 --> 0:34:32.8
+if there is going to be a rally, it's going to come about via altcoins.
+
+0:34:32.8 --> 0:34:40.1
+And I think they're going to outperform Bitcoin in the days following the rally.
+
+0:34:40.1 --> 0:34:44.0
+But I think we do see a retest of 9,400.
+
+0:34:44.0 --> 0:34:49.0
+If we don't see a retest of 9,400 and we break down this current level, that's going to be
+
+0:34:49.0 --> 0:34:52.0
+really bad, if I'm being honest.
+
+0:34:52.0 --> 0:34:55.4
+It's going to be most likely a retest of 6,800.
+
+0:34:55.4 --> 0:34:58.4
+It could get really bad really quick.
+
+0:34:58.4 --> 0:35:00.9
+But right now it's holding the levels you want to see.
+
+0:35:00.9 --> 0:35:06.1
+As long as it doesn't just absolutely shit itself.
+
+0:35:06.1 --> 0:35:07.9
+It's set up for success.
+
+0:35:07.9 --> 0:35:12.8
+It just needs to actually take the bait and go.
+
+0:35:12.8 --> 0:35:15.2
+All right, Nathan, you might have a little bit more time
+
+0:35:15.2 --> 0:35:17.4
+and know a little bit more than me.
+
+0:35:17.4 --> 0:35:20.6
+But I think we're both going to be watching candles a lot
+
+0:35:20.6 --> 0:35:21.6
+the next two weeks.
+
+0:35:21.6 --> 0:35:22.6
+Yeah.
+
+0:35:22.6 --> 0:35:23.6
+I think so.
+
+0:35:23.6 --> 0:35:24.6
+Thanks for coming on the show, man.
+
+0:35:24.6 --> 0:35:25.8
+Yeah, thank you.
+
+0:35:25.8 --> 0:35:31.3
+And again, everybody, you can find Bitcoin Schmidtcoin's price analysis on the Bitcoin
+
+0:35:31.3 --> 0:35:33.0
+magazine website.
+
+0:35:33.0 --> 0:35:35.6
+He posts, it's weekly now, right?
+
+0:35:35.6 --> 0:35:40.6
+Yeah, so it's like, it's been weekly, but as the price moves, I'll be posting it like
+
+0:35:40.6 --> 0:35:43.1
+a couple of times a couple of times per week.
+
+0:35:43.1 --> 0:35:44.9
+Yeah, that volume.
+
+0:35:44.9 --> 0:35:53.2
+The Bitcoin magazine podcast is a BTC media produced podcast on the Let's Talk Bitcoin
+
+0:35:53.2 --> 0:35:58.6
+network. You can find us over on Twitter at Bitcoin Magazine and you can find other engaging
+
+0:35:58.6 --> 0:36:05.5
+shows over at letstalkbitcoin.com. Thanks for tuning in guys. We will see you next time.

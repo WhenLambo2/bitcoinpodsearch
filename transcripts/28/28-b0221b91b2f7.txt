@@ -1,0 +1,1568 @@
+0:00:03.3 --> 0:00:08.8
+What's up, and welcome to the Bitcoin magazine podcast. I'm Dave and I'm Graham
+
+0:00:09.6 --> 0:00:13.2
+You know how we know we've just went through a bull run, right? How?
+
+0:00:14.0 --> 0:00:18.0
+Mainstream media they're poking their little heads back in asking everybody
+
+0:00:20.0 --> 0:00:22.0
+Bitcoin thing
+
+0:00:22.7 --> 0:00:26.7
+cryptocurrency did you see last week's episode of 60 minutes?
+
+0:00:27.3 --> 0:00:31.3
+I saw a clip of it. Let's let's actually play it really quick
+
+0:00:31.3 --> 0:00:33.9
+There's no actual coin.
+
+0:00:33.9 --> 0:00:35.7
+That is true. That is something that trips you a lot.
+
+0:00:35.7 --> 0:00:37.6
+I know this is a dumb question, but I can't get past that.
+
+0:00:37.6 --> 0:00:38.8
+It took me a little while, too.
+
+0:00:38.8 --> 0:00:40.0
+I'm so antiquated.
+
+0:00:40.0 --> 0:00:43.2
+I can't imagine things that do not have a physical component.
+
+0:00:43.2 --> 0:00:44.8
+It's really abstract for a little bit.
+
+0:00:44.8 --> 0:00:45.8
+Don't patronize me.
+
+0:00:46.9 --> 0:00:51.0
+So Anderson Cooper's side, the question on everybody's mind right now
+
+0:00:51.0 --> 0:00:53.9
+is what pulled Bitcoin out of the bear market?
+
+0:00:53.9 --> 0:01:00.1
+Realistically, there's never one thing that makes Bitcoin's price rise or fall, right?
+
+0:01:00.1 --> 0:01:07.0
+No, no, I mean sub complicated. It's way too complicated and the mainstream media always wants to focus on
+
+0:01:07.7 --> 0:01:13.0
+One narrative and one answer for one problem. Very very focused
+
+0:01:13.7 --> 0:01:17.4
+Bitcoin there are several reasons that could be driving the price up and
+
+0:01:18.2 --> 0:01:23.6
+Today we wanted to focus on arguably one of the biggest reasons that's been fueling the recent bull run
+
+0:01:23.6 --> 0:01:24.4
+Of course
+
+0:01:24.4 --> 0:01:30.0
+We're talking about the US China trade war which could continue to affect the price for years to come
+
+0:01:30.1 --> 0:01:32.7
+for several administrations from now.
+
+0:01:32.7 --> 0:01:37.3
+To help us wrap our heads around this, we're joined by Jeffrey Tucker, an economics writer
+
+0:01:37.3 --> 0:01:38.8
+who's written several books.
+
+0:01:38.8 --> 0:01:43.4
+He's going to help us understand what impact the US-China trade conflict might have on
+
+0:01:43.4 --> 0:01:44.8
+the Bitcoin price.
+
+0:01:44.8 --> 0:01:54.1
+But first, let's take a quick look at the news.
+
+0:01:54.1 --> 0:01:57.4
+Raise your pizza to the one and only Laszlo Hanyats.
+
+0:01:57.4 --> 0:02:02.2
+May 22nd marked the ninth annual Bitcoin pizza day, celebrating the first real-world
+
+0:02:02.2 --> 0:02:04.4
+transaction in Bitcoin's history.
+
+0:02:04.4 --> 0:02:08.4
+At bitcoins all time high, those bitcoins spent on Papa John's Pizza would be worth
+
+0:02:08.4 --> 0:02:10.9
+$200 million.
+
+0:02:10.9 --> 0:02:15.6
+Lazlo Hanyats, the man behind the holiday, has famously become a meme in the butt of many
+
+0:02:15.6 --> 0:02:17.2
+poor investment jokes.
+
+0:02:17.2 --> 0:02:20.4
+But in reality, Lazlo is a bitcoin mining pioneer.
+
+0:02:20.4 --> 0:02:25.4
+In the early days of bitcoin, mining was primarily done by CPUs, which were more flexible in the
+
+0:02:25.4 --> 0:02:29.0
+tasks they could tackle but could only perform one at a time.
+
+0:02:29.0 --> 0:02:34.0
+This led Lazlo to develop the first mining code using GPUs, or graphics cards, which
+
+0:02:34.0 --> 0:02:36.7
+which increases HashPower 10 fold.
+
+0:02:36.7 --> 0:02:42.0
+Other users quickly repurposed his code for versions of Windows, Macs, and Linux, revolutionizing
+
+0:02:42.0 --> 0:02:43.6
+the mining industry.
+
+0:02:43.6 --> 0:02:48.8
+Almost 10 years later, Lazlo is still involved in Bitcoin as a hobby, but not really a career,
+
+0:02:48.8 --> 0:02:52.2
+and he looks back on his infamous purchase with a healthy sense of humor.
+
+0:02:52.2 --> 0:02:57.0
+So from the Bitcoin magazine team and the community in general, we thank you, Lazlo.
+
+0:02:57.0 --> 0:03:02.0
+Last week, the Dutch Financial Intelligence and Investigation Service shut down the crypto-mixing
+
+0:03:02.0 --> 0:03:07.4
+service best mixer. Crypto mixing is essentially the practice of pooling multiple transactions
+
+0:03:07.4 --> 0:03:12.7
+together, scrambling funds, and obscuring links between addresses. It's a popular method for
+
+0:03:12.7 --> 0:03:18.4
+adding another layer of anonymity to cryptocurrency transactions, and it's fairly common.
+
+0:03:18.4 --> 0:03:23.8
+The best mixer shutdown came after internet security firm Macafee raised concerns about
+
+0:03:23.8 --> 0:03:28.9
+its service, claiming that it is being used to launder money. While the best mixer shutdown
+
+0:03:28.9 --> 0:03:32.4
+on maybe bad news for other crypto mixing services out there,
+
+0:03:32.4 --> 0:03:35.7
+Best Mixer seems to have been particularly egregious
+
+0:03:35.7 --> 0:03:39.3
+about its willingness to let users break the law.
+
+0:03:39.3 --> 0:03:41.6
+Speaking of scrambling your funds,
+
+0:03:41.6 --> 0:03:44.2
+a revelation from Tether's ongoing legal troubles
+
+0:03:44.2 --> 0:03:47.2
+revealed that its reserves includes a combination of assets
+
+0:03:47.2 --> 0:03:50.0
+that investors probably weren't aware of.
+
+0:03:50.0 --> 0:03:53.2
+According to court documents originally obtained by the block,
+
+0:03:53.2 --> 0:03:56.2
+Tether's stablecoin is apparently backed by Bitcoin,
+
+0:03:56.2 --> 0:03:57.8
+at least in part.
+
+0:03:57.8 --> 0:04:00.5
+In theory, Tether is supposed to maintain stable value
+
+0:04:00.5 --> 0:04:02.5
+because it's backed by the US dollar.
+
+0:04:02.5 --> 0:04:04.8
+Originally, it claimed that every Tether token
+
+0:04:04.8 --> 0:04:06.9
+was backed by $1 in reserve.
+
+0:04:06.9 --> 0:04:10.6
+Earlier this year, it changed that backing to include loans.
+
+0:04:10.6 --> 0:04:13.3
+In a testimony included in Tether's ongoing dispute
+
+0:04:13.3 --> 0:04:15.6
+with the New York Attorney General's office,
+
+0:04:15.6 --> 0:04:17.5
+legal counsel revealed that Tether has used
+
+0:04:17.5 --> 0:04:20.2
+some of its reserve funds to invest in Bitcoin,
+
+0:04:20.2 --> 0:04:21.8
+among other instruments.
+
+0:04:21.8 --> 0:04:24.4
+Using stablecoin reserves to invest in an asset
+
+0:04:24.4 --> 0:04:27.2
+as volatile as Bitcoin appears to defeat the purpose.
+
+0:04:27.2 --> 0:04:30.3
+But hey, we're not blaming anyone for buying Bitcoin.
+
+0:04:30.3 --> 0:04:32.4
+And if you've been fascinated enough
+
+0:04:32.4 --> 0:04:34.7
+by Bitcoin's volatility lately,
+
+0:04:34.7 --> 0:04:37.2
+you might also like to know what Ron Paul thinks.
+
+0:04:37.2 --> 0:04:48.0
+Last week in New York, Bitcoin Magazine's Colin Harper talked with the retired libertarian politician Ron Paul about gold cryptocurrencies and why the US dollar could self-destruct.
+
+0:04:48.0 --> 0:04:55.8
+During the interview, Paul admitted that his interest in cryptocurrency comes from recognizing the need for alternative assets in a free marketplace.
+
+0:04:55.8 --> 0:05:02.1
+Paul went on to say the more successful cryptocurrencies are, the more the federal government will want to be involved.
+
+0:05:02.1 --> 0:05:07.5
+And that banning cryptocurrencies could be done as a last-stitch effort to save the US dollar.
+
+0:05:07.5 --> 0:05:13.1
+An outspoken privacy advocate and critic of the US federal government's physical policies,
+
+0:05:13.1 --> 0:05:17.5
+Paul was preaching sound money well before most of us were even born.
+
+0:05:17.5 --> 0:05:32.6
+As we mentioned earlier, one of the proposed causes for Bitcoin's most recent bull run is the US-China trade conflict.
+
+0:05:32.6 --> 0:05:37.8
+This geopolitical event falls in line with the idea of Bitcoin's use as a global financial safe haven.
+
+0:05:37.8 --> 0:05:41.9
+To better understand the trade conflict and explore its connection to Bitcoin,
+
+0:05:41.9 --> 0:05:46.2
+we spoke to Jeffrey Tucker, an economics writer and the current editorial director
+
+0:05:46.2 --> 0:05:48.7
+for the American Institute of Economic Research.
+
+0:05:49.9 --> 0:05:56.1
+Risk-faking and competition and the magic and mystery of the price system,
+
+0:05:57.2 --> 0:06:02.2
+the coordination across borders and all over the world that all come down to reduce to
+
+0:06:02.6 --> 0:06:04.5
+with the chicken fingers that you're eating.
+
+0:06:04.5 --> 0:06:07.1
+That is to me amazing.
+
+0:06:07.1 --> 0:06:08.8
+And I can't stop telling that story.
+
+0:06:08.8 --> 0:06:11.8
+It's it ractured me from the time I was 20 years old,
+
+0:06:11.8 --> 0:06:13.4
+and it still does today.
+
+0:06:13.4 --> 0:06:14.5
+That's Jeffrey.
+
+0:06:14.5 --> 0:06:16.9
+He's been covering the US-China trade conflict
+
+0:06:16.9 --> 0:06:19.9
+since it first began in early 2018.
+
+0:06:19.9 --> 0:06:22.2
+His libertarian-leaning economic views
+
+0:06:22.2 --> 0:06:25.6
+have also made him a strong advocate for cryptocurrency.
+
+0:06:25.6 --> 0:06:26.8
+Here he is again.
+
+0:06:26.8 --> 0:06:29.4
+If you think of Bitcoin as kind of the new gold,
+
+0:06:29.4 --> 0:06:30.8
+it's actually an improvement over gold
+
+0:06:30.8 --> 0:06:34.6
+since it doesn't pick up space and it doesn't weigh anything.
+
+0:06:34.6 --> 0:06:36.8
+So when I realized there was actually an improvement
+
+0:06:36.8 --> 0:06:40.2
+over gold, I began to think, you know, it's possible
+
+0:06:40.2 --> 0:06:44.7
+that crypto could become a new safe haven
+
+0:06:44.7 --> 0:06:46.3
+because we always need one.
+
+0:06:46.3 --> 0:06:50.2
+And I think I have to discern a pattern
+
+0:06:50.2 --> 0:06:53.0
+and I would have to get some serious
+
+0:06:55.2 --> 0:06:56.3
+econometrics to prove it.
+
+0:06:56.3 --> 0:06:59.4
+But I've discerned a pattern since about,
+
+0:06:59.4 --> 0:07:03.8
+I would say mid to late 2013,
+
+0:07:03.8 --> 0:07:06.2
+where every time there's sort of market trouble,
+
+0:07:06.2 --> 0:07:09.6
+crypto responds and gold sometimes responds,
+
+0:07:09.6 --> 0:07:11.8
+but not nearly as much.
+
+0:07:11.8 --> 0:07:14.3
+So I think that there has been a change
+
+0:07:14.3 --> 0:07:16.5
+in market psychology around the world
+
+0:07:16.5 --> 0:07:19.0
+that hardly anybody is commented upon,
+
+0:07:19.0 --> 0:07:23.0
+that crypto has become the new way to protect yourself
+
+0:07:23.0 --> 0:07:27.0
+against violence and political elites in arbitrary rule.
+
+0:07:27.0 --> 0:07:28.0
+And it's not just here,
+
+0:07:28.0 --> 0:07:31.0
+It's in China, it's in Malaysia, it's in Latin America,
+
+0:07:31.0 --> 0:07:32.0
+it's all over the world.
+
+0:07:32.0 --> 0:07:36.0
+So this is a really cool kind of global resistance movement
+
+0:07:36.0 --> 0:07:38.0
+in a sense.
+
+0:07:38.0 --> 0:07:41.0
+And it's happening through economics and finance.
+
+0:07:41.0 --> 0:07:43.0
+And what are some of the better-known events
+
+0:07:43.0 --> 0:07:45.0
+that trouble markets?
+
+0:07:45.0 --> 0:07:48.0
+Well, you know, and liquidity problems appear
+
+0:07:48.0 --> 0:07:51.0
+in the banking system where suddenly you can't get loans
+
+0:07:51.0 --> 0:07:55.0
+and the banking system seems to be under pressure
+
+0:07:55.0 --> 0:08:00.0
+that some extent broken, where trading relationships
+
+0:08:01.4 --> 0:08:05.0
+break down and the supply chains are disrupted,
+
+0:08:05.0 --> 0:08:08.6
+where there's rumors of a large bank
+
+0:08:08.6 --> 0:08:12.8
+and unable to meet its obligations,
+
+0:08:12.8 --> 0:08:16.3
+when there's a talk of a new regulatory regime
+
+0:08:16.3 --> 0:08:18.9
+that's going to make it more difficult for us
+
+0:08:18.9 --> 0:08:20.1
+to engage each other.
+
+0:08:20.1 --> 0:08:22.8
+I mean, all these kind of events tend to trigger
+
+0:08:22.8 --> 0:08:24.6
+more interest in crypto.
+
+0:08:24.6 --> 0:08:27.2
+And I'm not one of these two-the-moon guys.
+
+0:08:27.2 --> 0:08:30.7
+Like I actually think that crypto has a price
+
+0:08:30.7 --> 0:08:33.1
+and it's the right price, whatever it is right now.
+
+0:08:33.1 --> 0:08:38.1
+But the demand where this technology tends to rise
+
+0:08:38.8 --> 0:08:40.7
+when there's political trouble.
+
+0:08:40.7 --> 0:08:43.3
+I think we've started to see that happening.
+
+0:08:43.3 --> 0:08:45.9
+At first I thought I was imagining that, right?
+
+0:08:45.9 --> 0:08:47.7
+Like in 2013 I started to think,
+
+0:08:47.7 --> 0:08:50.0
+well maybe I'm just making this up,
+
+0:08:50.0 --> 0:08:52.0
+but I have seen it so often.
+
+0:08:52.0 --> 0:08:55.2
+And more recently, like this bump that we've seen,
+
+0:08:55.2 --> 0:08:58.2
+actually this extraordinary bump we've seen in the markets,
+
+0:08:58.2 --> 0:09:01.2
+I think it's probably nobody can prove this,
+
+0:09:01.2 --> 0:09:03.6
+a direct reflection of the fact that
+
+0:09:04.8 --> 0:09:08.5
+US regime is completely and wholly dedicated
+
+0:09:08.5 --> 0:09:11.2
+to filming in a global trade war
+
+0:09:11.2 --> 0:09:14.9
+and the demand for crypto has just gone through the roof.
+
+0:09:14.9 --> 0:09:18.7
+I mean, I think it was underpriced for the last year and a half.
+
+0:09:18.7 --> 0:09:22.9
+I mean, this bear market was actually quite devastating.
+
+0:09:22.9 --> 0:09:25.3
+And it really kind of rattled everybody.
+
+0:09:25.3 --> 0:09:27.4
+You guys are kind of...
+
+0:09:27.0 --> 0:09:30.1
+of a crypto-oriented podcast. You know what it was like for last year and half. I mean,
+
+0:09:30.1 --> 0:09:34.3
+people have just been gone and just depressed and oh my god, I can't believe we expanded the business
+
+0:09:34.3 --> 0:09:39.0
+so much what we were thinking. $20,000 is unsustainable. We're not ready for this technology. And
+
+0:09:39.0 --> 0:09:44.2
+when's the winter going to end? It's at April, September, it's December. You know, it just kept
+
+0:09:44.2 --> 0:09:51.6
+going on and on. And it was miserable. And then I think the markets just needed a good reason to
+
+0:09:51.6 --> 0:09:56.3
+correct and Trump's trade war just provokes that. It gave us that reason.
+
+0:09:56.9 --> 0:10:01.7
+Taking a few steps back, can you just give us a rudimentary understanding of the US-China trade war?
+
+0:10:02.3 --> 0:10:07.3
+Yeah, yeah, yeah. So first of all, anybody's been raised in the post-war period has come to
+
+0:10:07.3 --> 0:10:12.5
+believe that the one true thing is that trade should be free and the trade barriers should be low
+
+0:10:12.5 --> 0:10:17.5
+and the tariffs should be low and we should have more economic integration and that's the doctrine
+
+0:10:17.5 --> 0:10:19.2
+in the name of the father son of the Holy Spirit.
+
+0:10:19.2 --> 0:10:20.2
+That's the end of the story.
+
+0:10:20.2 --> 0:10:21.2
+Amen.
+
+0:10:21.2 --> 0:10:23.1
+We are going to have free trade forever,
+
+0:10:23.1 --> 0:10:24.6
+and that's the way history works.
+
+0:10:24.6 --> 0:10:27.8
+And there is a massive consensus all over the world.
+
+0:10:27.8 --> 0:10:32.4
+And then in July 2015, I was hanging out in Vegas
+
+0:10:32.4 --> 0:10:35.2
+at a dumb conference and Trump spoke.
+
+0:10:35.2 --> 0:10:38.4
+And I heard this guy speak and I thought, oh my God,
+
+0:10:38.4 --> 0:10:41.6
+this guy does not understand the division of labor.
+
+0:10:41.6 --> 0:10:44.9
+He thinks that all production should be national.
+
+0:10:44.9 --> 0:10:47.0
+And he thinks that anything that's not national
+
+0:10:47.0 --> 0:10:50.6
+is actually down to pressure on the GDP.
+
+0:10:50.6 --> 0:10:52.4
+And the way a country becomes great
+
+0:10:52.4 --> 0:10:54.9
+is by promoting autarky.
+
+0:10:54.9 --> 0:10:58.2
+I mean, it was weird because it's just completely
+
+0:10:58.2 --> 0:11:01.0
+contradicts everything out of Smith-Toddess and Cardo,
+
+0:11:01.0 --> 0:11:04.7
+and every economist for like hundreds and hundreds of years
+
+0:11:04.7 --> 0:11:06.8
+actually is believes in free trade.
+
+0:11:06.8 --> 0:11:08.9
+And this guy didn't get it.
+
+0:11:08.9 --> 0:11:10.4
+I mean, like, it was not,
+
+0:11:11.6 --> 0:11:12.9
+there's a couple of levels to it.
+
+0:11:12.9 --> 0:11:15.2
+And one is that a protectionist regime
+
+0:11:15.2 --> 0:11:17.0
+is almost always dictatorial.
+
+0:11:17.0 --> 0:11:18.9
+It increases the power of the executives.
+
+0:11:18.9 --> 0:11:21.8
+And Donald Trump most loves nothing better than that.
+
+0:11:21.8 --> 0:11:25.2
+But it was also like this weird strange intellectual
+
+0:11:25.2 --> 0:11:26.4
+failing that he had.
+
+0:11:26.4 --> 0:11:29.2
+Like he just couldn't grock it.
+
+0:11:29.2 --> 0:11:30.8
+And so I wrote about it immediately.
+
+0:11:30.8 --> 0:11:34.3
+In fact, just this morning, I reread an article I wrote
+
+0:11:34.3 --> 0:11:36.6
+of July of 2015.
+
+0:11:36.6 --> 0:11:39.8
+I mean, I would be really happy to reread the sections
+
+0:11:39.8 --> 0:11:40.8
+on all this stuff.
+
+0:11:40.8 --> 0:11:43.9
+But I warned that, okay, it might be true
+
+0:11:43.9 --> 0:11:48.2
+that Trump is an authoritarian racist.
+
+0:11:48.2 --> 0:11:49.4
+It might be true.
+
+0:11:49.4 --> 0:11:51.4
+All the terrible things that everybody says about him
+
+0:11:51.4 --> 0:11:55.1
+might be true, but actually the overwhelming truth
+
+0:11:55.1 --> 0:11:57.8
+about him is that he is a mercantilist,
+
+0:11:57.8 --> 0:12:01.2
+our target protectionist, and that he imagines himself
+
+0:12:01.2 --> 0:12:03.4
+to be the CEO of this country, and then he's got
+
+0:12:03.4 --> 0:12:06.0
+to run this country like a business, his own private business,
+
+0:12:06.0 --> 0:12:08.1
+and he's going to vertically and horizontally
+
+0:12:08.1 --> 0:12:10.6
+integrate all production under his control.
+
+0:12:10.6 --> 0:12:12.7
+And I warned about this in 2015.
+
+0:12:12.7 --> 0:12:16.1
+I said, you think he's going to liberate us.
+
+0:12:16.1 --> 0:12:19.6
+This could destroy everything you love
+
+0:12:19.6 --> 0:12:22.3
+and disrupt the world economy and lead to war.
+
+0:12:22.3 --> 0:12:24.4
+I mean, I just flat out said it.
+
+0:12:24.4 --> 0:12:27.3
+So this is a catastrophe in the making.
+
+0:12:27.3 --> 0:12:29.6
+And everybody was against me.
+
+0:12:29.6 --> 0:12:32.4
+I mean, it was just the, I got sold,
+
+0:12:32.4 --> 0:12:33.8
+I got trolled so hard.
+
+0:12:33.8 --> 0:12:35.7
+I mean, thousands upon thousands,
+
+0:12:35.7 --> 0:12:40.0
+tens of thousands of angry tweets and bitterness
+
+0:12:40.0 --> 0:12:42.0
+and hatred, I mean, like I've never experienced anything
+
+0:12:42.0 --> 0:12:46.7
+I mean, I went to Freedom Test the next year and I gave a big speech against Donald Trump.
+
+0:12:46.7 --> 0:12:50.3
+I said, you know, you think he's going to liberate you?
+
+0:12:50.3 --> 0:12:51.5
+He's going to raise your taxes.
+
+0:12:51.5 --> 0:12:53.4
+He's going to increase the oppression.
+
+0:12:53.4 --> 0:12:58.7
+He's going to limit your travel and wreck the worldwide division of labor.
+
+0:12:58.7 --> 0:12:59.7
+And you will suffer.
+
+0:12:59.7 --> 0:13:02.2
+And I yelled this to the crowd.
+
+0:13:02.2 --> 0:13:04.4
+And the boos were overwhelming.
+
+0:13:04.4 --> 0:13:07.5
+Like two thirds of the audience was like screaming at me.
+
+0:13:07.5 --> 0:13:09.8
+Boo, boo, yelling me off stage.
+
+0:13:09.8 --> 0:13:11.9
+Okay, Jeffrey, what is it, tariff?
+
+0:13:11.9 --> 0:13:26.9
+So a tariff is a rexabary or says if you want to import this good from this foreign country and it's coming across the border, then you're going to have to pay 20% of the value of this thing as a foreign tax.
+
+0:13:26.9 --> 0:13:33.9
+Foreign countries don't pay tariffs. Americans do pay tariffs so Trump's just lying about that. That's what that's what a tariff is.
+
+0:13:33.9 --> 0:13:43.8
+What a trade deficit is just an accounting fiction that measures the difference between what we buy from a country versus what that country buys from us.
+
+0:13:44.2 --> 0:13:51.5
+And what's weird about these trade deficit figures is that they're calculated based on what's called the country of origin.
+
+0:13:51.6 --> 0:14:02.9
+And that in turn is defined by whether, in to what extent, a single product, not service, but a single product is substantially transformed.
+
+0:14:02.9 --> 0:14:11.9
+So you could come up with the idea of a Bitcoin coffee cup, and you might sell it to all your customers, you design it.
+
+0:14:11.8 --> 0:14:16.6
+and all the people who buy it are your people and you're making all the profits and everything else.
+
+0:14:16.6 --> 0:14:19.8
+But you discover it's easier to produce this coffee cup in China, which it often is.
+
+0:14:21.0 --> 0:14:25.4
+Well, guess what? The country of origin of your coffee cup is China.
+
+0:14:25.8 --> 0:14:30.8
+And so when people buy your Bitcoin coffee mug,
+
+0:14:30.8 --> 0:14:37.0
+that registers an international trade statistics as a purchase from China.
+
+0:14:37.4 --> 0:14:40.4
+And if you're buying more from China than China's buying from you,
+
+0:14:40.4 --> 0:14:47.2
+In other words, you buy more Bitcoin coffee mugs from China than China's buying Bitcoin coffee mugs made in
+
+0:14:47.9 --> 0:14:52.8
+Now see or whatever then that registers as a trade deficit. Okay. I gotta ask you
+
+0:14:52.8 --> 0:14:57.3
+Is there a link between the trade conflict and the Bitcoin price?
+
+0:14:57.9 --> 0:15:04.5
+What is very difficult to discern cause and effect in real-time financial markets, but at this point
+
+0:15:04.5 --> 0:15:10.4
+I would say that I'm just going to throw out a number and say two-thirds of the run up
+
+0:15:10.4 --> 0:15:15.1
+in the price we've seen in the last six weeks as due to the trade war.
+
+0:15:15.1 --> 0:15:16.6
+So how did this whole thing start?
+
+0:15:16.6 --> 0:15:17.6
+Yeah.
+
+0:15:17.6 --> 0:15:24.5
+Well, it began in 2018 with this large-scale tariffs against Steel and Aluminum.
+
+0:15:24.5 --> 0:15:29.2
+That was his first thing, and then he started getting those capital goods, those production
+
+0:15:29.2 --> 0:15:32.6
+goods, and then he started going after consumer goods and targeting the single country, which
+
+0:15:32.6 --> 0:15:35.1
+which is really kind of unprecedented in the post-war period.
+
+0:15:35.1 --> 0:15:38.7
+So targeting a single country, we're not going to buy your stuff anymore.
+
+0:15:38.7 --> 0:15:42.8
+If we do, we're going to punish our own citizens for doing so.
+
+0:15:42.8 --> 0:15:46.3
+And again, I think our trade deficit is something like,
+
+0:15:46.3 --> 0:15:50.1
+listeners can check all my numbers on this stuff,
+
+0:15:50.1 --> 0:15:53.4
+but it doesn't matter what they're precisely accurate.
+
+0:15:53.4 --> 0:15:55.9
+But I think it's like 425 billion.
+
+0:15:55.9 --> 0:16:01.3
+And so Trump wanted to tax that amount of goods as a way of
+
+0:16:01.3 --> 0:16:03.0
+resolved in the trade deficit.
+
+0:16:03.0 --> 0:16:04.2
+And by the way, the trade deficit with China
+
+0:16:04.2 --> 0:16:06.3
+has still only gotten worse in it since the trade war began.
+
+0:16:06.3 --> 0:16:11.3
+So it's headed into the consequence of actually causing,
+
+0:16:15.0 --> 0:16:16.3
+even more disruption in trade,
+
+0:16:16.3 --> 0:16:21.0
+not reduction in trade deficits at all.
+
+0:16:21.0 --> 0:16:24.1
+So I knew that Trump really had it in his brain
+
+0:16:24.1 --> 0:16:27.8
+that he wanted to tax up to more than $400 billion
+
+0:16:27.8 --> 0:16:30.0
+worth of Chinese product.
+
+0:16:30.0 --> 0:16:33.6
+And here's how weird economics is.
+
+0:16:33.6 --> 0:16:36.1
+So in the first quarter of 2019,
+
+0:16:36.1 --> 0:16:41.1
+we saw something like 3.25% annualized increase in the GDP.
+
+0:16:42.7 --> 0:16:46.0
+And if you don't know anything and you're kind of stupid,
+
+0:16:46.0 --> 0:16:47.9
+then you can attribute that to anything.
+
+0:16:47.9 --> 0:16:52.9
+So Trump said, ah, there you go, my tariffs are working.
+
+0:16:53.1 --> 0:16:57.3
+So he thinks that he caused, he caused increase
+
+0:16:57.3 --> 0:16:59.2
+in productivity in the first quarter
+
+0:16:59.2 --> 0:17:00.9
+because of his tariffs.
+
+0:17:00.9 --> 0:17:03.7
+It's madness, it's utter madness.
+
+0:17:03.7 --> 0:17:05.4
+Do you think we're anywhere close
+
+0:17:05.4 --> 0:17:07.5
+to finding a resolution on this?
+
+0:17:07.5 --> 0:17:10.8
+So this is where I completely disagree
+
+0:17:10.8 --> 0:17:12.7
+with many, many commentators.
+
+0:17:12.7 --> 0:17:17.5
+Everybody's assuming that Trump wants some kind of deal.
+
+0:17:17.5 --> 0:17:18.5
+I don't believe that.
+
+0:17:18.5 --> 0:17:22.1
+I think Trump wants tariffs and he doesn't want to deal.
+
+0:17:22.1 --> 0:17:23.4
+He wants more and more tariffs.
+
+0:17:23.4 --> 0:17:26.2
+I mean, he's negotiated a very bad face.
+
+0:17:26.2 --> 0:17:30.1
+And he's made the Chinese communist look great, you know?
+
+0:17:30.1 --> 0:17:36.2
+They've been earnest negotiators trying to come up with some solution to keep world
+
+0:17:36.2 --> 0:17:37.2
+trade going.
+
+0:17:37.2 --> 0:17:38.2
+What do you mean by that?
+
+0:17:38.2 --> 0:17:44.4
+Well, because they've been coming to the negotiations assuming an earnest desire to reach a deal.
+
+0:17:44.4 --> 0:17:46.0
+And they're like, well, what do you want?
+
+0:17:46.0 --> 0:17:47.0
+You want intellectual property?
+
+0:17:47.0 --> 0:17:49.0
+So we'll change that.
+
+0:17:49.0 --> 0:17:50.8
+You want less industrial subsidies?
+
+0:17:50.8 --> 0:17:53.0
+Well, we can work on that.
+
+0:17:53.0 --> 0:17:55.0
+But what are you going to do about agricultural subsidies?
+
+0:17:55.0 --> 0:17:57.9
+You know, they came to the table expecting actually not even
+
+0:17:57.9 --> 0:17:59.9
+under, poor Chinese, it's just about them,
+
+0:17:59.9 --> 0:18:03.1
+but not even understand what the problem was, right?
+
+0:18:03.1 --> 0:18:04.7
+And they kept flowing out new solutions.
+
+0:18:04.7 --> 0:18:05.9
+But every time there's a new solution,
+
+0:18:05.9 --> 0:18:07.2
+there was a new problem.
+
+0:18:07.2 --> 0:18:11.6
+Yeah, but what about your enterprise,
+
+0:18:11.6 --> 0:18:13.2
+especially economic zones you've got,
+
+0:18:13.2 --> 0:18:14.5
+that's really unfair.
+
+0:18:14.5 --> 0:18:18.4
+And when our companies come to your country,
+
+0:18:18.4 --> 0:18:23.4
+isn't it wrong that you let your companies negotiate deals
+
+0:18:23.4 --> 0:18:29.2
+companies negotiate deals that involve a steal of IP and and wait your intellectual property
+
+0:18:29.2 --> 0:18:32.5
+laws are terrible especially on pharmaceuticals because you have this great exemption for
+
+0:18:32.5 --> 0:18:38.0
+medicinal herbs that are ancient Chinese secrets and so on. So every time the Chinese
+
+0:18:38.0 --> 0:18:43.0
+China negotiators would try to come up with some solution to the problem to come to a deal
+
+0:18:43.0 --> 0:18:49.3
+Trump administration would reject it. It's like that's no good. I mean the question is why? And I think
+
+0:18:49.3 --> 0:18:53.8
+the answer is that the US meaning Donald Trump.
+
+0:18:54.0 --> 0:18:56.4
+does not want a deal.
+
+0:18:56.4 --> 0:19:00.3
+He wants high tariffs and wants to fundamentally disrupt
+
+0:19:00.3 --> 0:19:02.8
+our trading relationship with China.
+
+0:19:02.8 --> 0:19:04.1
+And he's getting his way.
+
+0:19:04.1 --> 0:19:07.7
+It's really catastrophically evil
+
+0:19:07.7 --> 0:19:11.6
+and it's going to be so expensive for American consumers
+
+0:19:11.6 --> 0:19:12.9
+but it's even gonna be worse than that.
+
+0:19:12.9 --> 0:19:15.6
+We don't even know what the consequences are gonna be.
+
+0:19:15.6 --> 0:19:17.5
+It could be absolutely grim
+
+0:19:17.5 --> 0:19:20.3
+because the world economy for the last 20 years
+
+0:19:20.3 --> 0:19:23.1
+has really, really 50 years,
+
+0:19:23.1 --> 0:19:27.1
+really benefited from this international cooperation.
+
+0:19:27.1 --> 0:19:29.8
+And now we're just the US, it's just out there saying,
+
+0:19:29.8 --> 0:19:33.0
+eh, everything should be made in the US.
+
+0:19:33.0 --> 0:19:34.9
+So what do you think is the Trump administration's
+
+0:19:34.9 --> 0:19:36.3
+in-game here?
+
+0:19:36.3 --> 0:19:40.7
+The in-game is high, high, high, high tariffs,
+
+0:19:40.7 --> 0:19:43.1
+which he thinks he can drive all production
+
+0:19:43.1 --> 0:19:46.9
+of everything into the United States borders.
+
+0:19:46.9 --> 0:19:47.8
+That's his in-game.
+
+0:19:47.8 --> 0:19:49.3
+And it's extremely terrifying,
+
+0:19:49.3 --> 0:19:52.0
+because it will absolutely impoverish us.
+
+0:19:52.0 --> 0:19:52.9
+It really will.
+
+0:19:52.9 --> 0:19:54.8
+If he gets his full agenda through,
+
+0:19:54.8 --> 0:19:56.6
+it's gonna be a catastrophe.
+
+0:19:56.6 --> 0:19:59.5
+We've not seen anything like this,
+
+0:19:59.5 --> 0:20:03.3
+anything remotely like this since 1930s,
+
+0:20:03.3 --> 0:20:06.7
+smooth Holly tariffs, and they were 45%,
+
+0:20:06.7 --> 0:20:09.7
+but they've pertained to not that many goods, right?
+
+0:20:09.7 --> 0:20:12.4
+These tariffs that Trump's doing pertains to everything,
+
+0:20:12.4 --> 0:20:15.9
+like just look around you and see how many things
+
+0:20:15.9 --> 0:20:20.5
+are made with multinational cooperation,
+
+0:20:20.5 --> 0:20:23.9
+that are inclusive of Chinese production.
+
+0:20:23.9 --> 0:20:26.9
+Every thing around you is going to be disruptive.
+
+0:20:26.9 --> 0:20:29.7
+Supply chains, the costs are going to rise,
+
+0:20:29.7 --> 0:20:31.1
+prices are going to rise.
+
+0:20:31.1 --> 0:20:32.7
+We don't have enough.
+
+0:20:32.7 --> 0:20:35.6
+Workers are going to be diverted from this industry
+
+0:20:35.6 --> 0:20:36.7
+to that industry.
+
+0:20:36.7 --> 0:20:38.5
+Preparing the damage of the Trump administration
+
+0:20:38.5 --> 0:20:40.5
+is going to take 10 years.
+
+0:20:40.5 --> 0:20:44.5
+And actually, the reparations for the damage he's doing
+
+0:20:44.5 --> 0:20:47.3
+is not going to begin for another five.
+
+0:20:47.3 --> 0:20:51.0
+Okay, so what's gonna be the long-term impact on this?
+
+0:20:51.0 --> 0:20:53.7
+I think what Trump is teaching the world
+
+0:20:53.7 --> 0:20:58.3
+pertains to the danger of relying on politicians
+
+0:20:58.3 --> 0:21:00.1
+to make decisions for our lives.
+
+0:21:00.1 --> 0:21:02.9
+And that's gonna be the lasting impact of Trump.
+
+0:21:02.9 --> 0:21:06.3
+Like the Never Trump movement is going to,
+
+0:21:06.3 --> 0:21:07.7
+here's my actual prediction.
+
+0:21:07.7 --> 0:21:11.2
+Like after he leaves office in five years,
+
+0:21:11.2 --> 0:21:13.0
+there's gonna be such wreckage
+
+0:21:13.0 --> 0:21:16.2
+and people are gonna realize just how horrible
+
+0:21:16.2 --> 0:21:23.2
+everything was that it's going to leave, at least for one generation, a lasting lesson.
+
+0:21:23.2 --> 0:21:28.3
+Don't ever trust anyone man with that much power.
+
+0:21:28.3 --> 0:21:34.3
+If you don't mind, let me just back up slightly on this question because we, foreigners do not
+
+0:21:34.3 --> 0:21:35.3
+understand this.
+
+0:21:35.3 --> 0:21:38.0
+Americans do not understand this.
+
+0:21:38.0 --> 0:21:43.0
+They don't understand how Trump alone could be making these decisions and having such impact
+
+0:21:43.0 --> 0:21:44.0
+on the world economy.
+
+0:21:44.0 --> 0:21:47.6
+How is it possible that under a system of checks and balances
+
+0:21:47.6 --> 0:21:50.8
+and constitutions and limited government,
+
+0:21:50.8 --> 0:21:51.9
+like we're supposed to have and so on,
+
+0:21:51.9 --> 0:21:54.1
+that one person could get away with this.
+
+0:21:54.1 --> 0:21:55.8
+It's a little bit circuitous.
+
+0:21:55.8 --> 0:21:57.9
+Like if you read the US Constitution,
+
+0:21:57.9 --> 0:22:01.1
+it says Congress has sole power
+
+0:22:01.1 --> 0:22:03.5
+over to negotiate trade deals with foreign nations.
+
+0:22:03.5 --> 0:22:06.7
+Like wait, how do we get from that to this new system?
+
+0:22:06.7 --> 0:22:09.2
+The answer is really weird.
+
+0:22:09.2 --> 0:22:14.2
+After Smoot-Holly in 1930, which was passed by Congress,
+
+0:22:14.7 --> 0:22:16.9
+many stakeholders in the systems
+
+0:22:16.9 --> 0:22:18.7
+of government around the world said,
+
+0:22:18.7 --> 0:22:23.1
+we don't trust legislate tours with this power
+
+0:22:23.1 --> 0:22:24.8
+because they have abused it
+
+0:22:24.8 --> 0:22:28.3
+and they cause the great depression to get much, much worse.
+
+0:22:28.3 --> 0:22:31.9
+And from now on, starting in 1934,
+
+0:22:31.9 --> 0:22:36.3
+going forward, a trade will be centralized in the executive
+
+0:22:36.3 --> 0:22:41.3
+because it's only the executive we can really trust
+
+0:22:41.5 --> 0:22:43.7
+to protect free trade.
+
+0:22:43.7 --> 0:22:44.6
+Isn't that crazy?
+
+0:22:44.6 --> 0:22:46.7
+And so that actually happened.
+
+0:22:46.7 --> 0:22:49.4
+So here we suddenly, everything is going along swimmingly,
+
+0:22:49.4 --> 0:22:50.3
+right?
+
+0:22:50.3 --> 0:22:53.9
+Every president from FTR Forward has been basically
+
+0:22:53.9 --> 0:22:56.3
+about negotiating better and better deals
+
+0:22:57.3 --> 0:22:58.4
+and lower and lower tariffs.
+
+0:22:58.4 --> 0:23:00.9
+And you can look at the charts and see that ever since
+
+0:23:00.9 --> 0:23:03.2
+the general agreement on tariffs and trade
+
+0:23:03.2 --> 0:23:06.9
+of 1948, tariffs have fallen and fallen and fallen.
+
+0:23:06.9 --> 0:23:10.0
+That's just what everybody thought the world was supposed to work like.
+
+0:23:10.0 --> 0:23:11.2
+And that's the way it was going to be.
+
+0:23:11.2 --> 0:23:17.5
+And then whoops, the wrong guy gets in charge of the numbers of power.
+
+0:23:18.5 --> 0:23:19.6
+And nobody can stop it.
+
+0:23:20.3 --> 0:23:24.1
+In the future, if Bitcoin became more widely adopted as a currency or store
+
+0:23:24.1 --> 0:23:27.0
+value, how would a trade conflict work differently?
+
+0:23:27.4 --> 0:23:29.4
+Let's say you want to design a website and
+
+0:23:30.4 --> 0:23:36.8
+Everybody knows to expensive you can't afford it. So you go to a service like Upwork and you hire some guy in Beijing
+
+0:23:36.8 --> 0:23:42.0
+He's like oh, it's no problem. I'll do it for a tenth the price you pay him through Upwork channels. There's no tariff
+
+0:23:42.4 --> 0:23:44.9
+Then you've hired a guy in Beijing. There's no tariff
+
+0:23:45.4 --> 0:23:50.2
+Service services are not subject to characters because they'd be impossible to collect impossible to collect
+
+0:23:50.8 --> 0:23:57.3
+So the service side and thank God we've got such a big global service economy right now because that that is exempt from this war
+
+0:23:57.4 --> 0:24:00.3
+The problem pertains to the goods we use.
+
+0:24:00.3 --> 0:24:06.2
+iPhones, iMacs, dishwashing detergent, candles, glassware,
+
+0:24:06.2 --> 0:24:08.7
+flatware, pictures on your wall.
+
+0:24:08.7 --> 0:24:11.0
+All those things that are the physical things around us
+
+0:24:11.0 --> 0:24:13.5
+are profoundly affected by this.
+
+0:24:13.5 --> 0:24:19.0
+And we've got now huge tariff walls going up
+
+0:24:19.0 --> 0:24:21.0
+and retaliation going up.
+
+0:24:21.0 --> 0:24:23.3
+And so all this stuff's going to rise in price.
+
+0:24:23.3 --> 0:24:29.3
+I don't know how crypto will affect compliance with tariffs.
+
+0:24:29.6 --> 0:24:35.4
+However, I do know that humanity is not very good in living in cages, you know,
+
+0:24:35.5 --> 0:24:36.8
+or birds we want to fly.
+
+0:24:37.3 --> 0:24:43.1
+We could actually start seeing the rise of a massive global gray market in goods
+
+0:24:43.3 --> 0:24:46.4
+that will evade tariff compliance.
+
+0:24:46.8 --> 0:24:50.4
+And that could be fueled by cryptocurrency mainly.
+
+0:24:50.8 --> 0:24:52.4
+This is what always happens.
+
+0:24:52.4 --> 0:24:56.0
+So we're like, if New York taxes cigarettes,
+
+0:24:56.0 --> 0:24:59.9
+you know, at 100%, what happens almost immediately?
+
+0:24:59.9 --> 0:25:01.5
+You're gonna get cheaper cigarettes on the streets.
+
+0:25:01.5 --> 0:25:03.2
+Suddenly they're being smuggled from New Jersey,
+
+0:25:03.2 --> 0:25:05.9
+Connecticut, Massachusetts, and people's trunks,
+
+0:25:05.9 --> 0:25:08.1
+and sold through alternative means, right?
+
+0:25:08.1 --> 0:25:11.4
+That's what taxes and barriers to trade always do.
+
+0:25:11.4 --> 0:25:15.4
+They inspire the creation of gray and black markets.
+
+0:25:15.4 --> 0:25:20.4
+So if we're gonna create a massive global tax regime,
+
+0:25:20.4 --> 0:25:27.7
+tax regime where all goods coming and going from every country are subject to 10, 25, 40%
+
+0:25:27.7 --> 0:25:33.6
+taxation, you incentivize people to find alternative ways of saving money. And you will
+
+0:25:33.6 --> 0:25:38.7
+not be able to stop it in the money. How many citations do you deliver? How many people
+
+0:25:38.7 --> 0:25:41.1
+you put in jail? You'll never stop it.
+
+0:25:41.1 --> 0:25:45.8
+Can you explain how tariffs actually work? Like, how are they collected?
+
+0:25:45.8 --> 0:25:50.4
+Let's go back to our Bitcoin Coffee Cup again. And you want to get this Coffee Cup and you've
+
+0:25:50.4 --> 0:25:53.4
+got 5,000 of them coming in from China.
+
+0:25:53.4 --> 0:25:56.2
+And so now you've got the customs saying,
+
+0:25:56.2 --> 0:26:02.0
+whoops, each cup is worth $5.
+
+0:26:02.0 --> 0:26:04.4
+So you're going to have to pay a 25% tariff on that.
+
+0:26:04.4 --> 0:26:06.4
+That's going to massively raise your costs.
+
+0:26:06.4 --> 0:26:10.1
+So how do you pay that?
+
+0:26:10.1 --> 0:26:12.8
+Do you just write a check to the treasury?
+
+0:26:12.8 --> 0:26:13.3
+No.
+
+0:26:13.3 --> 0:26:18.9
+What happens is, do you have to hire an agency called,
+
+0:26:18.9 --> 0:26:22.4
+It's a private company called an importer of record.
+
+0:26:22.4 --> 0:26:25.1
+So when the thing comes over on the boat
+
+0:26:25.1 --> 0:26:27.5
+and is unloaded, the importer of record
+
+0:26:27.5 --> 0:26:30.6
+gets a complete list of everything it's the thing.
+
+0:26:30.6 --> 0:26:34.6
+And then he pays and then you pay him
+
+0:26:34.6 --> 0:26:37.3
+and he charges you premium, right?
+
+0:26:37.3 --> 0:26:39.1
+He charges for his services
+
+0:26:39.1 --> 0:26:41.8
+and then you have to pay the costs.
+
+0:26:41.8 --> 0:26:43.7
+And maybe you can split the difference with him
+
+0:26:43.7 --> 0:26:44.6
+or something.
+
+0:26:44.6 --> 0:26:46.1
+I mean, there's ways you can go about this.
+
+0:26:46.1 --> 0:26:47.9
+But basically you've got a hot potato
+
+0:26:47.9 --> 0:26:51.5
+in the form of a huge premium that you didn't want to pay,
+
+0:26:51.5 --> 0:26:53.0
+and somebody's going to bear the cost.
+
+0:26:53.0 --> 0:26:56.6
+So now you finally got them, but your bottom line
+
+0:26:56.6 --> 0:26:58.2
+is really squeezed, right?
+
+0:26:58.2 --> 0:27:00.1
+So you paid more for the cost company, why not you?
+
+0:27:00.1 --> 0:27:03.2
+So you were going to sell them for $10 each.
+
+0:27:03.2 --> 0:27:05.6
+Now you and your friends are sitting around going, well,
+
+0:27:05.6 --> 0:27:07.6
+you know, we've got a problem because we had to pay,
+
+0:27:07.6 --> 0:27:11.8
+we had a huge bill from this importer of records, terrible.
+
+0:27:11.8 --> 0:27:14.7
+And we're having a hard time paying salaries.
+
+0:27:14.7 --> 0:27:17.0
+We're going to have to raise the prices of these things.
+
+0:27:17.0 --> 0:27:20.5
+So instead of $10, your coffee cup now costs $15.
+
+0:27:20.5 --> 0:27:24.6
+But that also reduces the quantity demanded among your customers.
+
+0:27:24.6 --> 0:27:28.0
+Because many people are like, they'll take a Bitcoin mug for $10.
+
+0:27:28.0 --> 0:27:30.3
+But $15 is a little edgy, right?
+
+0:27:30.8 --> 0:27:31.9
+So you're going to sell fewer.
+
+0:27:32.3 --> 0:27:34.8
+So now your business is under pressure from another direction.
+
+0:27:35.3 --> 0:27:41.0
+So you got growing costs, less demand for your goods, and ultimately you can't pay
+
+0:27:41.0 --> 0:27:41.5
+your salaries.
+
+0:27:41.5 --> 0:27:43.0
+You're going to have to have a fire and employee.
+
+0:27:43.1 --> 0:27:46.3
+And that means you're going to have to work a lot longer hours and so on and so on.
+
+0:27:46.3 --> 0:27:49.0
+So these are the spillover consequences
+
+0:27:49.0 --> 0:27:51.4
+of just small changes in tariffs.
+
+0:27:51.4 --> 0:27:54.0
+Terrible, it's terrible and evil.
+
+0:27:54.0 --> 0:27:55.0
+Wow, yeah.
+
+0:27:56.2 --> 0:27:57.6
+I'm only gonna take a shower.
+
+0:27:59.2 --> 0:28:01.2
+Hey, but we're making America great.
+
+0:28:08.1 --> 0:28:14.1
+The Bitcoin Magazine podcast is a BTC Media-produced podcast on the Let's Talk Bitcoin Network.
+
+0:28:14.1 --> 0:28:18.7
+Stories come from articles written by Bitcoin Magazine staff including Peter Chihuaga, Colin
+
+0:28:18.7 --> 0:28:22.2
+Harper, Jimmy Ke, Landen Manning, and Aaron Van Wertum.
+
+0:28:22.2 --> 0:28:25.1
+The music provided by Billy Sly from the crypto-Cantina.
+
+0:28:25.1 --> 0:28:29.7
+A very special thanks to our guest Jeffrey Tucker, and of course Satoshi Nakamoto, we
+
+0:28:29.7 --> 0:28:31.1
+are eternally grateful.
+
+0:28:31.1 --> 0:28:35.2
+Visit Bitcoin Magazine for more in-depth news, analysis, and resources about the most
+
+0:28:35.2 --> 0:28:39.9
+successful peer-to-peer currency, and make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:28:39.9 --> 0:28:43.8
+You can find more engaging crypto podcast over at Let's Talk Bitcoin dot com.
+
+0:28:43.8 --> 0:28:47.8
+You can follow them on Twitter at the LTB Network for all the latest episodes.
+
+0:28:47.8 --> 0:28:51.6
+Be sure to subscribe to the show on the Apple Podcast app, Spotify, or wherever else you get
+
+0:28:51.6 --> 0:28:52.6
+your podcast.
+
+0:28:52.6 --> 0:28:55.8
+And if you got the time, please leave us a review that really helps us improve the show
+
+0:28:55.8 --> 0:28:57.1
+and reach new listeners.
+
+0:28:57.1 --> 0:28:59.9
+Again, guys, thank you for tuning in, and we'll see you next time.

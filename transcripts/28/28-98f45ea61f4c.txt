@@ -1,0 +1,1562 @@
+0:00:06.3 --> 0:00:12.3
+Hey guys welcome back to the Bitcoin magazine podcast. I'm Dave and I'm Graham Dave. What have we got for our listeners today?
+
+0:00:12.6 --> 0:00:20.2
+Well, as you know Graham the Baltic honey badger conference happened not too long ago last weekend in fact and we had a few soldiers on the ground
+
+0:00:20.8 --> 0:00:28.0
+Well Dave, I thought that honey badger don't care. Yeah, apparently there's a correction the honey badger does care about Bitcoin
+
+0:00:28.1 --> 0:00:32.0
+Okay, well, so do we where is the honey badger conference anyway?
+
+0:00:32.5 --> 0:00:34.4
+Riga Latvia
+
+0:00:34.4 --> 0:00:37.3
+Okay, I don't know where that is, but um
+
+0:00:37.7 --> 0:00:39.6
+What soldiers do we have on the ground there?
+
+0:00:39.7 --> 0:00:45.4
+Well, we had a few but the one we're featuring today is our very own Vlad Kostia. Vlad baby
+
+0:00:45.9 --> 0:00:48.9
+He's been crushing these interviews overseas. Way to go Vlad
+
+0:00:49.4 --> 0:00:55.2
+For this one he landed an exclusive interview with Francis Poliot CEO of Bull Bitcoin
+
+0:00:55.7 --> 0:01:00.1
+Announcing that they have joined block streams liquid network. Oh nice
+
+0:01:00.1 --> 0:01:01.1
+Nice.
+
+0:01:01.1 --> 0:01:06.8
+And for a little context, liquid is an inter-exchange settlement network that links cryptocurrency
+
+0:01:06.8 --> 0:01:11.6
+exchanges and institutions so they can transact in a faster private faction.
+
+0:01:11.6 --> 0:01:18.0
+Yeah, think of liquid as a sidechain to Bitcoin and perhaps it complements a lightning network.
+
+0:01:18.0 --> 0:01:21.9
+If you're interested in this interview, it is also available on YouTube, so make sure
+
+0:01:21.9 --> 0:01:23.3
+to go check it out over there.
+
+0:01:23.3 --> 0:01:25.8
+We're just youtube.com slash Bitcoin magazine.
+
+0:01:25.8 --> 0:01:27.8
+There's some other cool stuff on the page there.
+
+0:01:27.8 --> 0:01:30.8
+So make sure to check us out.
+
+0:01:30.8 --> 0:01:35.1
+But real quick, we also want to give a big thanks to our sponsor Coinmine.
+
+0:01:35.1 --> 0:01:40.1
+We know ads can be a little dry, which is why we try to add a little to them.
+
+0:01:40.1 --> 0:01:41.7
+We'll spice it up a bit.
+
+0:01:41.7 --> 0:01:43.6
+A little spicy, spiciness.
+
+0:01:43.6 --> 0:01:49.2
+But more importantly, in all honesty, these sponsors make our show possible.
+
+0:01:49.2 --> 0:01:54.0
+It allows us to explore the topics we want to explore, interview top guests, and bring
+
+0:01:54.0 --> 0:01:57.1
+you the engaging content that we strive to bring you.
+
+0:01:57.1 --> 0:01:59.7
+So please take a moment to Linus, you're here.
+
+0:01:59.7 --> 0:02:01.1
+We would really appreciate it.
+
+0:02:01.1 --> 0:02:03.5
+So Graham, the Coinmine one.
+
+0:02:03.5 --> 0:02:04.5
+Mm hmm.
+
+0:02:04.5 --> 0:02:05.5
+Yep.
+
+0:02:05.5 --> 0:02:06.5
+Yep.
+
+0:02:06.5 --> 0:02:07.5
+Coinmine one.
+
+0:02:07.5 --> 0:02:10.5
+It's the world's first plug and play crypto mining device.
+
+0:02:10.5 --> 0:02:11.5
+That's right.
+
+0:02:11.5 --> 0:02:15.9
+We've been doing these coin mine ads for about four episodes now and I just got to say,
+
+0:02:15.9 --> 0:02:20.6
+even with the criticism I have heard, these things are really hassle free.
+
+0:02:20.6 --> 0:02:23.4
+How much Bitcoin have you made Dave since we started?
+
+0:02:23.4 --> 0:02:25.7
+Graham, why don't you give yourself yourself?
+
+0:02:25.7 --> 0:02:29.1
+Okay, playing it close to the chest, I can respect that.
+
+0:02:29.1 --> 0:02:31.1
+The coin mine one really is hassle free.
+
+0:02:31.1 --> 0:02:33.6
+After you plug it in, you just connect it to WiFi,
+
+0:02:33.6 --> 0:02:36.1
+download the app on your smartphone and you're all set.
+
+0:02:36.1 --> 0:02:37.5
+Yep, just use the app on your phone
+
+0:02:37.5 --> 0:02:39.1
+to select the coin you want to mine
+
+0:02:39.1 --> 0:02:40.8
+and then set it into Bitcoin mode
+
+0:02:40.8 --> 0:02:43.3
+so that all your earnings are automatically converted
+
+0:02:43.3 --> 0:02:44.7
+into Bitcoin.
+
+0:02:44.7 --> 0:02:46.2
+Yeah, you know, now that you mentioned it,
+
+0:02:46.2 --> 0:02:48.3
+it is a pretty cool way to leverage all coins
+
+0:02:48.3 --> 0:02:50.1
+to stack those sets.
+
+0:02:50.1 --> 0:02:51.1
+I mean, at the end of the day,
+
+0:02:51.1 --> 0:02:53.2
+it's what it's all about, right?
+
+0:02:53.2 --> 0:02:54.7
+Yes, sir, and on top of that,
+
+0:02:54.7 --> 0:02:57.5
+The coin mine is a Bitcoin Lightning node.
+
+0:02:57.5 --> 0:03:02.9
+So sending and receiving Bitcoin with anyone, anywhere is hassle-free and almost zero cost.
+
+0:03:02.9 --> 0:03:05.1
+That's pretty cool.
+
+0:03:05.1 --> 0:03:06.4
+Very cool.
+
+0:03:06.4 --> 0:03:11.3
+Head over to coinmine.com slash bitmag to learn more about the coin mine one.
+
+0:03:11.3 --> 0:03:15.3
+And if you're ready to start mining, use that link to get $50 off.
+
+0:03:15.3 --> 0:03:17.8
+Give it to them one more time, Graham.
+
+0:03:17.8 --> 0:03:21.2
+Coinmine.com slash B-I-T-M-A-G.
+
+0:03:21.2 --> 0:03:22.2
+Go do it.
+
+0:03:22.2 --> 0:03:30.6
+Start mining today.
+
+0:03:30.6 --> 0:03:35.0
+Here's Vlad's interview with Francis Poliat. Enjoy.
+
+0:03:35.0 --> 0:03:43.2
+Hello, I'm Vlad and I'm recording this exclusive Bitcoin magazine interview
+
+0:03:43.2 --> 0:03:46.6
+here at the Baltic Honey Badger Conference in Riga.
+
+0:03:46.6 --> 0:03:51.6
+And my guest is Francis Poliat, who has a very big announcement for Bull Bitcoin
+
+0:03:51.6 --> 0:03:56.6
+and it's about liquid, right? You're going to be integrated in liquid?
+
+0:03:56.6 --> 0:04:01.6
+Yeah, absolutely. So, last night there was a meetup
+
+0:04:01.6 --> 0:04:05.3
+at the Baltic-Honey-Budger conference by Blockstream,
+
+0:04:05.3 --> 0:04:10.3
+and Samsung Ma was presenting the liquid software,
+
+0:04:10.6 --> 0:04:12.8
+the element software that they've been developing.
+
+0:04:12.8 --> 0:04:15.2
+And I mean, I had been following a side chain
+
+0:04:15.2 --> 0:04:18.1
+since the beginning, like since essentially,
+
+0:04:18.1 --> 0:04:21.6
+I think late 2014, when they first came out of the paper,
+
+0:04:21.6 --> 0:04:24.2
+came out with the paper, I had been studying the project,
+
+0:04:24.2 --> 0:04:25.7
+looking at elements and stuff like that,
+
+0:04:25.7 --> 0:04:28.0
+but I think it was time for us to make a move
+
+0:04:28.0 --> 0:04:29.7
+and join the liquid federation.
+
+0:04:29.7 --> 0:04:34.7
+So we've decided to join Liquid as a member.
+
+0:04:35.0 --> 0:04:37.4
+It's not a federation functionary, it's a member,
+
+0:04:37.4 --> 0:04:38.4
+it's a little bit different.
+
+0:04:38.4 --> 0:04:41.2
+So what this allows us to do,
+
+0:04:41.2 --> 0:04:44.4
+well, before I used to talk about what it allows us to do,
+
+0:04:44.4 --> 0:04:45.5
+I'll say what we're going to do.
+
+0:04:45.5 --> 0:04:48.2
+So the first step for Bull Bitcoin's integration
+
+0:04:48.2 --> 0:04:50.8
+is gonna be to accept LBC payments.
+
+0:04:50.8 --> 0:04:56.6
+This is fairly easy actually from a technical standpoint because liquid core or elements
+
+0:04:57.2 --> 0:05:00.4
+Which is the the software is like a fork of Bitcoin core
+
+0:05:00.4 --> 0:05:07.2
+So if you're able to integrate Bitcoin core in your in your business to generate addresses or receive payments and payments
+
+0:05:07.7 --> 0:05:09.9
+You know integrating liquid is not different
+
+0:05:10.7 --> 0:05:12.7
+It's very similar actually
+
+0:05:12.7 --> 0:05:14.7
+So we'll be allowing
+
+0:05:14.8 --> 0:05:16.8
+the bull bitcoin users to
+
+0:05:16.8 --> 0:05:24.3
+to pay with the liquid network just as they would for lightning network and just as they would for Bitcoin and
+
+0:05:24.6 --> 0:05:28.0
+Obviously if you are buying Bitcoin and bull Bitcoin, we will also
+
+0:05:29.6 --> 0:05:34.9
+Be able to send you the Bitcoin via the liquid network instead of the Bitcoin main chain if that's what you want to do
+
+0:05:35.5 --> 0:05:37.5
+There's a few adventures to do that
+
+0:05:38.0 --> 0:05:40.0
+the this this
+
+0:05:40.2 --> 0:05:41.5
+integration is
+
+0:05:41.5 --> 0:05:44.9
+first and foremost aimed at the trading community
+
+0:05:44.9 --> 0:05:50.9
+Canada does not have a lot of good Bitcoin trading platforms that have a lot of liquidity, so
+
+0:05:50.9 --> 0:05:56.8
+Canadians tend to trade on non-Canadian platforms like Bitfinex or Bitmax platforms that have
+
+0:05:56.8 --> 0:06:01.8
+leverage and platforms that have very deep liquidity. However, they don't necessarily want to send
+
+0:06:01.8 --> 0:06:06.1
+an international wire transfer to Bitfinex or to Bitmax, I don't even know if Bitmax accepts
+
+0:06:06.1 --> 0:06:11.6
+wire transfers actually. So a lot of the users, they go to Bull Bitcoin, they buy Bitcoin
+
+0:06:11.6 --> 0:06:15.2
+there, and then they transfer that Bitcoin to some trading platform in another country,
+
+0:06:15.2 --> 0:06:17.6
+which is very easy for them.
+
+0:06:17.6 --> 0:06:23.4
+But what would be even better is if that other trading platform, good example, is Bitmax,
+
+0:06:23.4 --> 0:06:30.2
+is accepting a liquid or is integrated with liquid, then instead of having to send a Bitcoin
+
+0:06:30.2 --> 0:06:34.6
+to the user and then the user pegs in somewhere else into the liquid network and then transfer
+
+0:06:34.6 --> 0:06:40.5
+that to Bitmax, we can send him the Bitcoin on liquid network.
+
+0:06:40.5 --> 0:06:43.1
+He transfers that to Bitmix, leveraging
+
+0:06:43.1 --> 0:06:45.4
+the confidential transactions of Liquid,
+
+0:06:45.4 --> 0:06:47.5
+leveraging the smaller confirmation times of Liquid,
+
+0:06:47.5 --> 0:06:48.8
+and the lower fees.
+
+0:06:48.8 --> 0:06:52.1
+And then if he wants to cash out from a Bitcoin exchange,
+
+0:06:52.1 --> 0:06:55.6
+then he withdraws the Bitcoin using Liquid,
+
+0:06:55.6 --> 0:06:56.7
+goes on our platform.
+
+0:06:56.7 --> 0:06:59.9
+And he can sell that Liquid token for fiat directly.
+
+0:06:59.9 --> 0:07:03.5
+So we're removing, for some of the use cases of our users,
+
+0:07:03.5 --> 0:07:06.2
+the need to transfer from Bitcoin to Liquid
+
+0:07:06.2 --> 0:07:09.1
+and do that directly.
+
+0:07:09.1 --> 0:07:12.8
+I mean, it's kind of cool because we don't know where Bitcoin is heading, right?
+
+0:07:12.8 --> 0:07:18.2
+We don't know is it going to be a lightning network? Is liquid the solution for scaling?
+
+0:07:18.2 --> 0:07:22.6
+Is it something else? And I mean, I'm pretty curious to find out and I want to know what the market wants.
+
+0:07:22.6 --> 0:07:26.6
+I can't say there's like an overwhelming demand on our exchange to integrate liquid,
+
+0:07:26.6 --> 0:07:33.5
+but I think if we offer the option, some people might start to develop innovative use cases around that that we haven't thought about.
+
+0:07:33.5 --> 0:07:34.8
+So that's pretty exciting.
+
+0:07:34.8 --> 0:07:39.0
+The other aspect of becoming a liquid member,
+
+0:07:39.0 --> 0:07:44.1
+because accepting LBTC and sending LBTC is something you can do without being a liquid member, right?
+
+0:07:44.1 --> 0:07:47.7
+You can run a liquid core node and you can accept that on your website.
+
+0:07:47.7 --> 0:07:49.0
+So why become a member?
+
+0:07:49.0 --> 0:07:53.7
+I mean, the main reason is that in the liquid system,
+
+0:07:53.7 --> 0:07:58.1
+you need to be a member to peg out and peg in.
+
+0:07:58.1 --> 0:08:01.2
+Otherwise, you need to go through...
+
+0:08:01.2 --> 0:08:05.0
+If you're not a member, you need to go through a member to request a peg out or a peg in.
+
+0:08:05.0 --> 0:08:09.2
+And if you're an exchange and a payment processor like Bull Bitcoin,
+
+0:08:09.2 --> 0:08:12.4
+you're going to be managing different sets of liquidity.
+
+0:08:12.4 --> 0:08:16.2
+We have liquidity on the Bitcoin make chain, we have liquidity on the Bitcoin side chain,
+
+0:08:16.2 --> 0:08:19.4
+and the liquidity on the Lightning network.
+
+0:08:19.4 --> 0:08:22.8
+So we may want to rebalance the liquidity between those channels, right?
+
+0:08:22.8 --> 0:08:26.6
+So we may want to close a Lightning channel, open a Lightning channel,
+
+0:08:26.6 --> 0:08:27.6
+and the same with Liquid.
+
+0:08:27.6 --> 0:08:32.8
+We may want to peg out of liquid for Bitcoin or peg in at our convenience and it's
+
+0:08:33.6 --> 0:08:37.8
+It's much better to do that if you're a member than if you're not a member
+
+0:08:38.2 --> 0:08:43.4
+So it's definitely worth this for us to do that so we don't have to use a third party right in order to use liquid
+
+0:08:43.4 --> 0:08:45.4
+which is great and
+
+0:08:45.4 --> 0:08:51.7
+So that's that's that's the big news and the way we're gonna do that is we're gonna first start to integrate
+
+0:08:51.7 --> 0:08:56.9
+element software in Cypher node. So Cypher node is like the Bitcoin back end of
+
+0:08:56.9 --> 0:09:01.3
+Bullbit coin, but it's an open source software that anybody can use. A few
+
+0:09:01.3 --> 0:09:05.0
+people have already started developing applications on that. So anything that's
+
+0:09:05.0 --> 0:09:09.8
+integrated in Cypher node becomes really easily usable for us and for anyone,
+
+0:09:09.8 --> 0:09:16.2
+just a normal web API. So we're gonna be using the Docker
+
+0:09:16.2 --> 0:09:19.3
+technology on which Cypher node is made. We're gonna be integrating liquid or
+
+0:09:19.3 --> 0:09:22.5
+or element sorry in Docker and then leveraging that.
+
+0:09:22.5 --> 0:09:26.5
+So the second part of the announcement, I guess, or the news,
+
+0:09:26.5 --> 0:09:28.3
+something that we're working on is,
+
+0:09:28.3 --> 0:09:30.3
+is that we're working on a Canadian dollar asset
+
+0:09:30.3 --> 0:09:33.3
+that's issued on the liquid chain.
+
+0:09:33.3 --> 0:09:34.9
+So what does that mean?
+
+0:09:34.9 --> 0:09:37.1
+Is it stablecoin? Is it a fiatcoin?
+
+0:09:37.1 --> 0:09:41.9
+And it's not exactly, what we have in mind is not exactly a fiatcoin
+
+0:09:41.9 --> 0:09:48.7
+because what we want to do is we want to create a cryptographic asset
+
+0:09:48.7 --> 0:09:51.3
+which is only redeemable for Bitcoin, right?
+
+0:09:51.3 --> 0:09:56.8
+So right now on the bullbick horn platform, we have a system which we call a voucher system.
+
+0:09:56.8 --> 0:10:02.2
+So you fund your account and you buy a voucher and that voucher has a Canadian dollar balance.
+
+0:10:02.2 --> 0:10:04.8
+And once you have a voucher, you can buy a Bitcoin with it and anytime you want.
+
+0:10:04.8 --> 0:10:09.3
+However, you cannot transfer this balance to another user on the platform
+
+0:10:09.3 --> 0:10:12.7
+and you certainly cannot transfer that balance outside of the platform.
+
+0:10:12.7 --> 0:10:16.7
+The only thing you can do with that balance is buy Bitcoin yourself.
+
+0:10:16.7 --> 0:10:23.1
+So if we tokenize this balance using liquid, this kind of existing system we already have,
+
+0:10:23.1 --> 0:10:29.7
+this allows the user to withdraw their Canadian dollar balance from World Bitcoin on to, for example,
+
+0:10:29.7 --> 0:10:37.1
+their green wallet, and then they can send it PeterPier to someone else, and that person can then
+
+0:10:37.1 --> 0:10:44.1
+redeem it for Bitcoin on World Bitcoin. So it's not a Bitcoin-backed stablecoin, it's not necessarily a
+
+0:10:44.1 --> 0:10:48.7
+stablecoin, it's the best way to think about it is like a gift card, which is
+
+0:10:48.7 --> 0:10:54.0
+relatable at Build Bitcoin and which will allow you to buy Bitcoin at any time,
+
+0:10:54.0 --> 0:10:59.6
+which is pretty convenient because you may want to prepare yourself to be able to
+
+0:10:59.6 --> 0:11:03.2
+buy Bitcoin like funding your account, but you don't want to pull the trigger now, so
+
+0:11:03.2 --> 0:11:07.0
+to speak, you want to wait a little bit, and it's much better for us if users are
+
+0:11:07.0 --> 0:11:12.1
+holding it on the liquid network than in our centralized ledger system that we
+
+0:11:12.1 --> 0:11:16.3
+have. There's a few reasons for that obviously. There is always a counterparty risk, right?
+
+0:11:16.3 --> 0:11:19.5
+If you're issuing an asset that is backed by something, in this case this asset is backed
+
+0:11:19.5 --> 0:11:27.1
+by K&D dollars in our bank account, the main problem is counterparty risk. So if we disappear,
+
+0:11:27.1 --> 0:11:31.9
+that K&D dollar asset, just like if debtor disappeared, the debtor asset is not worth anything
+
+0:11:31.9 --> 0:11:38.3
+anymore because nobody is promising to honor it but us, which anybody can accept it theoretically,
+
+0:11:38.3 --> 0:11:42.3
+But they would not be able to get Bitcoin in exchange for us.
+
+0:11:42.3 --> 0:11:48.8
+However, there is a difference, which is that being a counterparty is not the same as being
+
+0:11:48.8 --> 0:11:49.8
+a custodian.
+
+0:11:49.8 --> 0:11:56.0
+So we cannot freeze a balance on your green wallet.
+
+0:11:56.0 --> 0:11:58.2
+You can send it peer to peer to anyone else.
+
+0:11:58.2 --> 0:12:03.3
+I mean, as far as I'm concerned, we won't be able to track it using Confident, or at
+
+0:12:03.3 --> 0:12:05.9
+At least it will be very much more private.
+
+0:12:05.9 --> 0:12:08.3
+You'll be able to send it peer to peer.
+
+0:12:08.3 --> 0:12:11.6
+And we won't be able to censor those peer to peer payments.
+
+0:12:11.6 --> 0:12:14.4
+However, obviously, this is only good
+
+0:12:14.4 --> 0:12:17.4
+if you can redeem it for Bitcoin on the bull Bitcoin
+
+0:12:17.4 --> 0:12:18.5
+platform.
+
+0:12:18.5 --> 0:12:20.1
+And one of the reasons why we're doing this
+
+0:12:20.1 --> 0:12:25.1
+is we want to figure out how Bitcoin is going to evolve.
+
+0:12:25.1 --> 0:12:28.4
+And that's why we integrate coin joint.
+
+0:12:28.4 --> 0:12:30.1
+That's why we integrate.
+
+0:12:30.1 --> 0:12:33.6
+We've always had a back 32 by default.
+
+0:12:33.6 --> 0:12:35.5
+We're trying to integrate the latest technologies
+
+0:12:35.5 --> 0:12:37.2
+and the cutting edge stuff.
+
+0:12:37.2 --> 0:12:41.9
+And there's not thing really that is more cutting edge
+
+0:12:41.9 --> 0:12:44.9
+than liquid in the Bitcoin space other than coin join
+
+0:12:44.9 --> 0:12:45.7
+and lightning.
+
+0:12:45.7 --> 0:12:49.5
+Liquid is the elements is the other big project.
+
+0:12:50.5 --> 0:12:52.1
+So yeah, so that's about it.
+
+0:12:54.9 --> 0:12:56.3
+We're gonna take a quick break.
+
+0:12:56.3 --> 0:13:01.1
+We will be right back.
+
+0:13:01.1 --> 0:13:03.5
+So Dave, you still living on the dark net?
+
+0:13:03.5 --> 0:13:05.4
+Yep, all day every day.
+
+0:13:05.4 --> 0:13:08.3
+Do you really need that much privacy, bro?
+
+0:13:08.3 --> 0:13:10.8
+Graham, arguing that you don't care about the right
+
+0:13:10.8 --> 0:13:12.7
+to privacy because you have nothing to hide
+
+0:13:12.7 --> 0:13:15.7
+is the same as saying you don't care about free speech
+
+0:13:15.7 --> 0:13:17.3
+because you have nothing to say.
+
+0:13:17.3 --> 0:13:19.6
+Oh, okay, I guess that's true.
+
+0:13:19.6 --> 0:13:22.4
+I'm telling you, man, too many spam emails,
+
+0:13:22.4 --> 0:13:24.0
+targeted ads.
+
+0:13:24.0 --> 0:13:25.6
+I just can't take it anymore.
+
+0:13:25.6 --> 0:13:27.1
+Well, it's easy, Dave.
+
+0:13:27.1 --> 0:13:28.8
+Haven cares about your privacy.
+
+0:13:28.8 --> 0:13:30.2
+Have you downloaded it yet?
+
+0:13:30.2 --> 0:13:31.4
+Oh, yeah, I have.
+
+0:13:31.4 --> 0:13:32.9
+I've even sold a few stuff.
+
+0:13:32.9 --> 0:13:39.5
+sold a few things. Like what? That's private. Okay. Well, for those of you who don't know,
+
+0:13:39.5 --> 0:13:43.8
+Haven is the world's first privacy focus shopping app for iOS and Android devices.
+
+0:13:43.8 --> 0:13:48.5
+You can shop and chat with other users under the warm security blanket of end to end encryption.
+
+0:13:48.5 --> 0:13:54.4
+And you can buy and sell stuff using popular cryptocurrencies like Litecoin, Zcash, and even
+
+0:13:54.4 --> 0:13:57.9
+Bitcoin if you want to. I'm a whole other I wouldn't do it.
+
+0:13:57.9 --> 0:14:00.6
+I don't blame you Dave. Tell us how the privacy works again.
+
+0:14:00.8 --> 0:14:06.1
+All your crypto data about your transactions, messages, and all your sensitive information
+
+0:14:06.1 --> 0:14:08.0
+is stored locally on your device.
+
+0:14:08.0 --> 0:14:11.1
+So, in other words, it's completely under your control.
+
+0:14:11.1 --> 0:14:15.7
+Yep, Haven uses advanced technology to keep your information private while being simple
+
+0:14:15.7 --> 0:14:16.7
+to use.
+
+0:14:16.7 --> 0:14:21.6
+You don't need to know how end-to-end encryption works or understand decentralization.
+
+0:14:21.6 --> 0:14:24.3
+You just need to know it works for you on Haven.
+
+0:14:24.3 --> 0:14:25.3
+Well that's great.
+
+0:14:25.3 --> 0:14:29.1
+It also says that all communication is peer-to-peer and end-to-end encrypted.
+
+0:14:29.1 --> 0:14:32.7
+There's no middleman, and you know how I feel about middleman Dave.
+
+0:14:32.7 --> 0:14:35.4
+I can't stand him either, Graham.
+
+0:14:35.4 --> 0:14:37.4
+Their time will come.
+
+0:14:37.4 --> 0:14:40.2
+Their time will come.
+
+0:14:40.2 --> 0:14:43.6
+If you care about your privacy, check out Haven Today.
+
+0:14:43.6 --> 0:14:49.2
+Go to gethaven.app.com.com to get $5.00 in free crypto today.
+
+0:14:49.2 --> 0:14:52.6
+Again, that's gethaven.app.com.
+
+0:14:52.6 --> 0:14:57.1
+B-I-T-C-O-I-N-M-A-G-P-O-D.
+
+0:14:57.1 --> 0:14:58.6
+That's a lot of spelling, Dave.
+
+0:14:58.6 --> 0:15:02.0
+Boom, privacy engaged to the moon.
+
+0:15:09.4 --> 0:15:14.6
+As a federation of exchanges, liquid network has this advantage of enabling trades back
+
+0:15:14.6 --> 0:15:19.9
+and forth between exchanges, which helps the Bitcoin network by creating a black space.
+
+0:15:20.3 --> 0:15:25.3
+So did you also think about this perspective that you're basically contributing to the
+
+0:15:25.3 --> 0:15:28.6
+reduction of black space occupation and Bitcoin?
+
+0:15:29.1 --> 0:15:30.3
+Yeah, absolutely.
+
+0:15:30.3 --> 0:15:36.0
+And you know, for normal users sometimes you don't need to have an ex-block confirmation, right?
+
+0:15:36.0 --> 0:15:39.8
+You can afford to wait a few hours, you can afford to wait a day.
+
+0:15:39.8 --> 0:15:44.4
+But if you're in exchange, you can't really do that because you have exposition to the Bitcoin price,
+
+0:15:44.4 --> 0:15:48.4
+you may want to hedge, you may want to need to liquid it to Bitcoin very fast.
+
+0:15:48.4 --> 0:15:55.0
+So we're always going to pay very high fees because we want our transactions to be included in the next box.
+
+0:15:55.0 --> 0:15:59.3
+So we don't want to contribute to raising the fees for other users just because we can
+
+0:15:59.3 --> 0:16:03.5
+and just because our business metal depends on that.
+
+0:16:03.5 --> 0:16:09.4
+I remember in November and December 2017,
+
+0:16:09.4 --> 0:16:13.0
+when there was the fee spike, I mean,
+
+0:16:13.0 --> 0:16:14.9
+bills was affected.
+
+0:16:14.9 --> 0:16:15.9
+It was very difficult.
+
+0:16:15.9 --> 0:16:19.2
+The payments would confirm after two days.
+
+0:16:19.2 --> 0:16:21.6
+We didn't know if they would be dropped for the memo or not.
+
+0:16:21.6 --> 0:16:24.1
+Our users were scared because their transaction was not
+
+0:16:24.1 --> 0:16:24.8
+being confirmed.
+
+0:16:24.8 --> 0:16:26.2
+They didn't know if it was going to go through.
+
+0:16:26.2 --> 0:16:27.5
+They had bills to pay.
+
+0:16:27.5 --> 0:16:30.2
+And obviously, we can't pay someone's credit card bill
+
+0:16:30.2 --> 0:16:31.6
+unless there is a confirmation.
+
+0:16:31.6 --> 0:16:35.6
+And if you are supposed to pay on the 29 of the month
+
+0:16:35.6 --> 0:16:39.4
+and Bitcoin's taking three days, that's quite inconvenient.
+
+0:16:39.4 --> 0:16:40.9
+And also, same thing.
+
+0:16:40.9 --> 0:16:43.9
+If we, as an exchange and a payment processor,
+
+0:16:43.9 --> 0:16:46.9
+we transact with other exchanges and payment processors.
+
+0:16:46.9 --> 0:16:48.4
+We send Bitcoin back and forth.
+
+0:16:48.4 --> 0:16:51.8
+We use each other as an industry to rebalance our liquidity,
+
+0:16:51.8 --> 0:16:53.1
+to hit yourselves.
+
+0:16:53.1 --> 0:16:54.7
+And so a lot of the Bitcoin transactions that
+
+0:16:54.7 --> 0:16:57.8
+happening are sometimes between exchanges.
+
+0:16:57.8 --> 0:17:01.1
+I really hope that many, many more Bitcoin exchange
+
+0:17:01.1 --> 0:17:02.4
+are adopting liquid, because if there's
+
+0:17:02.4 --> 0:17:06.0
+enough people that are accepting LBTC and that are sending
+
+0:17:06.0 --> 0:17:08.6
+LBTC, well, at least between each other,
+
+0:17:08.6 --> 0:17:12.4
+we have these transactions that the exchanges are doing
+
+0:17:12.4 --> 0:17:13.8
+have a lot of UTXOs, right?
+
+0:17:13.8 --> 0:17:16.6
+I mean, imagine you're receiving 100 user
+
+0:17:16.6 --> 0:17:20.8
+pods during the day, and you want to send a transaction
+
+0:17:20.8 --> 0:17:21.8
+using those UTXOs.
+
+0:17:21.8 --> 0:17:23.2
+I mean, this is a very large transaction.
+
+0:17:23.2 --> 0:17:27.6
+It's a transaction that can cost you tens of dollars, hundreds of dollars.
+
+0:17:28.0 --> 0:17:33.8
+I also remember in November 2017, I did one transaction that had a $1000 US transaction fee
+
+0:17:34.1 --> 0:17:36.6
+and had like 250 inputs, UTXOs.
+
+0:17:37.6 --> 0:17:43.4
+So absolutely, I mean, our business model is dependent on the success of Bitcoin.
+
+0:17:43.9 --> 0:17:47.2
+If Bitcoin blockchain is completely full, it's okay.
+
+0:17:47.4 --> 0:17:50.0
+But if it's completely full and people cannot use it, that is not okay.
+
+0:17:50.0 --> 0:17:53.4
+So even if the blocks are full, which is good,
+
+0:17:53.4 --> 0:17:55.4
+because that means that the miners are making money
+
+0:17:55.4 --> 0:18:00.4
+from transaction fees, we don't want to dramatically reduce,
+
+0:18:00.6 --> 0:18:02.4
+we don't certainly don't want the Bitcoin experience
+
+0:18:02.4 --> 0:18:05.4
+in the future to be worse than it is today.
+
+0:18:05.4 --> 0:18:08.4
+So hopefully, LBTC is gonna be one of those solutions
+
+0:18:08.4 --> 0:18:10.9
+and definitely between the exchanges,
+
+0:18:10.9 --> 0:18:12.3
+you cannot use Lightning Network, right?
+
+0:18:12.3 --> 0:18:16.4
+So Lightning Network is a second, is a layer or two solution,
+
+0:18:16.4 --> 0:18:19.5
+but it's not a B2B channel, right?
+
+0:18:19.5 --> 0:18:21.6
+You cannot send large amounts of over lightning.
+
+0:18:21.6 --> 0:18:24.6
+Right now the amount, the maximum amount of a channel
+
+0:18:24.6 --> 0:18:26.4
+is 0.16 bitcoins.
+
+0:18:26.4 --> 0:18:28.6
+It depends on your implementation.
+
+0:18:28.6 --> 0:18:29.8
+It depends on your implementation,
+
+0:18:29.8 --> 0:18:32.7
+but even if it is one bitcoin as the channel amount,
+
+0:18:32.7 --> 0:18:35.5
+you still have, need to find a route for that one bitcoin.
+
+0:18:35.5 --> 0:18:38.4
+Imagine 50, imagine 100, imagine 1000.
+
+0:18:38.4 --> 0:18:40.7
+It's gonna be very difficult to use a lightning,
+
+0:18:40.7 --> 0:18:43.1
+at least I see it in the foreseeable future
+
+0:18:43.1 --> 0:18:45.7
+for large B2B transfers.
+
+0:18:45.7 --> 0:18:48.6
+So I mean, I think Liquid has a really nice niche.
+
+0:18:48.6 --> 0:18:51.1
+I expect the way that it's gonna develop
+
+0:18:51.1 --> 0:18:53.9
+is gonna be traders and institutions and exchanges
+
+0:18:53.9 --> 0:18:55.8
+and brokers are gonna be using Liquid,
+
+0:18:55.8 --> 0:18:58.7
+which frees up the block space for the other users.
+
+0:18:58.7 --> 0:19:00.9
+And the retail users are gonna be using something
+
+0:19:00.9 --> 0:19:04.0
+like lightning network, which is less Liquid.
+
+0:19:04.0 --> 0:19:06.8
+I mean, there's a reason why liquid is called liquid.
+
+0:19:06.8 --> 0:19:08.5
+Because it's more liquid than something like Lightning
+
+0:19:08.5 --> 0:19:09.3
+Network.
+
+0:19:09.3 --> 0:19:11.5
+So those mix of two, I think, is going
+
+0:19:11.5 --> 0:19:14.1
+to be quite interesting to see if it shapes out.
+
+0:19:14.1 --> 0:19:17.5
+And we will figure out if the market wants this or not.
+
+0:19:17.5 --> 0:19:19.2
+And then if the market wants this,
+
+0:19:19.2 --> 0:19:22.1
+we will be vindicated in saying that these kind of solutions
+
+0:19:22.1 --> 0:19:24.4
+are great and we can continue innovating on them.
+
+0:19:24.4 --> 0:19:26.5
+And if the market sees some issues with that,
+
+0:19:26.5 --> 0:19:29.6
+then we can give some feedback to the makers of Elements
+
+0:19:29.6 --> 0:19:30.7
+Blockstream.
+
+0:19:30.7 --> 0:19:32.2
+And they can incorporate the feedback
+
+0:19:32.2 --> 0:19:33.8
+from actual real users in the wild.
+
+0:19:33.8 --> 0:19:36.2
+into their software to maybe make some changes.
+
+0:19:36.2 --> 0:19:37.7
+So I think it's a win-win for everybody.
+
+0:19:37.7 --> 0:19:40.9
+We're winning because it's also a great learning experience
+
+0:19:40.9 --> 0:19:44.1
+for us to be what is it like to integrate a second layer
+
+0:19:44.1 --> 0:19:44.6
+to solution.
+
+0:19:44.6 --> 0:19:46.1
+This is a very rare knowledge.
+
+0:19:46.1 --> 0:19:48.6
+Like, who knows what integrating layer
+
+0:19:48.6 --> 0:19:50.5
+to is going to look like?
+
+0:19:50.5 --> 0:19:52.6
+Well, the people who integrate lightning
+
+0:19:52.6 --> 0:19:54.9
+and people who integrate liquid, they do know that.
+
+0:19:54.9 --> 0:19:57.8
+So in the future, I mean, if this is the way it's going
+
+0:19:57.8 --> 0:19:59.8
+to go, we're going to have a big advantage of other people
+
+0:19:59.8 --> 0:20:02.3
+that are not learning this stuff today.
+
+0:20:02.3 --> 0:20:09.2
+Right. I also know about bull Bitcoin for a fact that you're possibly the first exchange in the world to encourage coin joint transactions.
+
+0:20:09.5 --> 0:20:17.5
+And you basically said at some points on Twitter, I'm not sure if it was ironic, but you said that you would basically not allow transactions that are not coin joined.
+
+0:20:19.3 --> 0:20:26.9
+Right. That is correct. So one of the things that we value a lot is privacy. So bull Bitcoin is a KYC exchange.
+
+0:20:26.9 --> 0:20:31.8
+So obviously there's no complete privacy when using your service obviously
+
+0:20:32.4 --> 0:20:33.8
+however
+
+0:20:33.8 --> 0:20:40.4
+On-chain analysis Bitcoin chain analysis has nothing to do with KYC. There is no requirement for us to do its analysis
+
+0:20:40.4 --> 0:20:43.1
+there is no requirement for us to keep our users de-anonymize and
+
+0:20:44.0 --> 0:20:45.5
+a lot of
+
+0:20:45.5 --> 0:20:48.7
+Every single exchange in the world actually I believe is is the victim of
+
+0:20:49.0 --> 0:20:54.9
+Of chain analysis attacks by either competitors or nation-states or hackers or fraudsters. There's many ways
+
+0:20:54.9 --> 0:20:58.7
+these people are de-aninimizing the users of exchanges.
+
+0:20:58.7 --> 0:21:02.2
+Some of it is dust attacks, some of it is just analysis.
+
+0:21:02.2 --> 0:21:06.2
+But we don't want other people to know
+
+0:21:06.2 --> 0:21:08.3
+that people are using our service.
+
+0:21:08.3 --> 0:21:10.6
+It is the right of the user to decide
+
+0:21:10.6 --> 0:21:13.5
+whether or not his financial transaction data
+
+0:21:13.5 --> 0:21:15.7
+is given to third parties or not.
+
+0:21:15.7 --> 0:21:20.2
+And so what we did was we integrated coin-joinable Bitcoin.
+
+0:21:20.2 --> 0:21:22.1
+Practically what that means is that
+
+0:21:22.1 --> 0:21:27.2
+Whenever a user sends Bitcoins to bitcoin to pay someone else or to pay a bill,
+
+0:21:27.6 --> 0:21:33.3
+that bitcoin goes directly into a coin join and it is not spent until the anonymity set is rich.
+
+0:21:33.6 --> 0:21:37.7
+And when you buy bitcoin from bitcoin, every bitcoin that you buy is coming out of a coin join.
+
+0:21:37.7 --> 0:21:40.7
+So you have no visibility over where that bitcoin comes from.
+
+0:21:40.7 --> 0:21:44.4
+That means that nobody else has that visibility over where that bitcoin came from.
+
+0:21:44.4 --> 0:21:47.1
+So if someone asks you, hey, you bought bitcoin on bitcoin,
+
+0:21:47.5 --> 0:21:50.4
+what is the transaction history of that UTXO?
+
+0:21:50.4 --> 0:21:52.2
+you're gonna say, I don't know,
+
+0:21:52.2 --> 0:21:55.1
+I came out of good coin join, it's a black box.
+
+0:21:55.1 --> 0:21:57.0
+So that was the first step.
+
+0:21:57.0 --> 0:21:59.2
+The second step is that I am,
+
+0:21:59.2 --> 0:22:03.0
+obviously I'm a big corner, so I'm a huge privacy enthusiast,
+
+0:22:03.0 --> 0:22:05.6
+I mean I think by default everyone is in this space,
+
+0:22:05.6 --> 0:22:09.1
+and I look at the privacy regulations in Canada
+
+0:22:09.1 --> 0:22:10.9
+to make sure that everything we were doing was legal.
+
+0:22:10.9 --> 0:22:13.6
+And actually I realized that in Canada specifically,
+
+0:22:13.6 --> 0:22:15.3
+but probably in other jurisdictions,
+
+0:22:15.3 --> 0:22:18.1
+it's not legal for you as a company,
+
+0:22:18.1 --> 0:22:22.9
+the service provider to leak accidentally or willfully
+
+0:22:22.9 --> 0:22:25.3
+the personal information of one of your users
+
+0:22:25.3 --> 0:22:26.7
+without their consent.
+
+0:22:26.7 --> 0:22:30.5
+And if I am not managing my users UTXOs that are depositing
+
+0:22:30.5 --> 0:22:33.1
+or buying from me correctly, I am, in fact,
+
+0:22:33.1 --> 0:22:37.1
+leaking that the user's information to third parties
+
+0:22:37.1 --> 0:22:38.6
+without their consent, because anybody
+
+0:22:38.6 --> 0:22:41.5
+can look on the blockchain and try to figure that out.
+
+0:22:41.5 --> 0:22:44.9
+So not only is it legal to do KYC,
+
+0:22:44.9 --> 0:22:47.7
+I believe that it is illegal to not, sorry,
+
+0:22:47.7 --> 0:22:50.3
+Not only is it legal to do coin join,
+
+0:22:50.3 --> 0:22:52.2
+I believe that it might actually be illegal
+
+0:22:52.2 --> 0:22:53.5
+not to do coin join.
+
+0:22:53.5 --> 0:22:56.4
+At least I think that if you're not doing coin join,
+
+0:22:56.4 --> 0:22:59.8
+you are very possibly breaching Canada's Privacy Act.
+
+0:22:59.8 --> 0:23:04.1
+So when I say that we will one day not accept anything
+
+0:23:04.1 --> 0:23:06.7
+other than coin join, what I mean by that is coin join
+
+0:23:06.7 --> 0:23:11.1
+currently requires users to be able to send to BEC-32 address,
+
+0:23:11.1 --> 0:23:12.4
+the native sacred address.
+
+0:23:12.4 --> 0:23:13.7
+This is how it works.
+
+0:23:13.2 --> 0:23:17.7
+So if the user's wallet is not back32 compatible,
+
+0:23:17.7 --> 0:23:21.0
+they cannot send to us using the coin join.
+
+0:23:21.0 --> 0:23:22.8
+So on our website, we have two options.
+
+0:23:22.8 --> 0:23:25.6
+You can send to back32, which goes into a coin join,
+
+0:23:25.6 --> 0:23:27.2
+and we can send to legacy segway,
+
+0:23:27.2 --> 0:23:28.8
+which doesn't send into a coin join.
+
+0:23:28.8 --> 0:23:31.9
+What we realize is that a very, very large proportion
+
+0:23:31.9 --> 0:23:34.5
+of users actually use a default setting, which is back32,
+
+0:23:34.5 --> 0:23:37.1
+which means that I haven't checked the statistics,
+
+0:23:37.1 --> 0:23:40.8
+but it's anywhere between 75% to 90% of the users,
+
+0:23:40.8 --> 0:23:45.4
+something around that proportion are able to send directly
+
+0:23:45.4 --> 0:23:49.6
+to BEC32 addresses, which means they're using compatible wallets.
+
+0:23:49.6 --> 0:23:53.2
+I think that pretty much around a year after we launched
+
+0:23:53.2 --> 0:23:55.2
+Conjoint the first time, which was something around May.
+
+0:23:55.2 --> 0:24:04.0
+So next May, we are going to remove the non-BEC32 address.
+
+0:24:04.0 --> 0:24:05.4
+So the legacy address, we're only going
+
+0:24:05.4 --> 0:24:09.4
+to be accepting BEC32 payments after we've given our user
+
+0:24:09.4 --> 0:24:11.6
+a little while to get used to a new wallet.
+
+0:24:11.6 --> 0:24:16.6
+So right now about 70% to 90% of the users of Volbeck Corner
+
+0:24:16.6 --> 0:24:19.4
+are opting into the default setting, which is coin join.
+
+0:24:19.4 --> 0:24:22.5
+And eventually, we're going to remove all the other options.
+
+0:24:22.5 --> 0:24:24.2
+So they will not have any other choice,
+
+0:24:24.2 --> 0:24:26.2
+but to use coin join through our system.
+
+0:24:26.2 --> 0:24:29.6
+And I think the other users, the other exchanges
+
+0:24:29.6 --> 0:24:33.0
+that are not implementing this need to think very severely
+
+0:24:33.0 --> 0:24:34.7
+to the consequences of what they're doing.
+
+0:24:34.7 --> 0:24:38.2
+If they're using single deposit addresses,
+
+0:24:38.2 --> 0:24:39.4
+That's very, very bad.
+
+0:24:39.4 --> 0:24:42.9
+I've seen exchanges that are supposed to be good exchanges,
+
+0:24:42.9 --> 0:24:46.8
+that only have one Bitcoin address for their user deposits.
+
+0:24:46.8 --> 0:24:49.4
+There is nothing worse for on-chain privacy, nothing.
+
+0:24:49.4 --> 0:24:52.3
+This is the absolute short of tweeting out
+
+0:24:52.3 --> 0:24:53.9
+which one is your Bitcoin address.
+
+0:24:53.9 --> 0:24:55.9
+Reusing your Bitcoin address for deposits multiple times
+
+0:24:55.9 --> 0:24:57.7
+is probably the worst thing to do.
+
+0:24:57.7 --> 0:25:01.3
+And other than that, I don't think they do much management
+
+0:25:01.3 --> 0:25:03.9
+of the UTX cells from a privacy perspective.
+
+0:25:03.9 --> 0:25:06.7
+I mean, particularly as a researcher of these systems,
+
+0:25:06.7 --> 0:25:08.3
+I mean, I can look at an exchange.
+
+0:25:08.3 --> 0:25:09.7
+I can go on an exchange.
+
+0:25:09.7 --> 0:25:10.9
+I can try to do a deposit.
+
+0:25:10.9 --> 0:25:12.3
+I can look at one of their addresses.
+
+0:25:12.3 --> 0:25:14.4
+I can send some dust in there.
+
+0:25:14.4 --> 0:25:17.0
+And I can reverse engineer how much volume they're doing,
+
+0:25:17.0 --> 0:25:19.2
+who they're transacting with, with other exchanges
+
+0:25:19.2 --> 0:25:20.5
+or their partners.
+
+0:25:20.5 --> 0:25:23.0
+So exchanges really need to not see this.
+
+0:25:23.0 --> 0:25:24.0
+It's not theoretical.
+
+0:25:24.0 --> 0:25:27.0
+This is not like a symbolic thing we're doing.
+
+0:25:27.0 --> 0:25:28.6
+We are protecting our users.
+
+0:25:28.6 --> 0:25:29.8
+We're protecting ourselves.
+
+0:25:29.8 --> 0:25:31.8
+And we're ensuring that we're compliant with privacy
+
+0:25:31.8 --> 0:25:33.5
+regulations.
+
+0:25:33.5 --> 0:25:36.2
+OK, but do you ever worry about fungibility and the fact
+
+0:25:36.2 --> 0:25:40.0
+that the customers once they buy Bitcoins on bull Bitcoin,
+
+0:25:40.0 --> 0:25:42.8
+they will not be able to spend it in some places
+
+0:25:42.8 --> 0:25:48.0
+that may not accept coins that do not go through chainalysis
+
+0:25:48.0 --> 0:25:50.6
+and do not get that green pass?
+
+0:25:50.6 --> 0:25:52.2
+I'm not worried about that.
+
+0:25:52.2 --> 0:25:53.9
+I think it's definitely something that's possible
+
+0:25:53.9 --> 0:25:55.0
+that can happen.
+
+0:25:55.0 --> 0:25:56.4
+So far it has not happened.
+
+0:25:56.4 --> 0:26:00.4
+So far we have never heard of a user having any issues
+
+0:26:00.4 --> 0:26:05.4
+because he was using Bitcoins that came out
+
+0:26:05.4 --> 0:26:07.0
+of a coin join.
+
+0:26:07.0 --> 0:26:11.5
+And even if they do, it's not my problem.
+
+0:26:11.5 --> 0:26:13.8
+It's not the user should not be using the other service.
+
+0:26:13.8 --> 0:26:15.7
+The user should definitely keep using Bull Bitcoin,
+
+0:26:15.7 --> 0:26:18.4
+and he should contact the other service and say, hey,
+
+0:26:18.4 --> 0:26:21.7
+I mean, a coin join transaction is perfectly normal.
+
+0:26:21.7 --> 0:26:24.0
+A bull Bitcoin is doing, other people are doing it.
+
+0:26:24.0 --> 0:26:27.1
+Why are you blocking a coin join transaction?
+
+0:26:27.1 --> 0:26:30.2
+And there is no good reason for that.
+
+0:26:30.2 --> 0:26:33.5
+I have never seen a single regulation which
+
+0:26:33.5 --> 0:26:36.5
+forces an exchange or a service to do channel analysis.
+
+0:26:36.5 --> 0:26:37.7
+I've never seen that.
+
+0:26:37.7 --> 0:26:41.6
+What I have seen is exchanges that want to please the banks.
+
+0:26:41.6 --> 0:26:44.3
+They want to look like good boys in front of the banks.
+
+0:26:44.3 --> 0:26:45.8
+They go tell the banks, hey, look at that.
+
+0:26:45.8 --> 0:26:47.0
+We have a chain analysis solution.
+
+0:26:47.0 --> 0:26:47.7
+We're compliant.
+
+0:26:47.7 --> 0:26:48.8
+Give us a bank account.
+
+0:26:48.8 --> 0:26:50.4
+I have seen that happening, but none of them
+
+0:26:50.4 --> 0:26:53.6
+are obligated to do that as far as I can tell.
+
+0:26:53.6 --> 0:26:56.2
+So people are going to have to adapt to us.
+
+0:26:56.2 --> 0:26:58.3
+And this is the mentality that we have at Bull Bitcoin.
+
+0:26:58.3 --> 0:27:00.1
+It's like we're going to do things our way.
+
+0:27:00.1 --> 0:27:03.7
+And our way is what we believe is the best practice.
+
+0:27:03.7 --> 0:27:06.8
+And it's up to other people to adapt to that,
+
+0:27:06.8 --> 0:27:08.9
+or to convince us that it's not the best practice.
+
+0:27:08.9 --> 0:27:11.4
+So far, nobody has been able to convince me
+
+0:27:11.4 --> 0:27:13.1
+that doing conjoin was a bad idea.
+
+0:27:13.1 --> 0:27:14.2
+And until then, it's the others
+
+0:27:14.2 --> 0:27:16.4
+who are gonna have to adapt to us.
+
+0:27:16.4 --> 0:27:18.1
+Thank you very much, that was inspiring.
+
+0:27:18.1 --> 0:27:20.0
+So, Francis Polio,
+
+0:27:21.3 --> 0:27:22.9
+best of luck to Bullbitcoin.
+
+0:27:22.9 --> 0:27:30.8
+Like that.
+
+0:27:30.8 --> 0:27:34.4
+The Bitcoin Magazine Podcast is a BTC Media Produced Podcast
+
+0:27:34.4 --> 0:27:36.9
+on the Let's Talk Bitcoin Network.
+
+0:27:36.9 --> 0:27:40.0
+You can find us over on Twitter at Bitcoin Magazine,
+
+0:27:40.0 --> 0:27:45.1
+and you can find other engaging shows over at letstalkbitcoin.com.
+
+0:27:45.1 --> 0:27:46.2
+Thanks for tuning in, guys.
+
+0:27:46.2 --> 0:27:48.5
+We will see you next time.

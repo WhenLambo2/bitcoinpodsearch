@@ -1,0 +1,3119 @@
+0:00:20.2 --> 0:00:24.8
+This is Bitcoin Magazine. Happy Hour everybody. I'm your host Colin Harper and today with me
+
+0:00:24.8 --> 0:00:32.9
+I've got Dave Haulerith, Brandon Green and Michael Tyberg. Hello. Howdy guys. All right, so this week
+
+0:00:32.9 --> 0:00:40.5
+we're gonna be going over the IRS's new crypto guidelines which came out this week. It was the first like concrete guidance
+
+0:00:40.5 --> 0:00:48.0
+They've given it five years dealt a lot with air drops and hard forks clarified a few other things left some questions still unanswered
+
+0:00:48.0 --> 0:00:55.2
+We're also going to be going over Lee Q and's bombshell article from DevCon 5.
+
+0:00:55.2 --> 0:01:01.5
+And yeah, so talking about how Ethereum said, how Joseph Lubin of italic basically admitted
+
+0:01:01.5 --> 0:01:07.1
+on stage that Ethereum can't scale and the community still optimistic about ETH 2.0,
+
+0:01:07.1 --> 0:01:08.9
+so we'll be diving into that a little bit.
+
+0:01:08.9 --> 0:01:13.6
+We're also going to talk about the Hong Kong protests and a little bit about the quote unquote
+
+0:01:13.6 --> 0:01:16.8
+free speech network gap doubling down on Bitcoin.
+
+0:01:16.8 --> 0:01:19.5
+So let's go ahead and just get started.
+
+0:01:19.5 --> 0:01:27.1
+So the United States Internal Revenue Service recently released some Q&As and some guidelines
+
+0:01:27.1 --> 0:01:33.0
+and clarifications about its cryptocurrency tax policy, a few key things to go over before
+
+0:01:33.0 --> 0:01:36.7
+we dive into some analysis.
+
+0:01:36.7 --> 0:01:40.4
+Wallet-to-wallet transfers to yourself are not taxable events.
+
+0:01:40.4 --> 0:01:44.2
+That makes sense, a big win for us.
+
+0:01:44.2 --> 0:01:46.5
+for people who want to spend Bitcoin like myself,
+
+0:01:46.5 --> 0:01:48.6
+sorry, kind of sucks.
+
+0:01:48.6 --> 0:01:52.2
+That is not exempt from capital gains tax.
+
+0:01:52.2 --> 0:01:54.8
+If you spend Bitcoin on a good or service,
+
+0:01:54.8 --> 0:01:58.6
+you have to report that on your tax returns
+
+0:01:58.6 --> 0:02:00.1
+as either a capital gain or capital loss,
+
+0:02:00.1 --> 0:02:01.7
+depending on the price of the asset,
+
+0:02:01.7 --> 0:02:03.2
+when you bought it and when you sold it.
+
+0:02:03.2 --> 0:02:04.0
+Well, but-
+
+0:02:04.0 --> 0:02:05.5
+Which makes total gains though, right?
+
+0:02:05.5 --> 0:02:08.8
+But they did add in there that you can choose,
+
+0:02:08.8 --> 0:02:11.6
+if you have all the transaction information,
+
+0:02:11.6 --> 0:02:13.1
+you can choose quote unquote,
+
+0:02:13.1 --> 0:02:14.0
+which coins-
+
+0:02:14.0 --> 0:02:18.2
+You use so this is this is pretty cool because they don't take your wallet
+
+0:02:18.7 --> 0:02:24.7
+Your wallet total all the coins that you have in there is one some you can take like Brandon said certain
+
+0:02:25.0 --> 0:02:27.1
+Transactions and say I bought you know
+
+0:02:27.9 --> 0:02:29.9
+Point five Bitcoin on November
+
+0:02:30.3 --> 0:02:33.7
+Whatever 2017 and I sold it on November whatever
+
+0:02:34.2 --> 0:02:37.8
+2019 and you can actually pinpoint those transactions themselves
+
+0:02:38.4 --> 0:02:43.4
+Which is which is pretty cool like it's kind of nice that they recognize the difference between you know
+
+0:02:44.0 --> 0:02:47.6
+like certain holdings and times when you bought in and whatnot.
+
+0:02:47.6 --> 0:02:51.6
+Yeah, I mean it adds like it lets you have like some sort of optimal way of spending your
+
+0:02:51.6 --> 0:02:55.4
+bitcoins. You know if you're going to spend a lot and you didn't just buy some, so like
+
+0:02:55.4 --> 0:02:59.3
+you're going to have a capital gains tax regardless, you can aim for those you know one
+
+0:02:59.3 --> 0:03:04.0
+year longer held coins, get that lower capital gains rate, whereas if you just want to buy
+
+0:03:04.0 --> 0:03:08.0
+and spend somewhere you can buy and spend without having to impact the rest of your
+
+0:03:08.0 --> 0:03:09.0
+holdings.
+
+0:03:09.0 --> 0:03:11.9
+Right, that's a really good point because like you could basically say okay well I bought
+
+0:03:11.9 --> 0:03:15.4
+these coins at this, like, you know, let's say I bought these coins three months ago and I spent
+
+0:03:15.4 --> 0:03:20.0
+them today instead of saying I bought these coins two years ago and spent the day because then the
+
+0:03:20.0 --> 0:03:24.2
+capital gains for the latter transaction is obviously a lot more and you would have to pay more in
+
+0:03:24.2 --> 0:03:30.6
+the transaction. So there's a little bit of leeway there but I think the big takeaway from this
+
+0:03:30.6 --> 0:03:38.2
+is what people have been really talking about is what the IRS is doing to treat forks and air drops
+
+0:03:38.2 --> 0:03:47.0
+and how they're using those two mechanisms to define what your total cryptocurrency income
+
+0:03:47.0 --> 0:03:52.4
+is for capital gains. And Brandon, I know you've got some thoughts on this, so I'll let you
+
+0:03:52.4 --> 0:03:56.6
+kind of take it over from here. Yeah, I can riff on this for a second. And you know, if
+
+0:03:56.6 --> 0:04:02.0
+I could have one word that would just be to describe this whole guideline would be just
+
+0:04:02.0 --> 0:04:07.2
+I mean, they're just not thinking about what their guideline means.
+
+0:04:07.2 --> 0:04:12.7
+The short of it is that any sort of fork or airdrop coin counts as income.
+
+0:04:12.7 --> 0:04:17.7
+The moment that you got the coins, the moment the fork happened really is what they're saying.
+
+0:04:17.7 --> 0:04:19.6
+So it leaves a ton of questions.
+
+0:04:19.6 --> 0:04:24.0
+First and foremost, there's a huge attack vector where basically anyone can go out and
+
+0:04:24.0 --> 0:04:27.2
+make their forked coin because it's all open source.
+
+0:04:27.2 --> 0:04:29.9
+even make their own exchange that they're trading it on.
+
+0:04:30.2 --> 0:04:37.0
+trade a dollars worth of volume, put it at a ridiculously high, you know, quadrillion dollar market cap,
+
+0:04:37.0 --> 0:04:44.0
+and force everyone who owns the coin, and you know, that could be anyone, you could even send your private keys to someone,
+
+0:04:44.0 --> 0:04:53.4
+and then quote-unquote, they have the coin, and basically give them, you know, a trillion dollars worth of income that they'll never be able to actually realize.
+
+0:04:53.4 --> 0:04:56.2
+I feel like that situation is not very likely though.
+
+0:04:56.2 --> 0:04:58.7
+Like, I mean, because like, you have to have a market rate.
+
+0:04:58.7 --> 0:04:59.9
+I mean, we talked about this yesterday, right?
+
+0:04:59.9 --> 0:05:03.4
+Like, if there's no set value or no going market rate
+
+0:05:03.4 --> 0:05:08.2
+for the coin, then you can't just set an arbitrary market cap
+
+0:05:08.2 --> 0:05:09.4
+and say this coin is worth this
+
+0:05:09.4 --> 0:05:12.2
+because if the market isn't buying that asset for that.
+
+0:05:12.2 --> 0:05:14.4
+Yeah, but like the IRS isn't gonna look at that
+
+0:05:14.4 --> 0:05:17.3
+and be like, ah, yes, Mr. Green has a trillion dollars
+
+0:05:17.3 --> 0:05:19.1
+worth of income for 2019.
+
+0:05:19.1 --> 0:05:21.5
+Like, there's no way they're gonna take that seriously
+
+0:05:21.5 --> 0:05:22.8
+because it's not a real asset.
+
+0:05:22.8 --> 0:05:25.1
+Well, really, they just haven't defined what a market rate is, right?
+
+0:05:25.1 --> 0:05:26.4
+Like, uh, that is true.
+
+0:05:26.4 --> 0:05:28.0
+And that's an exchange.
+
+0:05:28.3 --> 0:05:29.1
+Yeah, that is true.
+
+0:05:29.1 --> 0:05:30.1
+And that's another problem.
+
+0:05:30.1 --> 0:05:33.9
+I think that this kind of honors, and we talked about a little bit yesterday is like,
+
+0:05:34.4 --> 0:05:36.4
+I think you set out three scenarios, right?
+
+0:05:36.4 --> 0:05:38.5
+So it's like, you can either define it.
+
+0:05:38.5 --> 0:05:40.8
+Like let's say you got fourth coins from Coinbase, right?
+
+0:05:41.4 --> 0:05:45.6
+You can either define the market rate as immediately when it hits your wallet,
+
+0:05:45.7 --> 0:05:49.2
+the, the fourth coin, which is very hard to do because like who knows what the
+
+0:05:49.2 --> 0:05:54.6
+market rate is. The first time, you know, a market rate really shows up on exchanges.
+
+0:05:54.6 --> 0:05:59.2
+Like the first time it's actively traded and goes into the order books. Or you could define
+
+0:05:59.2 --> 0:06:03.0
+the market rate for that fourth coin at the time that you actually come in possession of
+
+0:06:03.0 --> 0:06:09.4
+it, right? Because like Coinbase did not give every Bitcoin holder or user on their platform,
+
+0:06:09.4 --> 0:06:12.6
+their Bitcoin cash the second it was for. It was something like what, like a year later?
+
+0:06:12.6 --> 0:06:17.4
+It wasn't a year later, but it was a few months. I mean, the Coinbase thing specifically is going
+
+0:06:17.4 --> 0:06:23.4
+to be a really interesting case study because basically Bitcoin Cash was forked in July.
+
+0:06:23.4 --> 0:06:25.4
+Coinbase added it in December.
+
+0:06:25.4 --> 0:06:27.2
+2017, by the way.
+
+0:06:27.2 --> 0:06:28.2
+Yeah, 2017.
+
+0:06:28.2 --> 0:06:33.4
+Maybe it was August, but late July, August, something like that.
+
+0:06:33.4 --> 0:06:39.3
+They didn't, like the day that they added it to Coinbase, they didn't allow sell orders
+
+0:06:39.3 --> 0:06:40.7
+for a few hours.
+
+0:06:40.7 --> 0:06:44.2
+And so what ended up happening is the price got bought up and bought up and bought up
+
+0:06:44.2 --> 0:06:47.6
+because there was no ability to actually sell on there.
+
+0:06:47.6 --> 0:06:52.4
+And basically, the price went from $2,500,
+
+0:06:52.4 --> 0:06:55.9
+this is specifically on Coinbase's exchange, $2,500,
+
+0:06:55.9 --> 0:07:01.0
+all the way up to almost $9,000 per Bitcoin cash.
+
+0:07:01.0 --> 0:07:04.2
+So the question is, when did that income count
+
+0:07:04.2 --> 0:07:06.7
+for the Coinbase holders of Bitcoin?
+
+0:07:06.7 --> 0:07:08.8
+Was it when Bitcoin cash was forked,
+
+0:07:08.8 --> 0:07:10.8
+when they literally didn't have the coin yet?
+
+0:07:10.8 --> 0:07:13.8
+Was it when Coinbase awarded it to their account,
+
+0:07:13.8 --> 0:07:15.6
+when it was like $2,500.
+
+0:07:15.6 --> 0:07:18.1
+Or was it when they allowed selling orders,
+
+0:07:18.1 --> 0:07:20.8
+which was when it hit like $8,500.
+
+0:07:20.8 --> 0:07:25.1
+And if you say, all three of those could be with IRS rules,
+
+0:07:25.1 --> 0:07:26.9
+it's like, I have no idea what they're gonna say,
+
+0:07:26.9 --> 0:07:28.4
+they're clearly not paying attention.
+
+0:07:28.4 --> 0:07:32.8
+But the problem is, is that they could make the argument
+
+0:07:32.8 --> 0:07:35.5
+that it's when you're able to sell your Bitcoin cash,
+
+0:07:35.5 --> 0:07:38.6
+which would be at $9,000 per Bitcoin cash.
+
+0:07:38.6 --> 0:07:42.1
+And so people holding a few Bitcoins on Coinbase
+
+0:07:42.1 --> 0:07:45.5
+are going to have to go back to their 2017 filings,
+
+0:07:45.5 --> 0:07:51.0
+amend them with this extra income of a few Bitcoin cash tokens,
+
+0:07:51.0 --> 0:07:53.7
+and figure out how to pay income tax on that when
+
+0:07:53.7 --> 0:07:55.8
+one Bitcoin cash now is like $200.
+
+0:07:55.8 --> 0:07:56.5
+Yeah, for sure.
+
+0:07:56.5 --> 0:07:57.8
+And one of the things that I think
+
+0:07:57.8 --> 0:07:59.6
+is interesting about some of the things
+
+0:07:59.6 --> 0:08:02.4
+that you're saying there about the timing of claiming
+
+0:08:02.4 --> 0:08:05.8
+the asset, how do we even define when the asset is claimed
+
+0:08:05.8 --> 0:08:07.6
+or even how it's claimed?
+
+0:08:07.6 --> 0:08:09.2
+For instance, if you were talking to some Bitcoiners,
+
+0:08:09.2 --> 0:08:12.4
+Now this like distinction might not work for regulators,
+
+0:08:12.4 --> 0:08:15.1
+but if you're holding your Bitcoin on an exchange,
+
+0:08:15.1 --> 0:08:16.4
+you don't even hold the keys to that.
+
+0:08:16.4 --> 0:08:17.8
+Technically, you don't own that asset,
+
+0:08:17.8 --> 0:08:18.8
+at least for us, right?
+
+0:08:18.8 --> 0:08:20.8
+Now in the eyes of the IRS and your regulators,
+
+0:08:20.8 --> 0:08:23.2
+like by all rights, you have the password to your account.
+
+0:08:23.2 --> 0:08:25.3
+So yes, you do own those assets.
+
+0:08:25.3 --> 0:08:30.0
+But Coinbase is the one holding those coins, right?
+
+0:08:30.0 --> 0:08:31.5
+The fourth coins.
+
+0:08:31.5 --> 0:08:33.6
+We did not even have a chance to,
+
+0:08:33.6 --> 0:08:37.7
+those who use Coinbase to have those funds until later, right?
+
+0:08:37.7 --> 0:08:41.8
+And this gets even trickier when you look at other exchanges like Binance.
+
+0:08:41.8 --> 0:08:46.4
+We're like, I'm sure anyone who's had a Binance account since it opened in 2017,
+
+0:08:46.4 --> 0:08:52.9
+you've gotten loads of airdrops, the Tron airdrop in November 2017 for 500 TRX.
+
+0:08:52.9 --> 0:08:59.7
+They supported Super Bitcoin when that forked, so if you had any Bitcoin on a Bitcoin diamond,
+
+0:08:59.7 --> 0:09:01.7
+they've supported a bunch of Bitcoin forks.
+
+0:09:01.7 --> 0:09:05.3
+And like, you know, for me, the big question is like...
+
+0:09:05.5 --> 0:09:08.9
+A lot of these air drops and these forks aren't, you know,
+
+0:09:08.9 --> 0:09:11.3
+to put it bluntly, like, consensual.
+
+0:09:11.3 --> 0:09:13.6
+So it's like, I'm not touching those assets.
+
+0:09:13.6 --> 0:09:15.6
+I'm not even trying to liquidate them sometimes.
+
+0:09:15.6 --> 0:09:17.7
+Like, I'm just leaving them because they're not even worth touching.
+
+0:09:17.7 --> 0:09:19.4
+You know, like, I don't, I, they're, they're shit coins
+
+0:09:19.4 --> 0:09:23.7
+and I don't consider those part of anything that I would want to hold, right?
+
+0:09:23.7 --> 0:09:26.1
+I think, uh, Stop Any Crypt on Twitter said it.
+
+0:09:26.1 --> 0:09:29.3
+Like, if someone drops a bag of trash off on your doorstep,
+
+0:09:29.3 --> 0:09:31.4
+are you liable for that trash?
+
+0:09:31.4 --> 0:09:33.7
+You know, and that's simplifying it a little bit.
+
+0:09:33.7 --> 0:09:39.9
+But I think that raises an interesting question for what constitutes actual control of an asset,
+
+0:09:39.9 --> 0:09:45.3
+and what constitutes claiming an asset. And something that I talked about yesterday when we recorded
+
+0:09:45.3 --> 0:09:50.6
+the podcast, for the first time when we had audio issues, was this idea of like, how many of you,
+
+0:09:50.6 --> 0:09:54.7
+if you use Ethereum, have opened up your Ethereum wallet and just found a bunch of random tokens
+
+0:09:54.7 --> 0:09:58.3
+that you had no idea where they came from, and they were just random air drops, right?
+
+0:09:58.3 --> 0:10:03.0
+Well, I have an Ethereum wallet with probably about 12 shitcoins on it that were airdrop to me
+
+0:10:03.0 --> 0:10:07.4
+me through different times throughout my holding period of whatever tokens I had that constituted
+
+0:10:07.4 --> 0:10:12.4
+those air drops. And you know, I would not consider them being in my wallet as me claiming
+
+0:10:12.4 --> 0:10:16.9
+those, right? Because I have no intention to do any things with those tokens. For me, it
+
+0:10:16.9 --> 0:10:22.2
+would make sense that claiming a token would be when you move to liquidate or move to custody
+
+0:10:22.2 --> 0:10:26.1
+it, right? Outside of the wallet that it was air drops in, whether that be in exchange
+
+0:10:26.1 --> 0:10:27.1
+or something else.
+
+0:10:27.1 --> 0:10:32.6
+That makes sense. It just seems like at this point, nobody has any clue like what, what
+
+0:10:32.6 --> 0:10:38.7
+what a custody would be and not be because there's not a lot of official eyes, things
+
+0:10:38.7 --> 0:10:39.7
+like that.
+
+0:10:39.7 --> 0:10:44.2
+Who's to say one exchange would be a custody and another one wouldn't be.
+
+0:10:44.2 --> 0:10:48.8
+But it sounds like in general these regulations are just super complicated.
+
+0:10:48.8 --> 0:10:53.1
+I read the examples they use for these scenarios.
+
+0:10:53.1 --> 0:10:59.1
+They're hypothetical and they also just show that the IRS doesn't really understand how
+
+0:10:59.1 --> 0:11:00.9
+the technology works at all.
+
+0:11:00.9 --> 0:11:04.8
+Yeah, well, and unfortunately, custody part doesn't matter,
+
+0:11:04.8 --> 0:11:07.8
+because they already said it's not about the custody of it.
+
+0:11:07.8 --> 0:11:11.1
+It's about where, what was it worth when it was forked?
+
+0:11:11.1 --> 0:11:13.9
+So it's not even, you don't even have to take really,
+
+0:11:13.9 --> 0:11:16.6
+any external steps to claim these tokens.
+
+0:11:16.6 --> 0:11:18.9
+If they're attached to your private keys for one token,
+
+0:11:18.9 --> 0:11:21.2
+like for Ethereum or for Bitcoin or whatever,
+
+0:11:21.2 --> 0:11:24.7
+you are liable for that income, period, in a discussion.
+
+0:11:24.7 --> 0:11:25.5
+That's what they just said.
+
+0:11:25.5 --> 0:11:27.4
+Yeah, I know, and I guess my point is,
+
+0:11:27.4 --> 0:11:29.4
+I think that's just misguided because it like-
+
+0:11:29.4 --> 0:11:30.4
+Absolutely.
+
+0:11:30.4 --> 0:11:36.3
+I'll give you one quick other scenario, a doomsday scenario of this, but we had a real
+
+0:11:36.3 --> 0:11:41.7
+issue with some of these Bitcoin forks about a replay protection, right?
+
+0:11:41.7 --> 0:11:46.9
+Basically the ability to actually claim these new tokens and when you transfer them, not
+
+0:11:46.9 --> 0:11:53.7
+have the worry of a Bitcoin miner or another miner potentially also taking your Bitcoin
+
+0:11:53.7 --> 0:11:55.3
+in that same transaction.
+
+0:11:55.3 --> 0:11:58.6
+That's why replay protection is so important.
+
+0:11:58.6 --> 0:12:05.2
+If you all of a sudden when a new fork happens, you have to move that to an exchange ASAP
+
+0:12:05.2 --> 0:12:09.6
+in order to realize that income so that you don't lose money and taxes on it.
+
+0:12:09.6 --> 0:12:13.9
+Now you're also putting your Bitcoin up in an incredibly precarious situation where
+
+0:12:13.9 --> 0:12:20.4
+you could just flat out lose it because of poor replay protection or poor development
+
+0:12:20.4 --> 0:12:21.6
+on this new fork.
+
+0:12:21.6 --> 0:12:28.3
+So it's just, I mean, it's ludicrous to think of people actually having to comply with this.
+
+0:12:28.3 --> 0:12:35.2
+I think the one maybe saving grace is what, you know,
+
+0:12:35.2 --> 0:12:37.3
+Nieraj and Peter van Valkenburg at Coin Center
+
+0:12:37.3 --> 0:12:40.1
+were talking about, which was that you could still
+
+0:12:40.1 --> 0:12:42.7
+make the argument, and you're making an argument,
+
+0:12:42.7 --> 0:12:44.2
+rightly at this point, so this is going to be settled
+
+0:12:44.2 --> 0:12:46.1
+by some arbiter somewhere.
+
+0:12:46.1 --> 0:12:48.5
+But you can make the argument that really,
+
+0:12:48.5 --> 0:12:51.4
+at the moment of the fork, the market around these coins
+
+0:12:51.4 --> 0:12:52.8
+are zero.
+
+0:12:52.8 --> 0:12:55.6
+Even if the market springs up just seconds afterwards,
+
+0:12:55.6 --> 0:13:00.8
+At the moment of the fork, the real value of these fork tokens is zero.
+
+0:13:00.8 --> 0:13:05.3
+And therefore, you can claim all the income is zero and then only pay it when you sell
+
+0:13:05.3 --> 0:13:11.1
+the property or the token and claim that capital gains tax liability.
+
+0:13:11.1 --> 0:13:13.5
+And I mean, that's what makes the most sense, right?
+
+0:13:13.5 --> 0:13:16.1
+That protects everyone from these random forks.
+
+0:13:16.1 --> 0:13:21.2
+It's how other things that are treated as property work.
+
+0:13:21.2 --> 0:13:25.3
+You know, you don't realize when a cow has a baby, you don't realize that as income right
+
+0:13:25.3 --> 0:13:29.3
+there in the spot, you realize it when you sell the new cow, right? Like, this is the same kind of deal.
+
+0:13:29.3 --> 0:13:33.3
+So, you know, hopefully there's going to be some future clearing up of this.
+
+0:13:33.3 --> 0:13:39.3
+Maybe even the IRS comes out and says, you know, we actually got this guideline wrong, you know, a guy can dream, right?
+
+0:13:39.3 --> 0:13:46.3
+But for now, I think it's pretty ludicrous. My word is Wack, and, you know, that's all I have to say about that.
+
+0:13:46.3 --> 0:13:50.3
+All right, well, we'll just whack on to the next topic, then I guess.
+
+0:13:50.3 --> 0:13:51.3
+Whoa.
+
+0:13:51.3 --> 0:13:53.3
+That sounded much whack off. That better?
+
+0:13:53.3 --> 0:13:55.3
+Wack around, how about that?
+
+0:13:55.3 --> 0:13:58.7
+No comment.
+
+0:13:58.7 --> 0:14:03.7
+Alright, so let's go ahead and dive into Lee Cun's article.
+
+0:14:04.2 --> 0:14:06.2
+for coin desk
+
+0:14:06.2 --> 0:14:13.2
+titled scam or iteration at DevCon Scam is in quotes by the way scam or iteration at DevCon
+
+0:14:13.3 --> 0:14:15.3
+Ethereum die hard still believe in 2.0
+
+0:14:15.9 --> 0:14:18.9
+Quick caveat Lee probably did not write that headline
+
+0:14:18.9 --> 0:14:21.6
+So if you guys are like castigating her for that on Twitter
+
+0:14:21.8 --> 0:14:26.2
+Just make sure that you're actually throwing criticism around for the body of the text itself
+
+0:14:28.0 --> 0:14:31.8
+The reason I say that is because I think calling Ethereum is scam is a little heavy-handed
+
+0:14:31.8 --> 0:14:37.3
+I don't know which editor put that in there, but at the end of the day the substance behind this article is
+
+0:14:38.9 --> 0:14:40.9
+Is pretty sound right?
+
+0:14:41.0 --> 0:14:47.4
+Basically what Lee is criticizing here is Joseph Lubin of italic buterin at a recent conference
+
+0:14:47.4 --> 0:14:51.4
+Don't remember which conference it was a theory of the yep, ethereal Tel Aviv
+
+0:14:51.8 --> 0:14:56.8
+Basically said and I quote we Joseph Lubin said we knew it wasn't going to be able to scale for sure
+
+0:14:56.8 --> 0:14:58.8
+the talc nodded his head in
+
+0:14:59.7 --> 0:15:02.4
+Affirmation and this really
+
+0:15:02.9 --> 0:15:09.9
+Blew up within the Bitcoin community a lot of people like group also block stream was all over this people saying basically like like y'all
+
+0:15:09.9 --> 0:15:13.4
+We fucking told you so like this thing has been a scam from day one
+
+0:15:13.4 --> 0:15:16.9
+It was marketed as being scalable if you look at the marketing literature it actually was
+
+0:15:17.6 --> 0:15:19.6
+marketed as a scalable platform and
+
+0:15:20.4 --> 0:15:25.4
+And in Lee's piece she dives into a lot of primary source interviews with
+
+0:15:25.4 --> 0:15:31.3
+with, you know, the talic and people building on daps on Ethereum.
+
+0:15:31.3 --> 0:15:40.2
+And she highlights this contrast between Ethereum's future uncertainty and the Ethereum communities
+
+0:15:40.2 --> 0:15:48.5
+like, a fusives support and optimism for the platform, even as this monolithic or this
+
+0:15:48.5 --> 0:15:54.0
+behemoth undertaking of migrating all the Ethereum onto this new platform that we still
+
+0:15:54.0 --> 0:15:58.0
+don't even know how it's going to work is being discussed.
+
+0:15:58.0 --> 0:16:01.4
+She says ETH 2.0 is about two years away.
+
+0:16:01.4 --> 0:16:05.3
+There's no plan for figuring out how we're going to migrate all of these daps, all the
+
+0:16:05.3 --> 0:16:06.3
+money that goes.
+
+0:16:06.3 --> 0:16:08.4
+Just two years away, trademark.
+
+0:16:08.4 --> 0:16:09.4
+Yeah, seriously.
+
+0:16:09.4 --> 0:16:13.1
+I mean, think about how many times we've heard about like Constantinople hard fork
+
+0:16:13.1 --> 0:16:14.1
+and proof of stake.
+
+0:16:14.1 --> 0:16:17.6
+I mean, all this stuff has been talked about for a long time.
+
+0:16:17.6 --> 0:16:18.6
+And I don't know.
+
+0:16:18.6 --> 0:16:19.6
+What do you guys think?
+
+0:16:19.6 --> 0:16:23.7
+Like, are we blowing the lid off of a scam in this case?
+
+0:16:23.7 --> 0:16:29.7
+Or is this just a lot of growing pains that Ethereum is having to go through?
+
+0:16:29.7 --> 0:16:36.5
+Because people obviously on the Ethereum side of the field basically said, how dare you write
+
+0:16:36.5 --> 0:16:38.5
+this kind of hit piece?
+
+0:16:38.5 --> 0:16:42.4
+You're devaluing all these years of hard work from all these developers in this decentralized
+
+0:16:42.4 --> 0:16:43.4
+community.
+
+0:16:43.4 --> 0:16:47.9
+And then Bitcoiners and other people and some no coiners are saying, this is hard hitting
+
+0:16:47.9 --> 0:16:52.7
+journalism, exposing some flaws in a system that has made promises that it really can't
+
+0:16:52.7 --> 0:16:58.4
+keep right now. Yeah, I mean, my hot take on it though is that, you know, she was
+
+0:16:58.4 --> 0:17:04.4
+apparently presenting or on stage at least at DevCon 5 and got really
+
+0:17:04.4 --> 0:17:07.9
+berated by some of the people at the conference. There was some real vitriol
+
+0:17:07.9 --> 0:17:13.7
+spewed her way. I think that in and of itself is a shame. We should, you know,
+
+0:17:13.7 --> 0:17:18.3
+hold ourselves to a standard where we're not berating journalists. You know, I'm
+
+0:17:18.3 --> 0:17:22.9
+speaking as a media, you know, part of a media company here, but, you know, she's doing her
+
+0:17:22.9 --> 0:17:27.9
+job and, you know, maybe the headline was harsh, but we've got to be good enough and like,
+
+0:17:27.9 --> 0:17:33.3
+you know, cool enough to be able to take a harsh headline without turning around and,
+
+0:17:33.3 --> 0:17:39.7
+you know, making a journalist feel like they're not welcome or feel unsafe or feel like they
+
+0:17:39.7 --> 0:17:41.2
+can't, you know, talk to you.
+
+0:17:41.2 --> 0:17:44.4
+She likened it to a Trump rally on one of her tweets.
+
+0:17:44.4 --> 0:17:47.4
+She's like, which I think like, I'm gonna go ahead and be honest, like...
+
+0:17:47.4 --> 0:17:48.4
+I'm gonna respond to her.
+
+0:17:48.4 --> 0:17:53.2
+No, she said like, the response is akin to something that you'd see at a Trump rally,
+
+0:17:53.2 --> 0:17:55.9
+which I don't know, I think that's a little embellished.
+
+0:17:55.9 --> 0:18:02.0
+Yeah, I mean, like, Ethereum, Bitcoin, they are like religions to people who have gotten
+
+0:18:02.0 --> 0:18:03.0
+into this.
+
+0:18:03.0 --> 0:18:07.1
+And then they're also like, you know, we're all like financially involved in it.
+
+0:18:07.1 --> 0:18:12.4
+So like, the incentives there, like everybody has a different reason for how they want to
+
+0:18:12.4 --> 0:18:18.0
+to take this article and like I think it's like, I mean, it makes perfect sense that you
+
+0:18:18.0 --> 0:18:23.6
+would get really pissed off with her if she's just, you know, this journalist coming in and
+
+0:18:23.6 --> 0:18:28.1
+trying to create scandal. But all that to say, it seems like what she, everything she's
+
+0:18:28.1 --> 0:18:32.9
+put out there is pretty damn relevant and like, that needs to be called out, you know?
+
+0:18:32.9 --> 0:18:36.4
+Yeah, she's asking the right questions and like.
+
+0:18:35.6 --> 0:18:41.8
+She's she's getting at the heart of a what a lot of Bitcoiners are saying now like that being said like the coming from a
+
+0:18:41.8 --> 0:18:47.9
+Bitcoiner myself you have to understand this article is very much written from the perspective of a Bitcoiner like you can tell in her tone
+
+0:18:47.9 --> 0:18:52.9
+And I'm like Lee is a Bitcoiner right like she's never like she's always been very hard on
+
+0:18:53.1 --> 0:18:58.5
+ICOs and token projects and her reporting that's kind of been one of her sticks is like you know
+
+0:18:59.2 --> 0:19:04.4
+Talking to these these token companies and kind of unearthing you know the scamming this underneath
+
+0:19:04.4 --> 0:19:08.4
+But you know, it is very much written from the perspective of a Bitcoin.
+
+0:19:08.4 --> 0:19:14.9
+I think that's why so many etherians and ETH heads really did not like it because it was, it is biased, right?
+
+0:19:15.1 --> 0:19:19.4
+But like, you know, by the same token, you could say it's biased for a reason.
+
+0:19:19.4 --> 0:19:26.4
+There's a reason that Bitcoin has, you know, like for me at least, Bitcoin has proven its use case as a decentralized monetary system.
+
+0:19:26.4 --> 0:19:30.4
+And like that's it. That's all you need to say. Like people always trying to give these narratives to Bitcoin.
+
+0:19:30.4 --> 0:19:35.5
+I mean obviously there's digital gold in there. There's the promise of a decentralized payment system
+
+0:19:35.5 --> 0:19:41.1
+But at its core Bitcoin what's socially created was a decentralized monetary system. We have that use case it exists
+
+0:19:41.1 --> 0:19:44.4
+There's a need for it. We've seen it stress tested and used but like
+
+0:19:45.1 --> 0:19:49.1
+To her to her credit until at the credit of you know all Bitcoiners have been saying this
+
+0:19:50.2 --> 0:19:56.7
+Ethereum's promise to be a decentralized financial system in a decentralized web with all of these apps that are gonna
+
+0:19:56.7 --> 0:19:58.8
+It's just to centralize everything we do.
+
+0:19:58.8 --> 0:20:01.0
+It's so far it's a pie in the sky dream.
+
+0:20:01.0 --> 0:20:03.0
+It's a boiled the ocean tactic.
+
+0:20:03.0 --> 0:20:07.1
+Yeah, I mean, I don't know.
+
+0:20:07.1 --> 0:20:09.0
+I think one of the more interesting things coming out
+
+0:20:09.0 --> 0:20:11.3
+of this and you kind of hit on it, Dave, was like,
+
+0:20:11.3 --> 0:20:12.8
+we are starting to see like the way
+
+0:20:12.8 --> 0:20:15.2
+that theoreans reacted to this news
+
+0:20:15.2 --> 0:20:17.0
+is the same way that Bitcoiners react
+
+0:20:17.0 --> 0:20:19.2
+to like mainstream news, FUD.
+
+0:20:19.2 --> 0:20:21.3
+Right, like going back to the boiling the oceans
+
+0:20:21.3 --> 0:20:24.1
+and like, it's used by drug dealers.
+
+0:20:24.1 --> 0:20:26.2
+And they're really starting to consolidate
+
+0:20:26.2 --> 0:20:29.3
+their own kind of, their own religion,
+
+0:20:29.3 --> 0:20:31.0
+and they have their own dogma.
+
+0:20:31.0 --> 0:20:33.3
+And that's the response that you saw to Lee
+
+0:20:33.3 --> 0:20:36.6
+was this kind of like, you know, hard line.
+
+0:20:36.6 --> 0:20:38.3
+Yeah, like kind of exactly.
+
+0:20:38.3 --> 0:20:40.6
+It's like, oh, you don't know what you're talking about.
+
+0:20:40.6 --> 0:20:41.4
+And like, you know.
+
+0:20:41.4 --> 0:20:43.2
+I mean, she made big claims.
+
+0:20:43.2 --> 0:20:44.7
+Yeah, I mean, she made big claims.
+
+0:20:44.7 --> 0:20:48.8
+Yeah, and also, the way that she wrote the article,
+
+0:20:48.8 --> 0:20:51.1
+she uses this juxtaposition, right?
+
+0:20:51.1 --> 0:20:54.0
+Which is a really strong rhetorical tool to get,
+
+0:20:54.0 --> 0:20:59.4
+you know, and kind of an emotional response because basically you're pointing out incongruities.
+
+0:20:59.4 --> 0:21:05.8
+You're saying on the one hand, this thing, it turns out like doesn't work really in the way that it is right now.
+
+0:21:05.8 --> 0:21:11.2
+And yet here I am at the big conference of people trying to make it work, and they're all over the moon about it, right?
+
+0:21:11.2 --> 0:21:15.4
+Like trying to make this pie in the sky dream of an ETH 2.0 come true.
+
+0:21:15.4 --> 0:21:23.0
+And so like that, right there the way that she formed the article was always going to bring a gut reaction from people who, you know, love ETH.
+
+0:21:23.0 --> 0:21:29.6
+So I'll concede that. I still think that we got to hold ourselves to a higher standard than berating someone at a conference.
+
+0:21:29.6 --> 0:21:38.8
+Oh no, yeah, I totally agree with that. I don't know what was said, because I haven't seen audio or video.
+
+0:21:38.8 --> 0:21:44.6
+It could have just been a single heckler basically saying fuck you, which is still not a good show.
+
+0:21:44.6 --> 0:21:51.2
+But even on Twitter afterwards when she was pointing it out, there were plenty of people who were jumping in saying,
+
+0:21:51.2 --> 0:21:54.6
+Well, you know, you got what you deserve and blah blah blah.
+
+0:21:54.6 --> 0:21:55.6
+Yeah, that's true.
+
+0:21:55.6 --> 0:21:57.2
+But like, to be fair, how many times
+
+0:21:57.2 --> 0:21:59.9
+have Bitcoiners and their toxic maximalist style
+
+0:21:59.9 --> 0:22:02.5
+just gone on Twitter and absolutely fucking roasted
+
+0:22:02.5 --> 0:22:03.0
+somebody?
+
+0:22:03.0 --> 0:22:03.9
+Well, it's true, right?
+
+0:22:03.9 --> 0:22:06.7
+Like, I mean, this is one of the things
+
+0:22:06.7 --> 0:22:09.0
+that I still to this day have to reconcile.
+
+0:22:09.0 --> 0:22:10.4
+And it's what you guys already hit on,
+
+0:22:10.4 --> 0:22:13.3
+is the fact that, you know, in this space,
+
+0:22:13.3 --> 0:22:15.9
+we have a blurred line between, you know,
+
+0:22:15.9 --> 0:22:18.3
+a movement based on ideological principles
+
+0:22:18.3 --> 0:22:27.5
+versus some sort of weird cult-like feeling where anyone who
+
+0:22:27.5 --> 0:22:31.8
+criticizes is attacking us, even with legitimate criticisms.
+
+0:22:31.8 --> 0:22:33.8
+And they're always going to be legitimate criticisms.
+
+0:22:33.8 --> 0:22:36.0
+There are a lot of illegitimate criticisms that come out, right?
+
+0:22:36.0 --> 0:22:37.8
+But there are legitimate criticisms.
+
+0:22:37.8 --> 0:22:42.2
+We have to treat those with logic and with measured response
+
+0:22:42.2 --> 0:22:45.5
+and with reasoned debate.
+
+0:22:45.5 --> 0:22:48.3
+And yet anytime someone comes in with a point,
+
+0:22:48.3 --> 0:22:51.9
+you know, made against XYZ,
+
+0:22:51.9 --> 0:22:53.9
+there's a mafia, you know, Twitter mob
+
+0:22:53.9 --> 0:22:55.5
+coming up and springing up around them.
+
+0:22:55.5 --> 0:22:57.4
+And that delegitimizes us.
+
+0:22:57.4 --> 0:22:59.6
+That makes us look like we're just a bunch
+
+0:22:59.6 --> 0:23:02.9
+of emotionally charged people trying to pump our back.
+
+0:23:02.9 --> 0:23:05.9
+Yeah, imagine being an outsider to the crypto industry
+
+0:23:05.9 --> 0:23:08.5
+and you make a criticism and then suddenly some like
+
+0:23:08.5 --> 0:23:11.2
+anonymous cartoon is calling you like
+
+0:23:11.2 --> 0:23:19.1
+a Fiat boy or like something like that or worse or worse or like, you know, like a fucking Fiat pig like so like yeah
+
+0:23:19.1 --> 0:23:24.0
+To your point like I think that's the important thing here and like I think that this criticism is legitimate
+
+0:23:24.0 --> 0:23:27.0
+Like I think that like now what I will say is like
+
+0:23:27.9 --> 0:23:29.4
+Calling it a scam and again
+
+0:23:29.4 --> 0:23:35.1
+I'm not saying she did this that was put in the headline by an editor more than likely like calling this a scam is
+
+0:23:35.1 --> 0:23:41.1
+Too far for me because like saying it's a scam implies that there is nothing going on that there is no
+
+0:23:41.1 --> 0:23:45.8
+development, people aren't trying, and that Vitalik, Lubin, Deorio, all those dudes just
+
+0:23:45.8 --> 0:23:47.5
+took the money and ran, right?
+
+0:23:47.5 --> 0:23:51.8
+I mean, like, some people are less involved in the project now than they used to be like
+
+0:23:51.8 --> 0:23:55.0
+Charles Hoskinson, you know, like he'd propped, I mean, like he'd cashed out and started his
+
+0:23:55.0 --> 0:23:58.0
+own new shit coin, right?
+
+0:23:58.0 --> 0:24:02.0
+But you know, I'm also of the mindset, like let's wait and see what Ethereum 2.0 does.
+
+0:24:02.0 --> 0:24:08.2
+Like I'm not optimistic about it, but they are trying to build a movement here, but I
+
+0:24:08.2 --> 0:24:12.7
+do think the big takeaway from this is like a lot of really smart Bitcoiners have been saying for years like what a
+
+0:24:12.7 --> 0:24:17.5
+Theorem wants to do it's not there yet and we can't we can't make these promises
+
+0:24:17.5 --> 0:24:22.1
+And I think that really is the big the straw that both the Campbell's back is the promises exactly
+
+0:24:22.1 --> 0:24:26.2
+Yeah, and you know, but the flip side of it is that
+
+0:24:27.1 --> 0:24:30.6
+Ultimately what we all strive for in this space is anti-fragility and
+
+0:24:31.1 --> 0:24:37.4
+If you're gonna have anti-fragility that means that you got to be able to take the criticisms and let them just bounce right off
+
+0:24:38.2 --> 0:24:43.3
+And so, you know, Bitcoin has taken criticism after criticism after criticism.
+
+0:24:43.3 --> 0:24:46.8
+And you don't have to worry about,
+
+0:24:46.8 --> 0:24:50.4
+ooh, is Bitcoin going to survive this whole, it's heating up the oceans
+
+0:24:50.4 --> 0:24:52.6
+because it's causing climate change kind of criticism?
+
+0:24:52.6 --> 0:24:55.1
+Of course it's going to survive. It's anti-fragile.
+
+0:24:55.1 --> 0:24:57.3
+And the more people use this against Bitcoin,
+
+0:24:57.3 --> 0:24:59.4
+the more it's just not going to affect Bitcoin.
+
+0:24:59.4 --> 0:25:04.4
+When people are seeing, you know, this first really valid criticism about Ethereum,
+
+0:25:04.4 --> 0:25:07.6
+that, yeah, they marketed this as like a scalable solution
+
+0:25:07.6 --> 0:25:09.6
+and it wasn't scalable and they knew it, right?
+
+0:25:09.6 --> 0:25:13.0
+Like you've got to be able to take that criticism,
+
+0:25:13.0 --> 0:25:16.4
+reckon with it, look, Ethereum in the mirror
+
+0:25:16.4 --> 0:25:20.9
+and basically say this was a mistake by everyone involved
+
+0:25:20.9 --> 0:25:23.5
+to try and say that this is a scalable thing
+
+0:25:23.5 --> 0:25:25.1
+when it wasn't and they knew it wasn't, all right?
+
+0:25:25.1 --> 0:25:27.7
+That's just, that's fact.
+
+0:25:27.7 --> 0:25:31.0
+But now let's move past that if you're in a theory in person
+
+0:25:31.0 --> 0:25:33.7
+and you say, you know, like we're still building
+
+0:25:33.7 --> 0:25:35.7
+something important and ultimately this criticism
+
+0:25:35.7 --> 0:25:40.7
+doesn't matter because ETH 2.0 is going to come and it's going to be great and you know,
+
+0:25:40.7 --> 0:25:46.7
+proof of stake and all that, whatever people care about in Ethereum, but like when you
+
+0:25:46.7 --> 0:25:52.7
+fall on the sword of someone calling your token a scam, you know, like understand the
+
+0:25:52.7 --> 0:25:58.7
+third party objective viewpoint watching that happen and saying like, ooh, you know,
+
+0:25:58.7 --> 0:26:00.5
+like she really hit on something here.
+
+0:26:00.5 --> 0:26:01.5
+Yeah, absolutely.
+
+0:26:01.5 --> 0:26:03.7
+And I think that that's the big distinction is like
+
+0:26:05.1 --> 0:26:09.8
+Obviously, I think this because I'm a Bitcoiner but going back to the idea like I think Bitcoin has proven that it has a use case
+
+0:26:10.9 --> 0:26:18.2
+In the early days like it was uncertain right and there's a lot of fun and there was a lot of legitimate criticisms lob lob towards its community
+
+0:26:19.0 --> 0:26:24.7
+But we would stood those we've continued to evolve a narrative that has stuck and like makes sense to people
+
+0:26:25.6 --> 0:26:30.5
+Ethereum is really still searching for a narrative and like and to say that it is a sure thing is
+
+0:26:30.5 --> 0:26:36.0
+It's just not true and I think that that's what this criticism that what this piece is really peeling back the layers
+
+0:26:36.0 --> 0:26:37.4
+It's saying look guys like it could be real
+
+0:26:37.4 --> 0:26:42.9
+But don't act like it's don't act like you're there yet because so many etherians act like they're there on Twitter
+
+0:26:42.9 --> 0:26:45.8
+And they're just not yet, but anyway, we're gonna move on
+
+0:26:47.0 --> 0:26:51.4
+Hong Kong protests next we want to do that and the more specifically
+
+0:26:52.3 --> 0:26:57.3
+The was it the it was at the ask not Astros is it Houston rockets the rockets? Yeah
+
+0:26:57.3 --> 0:27:02.9
+The Houston Rockets, the news that, what was it like their general manager, like tweeted
+
+0:27:02.9 --> 0:27:07.8
+in favor of the Hong Kong protesters and China basically said, we're not going to air
+
+0:27:07.8 --> 0:27:11.7
+your games anymore over in mainland China.
+
+0:27:11.7 --> 0:27:16.4
+And we're starting to see kind of, it's kind of become a thing where like certain, like
+
+0:27:16.4 --> 0:27:20.9
+I think what is it blizzard did something to you about like revoking some dudes like
+
+0:27:20.9 --> 0:27:22.9
+winnings from some esports tournament.
+
+0:27:22.9 --> 0:27:29.4
+And you're starting to see this whole Hong Kong protest become an exercise in what political
+
+0:27:29.4 --> 0:27:35.0
+speech is, and also what corporate speech is, and how easily that can be censored.
+
+0:27:35.0 --> 0:27:37.8
+Also, like national power.
+
+0:27:37.8 --> 0:27:39.2
+Yeah, absolutely.
+
+0:27:39.2 --> 0:27:46.5
+China seems to be pulling the strings behind all of this and doing a pretty good job of
+
+0:27:46.5 --> 0:27:47.5
+silencing people.
+
+0:27:47.5 --> 0:27:52.0
+Yeah, I mean, we should go through the TLDR of what exactly the protest is and all that
+
+0:27:52.0 --> 0:27:57.7
+kind of stuff. The one thing I'll add to all of this is, believe it or not, South Park.
+
+0:27:58.0 --> 0:28:01.8
+has just hit the nail on the head in terms of showing
+
+0:28:01.8 --> 0:28:05.1
+like the ridiculous, like, South Park's probably
+
+0:28:05.1 --> 0:28:09.6
+the best satirical publication we still have in the US.
+
+0:28:09.6 --> 0:28:14.2
+They hit the nose on the head every single time.
+
+0:28:14.2 --> 0:28:16.0
+It is so good and you should see their band
+
+0:28:16.0 --> 0:28:17.1
+in China episode.
+
+0:28:17.1 --> 0:28:17.7
+It's hilarious.
+
+0:28:17.7 --> 0:28:20.4
+I mean, it just came out last week.
+
+0:28:20.4 --> 0:28:24.0
+And Trey Parker and Matt Stone, the creators of South Park,
+
+0:28:24.0 --> 0:28:27.5
+issued this letter after the NBA stuff.
+
+0:28:27.5 --> 0:28:31.3
+and uh... they said like the mb a we welcome the chinese sensors into our
+
+0:28:31.3 --> 0:28:32.9
+homes and into our hearts
+
+0:28:32.9 --> 0:28:35.6
+we'd sue love money more than freedom and democracy
+
+0:28:35.6 --> 0:28:38.5
+z doesn't just look like when you the pool
+
+0:28:38.5 --> 0:28:40.8
+that's it
+
+0:28:40.8 --> 0:28:44.2
+tune into our three hundredth episode this wednesday at ten long live the
+
+0:28:44.2 --> 0:28:47.9
+great communist party of china made this autumn sorghum of harvest be
+
+0:28:47.9 --> 0:28:48.8
+bountiful
+
+0:28:48.8 --> 0:28:51.4
+we could now china
+
+0:28:51.4 --> 0:28:55.3
+i mean just totally spitting in the face of uh... this you know i mean they hit
+
+0:28:55.3 --> 0:28:57.3
+the nail on the head like brand was saying
+
+0:28:57.3 --> 0:29:03.0
+This is all about corporate censorship and sucking up to the powers that be.
+
+0:29:03.0 --> 0:29:11.4
+So taking a step back, these Hong Kong protests have been going on for about, you know,
+
+0:29:11.4 --> 0:29:13.4
+since the Wikipedia says March.
+
+0:29:13.4 --> 0:29:15.5
+I mean, it's basically been all 2019.
+
+0:29:16.1 --> 0:29:23.8
+And they started in response to an extradition bill that was going to be signed by Hong
+
+0:29:23.8 --> 0:29:27.6
+Kong's leadership, basically would have made it possible
+
+0:29:27.6 --> 0:29:29.7
+to extradite any political prisoners
+
+0:29:29.7 --> 0:29:32.8
+or really anyone from Hong Kong to mainland China
+
+0:29:32.8 --> 0:29:36.3
+without really any probable cause or just cause at all.
+
+0:29:36.3 --> 0:29:38.3
+Like anybody you got like any sort of,
+
+0:29:38.3 --> 0:29:41.4
+like you could get like some sort of like traffic violation
+
+0:29:41.4 --> 0:29:42.2
+or something.
+
+0:29:42.2 --> 0:29:43.0
+Yeah, like very.
+
+0:29:43.0 --> 0:29:43.9
+And China's court.
+
+0:29:43.9 --> 0:29:44.7
+Yeah, exactly.
+
+0:29:44.7 --> 0:29:47.9
+And more importantly, you could break a law
+
+0:29:47.9 --> 0:29:50.6
+that's a law in mainland China,
+
+0:29:50.6 --> 0:29:52.9
+but isn't a law in Hong Kong.
+
+0:29:52.9 --> 0:29:58.0
+and be tried and still extradite you back to mainland China for that, you know,
+
+0:29:58.0 --> 0:30:00.8
+law you're breaking and try you in mainland China,
+
+0:30:01.1 --> 0:30:02.4
+even though you're living in Hong Kong,
+
+0:30:02.6 --> 0:30:03.9
+you're in Hong Kong when it happened,
+
+0:30:04.5 --> 0:30:06.4
+the obvious one being criticizing,
+
+0:30:06.6 --> 0:30:08.3
+cheating thing, right? Like, uh,
+
+0:30:08.6 --> 0:30:11.4
+if you do that while you're in Hong Kong and this extradition bill passes,
+
+0:30:11.7 --> 0:30:14.6
+now you are extradited back to mainland and you know,
+
+0:30:14.6 --> 0:30:16.8
+you probably like disappear. Yeah. And that's,
+
+0:30:16.8 --> 0:30:20.4
+that's really important context. I mean, this would be like, I don't know,
+
+0:30:20.4 --> 0:30:24.4
+Imagine if DC somehow were an independent state.
+
+0:30:24.4 --> 0:30:25.4
+It's weird.
+
+0:30:25.4 --> 0:30:27.5
+You lived in DC and you said something about Trump,
+
+0:30:27.5 --> 0:30:31.4
+and then Trump extradited you to mainland America.
+
+0:30:31.4 --> 0:30:35.1
+But anyway, it sparked a fusive protest
+
+0:30:35.1 --> 0:30:37.1
+from the Hong Kong populace.
+
+0:30:37.1 --> 0:30:39.8
+I mean, they've been marching to the tune
+
+0:30:39.8 --> 0:30:41.8
+of two million people.
+
+0:30:41.8 --> 0:30:43.9
+There have been multiple marches with more than two million
+
+0:30:43.9 --> 0:30:44.6
+people.
+
+0:30:44.6 --> 0:30:47.0
+And I think this is something like,
+
+0:30:47.0 --> 0:30:50.0
+I saw us, I was listening to NPR.
+
+0:30:50.0 --> 0:30:52.6
+And I think they said something like,
+
+0:30:52.6 --> 0:30:54.6
+how much, let's see what Hong Kong's populace is
+
+0:30:54.6 --> 0:30:55.4
+really quickly.
+
+0:30:55.4 --> 0:30:58.6
+Yeah, the Hong Kong's total population is 7 million.
+
+0:30:58.6 --> 0:31:01.8
+So 2 million people, I mean, you're talking about basically,
+
+0:31:01.8 --> 0:31:04.2
+you're talking about more than a fourth of their populace
+
+0:31:04.2 --> 0:31:06.7
+are marching in protest of this thing.
+
+0:31:06.7 --> 0:31:08.6
+And violence has escalated.
+
+0:31:08.6 --> 0:31:11.1
+There have been a lot of protesters
+
+0:31:11.1 --> 0:31:15.0
+who have started basically fighting with police
+
+0:31:15.0 --> 0:31:17.3
+openly in the streets with things like petrol bombs
+
+0:31:17.3 --> 0:31:19.6
+things like that, police have started using,
+
+0:31:19.6 --> 0:31:22.3
+have actually started using their firearms
+
+0:31:22.3 --> 0:31:24.6
+to suppress certain protests.
+
+0:31:24.6 --> 0:31:26.6
+I mean, that's why I think people were getting so
+
+0:31:26.6 --> 0:31:30.7
+obviously fired up about the NBA buckling, right?
+
+0:31:30.7 --> 0:31:33.2
+Or like, cause what ended up happening with that?
+
+0:31:33.2 --> 0:31:34.8
+Like did the NBA issue an apology?
+
+0:31:34.8 --> 0:31:36.0
+Like what?
+
+0:31:36.0 --> 0:31:39.3
+No, so actually Adam Silver like went on
+
+0:31:39.3 --> 0:31:42.7
+a press conference yesterday and spoke out
+
+0:31:42.7 --> 0:31:45.0
+in support of Hong Kong.
+
+0:31:45.0 --> 0:31:46.8
+So it actually made it a little more complicated now
+
+0:31:46.8 --> 0:31:52.5
+because China is not really just folding to what China wants them to say.
+
+0:31:52.5 --> 0:31:53.4
+That's good.
+
+0:31:53.4 --> 0:31:57.6
+Well, I mean, China's already pulled with their merchandise off the shelves,
+
+0:31:57.6 --> 0:31:59.9
+and they're already not filming this NBA game,
+
+0:31:59.9 --> 0:32:01.2
+exhibition game that was over there.
+
+0:32:01.2 --> 0:32:04.8
+So like, what does the NBA have to lose at this point, I guess?
+
+0:32:04.8 --> 0:32:10.2
+Yeah, I know NBA, like, I know they probably have like a lot of $4.5 billion
+
+0:32:10.2 --> 0:32:12.4
+business is what they would have to lose.
+
+0:32:12.4 --> 0:32:16.2
+But it's crazy because they're not the only company that's like that.
+
+0:32:16.2 --> 0:32:21.3
+But yeah, so many American companies. Yeah, but to your point, I mean the NBA is super popular in China
+
+0:32:21.5 --> 0:32:25.6
+Like yeah, they get a lot of fucking money from the Chinese market. So I
+
+0:32:26.3 --> 0:32:29.2
+Mean certainly they're not gonna get a subject like they have a lot to yeah
+
+0:32:29.2 --> 0:32:34.0
+They do have a lot to lose but like you know to Brandon's point like I don't know if they're gonna go what I mean
+
+0:32:34.0 --> 0:32:38.7
+I don't know how big their market share is in China like I don't know like what percentage
+
+0:32:39.1 --> 0:32:44.6
+Yeah, I don't know like what percentage of the like like like gross revenue or net revenue is from
+
+0:32:45.2 --> 0:32:50.4
+Like the Chinese market. I'd imagine it's probably pretty sizable, but I've also got a lot of you know
+
+0:32:50.4 --> 0:32:56.2
+I mean shit ton of NBA fans in America. Yeah, but China is a really big NBA
+
+0:32:57.1 --> 0:33:02.6
+Country. Yeah for sure. Did Nike do something recently about like I saw something
+
+0:33:03.4 --> 0:33:07.7
+They pulled the Rockets merchandise out of their stores. That's right. Yeah, that's right
+
+0:33:09.2 --> 0:33:10.6
+But you know
+
+0:33:10.6 --> 0:33:14.4
+to play devil's advocate for a second and this is actually kind of
+
+0:33:15.2 --> 0:33:16.4
+depressing like
+
+0:33:16.4 --> 0:33:23.9
+We're all helpless kind of devil's advocate, but all these American companies criticizing China for you know
+
+0:33:23.9 --> 0:33:29.2
+The whole Hong Kong riots and stuff. They're not Hong Kong riots or Hong Kong protests important distinction, right?
+
+0:33:30.8 --> 0:33:35.2
+Ultimately are all for not because China controls their media anyways
+
+0:33:35.2 --> 0:33:40.2
+No one in China is actually seeing these criticisms. That's the whole point.
+
+0:33:40.2 --> 0:33:49.2
+China has the great firewall. They control what their people see. There's no reason to be criticizing all of this because ultimately the people in China, like you're not going to sway their opinions.
+
+0:33:49.2 --> 0:34:02.2
+They have no idea what you said. China is controlling them and like, of course it doesn't make sense to actively, you know, side with Hong Kong or side against mainland China on this issue.
+
+0:34:02.2 --> 0:34:08.4
+because ultimately you're talking to Americans about it and no one in China is
+
+0:34:08.4 --> 0:34:12.7
+gonna see it and you may lose billions of dollars of business by doing it. So it's
+
+0:34:12.7 --> 0:34:17.3
+like it's a weird almost like your virtue signaling to all of us where
+
+0:34:17.3 --> 0:34:20.5
+you're not actually creating any change because China already has a system to
+
+0:34:20.5 --> 0:34:25.0
+prevent that change from happening. Yeah I mean it totally is I mean well it's
+
+0:34:25.0 --> 0:34:29.4
+just it's ethically blind though is the thing and like but obviously that
+
+0:34:29.4 --> 0:34:34.1
+like capital doesn't care about ethics, like capitalism often doesn't like.
+
+0:34:34.1 --> 0:34:40.2
+So, like, but you are like you said, I think I saw something on Twitter today where it's
+
+0:34:40.2 --> 0:34:45.4
+like some dude posted like the Colin Kaepernick like, like believe like sat like whatever,
+
+0:34:45.4 --> 0:34:48.4
+like stand up for something you believe in, even even sacrificing everything.
+
+0:34:48.4 --> 0:34:53.0
+And they're like, yes, Nike sacrificing so much by like bowing to the Chinese leadership,
+
+0:34:53.0 --> 0:34:54.0
+right.
+
+0:34:54.0 --> 0:34:57.2
+And I always thought when that ad came out, I thought it was hilarious because like Nike
+
+0:34:57.2 --> 0:35:04.0
+sales, like skyrocket and all this stuff. And like, I think that, um, like for me personally,
+
+0:35:04.0 --> 0:35:10.0
+like political consumerism, like, or just even any sort of like boycott culture, like you saw
+
+0:35:10.0 --> 0:35:15.2
+with like Chick-fil-A back in like whatever that was 2013, 2014, or like the obverse where
+
+0:35:15.2 --> 0:35:19.9
+people were buying into a product because of a political stance. It's like, exactly. You guys
+
+0:35:19.9 --> 0:35:24.1
+not do you not realize this is just a political move? Like they're just playing to your sensibilities
+
+0:35:24.1 --> 0:35:26.1
+because they want your money.
+
+0:35:26.1 --> 0:35:29.7
+And like obviously Nike showed just how toothless it was
+
+0:35:29.7 --> 0:35:30.9
+when it pulled the stuff out of the shelves
+
+0:35:30.9 --> 0:35:32.1
+because it cares about its bottom line.
+
+0:35:32.1 --> 0:35:34.7
+Like Brandon was saying, the Chinese are not going to see
+
+0:35:34.7 --> 0:35:37.4
+or hear anything that we hear or see about all of this stuff.
+
+0:35:37.4 --> 0:35:38.8
+So it doesn't matter to them.
+
+0:35:38.8 --> 0:35:39.9
+Makes no difference to them.
+
+0:35:39.9 --> 0:35:41.7
+For us, all we care about is like, oh,
+
+0:35:41.7 --> 0:35:43.7
+are the brands that we hold near and dear to our heart,
+
+0:35:43.7 --> 0:35:47.3
+like fighting for the good fight, fighting for democracy.
+
+0:35:47.3 --> 0:35:49.5
+And like obviously, of course, they're not.
+
+0:35:49.5 --> 0:35:51.4
+I think that's super interesting just
+
+0:35:51.4 --> 0:35:53.5
+because like, can you imagine for a second,
+
+0:35:53.5 --> 0:35:59.6
+like what it would be like if corporate entities were trying to like you know cater to like a bunch of
+
+0:35:59.6 --> 0:36:04.8
+Bitcoiners like how how freaking weird that would end up being like they would just wait wait for the
+
+0:36:04.8 --> 0:36:10.2
+Bitcoin lifestyle brands to come out like I'll give it a few years just wait like they're just like
+
+0:36:10.2 --> 0:36:16.1
+you know like you don't need anything you don't need us so buy these shoes radical self-relied
+
+0:36:16.1 --> 0:36:21.1
+Yeah, it's like full node in your fucking shoes, man.
+
+0:36:21.6 --> 0:36:24.0
+But you know, something to be said,
+
+0:36:24.0 --> 0:36:26.1
+a lot of this really was brought on by Twitter, right?
+
+0:36:26.1 --> 0:36:29.0
+Like when these corporate entities got a Twitter account
+
+0:36:29.0 --> 0:36:31.8
+and all of a sudden could just kind of like throw out there,
+
+0:36:31.8 --> 0:36:33.1
+whatever they were thinking,
+
+0:36:33.1 --> 0:36:35.1
+you had some really weird tweets coming out
+
+0:36:35.1 --> 0:36:36.0
+like when it first started.
+
+0:36:36.0 --> 0:36:39.0
+There's a lot of companies like talking about mass shootings
+
+0:36:39.0 --> 0:36:41.8
+or talking about 9-11 or like that kind of stuff.
+
+0:36:41.8 --> 0:36:42.9
+Whereas like, you know,
+
+0:36:42.9 --> 0:36:45.0
+thanks, Pillsbury Toaster Strudel,
+
+0:36:45.0 --> 0:36:47.8
+for talking about, you know, you know, like,
+
+0:36:47.8 --> 0:36:49.8
+there's a weird figuring out,
+
+0:36:49.8 --> 0:36:51.1
+I'm not saying Pillsbury talked about that,
+
+0:36:51.1 --> 0:36:54.2
+but corporate entities are having to figure out
+
+0:36:54.2 --> 0:36:58.6
+like how to play political and like, you know,
+
+0:36:58.6 --> 0:37:00.9
+big things that are happening,
+
+0:37:00.9 --> 0:37:03.1
+and like, should they voice their opinion on it?
+
+0:37:03.1 --> 0:37:06.1
+Like, what is their role in all of this stuff?
+
+0:37:06.1 --> 0:37:07.2
+And I don't know.
+
+0:37:07.2 --> 0:37:08.3
+Well, it's funny, it's because it's playing
+
+0:37:08.3 --> 0:37:10.3
+into a wider trend of corporate personification.
+
+0:37:10.3 --> 0:37:11.9
+Like, how many times have you been on your Twitter feed
+
+0:37:11.9 --> 0:37:14.0
+and you've seen like, Wendy's do like,
+
+0:37:14.0 --> 0:37:16.7
+a snarky ironic tweet.
+
+0:37:16.7 --> 0:37:18.4
+You know, it's like, and they-
+
+0:37:18.4 --> 0:37:19.9
+You're knocking Burger King or something.
+
+0:37:19.9 --> 0:37:20.9
+Yeah, exactly.
+
+0:37:20.9 --> 0:37:22.3
+Like talking about who has the best,
+
+0:37:22.3 --> 0:37:24.0
+like the best chicken sandwich.
+
+0:37:24.0 --> 0:37:24.8
+Like do you remember that fight
+
+0:37:24.8 --> 0:37:28.0
+between Chick-fil-A, Popeyes, and Wendy's?
+
+0:37:28.0 --> 0:37:29.3
+And it's like, are you kidding me guys?
+
+0:37:29.3 --> 0:37:31.2
+And that whole scenario is considered like,
+
+0:37:31.2 --> 0:37:32.9
+it's like a face study.
+
+0:37:32.9 --> 0:37:34.1
+Yeah, it is viral marketing.
+
+0:37:34.1 --> 0:37:35.7
+And like I saw one recently man
+
+0:37:35.7 --> 0:37:38.4
+where they took a Twitter influencer check.
+
+0:37:38.4 --> 0:37:40.0
+Like she just make up videos and I don't know
+
+0:37:40.0 --> 0:37:41.7
+what these like, what these chicks do.
+
+0:37:41.7 --> 0:37:42.5
+But like.
+
+0:37:42.5 --> 0:37:48.4
+And like she was tweeting from her Twitter account and it was promoted by Wendy. She's like spicy nugs
+
+0:37:48.4 --> 0:37:52.5
+They're back at Wendy's like oh my god. I love it. It's like no you don't like no
+
+0:37:52.5 --> 0:37:56.5
+Like you don't love spicy nuggets like you might like occasionally when you're drunk as fuck
+
+0:37:56.5 --> 0:37:59.0
+She actually like spicy. She might like spicy nuggets
+
+0:37:59.0 --> 0:38:02.0
+But like who like no one no one's beat no one's eating those spicy nugs man
+
+0:38:02.3 --> 0:38:07.4
+But like back to Brandon's point like where our corporations rolls and all this political discourse
+
+0:38:07.4 --> 0:38:12.0
+well like if we want to take it to like if we want to take it back to sit at the Citizens United case
+
+0:38:12.0 --> 0:38:17.0
+which basically said corporate money is political speech, is free speech.
+
+0:38:17.0 --> 0:38:20.0
+It's money. Like, they can contribute to campaigns and stuff.
+
+0:38:20.0 --> 0:38:24.0
+Then based in the United States context, based on our judicial system,
+
+0:38:24.0 --> 0:38:26.0
+they have a right to weigh in on these things.
+
+0:38:26.0 --> 0:38:29.0
+Now, whether or not we think that their input is valid
+
+0:38:29.0 --> 0:38:33.0
+because their interests are obviously corrupted by their business model,
+
+0:38:33.0 --> 0:38:38.0
+and there's conflicts of interest everywhere, it's another question.
+
+0:38:38.0 --> 0:38:46.8
+But I'm looking forward to seeing what happens with Hong Kong amidst all the other uncertainty
+
+0:38:46.8 --> 0:38:48.6
+with the trade war and everything else.
+
+0:38:48.6 --> 0:38:54.1
+Yeah, I mean, ultimately, I don't think that you could tell the story of Hong Kong to a
+
+0:38:54.1 --> 0:38:59.1
+single American and they hear it and not come out in support of Hong Kong.
+
+0:38:59.1 --> 0:39:05.6
+Hong Kong is trying to protest on fundamental human rights that are guaranteed to us by
+
+0:39:05.6 --> 0:39:06.8
+our Constitution.
+
+0:39:06.8 --> 0:39:08.4
+They want the right to free speech.
+
+0:39:08.4 --> 0:39:10.3
+They want to talk to some tankies and some
+
+0:39:10.3 --> 0:39:12.0
+male apologists and they might disagree.
+
+0:39:12.0 --> 0:39:12.8
+Well, true, right.
+
+0:39:12.8 --> 0:39:18.7
+But I saw that tweet thread to you about how Mao started
+
+0:39:18.7 --> 0:39:21.4
+his whole rebellion by killing the landlords.
+
+0:39:21.4 --> 0:39:25.4
+And I saw just tweet after tweet saying, oh, this is great.
+
+0:39:25.4 --> 0:39:25.9
+Kind of stuff.
+
+0:39:25.9 --> 0:39:30.2
+And it gave me chills a little bit, seeing Americans tweet out
+
+0:39:30.2 --> 0:39:33.4
+in support of the Mao communist revolution.
+
+0:39:33.4 --> 0:39:36.0
+But that's a total tangent that we can't get to.
+
+0:39:36.0 --> 0:39:40.4
+I mean, it's in communism. It's building among a lot of younger millennials.
+
+0:39:40.4 --> 0:39:46.1
+I mean, radicalism on either side is just what everybody's used to now.
+
+0:39:46.1 --> 0:39:50.3
+Yeah, for sure. I mean, you got white nationalism on one side and then you've got like extreme,
+
+0:39:50.3 --> 0:39:55.1
+like, I don't know, leftist, communist tendencies on the other.
+
+0:39:55.1 --> 0:40:02.3
+Well, yeah. And I mean, from the extreme communist, you know, leftist, really that's America's
+
+0:40:02.3 --> 0:40:07.8
+economies fault like this is a group of people that basically haven't been able to engage with capitalism in a successful way and
+
+0:40:08.1 --> 0:40:12.5
+Because of that they disavow capitalism and it's like that's that's not a smart way to go
+
+0:40:12.5 --> 0:40:20.2
+Right cuz like the opposite is Venezuela and you know the Soviet Union and you know China and basically every single mass genocide
+
+0:40:20.2 --> 0:40:22.2
+You've ever seen
+
+0:40:22.2 --> 0:40:26.2
+Was in some way from a socialist or communist, you know
+
+0:40:27.0 --> 0:40:28.5
+government so
+
+0:40:28.5 --> 0:40:35.2
+That's a be a hot take with a lot of people. Yeah, that will be a quick brain and one thing I want to add like virtue signaling makes this all
+
+0:40:35.2 --> 0:40:42.6
+Really complicated because everyone's trying to like take the Hong Kong protests and sort of like play it to their own for their own benefit
+
+0:40:42.6 --> 0:40:47.4
+Which that sucks. That's kind of just like the weird social media like meta world
+
+0:40:47.4 --> 0:40:51.8
+We're in but like I think one thing Tyler Cowan this like economist
+
+0:40:51.8 --> 0:40:57.4
+I really like he on his blog he posted this story. He made this point basically that
+
+0:40:57.4 --> 0:41:02.4
+that media outlets are covering these topics,
+
+0:41:03.0 --> 0:41:04.6
+but they're downplaying it a lot.
+
+0:41:04.6 --> 0:41:07.0
+He's talking about how ESPN's published
+
+0:41:07.0 --> 0:41:09.5
+one or two articles about it.
+
+0:41:09.5 --> 0:41:11.2
+They probably updated since then,
+
+0:41:11.2 --> 0:41:14.8
+but he posted this on October 10th.
+
+0:41:14.8 --> 0:41:17.1
+And they wrote these articles,
+
+0:41:17.1 --> 0:41:19.6
+but they never made it seem like it was a big deal.
+
+0:41:19.6 --> 0:41:20.8
+And it's a huge deal.
+
+0:41:20.8 --> 0:41:23.1
+And that's the thing is,
+
+0:41:23.1 --> 0:41:26.8
+there's also, if you go to the base level
+
+0:41:26.8 --> 0:41:34.8
+of all this, it's like, there are people just essentially not giving this issue what it needs.
+
+0:41:34.8 --> 0:41:39.9
+Yeah, I mean, and to backtrack a little bit on my devil's advocate role, the Hong Kong
+
+0:41:39.9 --> 0:41:43.9
+protests are the single biggest thing probably happening in the world right now. I mean,
+
+0:41:43.9 --> 0:41:51.3
+this is an economic powerhouse that has weird relationships with China where, you know,
+
+0:41:51.3 --> 0:41:59.3
+of their entire existence, there was written in this point that they're going to have to
+
+0:41:59.3 --> 0:42:04.5
+at some point actually join mainland China. And a lot of people, the Chinese counterpoint
+
+0:42:04.5 --> 0:42:09.0
+is that this is kind of the first step in them eventually joining mainland China. And
+
+0:42:09.0 --> 0:42:14.6
+you're seeing people be like, no, we like capitalism, we like freedom, we like being
+
+0:42:14.6 --> 0:42:21.0
+able to be in Hong Kong and not have to be part of the Chinese system. We're not going
+
+0:42:21.0 --> 0:42:25.4
+going to stand for this and we're going to in fact stand up against this and like it's
+
+0:42:25.4 --> 0:42:26.7
+i mean you can
+
+0:42:26.7 --> 0:42:29.9
+draw all the comparisons you want to an american revolution
+
+0:42:29.9 --> 0:42:33.6
+to uh... french you know ideal revolution all this kind of
+
+0:42:33.6 --> 0:42:37.8
+this is an incredibly important thing that's happening right now and it is not
+
+0:42:37.8 --> 0:42:38.9
+getting enough attention
+
+0:42:38.9 --> 0:42:45.9
+i a hundred percent agree
+
+0:42:40.3 --> 0:42:44.4
+The only question is like, how do we give it the right attention?
+
+0:42:44.4 --> 0:42:48.5
+And I think that right now we're kind of floundering on it.
+
+0:42:48.5 --> 0:42:53.6
+And I will say too, just quick side note, ESPN is owned by Disney.
+
+0:42:53.6 --> 0:42:56.2
+So, yeah.
+
+0:42:56.2 --> 0:42:59.2
+All of your favorite brands are owned by like five companies.
+
+0:42:59.2 --> 0:43:00.2
+All right.
+
+0:43:00.2 --> 0:43:04.4
+One quick last point because I think I just want to put this out there now.
+
+0:43:04.4 --> 0:43:09.0
+The best game day sign for college football on Saturday is going to be someone holding
+
+0:43:09.0 --> 0:43:15.2
+up a sign saying the only people who hate this sign more than China is ESPN.
+
+0:43:15.2 --> 0:43:20.2
+And I'll let that sink in for a second because it's going to be just a good one.
+
+0:43:20.2 --> 0:43:23.2
+If that actually ends up happening, I'll give you $5 on Monday.
+
+0:43:23.2 --> 0:43:27.1
+If it doesn't happen, I'm disappointed with our entire populace because there should be
+
+0:43:27.1 --> 0:43:31.0
+all sorts of really great China signs at the next game day.
+
+0:43:31.0 --> 0:43:32.0
+Yeah, that'd be.
+
+0:43:32.0 --> 0:43:33.0
+We're missing a huge opportunity for you.
+
+0:43:33.0 --> 0:43:36.0
+I mean, dude, you should tweet at some people and make sure that happens because that's
+
+0:43:36.0 --> 0:43:37.0
+actually pretty good.
+
+0:43:37.0 --> 0:43:38.0
+Well, it's college kids, right?
+
+0:43:38.0 --> 0:43:39.0
+Yeah.
+
+0:43:39.0 --> 0:43:47.0
+All right, so last topic on the table for discussion today, GAB is doubling down on Bitcoin.
+
+0:43:47.0 --> 0:43:52.0
+It is going to integrate the lightning network. This is something they've had planned for a while.
+
+0:43:52.0 --> 0:43:59.0
+And they're also going to launch some Bitcoin educational resources in a bid to introduce Bitcoin, as they say,
+
+0:43:59.0 --> 0:44:05.0
+and I quote, to a million new users. So for those of you who don't know what GAB is, most of you probably do,
+
+0:44:05.0 --> 0:44:10.0
+It is a, I will say, controversial network.
+
+0:44:11.7 --> 0:44:14.8
+It's an alternative social media platform.
+
+0:44:14.8 --> 0:44:17.9
+The UI and UX is a lot like Twitter,
+
+0:44:17.9 --> 0:44:20.2
+but it has become largely a hub
+
+0:44:20.2 --> 0:44:21.6
+for conservative voices,
+
+0:44:21.6 --> 0:44:23.8
+some of which are on the alt and far right.
+
+0:44:25.4 --> 0:44:27.5
+I wrote an article about this this week
+
+0:44:27.5 --> 0:44:29.9
+and I put controversial in the title.
+
+0:44:29.9 --> 0:44:32.1
+Someone said what's controversial about free speech?
+
+0:44:32.1 --> 0:44:34.5
+Well, free speech is very controversial.
+
+0:44:34.5 --> 0:44:39.6
+It's one of the things that gets argued about the most in our democracy.
+
+0:44:39.6 --> 0:44:43.5
+And one of the reasons why it is so controversial is because the Pittsburgh synagogue shooter
+
+0:44:43.5 --> 0:44:48.0
+from 2018 actually frequented the site and posted white nationalist rhetoric on it a
+
+0:44:48.0 --> 0:44:49.0
+lot.
+
+0:44:49.0 --> 0:44:51.7
+And this is kind of gab stick.
+
+0:44:51.7 --> 0:44:59.6
+Barring obvious illegal content like child porn or drug soliciting drug sales and things
+
+0:44:59.6 --> 0:45:00.6
+like that.
+
+0:45:00.6 --> 0:45:07.8
+will not moderate what you put on the website. And this has obviously drawn a lot of criticism
+
+0:45:07.8 --> 0:45:14.1
+from the mainstream media, which is largely liberally leaning. No offense to anyone out
+
+0:45:14.1 --> 0:45:18.0
+there. If you think that it's not, you're kind of kidding yourself. What ended up happening,
+
+0:45:18.0 --> 0:45:22.6
+especially with the like after the Pittsburgh synagogue shooting, Gab was already getting
+
+0:45:22.6 --> 0:45:28.7
+a lot of like running into a lot of, you know, resistance from web service providers and
+
+0:45:28.7 --> 0:45:32.9
+things like that. But following that, it was the last straw CloudFlare kicked
+
+0:45:32.9 --> 0:45:37.8
+them off of their web hosting. GAB found an alternative web host after that.
+
+0:45:37.8 --> 0:45:44.3
+Since this has happened, they've also been de-platformed from numerous payment
+
+0:45:44.3 --> 0:45:50.8
+processors like PayPal, Stripe Square, and also Visa MasterCard. I think like 50
+
+0:45:50.8 --> 0:45:55.3
+plus banks will not accept deposits from GAB's business account or from its
+
+0:45:55.3 --> 0:46:01.0
+founder Andrew Torba. Let's see what else. AOL and Yahoo has blacklisted
+
+0:46:01.0 --> 0:46:09.6
+GAB email addresses. Google also has put them, filed them as spam. By default, Google
+
+0:46:09.6 --> 0:46:15.4
+and Firefox have blocked GAB's decent browser extension, which is basically like
+
+0:46:15.4 --> 0:46:19.3
+this comment section. It's a browser extension for a comment section that you
+
+0:46:19.3 --> 0:46:23.4
+can integrate with like any website on the web and it allows for for you an open
+
+0:46:23.4 --> 0:46:28.8
+discussion in that. They blocked that. So GAB ended up forking Braves, the Brave
+
+0:46:28.8 --> 0:46:33.6
+browser, which is, you know, a part of the basic attention token thing. And they
+
+0:46:33.6 --> 0:46:38.0
+forked that browser, started their own browser. And now you can get to center on
+
+0:46:38.0 --> 0:46:41.5
+that. But like they're building out basically an in-house suite of all these
+
+0:46:41.5 --> 0:46:44.8
+things. They're building their own email service. They've integrated Bitcoin
+
+0:46:44.8 --> 0:46:48.8
+payments through BTC pay server. Now they're doing lightning. And one of the
+
+0:46:48.8 --> 0:46:54.2
+I think it's fascinating about this is GAB began as an oasis for ostracized voices
+
+0:46:54.6 --> 0:46:58.8
+Usually on the far right to go and have a place to exercise free speech
+
+0:46:59.1 --> 0:47:05.2
+now the free speech hub is being censored and it still can't be censored because GAB is using
+
+0:47:05.7 --> 0:47:11.1
+Free and open-source software to develop their own toolkit so that they can be basically be self-sufficient
+
+0:47:11.1 --> 0:47:13.7
+I mean this is like the one of the most
+
+0:47:15.0 --> 0:47:21.8
+Like one of the most Bitcoin companies out there in terms of like self-reliance and now they are doubling down on Bitcoin as an
+
+0:47:21.8 --> 0:47:24.6
+Avenue to fund themselves. It makes up 30% of their
+
+0:47:25.2 --> 0:47:26.8
+revenue
+
+0:47:26.8 --> 0:47:33.9
+Right now and anyway, I just think this is a crazy story not a lot of people are talking about it, but yeah
+
+0:47:33.9 --> 0:47:34.9
+I mean
+
+0:47:34.9 --> 0:47:42.3
+What there's a few things that jump out at me about all of this number one is that this is further proof that you know
+
+0:47:42.3 --> 0:47:46.2
+things create on the internet, you cannot be destroyed.
+
+0:47:46.2 --> 0:47:49.8
+There's an anti-fragility that's there that it'll
+
+0:47:49.8 --> 0:47:53.8
+continue to exist as long as there's a market for it.
+
+0:47:53.8 --> 0:47:59.6
+My thing about GAB is that I think their goal is pure and
+
+0:47:59.6 --> 0:48:03.2
+intention, but their plan is half baked.
+
+0:48:03.2 --> 0:48:08.3
+In that there's a need for conversations, free speech to
+
+0:48:08.3 --> 0:48:12.0
+exist in all forms.
+
+0:48:12.0 --> 0:48:21.4
+But there's also a need to bring that free speech into the fold of society where metered
+
+0:48:21.4 --> 0:48:28.8
+central or even opposing voices can be heard alongside radical voices.
+
+0:48:28.8 --> 0:48:37.4
+And there can be the normal kind of facilities of a society folded into what's going on.
+
+0:48:37.4 --> 0:48:43.4
+right now Gab is this kind of you know Haven you know if you want if you're
+
+0:48:43.4 --> 0:48:50.8
+part of them and cesspool if you're on the other side of free speech and most
+
+0:48:50.8 --> 0:48:56.5
+of the free speech is hateful and it's racist or you know it not all of it
+
+0:48:56.5 --> 0:49:00.5
+right like there's there's fine people on both sides right you know tongue and
+
+0:49:00.5 --> 0:49:06.8
+cheek but the the point is is that like because they're offering this ability
+
+0:49:06.8 --> 0:49:11.1
+for some radical people to have their free speech.
+
+0:49:11.1 --> 0:49:16.0
+And there's no one there to be an opposing viewpoint.
+
+0:49:16.0 --> 0:49:19.5
+That free speech just gets to perpetuate unchecked.
+
+0:49:19.5 --> 0:49:20.6
+And because.
+
+0:49:20.6 --> 0:49:21.1
+Right.
+
+0:49:21.1 --> 0:49:21.4
+Yeah.
+
+0:49:21.4 --> 0:49:25.9
+And I guess what you're getting at there is obviously,
+
+0:49:25.9 --> 0:49:29.6
+so something like GAB just perpetuates
+
+0:49:29.6 --> 0:49:31.6
+the echo chamber problem.
+
+0:49:31.6 --> 0:49:34.7
+But I would also say, depending on how you want to frame it,
+
+0:49:34.7 --> 0:49:36.1
+and I'm not saying that you're necessarily
+
+0:49:36.1 --> 0:49:39.4
+saying the opposite of this, but that's partly the fault
+
+0:49:39.4 --> 0:49:41.5
+of mainstream social media.
+
+0:49:41.5 --> 0:49:42.4
+You know what I mean?
+
+0:49:42.4 --> 0:49:45.0
+If you didn't ban these people in the first place,
+
+0:49:45.0 --> 0:49:47.7
+then they wouldn't have to go to another forum
+
+0:49:47.7 --> 0:49:49.2
+where they could just be radicalized further.
+
+0:49:49.2 --> 0:49:50.1
+Right, exactly.
+
+0:49:50.1 --> 0:49:51.9
+I mean, that's where our shortcomings are.
+
+0:49:51.9 --> 0:49:54.7
+We've ostracized people with these radical views,
+
+0:49:54.7 --> 0:49:56.8
+and now they have a place to still go
+
+0:49:56.8 --> 0:49:59.9
+where they can continue to espouse those radical views
+
+0:49:59.9 --> 0:50:01.7
+to the other people who also have them.
+
+0:50:01.7 --> 0:50:04.9
+And it's like, there's a positive feedback loop
+
+0:50:04.9 --> 0:50:06.3
+that's created there.
+
+0:50:06.3 --> 0:50:08.6
+Whereas we had kind of a negative,
+
+0:50:08.6 --> 0:50:12.0
+normalizing feedback loop in society in general.
+
+0:50:12.0 --> 0:50:16.6
+Now these people don't have to hear why they're wrong.
+
+0:50:16.6 --> 0:50:19.6
+And well, I mean, sure.
+
+0:50:19.6 --> 0:50:21.7
+I mean, there's all sorts of ways
+
+0:50:21.7 --> 0:50:23.8
+that you can kind of tie this into the Bitcoin movement
+
+0:50:23.8 --> 0:50:24.6
+as well.
+
+0:50:24.6 --> 0:50:28.3
+But the point is, is that a society,
+
+0:50:28.3 --> 0:50:31.7
+a free society, needs to have free flowing thoughts
+
+0:50:31.7 --> 0:50:32.7
+and ideas.
+
+0:50:32.7 --> 0:50:34.5
+And if all of a sudden we're drawing circles
+
+0:50:34.5 --> 0:50:36.4
+around different ideas and pushing them off
+
+0:50:36.4 --> 0:50:38.8
+on a different platforms where no one has to see them.
+
+0:50:38.8 --> 0:50:42.0
+That just leads to some dangerous ideological development
+
+0:50:42.0 --> 0:50:44.6
+that ultimately can lead to things like the Pittsburgh
+
+0:50:44.6 --> 0:50:48.9
+shooting, like other, you know, radical acts of violence
+
+0:50:48.9 --> 0:50:52.0
+that are gonna spring up from this unchecked free speech.
+
+0:50:52.0 --> 0:50:57.0
+So, you know, GAB's ideal is good and pure,
+
+0:50:57.7 --> 0:51:00.2
+but until there's some sort of mechanism
+
+0:51:00.2 --> 0:51:05.2
+by which the greater world can fold into these conversations,
+
+0:51:05.4 --> 0:51:09.4
+I think it's actually kind of a dangerous platform.
+
+0:51:09.4 --> 0:51:13.4
+Yeah, I actually don't know if, like a platform,
+
+0:51:13.4 --> 0:51:14.3
+like it's kind of funny,
+
+0:51:14.3 --> 0:51:15.6
+because when you talk about Gav,
+
+0:51:15.6 --> 0:51:18.3
+like that I almost think of like Twitter echo chambers
+
+0:51:18.3 --> 0:51:20.9
+and you just outside the crypt to think of like
+
+0:51:20.9 --> 0:51:24.3
+some narrow deep dark alley of Twitter.
+
+0:51:24.3 --> 0:51:26.7
+Let's just say it's, I don't know,
+
+0:51:26.7 --> 0:51:28.1
+I can't think of, there's a, there's a,
+
+0:51:28.1 --> 0:51:29.5
+Ethereum Twitter.
+
+0:51:29.5 --> 0:51:33.5
+I mean, we'll poke at Ethereum Twitter, but I really just mean anything.
+
+0:51:33.5 --> 0:51:34.5
+XRP Twitter.
+
+0:51:34.5 --> 0:51:43.5
+Yeah, like outside of crypto, there's even topics of just random obsessions or hobbies,
+
+0:51:43.5 --> 0:51:44.5
+or basically little cult movements.
+
+0:51:44.5 --> 0:51:51.5
+But even in those environments, that's a free speech platform sort of.
+
+0:51:51.5 --> 0:51:52.5
+But that's Twitter.
+
+0:51:52.5 --> 0:51:57.5
+And even in those little, in those echo chambers, you still kind of have the same environment.
+
+0:51:57.5 --> 0:52:03.6
+So I don't even know if it's necessarily about the platform itself if as opposed to more just the
+
+0:52:04.8 --> 0:52:06.8
+Yeah, I mean, I think it's just human nature, right?
+
+0:52:06.8 --> 0:52:14.4
+Like we we we tend to congregate around people who reflect and share our ideas or values in our views and like I mean
+
+0:52:14.4 --> 0:52:17.8
+Just look at political groups on Twitter, right?
+
+0:52:18.2 --> 0:52:23.4
+Like or political political groups on Facebook like they're always either conservative liberal leftist
+
+0:52:24.5 --> 0:52:26.5
+Anarchists things like that
+
+0:52:26.8 --> 0:52:33.7
+People are going to you're never going to stop people from finding people who they agree with and who whom they can share ideas with
+
+0:52:34.8 --> 0:52:41.2
+And that's why I really do think like there's something to be said about the fact that you we don't really need speech where a dude's going online
+
+0:52:41.2 --> 0:52:46.9
+Saying we need to kill all the Jews. We need to kill people who aren't white, right? Like that's that's that's toxic. That's terrible
+
+0:52:47.5 --> 0:52:52.1
+But at the same time if you ban that speech, they're just gonna go to 4chan. They're just gonna go to gab
+
+0:52:52.1 --> 0:52:55.0
+They're gonna go to mines. They're gonna find another place
+
+0:52:55.5 --> 0:52:59.9
+To that will host their vitriol, right? I mean if you want to
+
+0:53:00.8 --> 0:53:02.8
+Take a step back and zoom out, right?
+
+0:53:02.8 --> 0:53:09.4
+really there's been a capacity for violence that has evolved in the last 60
+
+0:53:09.4 --> 0:53:15.2
+years, right, kind of with the advent of the atomic bomb, right, and alongside that
+
+0:53:15.2 --> 0:53:22.0
+capacity for violence was an interconnectedness of the world. So where all of a sudden
+
+0:53:22.0 --> 0:53:27.5
+like you don't have people able to accept for pockets, you know, like the
+
+0:53:27.5 --> 0:53:31.5
+Middle East or you know other places where there's been extremists kind of, you know
+
+0:53:31.5 --> 0:53:39.0
+breeding grounds, there's been like alongside the ability to do real widespread harm. There's been
+
+0:53:39.0 --> 0:53:44.6
+a need to integrate into the greater society. But now, you know, if you want to put an inflection
+
+0:53:44.6 --> 0:53:51.8
+point around like 2010, and when social media really started taking off, we've created a way
+
+0:53:51.8 --> 0:53:58.9
+by which people can recluse like, like, recrucively seclude themselves from the greater society,
+
+0:53:58.9 --> 0:54:05.7
+it's like societal dialogue and still increase their capacity for violence while decreasing
+
+0:54:05.7 --> 0:54:11.8
+their need to rely on, you know, socially other people like their neighbors.
+
+0:54:11.8 --> 0:54:15.7
+And so because of that, like we're creating this weird way where you can pocket yourself
+
+0:54:15.7 --> 0:54:25.4
+into a radical sect while also not integrating with society and then not having any of your
+
+0:54:25.4 --> 0:54:29.3
+ideals checked and it's like it is a it is a problem not just with gab it is a
+
+0:54:29.3 --> 0:54:32.3
+problem with all such a problem with with the internet yeah cuz like the
+
+0:54:32.3 --> 0:54:39.6
+internet like on one hand can encourage like basically independent study and
+
+0:54:39.6 --> 0:54:43.4
+if you're like a cure intellectually curious person you can you can research
+
+0:54:43.4 --> 0:54:46.9
+anything you want to and find any interest on the internet and engage with
+
+0:54:46.9 --> 0:54:50.2
+people who share that interest but by the same token what you're getting at is
+
+0:54:50.2 --> 0:54:54.5
+it does encourage collectivism right and collectivism is only getting worse I
+
+0:54:54.5 --> 0:54:57.0
+I mean, like that's the funny thing to you about,
+
+0:54:57.0 --> 0:54:59.8
+I think, the alt-right movement, right?
+
+0:54:59.8 --> 0:55:02.6
+Like, they rage against identity politics,
+
+0:55:02.6 --> 0:55:04.8
+but their identity politics manifests
+
+0:55:04.8 --> 0:55:08.0
+in a movement for white dudes, basically.
+
+0:55:08.0 --> 0:55:10.8
+I mean, they use the same arguments to defend that.
+
+0:55:10.8 --> 0:55:13.4
+And it's totally weird how diversity of thought
+
+0:55:13.4 --> 0:55:16.5
+in free speech eventually leads to like,
+
+0:55:16.5 --> 0:55:19.6
+pockets, tribes of like homogeneity, you know?
+
+0:55:19.6 --> 0:55:21.5
+But it doesn't have to.
+
+0:55:21.5 --> 0:55:23.4
+That's what I'm kinda like trying to get at.
+
+0:55:23.4 --> 0:55:28.4
+Well, it doesn't have to, but what we're starting to see is like given how the internet structured,
+
+0:55:28.4 --> 0:55:32.9
+given how human psychology, given an eight human psychology, that's where we're going.
+
+0:55:32.9 --> 0:55:37.3
+So like the million dollar question, how the fuck do you fix it?
+
+0:55:37.3 --> 0:55:42.0
+Well, right. And I mean, you know, I'm not going to pretend like I'm the first person to have thought
+
+0:55:42.0 --> 0:55:47.2
+of this, right? There's got to be people at Twitter, Facebook, you know, all of these places that are
+
+0:55:47.2 --> 0:55:51.7
+actively trying to figure out the answer to this question. I'm an optimist. I think we're going to
+
+0:55:51.7 --> 0:55:56.5
+find the answer. I think right now the path that they've chosen is this
+
+0:55:56.5 --> 0:56:01.8
+de-platforming path and I think that they didn't like anticipate the second and
+
+0:56:01.8 --> 0:56:08.1
+third order results and consequences from the de-platforming which was,
+
+0:56:08.1 --> 0:56:11.8
+all right I'm not able to have a platform here. I'm gonna move over here
+
+0:56:11.8 --> 0:56:16.6
+where there's other you know crazy extreme people that I can talk to you more
+
+0:56:16.6 --> 0:56:19.2
+easily and you know I don't even have to listen to the noise of people saying
+
+0:56:19.2 --> 0:56:21.0
+while you're crazy and extreme.
+
+0:56:21.0 --> 0:56:22.4
+Now I can just listen to other people who are like,
+
+0:56:22.4 --> 0:56:23.7
+yes, you're right.
+
+0:56:23.7 --> 0:56:28.5
+And so, you know, I think this is a solvable problem.
+
+0:56:28.5 --> 0:56:30.0
+I think this is a problem maybe we'll solve
+
+0:56:30.0 --> 0:56:32.0
+in the next decade even,
+
+0:56:32.0 --> 0:56:34.4
+and we'll all be better off because of it.
+
+0:56:34.4 --> 0:56:38.0
+But until then, with these solutions like GAB,
+
+0:56:38.0 --> 0:56:41.2
+I just, I'm so wary of them.
+
+0:56:41.2 --> 0:56:44.9
+And I'm not sold that it's gonna be in that good.
+
+0:56:44.9 --> 0:56:50.9
+And based on the data and all the stuff that's happened so far with GAB,
+
+0:56:50.9 --> 0:56:54.9
+it's hard to say that it has been good.
+
+0:56:54.9 --> 0:56:57.9
+Now, is it anti-fragile? Is it using Bitcoin?
+
+0:56:57.9 --> 0:57:02.9
+Is it adopting all the ideologies that we have as Bitcoiners?
+
+0:57:02.9 --> 0:57:03.9
+Sure.
+
+0:57:03.9 --> 0:57:04.8
+But.
+
+0:57:04.5 --> 0:57:07.0
+Brandon, I hate to, how do you be a pragmatist?
+
+0:57:07.0 --> 0:57:09.5
+Just like come and completely disagree with you.
+
+0:57:09.5 --> 0:57:11.7
+But I think in the future, everything
+
+0:57:11.7 --> 0:57:16.3
+is going to be more fractionalized.
+
+0:57:16.3 --> 0:57:19.5
+I think there's going to be a lot more tribes.
+
+0:57:19.5 --> 0:57:24.0
+I mean, if you take the example of cryptocurrency,
+
+0:57:24.0 --> 0:57:27.7
+supporters and enthusiasts being a thing that starts,
+
+0:57:27.7 --> 0:57:29.7
+and then you have all these people who
+
+0:57:29.7 --> 0:57:32.4
+are supporting certain coins, I think
+
+0:57:32.4 --> 0:57:35.3
+That's something that we're gonna see across the board,
+
+0:57:35.3 --> 0:57:37.7
+just because there's more interest developed.
+
+0:57:37.7 --> 0:57:39.5
+You can get more specific about how you feel
+
+0:57:39.5 --> 0:57:40.7
+about each interest.
+
+0:57:42.0 --> 0:57:44.3
+And I also feel like this is like the issue
+
+0:57:44.3 --> 0:57:47.1
+of the public square and like Jesus Christ,
+
+0:57:47.1 --> 0:57:51.0
+like our public square is like complicated in 2019.
+
+0:57:51.0 --> 0:57:52.7
+But I honestly, I think that,
+
+0:57:53.7 --> 0:57:55.3
+I think it's gonna get worse.
+
+0:57:55.3 --> 0:57:58.6
+I just don't, I feel like this is like an issue
+
+0:57:58.6 --> 0:58:00.8
+that's always been an issue throughout time.
+
+0:58:00.8 --> 0:58:03.4
+Yeah, but the thing is that this has been an issue
+
+0:58:03.4 --> 0:58:06.6
+throughout time, but there's been solutions
+
+0:58:06.6 --> 0:58:08.5
+that have sprung up throughout time.
+
+0:58:08.5 --> 0:58:10.8
+And it's a pendulum.
+
+0:58:10.8 --> 0:58:13.4
+We swing away, we become tribal,
+
+0:58:13.4 --> 0:58:15.7
+and then we swing back and we all come together.
+
+0:58:15.7 --> 0:58:17.5
+And then we swing away.
+
+0:58:17.5 --> 0:58:22.3
+And so we're on a really far swing towards becoming
+
+0:58:22.3 --> 0:58:26.3
+tribalistic and everyone's secluded in their own bubble.
+
+0:58:26.3 --> 0:58:31.3
+But there's such an opportunity as a capitalist
+
+0:58:31.3 --> 0:58:35.9
+to create a solution where part of this swing the way
+
+0:58:35.9 --> 0:58:38.7
+has led to people feeling lonely.
+
+0:58:38.7 --> 0:58:41.1
+We have the highest rates of people identifying
+
+0:58:41.1 --> 0:58:46.1
+as lonely in society today as in the history of the world.
+
+0:58:46.1 --> 0:58:47.5
+People are not connected.
+
+0:58:47.5 --> 0:58:49.6
+And yet they have the single most empowering,
+
+0:58:49.6 --> 0:58:51.9
+connective tool in the history of the world, too.
+
+0:58:51.9 --> 0:58:55.6
+There's going to be a solution that merges the fact
+
+0:58:55.6 --> 0:58:57.9
+that you have the internet, you're able to connect with people,
+
+0:58:57.9 --> 0:59:03.3
+and the fact that you need to have meaningful connection
+
+0:59:03.3 --> 0:59:07.6
+with people around you who can challenge you
+
+0:59:07.6 --> 0:59:12.1
+and can make you think and cannot just agree, agree, agree
+
+0:59:12.1 --> 0:59:13.9
+until you feel like your views aren't even
+
+0:59:13.9 --> 0:59:15.0
+going to be successful.
+
+0:59:15.0 --> 0:59:17.6
+People just need less screen time.
+
+0:59:17.6 --> 0:59:20.6
+I was close out with this because it's getting a long,
+
+0:59:20.6 --> 0:59:23.8
+but I was reading this Vox article recently.
+
+0:59:23.8 --> 0:59:25.4
+I can't remember the reporter, but she
+
+0:59:25.4 --> 0:59:29.5
+did a really good job. It's a really long feature where she went and like profiled like famous
+
+0:59:29.5 --> 0:59:35.2
+TikTok users in Mobile, Alabama. Yeah, it was weird. And she talked to a clinical psychologist
+
+0:59:35.2 --> 0:59:39.9
+and basically what she said is like with the advent of social media, especially when you
+
+0:59:39.9 --> 0:59:45.0
+have just normal everyday people getting like superstar level amounts of attention, you
+
+0:59:45.0 --> 0:59:49.7
+know, with their engagement on Twitter, TikTok, whatever you have, Instagram, all these things.
+
+0:59:49.7 --> 0:59:55.1
+Yeah, basically what's happening is they're starting to experience the same kind of social
+
+0:59:55.1 --> 1:00:00.1
+isolation and disconnection that celebrities have always felt right? We're like your famous,
+
+1:00:01.5 --> 1:00:07.9
+you're quote unquote well liked. Everyone knows who you are, but that doesn't satisfy and you're
+
+1:00:07.9 --> 1:00:13.8
+still despondent and depressed as hell. And you know, going back to what Brandon was saying,
+
+1:00:13.8 --> 1:00:18.7
+if you really want to engage with these extremely complex topics, I think this is why long form
+
+1:00:18.7 --> 1:00:21.6
+from podcasts are becoming more popular.
+
+1:00:21.6 --> 1:00:23.5
+Yeah, gnarly bro.
+
+1:00:23.5 --> 1:00:26.8
+With things like Joe Rogan and other guys too
+
+1:00:26.8 --> 1:00:28.5
+and other women and all the people
+
+1:00:28.5 --> 1:00:31.9
+who are part of this really resurgence in podcasts
+
+1:00:31.9 --> 1:00:34.9
+is this idea that we are hungry for long form,
+
+1:00:34.9 --> 1:00:37.4
+intelligible discussion, yeah.
+
+1:00:37.4 --> 1:00:38.2
+Anything.
+
+1:00:38.2 --> 1:00:39.3
+I have long form writing too.
+
+1:00:39.3 --> 1:00:40.8
+Yeah, seriously.
+
+1:00:40.8 --> 1:00:43.1
+Yeah, blogs like through medium and stuff like that
+
+1:00:43.1 --> 1:00:45.9
+because when you get in a comment war with people on Twitter,
+
+1:00:45.9 --> 1:00:47.1
+I mean how many times have we seen on Twitter,
+
+1:00:47.1 --> 1:00:48.1
+Facebook, anything?
+
+1:00:48.1 --> 1:00:49.7
+You're not engaging with ideas.
+
+1:00:49.7 --> 1:00:52.4
+It's all about one-upping what someone else said
+
+1:00:52.4 --> 1:00:54.2
+and just getting out the witticism
+
+1:00:54.2 --> 1:00:56.1
+and just saying something crushing,
+
+1:00:56.1 --> 1:00:58.9
+but it does not lend itself to actually having informed
+
+1:00:58.9 --> 1:01:01.2
+debate or dialectic, right?
+
+1:01:01.2 --> 1:01:03.7
+Like this is all, it's all about rhetoric at this point.
+
+1:01:03.7 --> 1:01:05.5
+Like you're just trying to disprove someone.
+
+1:01:05.5 --> 1:01:07.3
+You're not arguing in good faith.
+
+1:01:07.3 --> 1:01:10.7
+And kind of round off the episode
+
+1:01:10.7 --> 1:01:12.6
+and hit on something Brandon was saying,
+
+1:01:12.6 --> 1:01:16.0
+like yeah, like a gab is not encouraging debate.
+
+1:01:16.0 --> 1:01:17.7
+It's just encouraging a bunch of people to scream
+
+1:01:17.7 --> 1:01:24.7
+you know, scream into the void on gab with a bunch of people who agree with them, not not to unlike some other places on the internet.
+
+1:01:24.7 --> 1:01:37.7
+You know what I think is the single best solution to ostracize people who are extreme is to be able to sit at a table, grab a beer with them, and chat about whatever you want to chat about.
+
+1:01:37.7 --> 1:01:40.6
+ostracize them or like integrate them into society.
+
+1:01:40.6 --> 1:01:45.8
+Integrate them over beer, over food, over a happy hour,
+
+1:01:45.8 --> 1:01:47.7
+and just enjoy the conversation.
+
+1:01:47.9 --> 1:01:52.9
+and it's a small step towards building that community.
+
+1:01:52.9 --> 1:01:54.4
+Yeah, it's the human element.
+
+1:01:54.4 --> 1:01:56.6
+When you're screaming at a profile picture
+
+1:01:56.6 --> 1:01:58.2
+with your keyboard over the internet,
+
+1:01:58.2 --> 1:01:59.1
+there's nothing there,
+
+1:01:59.1 --> 1:02:02.0
+but people are often much more cordial
+
+1:02:02.0 --> 1:02:04.0
+when they're face to face.
+
+1:02:04.0 --> 1:02:07.6
+But anyway, I think that rounds out episode two
+
+1:02:07.6 --> 1:02:10.0
+of the Coin Magazine Happy Hour.
+
+1:02:10.0 --> 1:02:15.0
+You can find me on Twitter at As I Lay Hodling
+
+1:02:15.0 --> 1:02:20.0
+and working our listeners mind the rest of y'all.
+
+1:02:20.0 --> 1:02:22.0
+I'm Dave Hollerith, you can find me at ds.
+
+1:02:22.0 --> 1:02:23.0
+Holler's.
+
+1:02:23.0 --> 1:02:29.0
+I'm on Twitter as Brandon underscored the underscored green.
+
+1:02:29.0 --> 1:02:31.0
+I'm going to work on getting a better handle.
+
+1:02:31.0 --> 1:02:34.0
+That's what I got right now.
+
+1:02:34.0 --> 1:02:35.0
+My last name is Tyler.
+
+1:02:35.0 --> 1:02:36.0
+Hell yeah it is.
+
+1:02:36.0 --> 1:02:40.0
+Alright guys, thanks for tuning in and we hope to see you next week.
+
+1:02:40.0 --> 1:02:41.0
+Peace guys.

@@ -1,0 +1,1919 @@
+0:00:00.0 --> 0:00:01.0
+Disclaimer.
+
+0:00:01.0 --> 0:00:04.6
+The following content is for informational purposes only.
+
+0:00:04.6 --> 0:00:09.0
+You should not construe any such information or other material as legal, tax, investment,
+
+0:00:09.0 --> 0:00:11.2
+financial or other advice.
+
+0:00:11.2 --> 0:00:15.6
+Nothing contained in this presentation constitutes a solicitation, recommendation, endorsement
+
+0:00:15.6 --> 0:00:20.4
+or offer by BTC Media, the Let's Talk Bitcoin Network or any third-party service provider
+
+0:00:20.4 --> 0:00:25.9
+to buy or sell any securities or other financial instruments.
+
+0:00:25.9 --> 0:00:27.4
+What's up everybody?
+
+0:00:27.4 --> 0:00:29.3
+Welcome back to the Bitcoin Magazine Podcast.
+
+0:00:29.3 --> 0:00:35.7
+I'm Dave Graham is out this week on his honeymoon and we'll be back next week with a wedding ring and a suntan
+
+0:00:35.8 --> 0:00:42.3
+Today we've got a quick one for you earlier this week Colin Harper a Bitcoin magazine staff writer and I interviewed Agatha
+
+0:00:42.5 --> 0:00:49.0
+Baselar Colin has written an article about Baselar that will be included in our show notes for those of you who don't know
+
+0:00:49.5 --> 0:00:57.3
+Baselar is challenging speaker of the house Nancy Pelosi's seat for district 12 San Francisco in Congress for the next election cycle
+
+0:00:57.3 --> 0:01:02.5
+Basilar is a 27-year-old Brazilian-American immigrant with an engineering background.
+
+0:01:02.5 --> 0:01:06.9
+The news for us here is that Basilar is one of the first political candidates accepting
+
+0:01:06.9 --> 0:01:12.5
+campaign donations in cryptocurrency. She's seeking to raise $1 million in cryptocurrency
+
+0:01:12.5 --> 0:01:18.5
+to match the amount of stock Pelosi holds in Facebook. Without further ado, here's our interview
+
+0:01:18.5 --> 0:01:20.1
+with Agatha Basilar.
+
+0:01:20.1 --> 0:01:31.8
+It first started with my dad. My dad read the Satoshi White paper really early on
+
+0:01:31.8 --> 0:01:36.3
+before really the mainstream was talking about it and at first it was really just
+
+0:01:36.3 --> 0:01:40.2
+my dad talking about it and I didn't know whether to believe him or like follow
+
+0:01:40.2 --> 0:01:46.9
+this groundbreaking new thing but yeah I read the paper saw its potential for
+
+0:01:46.9 --> 0:01:51.3
+actually starting a social justice movement when I first read the paper I
+
+0:01:51.3 --> 0:01:55.4
+I didn't see it as much as an economic tool
+
+0:01:55.4 --> 0:01:58.8
+or what a lot of people are worried about today.
+
+0:01:59.9 --> 0:02:04.5
+And then from then I got involved with Democracy Earth
+
+0:02:04.5 --> 0:02:05.6
+since its founding.
+
+0:02:05.6 --> 0:02:07.2
+I never worked there full time
+
+0:02:07.2 --> 0:02:09.2
+because I was working at another organization
+
+0:02:09.2 --> 0:02:10.2
+called Emerson Collective,
+
+0:02:10.2 --> 0:02:13.8
+but I have been in the crypto space ever since.
+
+0:02:13.8 --> 0:02:15.7
+Got my first bit of cryptocurrency
+
+0:02:15.7 --> 0:02:17.2
+when I was a sophomore in college.
+
+0:02:17.2 --> 0:02:20.6
+So that was how long ago was that eight years ago?
+
+0:02:20.6 --> 0:02:27.9
+Wow. You're like an OG. Yeah, but yes. However, I was a super poor college student that didn't
+
+0:02:27.9 --> 0:02:34.0
+have $300 in the bank. So I didn't buy enough of much or anything, but yeah, experimented with it
+
+0:02:34.0 --> 0:02:39.5
+early on. Yeah, neither did we. Yeah. All that to say, you know, I think there's this misconception
+
+0:02:39.5 --> 0:02:43.3
+about like, Oh, you knew about it then you must be loaded. Like I went to a high school
+
+0:02:43.3 --> 0:02:47.2
+reunion and I told all my buddies, you know, I'm doing Bitcoin stuff. And that was their first
+
+0:02:47.2 --> 0:02:51.4
+reaction. I was like, no, you guys got it all wrong. But all that to say, I think it's a,
+
+0:02:51.4 --> 0:02:57.0
+you said it was eight years ago. I mean, that was two years after Bitcoin was basically created.
+
+0:02:57.0 --> 0:03:02.5
+And all that to say, you know, I think you're, you're, the news that you're accepting Bitcoin
+
+0:03:02.5 --> 0:03:07.0
+and cryptocurrencies for your campaign has been, has been like a new thing for people. You know,
+
+0:03:07.0 --> 0:03:10.5
+like Yang has done it and some other politicians have done it. But I think people take it as like,
+
+0:03:10.5 --> 0:03:14.7
+oh, look at this new person to Bitcoin. When in fact, that's really not quite the case.
+
+0:03:14.7 --> 0:03:19.4
+And I want to dive really quickly into how you kind of got started with democracy earth,
+
+0:03:19.4 --> 0:03:22.7
+because as I understand it, your father co-founded it, would you correct?
+
+0:03:22.7 --> 0:03:29.2
+Yes, sort of. So the origin story for that is Santiago Sieri and Piamancini had started
+
+0:03:29.2 --> 0:03:35.8
+Democracy OS in Argentina, and they had come to the Bay Area to do Y Combinator. And coming out of
+
+0:03:35.8 --> 0:03:41.8
+that, they were making rounds, pitching to various foundations and investors. So they came to,
+
+0:03:41.8 --> 0:03:45.8
+where I was working at the time, Emerson Collective, and we were a really small team at the time,
+
+0:03:45.8 --> 0:03:51.0
+and I was in that meeting. And I think I was the only one who really got what they were talking,
+
+0:03:51.0 --> 0:03:55.8
+what Santi and Pia were talking about. And I told them, you know, I don't think it's going to work
+
+0:03:55.8 --> 0:04:01.2
+with Emerson Collective. It's not really in the purview of what we fund, but I get what you're
+
+0:04:01.2 --> 0:04:05.6
+saying. And before you leave San Francisco, I really think you should talk to my dad. That was
+
+0:04:05.6 --> 0:04:11.5
+the genesis for then evolving DemocracyOS into Democracy. And this kind of goes back to what you
+
+0:04:11.5 --> 0:04:16.9
+you were saying, you see a social justice application to Bitcoin or cryptocurrencies
+
+0:04:16.9 --> 0:04:20.2
+writ large, which is quite an interesting angle.
+
+0:04:20.2 --> 0:04:24.4
+You know, a lot of people look at Bitcoin and cryptocurrencies and they see self-interest
+
+0:04:24.4 --> 0:04:29.5
+is driving a lot of the, driving a lot of the market and being a feature for mining and
+
+0:04:29.5 --> 0:04:30.5
+things like that.
+
+0:04:30.5 --> 0:04:33.8
+So one of the questions that I was really curious about, you know, you're coming from
+
+0:04:33.8 --> 0:04:39.2
+San Francisco, you're challenging Nancy Pelosi for the District 12, and you've got
+
+0:04:39.2 --> 0:04:44.9
+an extremely progressive platform, a single payer, healthcare is on there, you're on board with
+
+0:04:44.9 --> 0:04:47.5
+the new Green Deal, immigration reform.
+
+0:04:47.5 --> 0:04:51.0
+Right, all that stuff, all those good, you know, left-leaning policies.
+
+0:04:51.0 --> 0:04:55.7
+I kind of wanted to pick your brain a little bit about this idea that Bitcoin and cryptocurrency
+
+0:04:55.7 --> 0:04:56.9
+is really kind of...
+
+0:04:57.2 --> 0:05:00.5
+Stereotypes being an extremely libertarian phenomenon
+
+0:05:01.0 --> 0:05:07.0
+Often you know, uh, you know, uh, fiscally conservative fiscal conservatives love it or that's the stereo taucher in economics
+
+0:05:07.0 --> 0:05:12.6
+Yeah, just that's a whole big bag of things that gold buds would like and things that Ron Paul would like or you know
+
+0:05:12.7 --> 0:05:14.2
+libertarians therein
+
+0:05:14.2 --> 0:05:16.2
+so my question for you is
+
+0:05:17.2 --> 0:05:20.8
+You know, you're a fan of Bitcoin and blockchain and you're also highly progressive
+
+0:05:21.0 --> 0:05:23.9
+You know in what ways do you believe that Bitcoin is really?
+
+0:05:23.9 --> 0:05:29.5
+ideologically agnostic and how do we get more people to see it that way instead of oh just
+
+0:05:29.5 --> 0:05:34.1
+these finance bros are into it. Yeah that is such a good question. If you really read the
+
+0:05:34.1 --> 0:05:40.5
+origin of where this movement started it was an amazing dream. Blockchains were created
+
+0:05:40.5 --> 0:05:47.4
+for the people to move power away from larger centralized corrupt institutions to give the
+
+0:05:47.4 --> 0:05:53.6
+power to people to have their own keys to their data, their money and be able to publicly
+
+0:05:53.6 --> 0:05:59.2
+audit information. In today's world, all corruption occurs on private ledgers. If you talk about
+
+0:05:59.2 --> 0:06:05.7
+just banking the finance industry or voting, how we can't verify our votes today, because we cast
+
+0:06:05.7 --> 0:06:10.7
+we cast our ballots in this black box and they get taken away and counted by who knows, either in
+
+0:06:10.7 --> 0:06:16.4
+person by who knows who or by private proprietary software that we can't verify and double check.
+
+0:06:16.4 --> 0:06:21.6
+You can talk about land registries. I mean, you go down the list and I think unlocking blockchains
+
+0:06:21.6 --> 0:06:27.3
+for social good has so much potential. But of course, I also recognize why the news can
+
+0:06:27.3 --> 0:06:32.6
+be so bad around it. You know, if you look at how I got into cryptocurrencies early, it
+
+0:06:32.6 --> 0:06:37.3
+was because I came from a position of enormous privilege. I happened to have a father. First
+
+0:06:37.3 --> 0:06:41.8
+of all, I happened to live in San Francisco. I had a father that was in the know. I had
+
+0:06:41.8 --> 0:06:47.9
+enough resources, financial resources to buy it. And so, yeah, Bitcoin, even though, you
+
+0:06:47.9 --> 0:06:51.6
+I support it and I want to help promote the crypto industry.
+
+0:06:51.6 --> 0:06:54.4
+Right now it can be seen as only beneficial to people
+
+0:06:54.4 --> 0:06:56.8
+who got a lot of money, who are wealthier,
+
+0:06:56.8 --> 0:06:58.0
+or who got in early.
+
+0:06:58.0 --> 0:07:00.0
+And the later and later you come in,
+
+0:07:00.0 --> 0:07:03.1
+it's the, you don't reap as many of the benefits,
+
+0:07:03.1 --> 0:07:05.8
+but the technology is so powerful.
+
+0:07:05.8 --> 0:07:08.2
+Okay, so from my social justice background,
+
+0:07:08.2 --> 0:07:11.6
+I view this similarly to the civil rights movement.
+
+0:07:11.6 --> 0:07:14.4
+I think it's often hard for P2 believe
+
+0:07:14.4 --> 0:07:17.2
+that we can create our own tools for liberation.
+
+0:07:17.2 --> 0:07:19.9
+So if you look at the civil rights movement, segregationists,
+
+0:07:19.9 --> 0:07:23.0
+it was so hard to believe that black people created
+
+0:07:23.0 --> 0:07:24.7
+and led their own liberation.
+
+0:07:24.7 --> 0:07:28.1
+They pinned it as a communist plot.
+
+0:07:28.1 --> 0:07:29.8
+The communists have to be behind this
+
+0:07:29.8 --> 0:07:32.1
+and they tried to pin MLK as a communist
+
+0:07:32.1 --> 0:07:34.6
+and surveilled him for most of his career.
+
+0:07:34.6 --> 0:07:36.8
+But no, this isn't a nefarious thing.
+
+0:07:36.8 --> 0:07:39.9
+It's not these special interests that are trying to,
+
+0:07:39.9 --> 0:07:41.7
+I mean, depending on what perspective you come from,
+
+0:07:41.7 --> 0:07:45.6
+like if you wanna bring down the big institutions,
+
+0:07:45.6 --> 0:07:48.4
+Yeah, it's not in your favor to support cryptocurrencies.
+
+0:07:48.4 --> 0:07:51.4
+But ultimately I think this is bringing power to people.
+
+0:07:51.4 --> 0:07:54.2
+Yeah, and I was sort of curious about your stance
+
+0:07:54.2 --> 0:07:55.8
+on that as a politician.
+
+0:07:55.8 --> 0:07:58.2
+What would you do if somebody came to you?
+
+0:07:58.2 --> 0:08:00.7
+And this is like a pretty consistent argument
+
+0:08:00.7 --> 0:08:02.5
+you hear from people who don't know a ton
+
+0:08:02.5 --> 0:08:04.1
+about this type of technology.
+
+0:08:04.1 --> 0:08:06.2
+Someone came to you and said something like,
+
+0:08:06.2 --> 0:08:10.0
+like owning Bitcoin devalues like the US dollar.
+
+0:08:10.0 --> 0:08:12.6
+How would you like approach that argument?
+
+0:08:12.6 --> 0:08:19.0
+Well, okay, so some people could say, you know, Bitcoin, yeah, defalutes the US dollar.
+
+0:08:19.0 --> 0:08:25.1
+Maybe it allows for nefarious practices buying things in the black market or not being able
+
+0:08:25.1 --> 0:08:26.5
+to, you know, trace things.
+
+0:08:26.5 --> 0:08:32.4
+But that is a false concern in that right now the US dollar is the biggest tool for crime
+
+0:08:32.4 --> 0:08:34.4
+and money laundering in the world.
+
+0:08:34.4 --> 0:08:39.6
+Like any asset can be used to violate the law, but that doesn't mean you should ban it.
+
+0:08:39.6 --> 0:08:42.7
+You should prosecute it once a crime is committed.
+
+0:08:42.7 --> 0:08:47.8
+But the great thing about crypto, unlike the US dollar, is that it actually gives law enforcement
+
+0:08:47.8 --> 0:08:49.2
+better tools to track.
+
+0:08:49.2 --> 0:08:55.4
+Right now, if a single penny move, you can audit that in real time, rather than having
+
+0:08:55.4 --> 0:09:00.4
+these quarterly reports or having private ledgers where you can't trace where money goes.
+
+0:09:00.4 --> 0:09:03.4
+Yeah, I haven't figured out how I would talk about it.
+
+0:09:03.4 --> 0:09:09.5
+Being an American politician, you tend to have to support nationalistic interests, which
+
+0:09:09.5 --> 0:09:13.8
+I would like to do, but I also think on a more global scale, where are we headed towards
+
+0:09:13.8 --> 0:09:14.8
+the future?
+
+0:09:14.8 --> 0:09:21.0
+What is the reality right now about how nation-state borders are becoming more and more arbitrary?
+
+0:09:21.0 --> 0:09:26.0
+We need to talk about global cooperation and governance and our communication tools already
+
+0:09:26.0 --> 0:09:28.2
+allow for that, and it's inevitable.
+
+0:09:28.2 --> 0:09:29.8
+The genie is already out of the bottle.
+
+0:09:29.8 --> 0:09:31.1
+We will be able to transact.
+
+0:09:31.1 --> 0:09:34.5
+We are already able to transact with people around the world and it's only going to become
+
+0:09:34.5 --> 0:09:36.0
+easier to do that.
+
+0:09:36.3 --> 0:09:44.6
+Yeah, and I think that's one of the most salient and it's a very salient point about Bitcoin's power in terms of on a global scale
+
+0:09:44.6 --> 0:09:51.0
+And I like Dave's question because it really pinpoints this idea of like what happens when we threaten the United States
+
+0:09:51.3 --> 0:09:53.3
+like basically monopoly over
+
+0:09:54.0 --> 0:09:56.4
+having a world reserve currency
+
+0:09:56.4 --> 0:10:00.6
+And I'm gonna go back to the question we asked about
+
+0:10:00.6 --> 0:10:05.9
+progressivism and leftism in Bitcoin because I've always found the endgame of Bitcoin,
+
+0:10:05.9 --> 0:10:12.0
+i.e. a global reserve currency that is controlled by the people. I get flack from this from some
+
+0:10:12.0 --> 0:10:15.6
+people in the Bitcoin community, but it sounds like something Marx would have been into. It's a
+
+0:10:15.6 --> 0:10:22.0
+borderless currency. It's something that is not controlled by any single estate entity. As you
+
+0:10:22.0 --> 0:10:27.6
+Dave's over here laughing, I always get crap for this because everyone, a lot of the people who
+
+0:10:27.6 --> 0:10:29.6
+who have libertarian tendencies in this industry,
+
+0:10:29.6 --> 0:10:30.4
+look at me and they say,
+
+0:10:30.4 --> 0:10:31.9
+no, dude, that's not what it's about.
+
+0:10:31.9 --> 0:10:34.6
+But there's something beautifully powerful about that.
+
+0:10:34.6 --> 0:10:35.5
+Like you were saying,
+
+0:10:35.5 --> 0:10:38.5
+we're trending towards a more globalized society.
+
+0:10:38.5 --> 0:10:41.8
+This isn't to minimize things on the national level
+
+0:10:41.8 --> 0:10:42.6
+in certain cultures,
+
+0:10:42.6 --> 0:10:45.2
+but to realize that every industry
+
+0:10:45.2 --> 0:10:47.6
+is blending into every other industry
+
+0:10:47.6 --> 0:10:48.5
+because of the internet.
+
+0:10:48.5 --> 0:10:51.0
+And we're starting to enter this realm of basically,
+
+0:10:51.0 --> 0:10:54.0
+like you said, where the lines between nations
+
+0:10:54.0 --> 0:10:57.0
+are starting to get more and more obscured.
+
+0:10:57.0 --> 0:10:59.3
+And Agatha, I kind of wanted to ask you,
+
+0:10:59.3 --> 0:11:01.2
+do you think open source software,
+
+0:11:01.2 --> 0:11:03.7
+so I'm talking like anything like the internet
+
+0:11:03.7 --> 0:11:07.4
+or Linux, anything like that, cryptocurrencies,
+
+0:11:07.4 --> 0:11:09.5
+do you think they have a significant role
+
+0:11:09.5 --> 0:11:11.5
+to play in democracy?
+
+0:11:11.5 --> 0:11:13.2
+Absolutely, absolutely.
+
+0:11:13.2 --> 0:11:14.6
+One of the things that I'm pushing for
+
+0:11:14.6 --> 0:11:17.0
+is to do open source voting.
+
+0:11:17.0 --> 0:11:19.7
+And one of the great things about running in San Francisco
+
+0:11:19.7 --> 0:11:21.8
+is that here we do build the technology
+
+0:11:21.8 --> 0:11:23.4
+that influences the whole world
+
+0:11:23.4 --> 0:11:24.8
+and we're usually ahead of the curve.
+
+0:11:24.8 --> 0:11:27.5
+Now with crypto stuff, we're falling behind
+
+0:11:27.5 --> 0:11:30.0
+because the US regulation isn't up to speed
+
+0:11:30.0 --> 0:11:32.0
+and we're actually experiencing a brain drain,
+
+0:11:32.0 --> 0:11:33.3
+but we can talk about that later.
+
+0:11:33.3 --> 0:11:36.4
+Right now, I can imagine a world in the future
+
+0:11:36.4 --> 0:11:39.1
+where we are all caring supercomputers in our pocket
+
+0:11:39.1 --> 0:11:41.5
+and we're not voting in real time
+
+0:11:41.5 --> 0:11:43.2
+or holding our leaders accountable
+
+0:11:43.2 --> 0:11:45.3
+by showing what people are feeling
+
+0:11:45.3 --> 0:11:47.5
+and wanting out of their representative.
+
+0:11:47.5 --> 0:11:50.2
+I don't think it's working where we have a democracy,
+
+0:11:50.2 --> 0:11:52.8
+where we expect people to show up every few years,
+
+0:11:52.8 --> 0:12:10.8
+vote for a few things. And they're not fully bought in. It's not up to speed with how we operate every other aspect of our society, how we communicate, how we do banking. We can be voting digitally. And I'm so excited about having decentralized ledgers because the argument against doing digital voting in the past was that it was hackable.
+
+0:12:10.8 --> 0:12:21.8
+You had the data stored and owned by third parties like a government or corporation, single point of failure for hacking. But now we have these trustless systems where you can audit your vote.
+
+0:12:21.8 --> 0:12:27.1
+your vote in real time. You can cast a ballot, see, verify that it was cast the way you wanted.
+
+0:12:27.1 --> 0:12:33.0
+You can even change it. And that makes me so hopeful. And I hope to be a member of Congress
+
+0:12:33.0 --> 0:12:38.0
+that makes decisions informed by how constituents in my district would vote on an open source
+
+0:12:38.0 --> 0:12:39.0
+digital platform.
+
+0:12:39.0 --> 0:12:43.4
+I'm really happy that you organically brought up the idea of blockchain voting because it's
+
+0:12:43.4 --> 0:12:47.8
+something that we had on our agenda to talk about during this episode. Because I know
+
+0:12:47.8 --> 0:12:48.6
+You probably know this.
+
+0:12:48.6 --> 0:12:52.0
+I mean, you've been doing a democracy earth work for a while now.
+
+0:12:52.0 --> 0:12:56.1
+A lot of people are skeptical about whether or not this is actually going to be game
+
+0:12:56.1 --> 0:13:00.7
+changer, the blockchain for how we vote digitally or whether if we even can vote digitally.
+
+0:13:01.2 --> 0:13:05.4
+A lot of a cartographers, I think his name is Matthew Green.
+
+0:13:05.4 --> 0:13:06.3
+He works at Princeton.
+
+0:13:06.3 --> 0:13:08.2
+He's he's one of the chief skeptics.
+
+0:13:08.2 --> 0:13:12.5
+Um, so I wanted to kind of open that up because you mentioned, you know, obviously
+
+0:13:12.5 --> 0:13:17.4
+the blockchain as a whole network, very secure, um, you know, nigh, there we say on
+
+0:13:17.4 --> 0:13:22.9
+hackable. But individual devices are not as secure. And that's one of the things that always gets brought
+
+0:13:22.9 --> 0:13:28.3
+up. And then there are other threats such as coercion and lack of anonymity. How would you
+
+0:13:28.3 --> 0:13:33.7
+respond to some of that skepticism? I'd say we're early for now. I don't think that this is going to
+
+0:13:33.7 --> 0:13:38.8
+happen this year. Or as soon as I'm elected, I think the technology is a little far out. There's
+
+0:13:38.8 --> 0:13:43.4
+concerns around how do you onboard people? How do you verify someone's identity to make sure
+
+0:13:43.4 --> 0:13:49.9
+One human has one profile, one identity that you don't have sibbles and trolls and that,
+
+0:13:49.9 --> 0:13:52.6
+you know, a person lives where they say that they live.
+
+0:13:52.6 --> 0:13:55.0
+Yeah, all of those things need to be figured out.
+
+0:13:55.0 --> 0:14:01.0
+And I'd say proving human consciousness or identity on the blockchain is the biggest bottleneck
+
+0:14:01.0 --> 0:14:03.0
+in preventing us from moving that forward.
+
+0:14:03.0 --> 0:14:08.0
+I'd say another thing that we need to work on is how do you onboard people seamlessly.
+
+0:14:08.0 --> 0:14:12.4
+If you want some people to adopt this technology and move to digital voting, how do you make
+
+0:14:12.4 --> 0:14:17.3
+it as easy as possible for someone to sign up, get registered, and start using the product
+
+0:14:17.3 --> 0:14:22.6
+in a sticky way where it becomes more like a social media platform that people use regularly
+
+0:14:22.6 --> 0:14:24.7
+rather than sign in one time and then...
+
+0:14:24.8 --> 0:14:30.7
+they never check in again. Right and as I understand that's something that democracy earth like that's kind of its
+
+0:14:31.4 --> 0:14:37.4
+mission statement right like I was reading this great wired article from I think it was last year. The one about Santiago
+
+0:14:37.4 --> 0:14:43.7
+Yeah, for sure. And is basically talking about that concept like you're basically like tokenizing social media in a way
+
+0:14:43.7 --> 0:14:48.3
+I want to kind of return to what you said, you know, you would hope for you're a congressional tender
+
+0:14:49.0 --> 0:14:50.5
+or tenure
+
+0:14:50.5 --> 0:14:52.7
+when and if that comes to fruition,
+
+0:14:52.7 --> 0:14:55.4
+that you would be able to track the preferences
+
+0:14:55.4 --> 0:14:57.1
+of your constituents in real time.
+
+0:14:57.1 --> 0:15:00.8
+So I wanna play the speculative game here
+
+0:15:00.8 --> 0:15:03.3
+about let's say that blockchain voting works
+
+0:15:03.3 --> 0:15:06.8
+as it's intended to, and this model really comes to fruition.
+
+0:15:06.8 --> 0:15:10.7
+Do you envision a kind of system where you can do live
+
+0:15:10.7 --> 0:15:13.7
+in real time polling on any given issue
+
+0:15:13.7 --> 0:15:16.4
+and have reliable data for what your constituents
+
+0:15:16.4 --> 0:15:19.1
+are thinking about given issues in real time?
+
+0:15:19.1 --> 0:15:21.6
+Yeah, I would love to experiment with that.
+
+0:15:21.6 --> 0:15:25.5
+Right now, the country only votes only about 30%
+
+0:15:25.5 --> 0:15:28.4
+of eligible voters vote in elections.
+
+0:15:28.4 --> 0:15:31.2
+We could have so many more people participating
+
+0:15:31.2 --> 0:15:33.8
+if we make it easier that we don't have elections
+
+0:15:33.8 --> 0:15:36.8
+during a work day, during work hours,
+
+0:15:36.8 --> 0:15:39.4
+not a national holiday, you have to wait in lines.
+
+0:15:39.4 --> 0:15:44.4
+And how I came to this was from political advocacy
+
+0:15:44.4 --> 0:15:46.5
+and organizing and being frustrated
+
+0:15:46.5 --> 0:15:50.5
+by how limited our avenues for expression are as citizens.
+
+0:15:50.5 --> 0:15:54.5
+This democracy was built for us and we can't hold,
+
+0:15:54.5 --> 0:15:57.6
+the only ways for us to hold our representatives accountable
+
+0:15:57.6 --> 0:16:00.6
+today are to call our member of Congress,
+
+0:16:00.6 --> 0:16:03.4
+which at least people I'd say in our generation
+
+0:16:03.4 --> 0:16:04.6
+don't have a habit of doing that,
+
+0:16:04.6 --> 0:16:06.3
+don't love calling people on the phone.
+
+0:16:06.3 --> 0:16:08.8
+We don't even know what happens on the other side
+
+0:16:08.8 --> 0:16:11.8
+with that tally or what they do with that information.
+
+0:16:11.8 --> 0:16:14.4
+You can march on the street, which yeah,
+
+0:16:14.4 --> 0:16:16.1
+is great for building solidarity
+
+0:16:16.1 --> 0:16:21.6
+and showing a mass movement, but what is the actual institutional action that occurs after that?
+
+0:16:21.6 --> 0:16:26.6
+Or we donate to a political campaign, which only 8% of Americans do.
+
+0:16:26.6 --> 0:16:28.8
+Or we show up for an election every few years.
+
+0:16:28.8 --> 0:16:34.4
+So, yes, having getting real-time input would hold representatives more accountable,
+
+0:16:34.4 --> 0:16:39.6
+instead of representatives saying, oh, I can't do that because my donor base doesn't support that.
+
+0:16:39.6 --> 0:16:41.8
+That's how most of the decisions are being made now,
+
+0:16:41.8 --> 0:16:44.1
+not based on what's for the good of society,
+
+0:16:44.1 --> 0:16:48.3
+but what are the financial interests promoting
+
+0:16:48.3 --> 0:16:51.6
+who are supporting candidates in the re-election process?
+
+0:16:51.6 --> 0:16:53.8
+Agatha, I guess you mentioned it before
+
+0:16:53.8 --> 0:16:57.0
+and calling it to the aspect of regulation
+
+0:16:57.0 --> 0:16:59.6
+with regards to cryptocurrency
+
+0:16:59.6 --> 0:17:02.4
+and its further development in your hometown
+
+0:17:02.4 --> 0:17:03.9
+and across the US.
+
+0:17:03.9 --> 0:17:06.2
+What should regulators and the government be doing
+
+0:17:06.2 --> 0:17:08.5
+to encourage innovation in this area?
+
+0:17:08.5 --> 0:17:11.2
+Would it like healthier regulations actually look like?
+
+0:17:11.2 --> 0:17:13.1
+It's a first start with an open mind
+
+0:17:13.1 --> 0:17:16.2
+and don't immediately cast off cryptocurrencies
+
+0:17:16.2 --> 0:17:18.8
+as an evil tool that should be banned.
+
+0:17:18.8 --> 0:17:21.5
+I think there's over a dozen pieces of legislation
+
+0:17:21.5 --> 0:17:24.9
+in Congress right now that are trying to limit outlaw
+
+0:17:24.9 --> 0:17:26.8
+cryptocurrencies and if you read them,
+
+0:17:26.8 --> 0:17:31.2
+it sometimes comes from a place of ignorance or fear.
+
+0:17:31.2 --> 0:17:33.6
+So as just as a starting point,
+
+0:17:33.6 --> 0:17:36.2
+don't ban cryptocurrencies.
+
+0:17:36.2 --> 0:17:38.9
+And then I'd also say what I can see right here
+
+0:17:38.9 --> 0:17:40.8
+on the ground in San Francisco.
+
+0:17:40.8 --> 0:17:46.7
+I am part of a YC crypto group and I talked to some of the founders who are so frustrated
+
+0:17:46.7 --> 0:17:53.1
+that there's so much talent, intelligence here, ambition to start companies, but they
+
+0:17:53.1 --> 0:17:56.1
+can't even use their own products in the United States.
+
+0:17:56.1 --> 0:18:01.9
+So they have to launch internationally and then spend so much resources trying to figure
+
+0:18:01.9 --> 0:18:04.8
+out the legality of what they can or can't do here.
+
+0:18:04.8 --> 0:18:09.6
+Even if you go to a Silicon Valley blockchain society meeting, their official recommendation
+
+0:18:09.6 --> 0:18:14.9
+is not to start a blockchain company in the United States, they say, go started in Switzerland.
+
+0:18:14.9 --> 0:18:20.9
+So we're experiencing this brain drain and it'd be great to have something like what Singapore
+
+0:18:20.9 --> 0:18:28.3
+does with a regulatory sandbox where instead of requiring a full license that takes 12 to 18
+
+0:18:28.3 --> 0:18:35.2
+months for a financial product, you could launch it in a limited scope, maybe a limited audience
+
+0:18:35.2 --> 0:18:39.2
+or amount of money that can pass through it without a license, figure out the demand,
+
+0:18:39.2 --> 0:18:46.0
+and then apply for a full license. Just providing more clear boundaries on what is or is not legal,
+
+0:18:46.0 --> 0:18:49.5
+because there's just so much confusion around that. It sounds like you've thought a lot about it.
+
+0:18:49.5 --> 0:18:55.2
+I mean, bringing up the Singapore regulatory sandbox and things like that. I definitely
+
+0:18:55.2 --> 0:18:59.2
+agree with you. I think, well, of course, we agree with you because we're Bitcoiners, but the idea of
+
+0:18:59.2 --> 0:19:04.8
+a lot of the calls for bands from guys like Sherman definitely stem from just complete ignorance
+
+0:19:04.8 --> 0:19:09.6
+about the topic. And it's not really a thorough understanding of just how this technology really
+
+0:19:09.6 --> 0:19:14.9
+works and who it can benefit. But I guess on kind of the obverse side of the coin there, maybe,
+
+0:19:15.6 --> 0:19:19.4
+I don't know, maybe the establishment's got got a good good idea about it because they might
+
+0:19:19.4 --> 0:19:28.0
+recognize that it's a threat.
+
+0:19:21.5 --> 0:19:26.7
+I know that you're not on Capitol Hill yet, but have you kind of put any feelers out in the political
+
+0:19:26.7 --> 0:19:31.5
+landscape for what congressional members and politicians are thinking about this currency?
+
+0:19:31.5 --> 0:19:37.6
+I haven't yet connected. Right now we're working on our crypto policy positions that we want to
+
+0:19:37.6 --> 0:19:43.1
+publish online. And in that process, we're starting to reach out to some people. We're more connected
+
+0:19:43.1 --> 0:19:48.8
+with folks in the entrepreneurial space. But I haven't connected as much with actual sitting
+
+0:19:48.8 --> 0:19:54.5
+members of Congress or those in DC, but I absolutely love to. So if there's anyone listening who wants
+
+0:19:54.5 --> 0:20:07.6
+to connect with me, I'd love to hear from you. Hey, real quick, we're going to pause the interview
+
+0:20:07.6 --> 0:20:12.4
+to tell you about Haven. Have you downloaded it yet? It's one of the coolest shopping apps
+
+0:20:12.4 --> 0:20:17.3
+on the market. Haven is the world's first privacy focus shopping app for iOS and Android.
+
+0:20:17.3 --> 0:20:21.6
+You use several advanced technologies to keep your information private while remaining easy to use.
+
+0:20:21.6 --> 0:20:27.6
+You don't need to know how advanced technologies like crypto and end-end encryption work to keep your data private on Haven.
+
+0:20:27.6 --> 0:20:29.6
+All you need to know is that it just works.
+
+0:20:29.6 --> 0:20:32.6
+You can buy and sell goods on Haven with crypto.
+
+0:20:32.6 --> 0:20:37.6
+We're talking Litecoin, Zcash, and even Bitcoin if you're willing to spend it.
+
+0:20:37.6 --> 0:20:42.6
+On Haven, you can even shop and chat with other users with the added comfort of end-end encryption,
+
+0:20:42.6 --> 0:20:49.6
+which basically means that all of your data, messaging, and personal identification, all that stuff is stored locally on your device.
+
+0:20:49.6 --> 0:20:53.6
+Haven is like the Craigslist for cypherpunks.
+
+0:20:53.6 --> 0:20:59.6
+Own your own information and own your privacy without sacrificing quality. Check out Haven today.
+
+0:20:59.6 --> 0:21:01.6
+Head over to gethaven.app.com.
+
+0:21:01.6 --> 0:21:06.6
+To get $5 in free crypto today.
+
+0:21:06.6 --> 0:21:08.6
+Graham, what was the link again?
+
+0:21:08.6 --> 0:21:12.6
+David's gethaven.app.com.
+
+0:21:12.6 --> 0:21:15.6
+Now, back to our interview with Agatha Bassler.
+
+0:21:15.6 --> 0:21:26.4
+Yeah, and I was going to just sort of go back to before your time in crypto or your sorry
+
+0:21:26.4 --> 0:21:30.8
+your time in politics and ask about your documentary work, which I guess that's sort of what you
+
+0:21:30.8 --> 0:21:33.8
+were doing before you got into democracy earth.
+
+0:21:33.8 --> 0:21:39.9
+If you could sort of tell us about your documentary work and how it's informed your political views.
+
+0:21:39.9 --> 0:21:46.5
+So in college at Stanford, I studied product design engineering with a focus on social impact.
+
+0:21:46.5 --> 0:21:53.2
+What I studied was how do you observe people and get to know their needs and design better systems for human experience.
+
+0:21:53.2 --> 0:22:00.5
+My first job out of college was to start working at Emerson Collective, which is the social justice org that works in education,
+
+0:22:00.5 --> 0:22:03.6
+immigration, criminal justice, and the environment.
+
+0:22:03.6 --> 0:22:12.0
+And my job mostly was to travel around the country and see firsthand the inequities across this country.
+
+0:22:12.0 --> 0:22:17.5
+I was working with social entrepreneurs, nonprofits, and just people affected by politics.
+
+0:22:17.5 --> 0:22:22.9
+As a documentary film waker, I would try to find individuals who are marginalized and tell
+
+0:22:22.9 --> 0:22:29.1
+their personal story so that it could explain and paint a broader picture of what was going
+
+0:22:29.1 --> 0:22:36.1
+on across the country or in policy. So my stances are informed by spending time inside
+
+0:22:36.1 --> 0:22:41.7
+locked facilities, in prisons, in juvenile camps, in immigrant detention, talking to people on both
+
+0:22:41.7 --> 0:22:47.6
+sides of the US-Mexico border following the migrant journey, talking to people who are
+
+0:22:47.6 --> 0:22:52.5
+unbanked. I mean, talking to a 90-year-old who just opened her first bank account. And
+
+0:22:52.5 --> 0:22:58.5
+what does that mean? And why are banks not serving, low-income people of color in Alabama?
+
+0:22:58.5 --> 0:23:02.9
+Learning about our history of racial justice, how we are extractive economy has ruined
+
+0:23:02.9 --> 0:23:08.6
+our environment and where we need to go. So that is my heart and soul and major reason
+
+0:23:08.6 --> 0:23:09.8
+that I'm running for office now.
+
+0:23:09.8 --> 0:23:12.5
+And to go into that a little bit more specifically,
+
+0:23:12.5 --> 0:23:14.6
+can you sort of talk about your proposal
+
+0:23:14.6 --> 0:23:17.1
+for criminal justice reform?
+
+0:23:17.1 --> 0:23:19.6
+I don't think we live in a democracy
+
+0:23:19.6 --> 0:23:23.2
+based on this myth of racial difference that we have
+
+0:23:23.2 --> 0:23:26.5
+or how we criminalize people.
+
+0:23:26.5 --> 0:23:30.0
+Right now, we have more people incarcerated
+
+0:23:30.0 --> 0:23:32.6
+than we had enslaved in the 1850s.
+
+0:23:32.6 --> 0:23:36.2
+And the gender disparities of who is incarcerated
+
+0:23:36.2 --> 0:23:40.4
+shows that we tend to presume dangerousness on people of color.
+
+0:23:40.4 --> 0:23:42.1
+And I don't think that's right.
+
+0:23:42.1 --> 0:23:47.0
+And we don't have a system that asks the root cause questions of,
+
+0:23:47.0 --> 0:23:48.8
+why did someone commit a crime?
+
+0:23:48.8 --> 0:23:53.0
+Why did someone feel desperate enough to need to steal or to work
+
+0:23:53.0 --> 0:23:54.3
+in the illegal economy?
+
+0:23:54.3 --> 0:23:58.9
+Why couldn't we educate someone or get them a job in the legal economy?
+
+0:23:58.9 --> 0:24:05.7
+Why was it OK for someone to think that it was OK to harm someone else?
+
+0:24:05.7 --> 0:24:08.5
+And instead we just send people away
+
+0:24:08.5 --> 0:24:10.9
+and to these places where it's really hard
+
+0:24:10.9 --> 0:24:12.4
+for the average person to visit.
+
+0:24:12.4 --> 0:24:14.3
+I mean, it's rare to come across someone
+
+0:24:14.3 --> 0:24:16.7
+who's ever been to prison if you haven't been incarcerated
+
+0:24:16.7 --> 0:24:18.8
+yourself or had a family member there.
+
+0:24:18.8 --> 0:24:21.3
+If you talk about the immigration space.
+
+0:24:21.2 --> 0:24:25.3
+most immigrant detention centers are run by private or profit
+
+0:24:26.0 --> 0:24:29.0
+companies that abuse that power and
+
+0:24:29.6 --> 0:24:37.2
+You know see see it as a numbers game. How many immigrants can we get locked up to increase our revenue revenue every year?
+
+0:24:37.2 --> 0:24:38.6
+And so
+
+0:24:38.6 --> 0:24:43.4
+Working towards a more just system that rehabilitates people and prevents
+
+0:24:44.1 --> 0:24:49.7
+people from recidivism and just you know once we put someone in prison and then putting them out on the street and
+
+0:24:49.7 --> 0:24:53.8
+and expecting in the same environment that they came from and expecting them to turn their life
+
+0:24:53.8 --> 0:24:59.2
+around on their own with so little resources for foresters. Yeah, absolutely. And I think that if you
+
+0:24:59.2 --> 0:25:03.6
+really kind of verging off the Bitcoin topic here, but I just want to throw my two sats into this,
+
+0:25:04.5 --> 0:25:09.1
+I think if you told a lot of people, you really kind of like shed the light on people about that
+
+0:25:09.1 --> 0:25:14.9
+we incarcerate more people than China. And if you also told them really kind of got in the nitty
+
+0:25:14.9 --> 0:25:17.3
+the gritty of how for-profit prisons work,
+
+0:25:17.3 --> 0:25:21.3
+and even just said that phrase for-profit prison.
+
+0:25:21.3 --> 0:25:23.4
+I think that would, I don't know,
+
+0:25:23.4 --> 0:25:26.6
+I think we need to reframe the debate for some people
+
+0:25:26.6 --> 0:25:28.3
+to get them to really see that.
+
+0:25:28.3 --> 0:25:30.6
+But it's also complicated because you have to get them
+
+0:25:30.6 --> 0:25:33.7
+off of this mindset of, well, they're criminals, right?
+
+0:25:33.7 --> 0:25:36.5
+And then you get into a whole argument about,
+
+0:25:36.5 --> 0:25:38.4
+well, what's the crime?
+
+0:25:38.4 --> 0:25:40.0
+And you'll find a lot of libertarians,
+
+0:25:40.0 --> 0:25:41.3
+especially in the Bitcoin space,
+
+0:25:41.3 --> 0:25:44.1
+that would say all the nonviolent drug criminals, you know?
+
+0:25:44.9 --> 0:25:53.1
+have no place being in these cages. But to kind of hit on some warrior policy, I want to talk about the
+
+0:25:53.1 --> 0:25:57.6
+new green deal really quickly. And I'll also relate it back to Bitcoin because, you know,
+
+0:25:58.8 --> 0:26:04.8
+it's a perfect opportunity to kind of slip this in here. We've seen a lot of what Bitcoin
+
+0:26:04.8 --> 0:26:10.3
+proponents would call in just energy wasting FUD over the years, if you're on certainty and doubt,
+
+0:26:10.3 --> 0:26:15.3
+about how much energy Bitcoin consumes.
+
+0:26:15.4 --> 0:26:17.3
+A lot of this has been combated by people
+
+0:26:17.3 --> 0:26:20.0
+giving kind of comparisons to how it stacks up
+
+0:26:20.0 --> 0:26:22.3
+to the legacy finance world,
+
+0:26:22.3 --> 0:26:25.0
+whose carbon footprint is astronomical.
+
+0:26:25.0 --> 0:26:27.2
+And just the internet at large,
+
+0:26:27.2 --> 0:26:29.5
+which no one would say we need to get rid of the internet,
+
+0:26:29.5 --> 0:26:30.4
+right?
+
+0:26:30.4 --> 0:26:31.2
+I think a lot of people would agree
+
+0:26:31.2 --> 0:26:34.2
+that that would be a preposterous thing to do.
+
+0:26:34.2 --> 0:26:37.7
+But, you know, then there are other data points
+
+0:26:37.7 --> 0:26:41.5
+to come out and say, round about 74, 75,
+
+0:26:41.5 --> 0:26:43.8
+something percent of Bitcoin is mined
+
+0:26:43.8 --> 0:26:48.3
+on the backs of renewables, especially during the wet season
+
+0:26:48.3 --> 0:26:50.9
+in China when the hydroelectric miners
+
+0:26:50.9 --> 0:26:52.5
+can get cheap energy there.
+
+0:26:52.5 --> 0:26:55.3
+So I wanted to kind of get your perspective
+
+0:26:55.3 --> 0:26:59.6
+as a social progressive who is definitely on board
+
+0:26:59.6 --> 0:27:03.8
+with trying to reverse climate change the best we can.
+
+0:27:03.8 --> 0:27:06.8
+And how you see Bitcoin's carbon footprint
+
+0:27:06.8 --> 0:27:09.2
+kind of in that whole narrative.
+
+0:27:09.2 --> 0:27:11.9
+The energy consumption of mining cryptocurrency
+
+0:27:11.9 --> 0:27:13.6
+is a limitation for now,
+
+0:27:13.6 --> 0:27:16.7
+and why we can't just put everything on the blockchain.
+
+0:27:16.7 --> 0:27:21.0
+But there are new companies, new protocol layers
+
+0:27:21.0 --> 0:27:23.0
+that are making it more energy efficient,
+
+0:27:23.0 --> 0:27:26.6
+and I hope we can make it more and more so.
+
+0:27:26.6 --> 0:27:29.6
+Yeah, I don't have any two nuanced thoughts on this.
+
+0:27:29.6 --> 0:27:32.2
+I'm actually having a conversation later this week
+
+0:27:32.2 --> 0:27:35.1
+with someone from the, who is in the solar
+
+0:27:35.1 --> 0:27:38.8
+and blockchain space to get his thoughts on it.
+
+0:27:38.8 --> 0:27:41.6
+But that's an untapped frontier solar energy.
+
+0:27:41.6 --> 0:27:45.0
+A lot of people say that technology is really nascent.
+
+0:27:45.0 --> 0:27:47.4
+They say, you're better off.
+
+0:27:47.4 --> 0:27:49.8
+Obviously you're better off just maybe if you're in Texas,
+
+0:27:49.8 --> 0:27:51.4
+like you're better off just using natural gas
+
+0:27:51.4 --> 0:27:53.3
+because that's cheap as dirt.
+
+0:27:53.3 --> 0:27:55.4
+But a lot of people also say if you want a renewable
+
+0:27:55.4 --> 0:27:58.6
+like hydroelectric energy is really the more reliable one.
+
+0:27:58.6 --> 0:28:02.6
+But I often hear that, I often hear a lot of people say,
+
+0:28:02.6 --> 0:28:19.6
+Solar's not there yet. I have this argument with my dad all the time. And I just get kind of frustrated with that because it just seems that we'll never get there and it assumes technology or the rate at which technology evolves is something that's more static than anything else.
+
+0:28:19.6 --> 0:28:25.1
+Okay, so if we are just talking generally about the Green New Deal and not necessarily about crypto,
+
+0:28:25.9 --> 0:28:33.7
+yes, we can get to 100% renewables. I know there's some folks who say, oh, we should do 90, 95%
+
+0:28:34.4 --> 0:28:38.5
+in solar and wind, but then in those last few percentages, we'll probably have to use
+
+0:28:39.1 --> 0:28:44.3
+nuclear. And we'll see how that plays out, but I feel like once you get to 75% renewable,
+
+0:28:44.3 --> 0:28:51.6
+by that time tech will have caught up. We can go the last mile and it and it makes no sense. We have
+
+0:28:51.6 --> 0:28:59.2
+the most amazing nuclear reactor as the sun providing us free renewable energy and if you think about
+
+0:28:59.2 --> 0:29:05.3
+just how crazy it is today if you take a state like Hawaii they live in paradise with infinite
+
+0:29:05.3 --> 0:29:07.3
+abundant solar and wind and yet
+
+0:29:07.5 --> 0:29:14.4
+They send them some of the most soldiers into the military to go fight a war over oil
+
+0:29:14.5 --> 0:29:21.0
+Essentially over dead dinosaurs to then ship over back to Hawaii and just the oil tankers that
+
+0:29:21.5 --> 0:29:30.4
+Like if you take I think a dozen oil tankers the energy required to just transfer the oil is the same as all car
+
+0:29:31.8 --> 0:29:35.4
+Exhaustion in the world just crazy. That's incredible
+
+0:29:35.4 --> 0:29:43.3
+Yeah. Wow, that is a crazy statistic. Last point I want to make on the climate thing here
+
+0:29:43.9 --> 0:29:48.3
+because I can, Dave's sitting to probably move on to another topic. No, no, I'm good with this.
+
+0:29:48.3 --> 0:29:53.8
+Okay. I want to ask you, you said, you know, your, your, your goal, we got to get to 100%. Have you
+
+0:29:53.8 --> 0:30:00.8
+read Drawdown? Yeah, not fully, but yeah, I used even in our old office, we collaborated with Paul
+
+0:30:00.8 --> 0:30:03.0
+Oh wow, really?
+
+0:30:03.0 --> 0:30:04.4
+Which drawdown.
+
+0:30:04.4 --> 0:30:07.3
+So it's this really wonderful book.
+
+0:30:07.3 --> 0:30:12.4
+The editor, as she said, has got named Paul Hocken and he's like this, if I'm wrong here
+
+0:30:12.4 --> 0:30:15.1
+on his official title, correct me.
+
+0:30:15.1 --> 0:30:21.4
+But as I understand that he's basically a climate and science writer and journalist, correct?
+
+0:30:21.4 --> 0:30:22.4
+Yeah.
+
+0:30:22.4 --> 0:30:23.4
+Yeah.
+
+0:30:23.4 --> 0:30:28.9
+And so basically what it was is Paul edited this massive book with like, and there are
+
+0:30:28.9 --> 0:30:31.6
+I think hundreds of scientists are working on this thing.
+
+0:30:31.6 --> 0:30:33.9
+It's basically that the subtitle is called
+
+0:30:33.9 --> 0:30:35.5
+The Most Comprehensive Plan Ever Opposed
+
+0:30:35.5 --> 0:30:37.1
+to Reverse Global Warming.
+
+0:30:37.1 --> 0:30:41.3
+And what it is, is it's 80, it's 100 solutions,
+
+0:30:41.3 --> 0:30:44.2
+80 of which we know we can employ right now,
+
+0:30:44.2 --> 0:30:47.2
+20 of which we will likely have the resources
+
+0:30:47.2 --> 0:30:48.9
+to employ in the near future.
+
+0:30:48.9 --> 0:30:49.8
+Wow.
+
+0:30:49.8 --> 0:30:51.4
+From everything, from renewable energies,
+
+0:30:51.4 --> 0:30:53.8
+to alternative building techniques,
+
+0:30:53.8 --> 0:30:56.0
+to alternative agricultural techniques,
+
+0:30:56.0 --> 0:30:58.8
+and all of these things that we have data on
+
+0:30:58.8 --> 0:31:02.7
+and are not conventional wisdom, some of them, like some of them, like for instance, for a
+
+0:31:02.7 --> 0:31:07.1
+traditional agriculture, there's this idea that, you know, you got to turn over the soil,
+
+0:31:07.1 --> 0:31:10.2
+pump it full at night traits and all these fertilizers.
+
+0:31:10.2 --> 0:31:15.6
+But there are alternative, more holistic agricultural systems like this thing called like a silvo
+
+0:31:15.6 --> 0:31:21.4
+pasture where you've got, you know, cows in a pasture with trees up around them, typically
+
+0:31:21.4 --> 0:31:23.9
+cows are in treeless pastures.
+
+0:31:23.9 --> 0:31:27.7
+But these studies have actually found that if you put these cows in these pastures with
+
+0:31:27.7 --> 0:31:29.9
+all these trees and this different horticulture,
+
+0:31:29.9 --> 0:31:32.3
+their milk production goes up,
+
+0:31:32.3 --> 0:31:34.4
+their calves are healthier.
+
+0:31:34.4 --> 0:31:35.9
+And so it's like all of these things
+
+0:31:35.9 --> 0:31:38.1
+that aren't really being put in practice
+
+0:31:38.1 --> 0:31:39.8
+and some of them are energy.
+
+0:31:39.8 --> 0:31:41.5
+But one of the coolest takeaways I had
+
+0:31:41.5 --> 0:31:43.1
+from reading that book,
+
+0:31:43.1 --> 0:31:44.4
+and this I think fits beautifully
+
+0:31:44.4 --> 0:31:46.6
+into what Bitcoin is trying to do for finance,
+
+0:31:46.6 --> 0:31:48.5
+the idea of decentralizing finance
+
+0:31:48.5 --> 0:31:50.7
+and putting it back into the hands of,
+
+0:31:50.7 --> 0:31:53.3
+you know, the people actually using the currency,
+
+0:31:53.3 --> 0:31:56.1
+is this idea that the fact that people,
+
+0:31:56.1 --> 0:31:59.9
+Consumers should be clamoring for solar technology to take off.
+
+0:31:59.9 --> 0:32:01.9
+Because once solar technology takes off
+
+0:32:01.9 --> 0:32:05.1
+and even micro turbines and things like that,
+
+0:32:05.1 --> 0:32:06.7
+if you install that in your house,
+
+0:32:06.7 --> 0:32:08.4
+buddy, you don't have a utility bill anymore.
+
+0:32:08.4 --> 0:32:09.3
+Yeah, yeah.
+
+0:32:09.3 --> 0:32:10.1
+You know, and-
+
+0:32:10.1 --> 0:32:11.0
+Deep hotel DIY.
+
+0:32:11.0 --> 0:32:13.8
+Exactly, it's like radical self-reliance.
+
+0:32:13.8 --> 0:32:17.1
+And like, you know, once we get to that point
+
+0:32:17.1 --> 0:32:19.3
+where you can have solar panels on your house
+
+0:32:19.3 --> 0:32:22.0
+and maybe, you know, a backup generator,
+
+0:32:22.0 --> 0:32:23.4
+which you might not even need at the,
+
+0:32:23.4 --> 0:32:25.0
+once we get some of these technologies
+
+0:32:25.0 --> 0:32:29.5
+like a micro turbine, you know, oh, like it's a stormy day and the sun's not out.
+
+0:32:29.5 --> 0:32:32.9
+Well, your miniature wind turbine is not turning to produce energy.
+
+0:32:33.4 --> 0:32:39.6
+But I just thought it was really cool because they talked about decentralizing the electricity grid.
+
+0:32:40.0 --> 0:32:44.0
+And in the future, what you're going to have in the same way that I'd like to imagine every
+
+0:32:44.0 --> 0:32:46.9
+every house in the world is going to have a Bitcoin node and maybe a Bitcoin miner.
+
+0:32:47.2 --> 0:32:50.5
+In the future, you're going to have micro grids and we're not going to have to rely
+
+0:32:50.5 --> 0:32:53.6
+on a single monolithic grid that everyone's drawing power from.
+
+0:32:53.6 --> 0:32:59.0
+But it's going to be a decentralized network of smaller, you know, people either running
+
+0:32:59.0 --> 0:33:01.7
+energy grids in their house or like smaller energy grids.
+
+0:33:01.7 --> 0:33:04.4
+And people are going to be able to share electricity, you know?
+
+0:33:04.4 --> 0:33:04.9
+Right. Yeah.
+
+0:33:04.9 --> 0:33:06.1
+Like I've got a downtime.
+
+0:33:06.1 --> 0:33:10.3
+I don't have enough electricity to turn my hot water heater on or like can't, you know,
+
+0:33:10.3 --> 0:33:11.3
+use my stove.
+
+0:33:11.3 --> 0:33:12.3
+Yeah.
+
+0:33:12.3 --> 0:33:14.7
+But you've got a surplus and you're like, yo man, I'll shoot you some, maybe I send you
+
+0:33:14.7 --> 0:33:15.8
+some Bitcoin or something.
+
+0:33:15.8 --> 0:33:18.1
+But you know, it's a energy sharing economy.
+
+0:33:18.1 --> 0:33:19.1
+Exactly.
+
+0:33:19.1 --> 0:33:20.1
+For sure.
+
+0:33:20.1 --> 0:33:27.9
+And I'm glad you brought that up because that is how the same ethos that comes from the crypto world can be applied to other issues.
+
+0:33:28.0 --> 0:33:28.7
+Absolutely.
+
+0:33:28.7 --> 0:33:32.3
+We can have decentralized energy where people are self-reliant.
+
+0:33:32.3 --> 0:33:42.5
+And I think right now, half of your utility bill expense is supposed to cover just the transport of the energy from a coal plant, from wherever this energy source is.
+
+0:33:43.0 --> 0:33:44.8
+We can move away from the past time.
+
+0:33:45.1 --> 0:33:45.5
+Right.
+
+0:33:45.5 --> 0:33:51.3
+And I'm glad that you put it so succinctly, you know, it's like the ethos behind Bitcoin,
+
+0:33:51.3 --> 0:33:54.3
+Ethereum, all the cryptocurrencies and the decentralization.
+
+0:33:55.0 --> 0:33:59.1
+It's this kind of, it is this kind of radical self-reliance, you know, be your own bank,
+
+0:33:59.1 --> 0:34:02.8
+control your own monetary, a lot of personal responsibility.
+
+0:34:02.8 --> 0:34:04.1
+It is a lot of personal responsibility.
+
+0:34:04.1 --> 0:34:12.1
+It's scary, but I think that.
+
+0:34:06.9 --> 0:34:12.8
+What I love that you just said there Agatha is like you can apply this to so many different things and that's why I really want to break those
+
+0:34:12.8 --> 0:34:15.0
+Oh, it's just for these you know
+
+0:34:15.0 --> 0:34:21.9
+Anarchists and these libertarians or these finance bros, you know like these these principles can be applied to so many things and
+
+0:34:22.3 --> 0:34:27.8
+I really do think they're politically and ideologically agnostic. It's just about how you apply them and
+
+0:34:28.2 --> 0:34:35.5
+The energy example I think is absolutely perfect because like I said consumers should be like clamoring for this stuff
+
+0:34:35.5 --> 0:34:38.5
+because it only benefits you, you know?
+
+0:34:38.5 --> 0:34:39.5
+Yeah.
+
+0:34:39.5 --> 0:34:49.5
+Yeah. And I think this goes back to earlier in the conversation when you talked about how do we reconcile this as a progressive issue or a libertarian one.
+
+0:34:49.5 --> 0:34:58.5
+And I think you can talk about it in how decentralized ledgers protect privacy and the individual rights.
+
+0:34:58.5 --> 0:35:04.8
+For example, if you just take what's happening in the news right now where the government wants a backdoor to WhatsApp,
+
+0:35:04.8 --> 0:35:11.8
+they want to ban end-to-end encryption communications. That's ridiculous. And that is a violation of privacy and human rights.
+
+0:35:11.8 --> 0:35:21.3
+And we should, as a country, as a society, be able to communicate privately. And encryption and, you know,
+
+0:35:21.3 --> 0:35:28.4
+blockchains could enable that. But when it comes to public institutions where you have an organization
+
+0:35:28.4 --> 0:35:36.5
+that is registered with the government or that is using public resources, that stuff should be made,
+
+0:35:36.5 --> 0:35:42.0
+in my opinion, public in a public ledger so that we can hold these institutions accountable.
+
+0:35:43.0 --> 0:35:47.6
+So it is a public good thing to it. It is a progressive tool as well.
+
+0:35:47.6 --> 0:35:52.7
+Agatha, why don't more politicians accept cryptocurrency?
+
+0:35:52.7 --> 0:35:59.3
+One has to do with the fact that this wasn't legal until a couple of election cycles ago.
+
+0:35:59.3 --> 0:36:02.7
+So we're still, it's a new thing.
+
+0:36:02.7 --> 0:36:08.8
+Also the monopoly tool that's used to accept political donations, at least in the Democratic
+
+0:36:08.8 --> 0:36:11.1
+Party, is called Act Blue.
+
+0:36:11.1 --> 0:36:13.1
+And they only accept credit cards.
+
+0:36:13.1 --> 0:36:20.2
+they don't accept cryptocurrency and they take a 3.5% charge from every donation as a middleman.
+
+0:36:20.2 --> 0:36:24.9
+So I don't know if it's in their interest to accept crypto or why they haven't added it,
+
+0:36:24.9 --> 0:36:27.4
+but that is one roadblock.
+
+0:36:27.4 --> 0:36:33.9
+And then I guess you could also look at who the average demographic is for someone who is
+
+0:36:33.9 --> 0:36:36.8
+running for Congress or for an elected position.
+
+0:36:36.8 --> 0:36:43.4
+If you take Congress, for example, the average age of someone in office is 58, and the leadership
+
+0:36:43.4 --> 0:36:47.7
+positions are typically 72 to 85 years old.
+
+0:36:47.7 --> 0:36:54.0
+So that's not, doesn't tend to be the type of people that are looking at emergent technologies
+
+0:36:54.0 --> 0:37:00.5
+and how to use them and lead us into the future that we need to go to.
+
+0:37:00.5 --> 0:37:04.5
+That's really interesting what you just said about Act Blue basically having monopoly over
+
+0:37:04.5 --> 0:37:11.7
+Is it the same thing with like what did the Republicans have like an act blue like counterpart like act red or something where like it's all
+
+0:37:11.7 --> 0:37:15.4
+Accepted through one hub because that seems like incredibly
+
+0:37:16.6 --> 0:37:18.8
+Weird, you know like
+
+0:37:19.6 --> 0:37:23.7
+So I'm not I'm not sure what the Republican side uses
+
+0:37:23.7 --> 0:37:31.1
+I mean there are other tools to accept donations. It doesn't have to be through act blue. It's just the one that everyone uses
+
+0:37:31.1 --> 0:37:39.0
+There's another tool actually called Numero that was founded by a guy, Brian Ford, who
+
+0:37:39.0 --> 0:37:40.9
+ran for Congress last cycle.
+
+0:37:40.9 --> 0:37:44.4
+And he was calling the crypto-congressment.
+
+0:37:44.4 --> 0:37:50.2
+And he went through YC and started this donation platform called Numero.
+
+0:37:50.2 --> 0:37:54.9
+So how do you feel about being dubbed a crypto-politician by the media?
+
+0:37:54.9 --> 0:37:55.9
+Yeah.
+
+0:37:55.9 --> 0:37:57.9
+It can work in certain circles.
+
+0:37:57.9 --> 0:37:58.9
+Yeah.
+
+0:37:58.9 --> 0:38:03.1
+especially if it creates another avenue for someone to support my campaign. Of course,
+
+0:38:03.1 --> 0:38:08.4
+legally, we have a crypto page app that accepts donations in Bitcoin, Litecoin,
+
+0:38:09.2 --> 0:38:14.5
+all the coins that Coinbase accepts. So that can be helpful, especially when you have a campaign
+
+0:38:14.5 --> 0:38:20.9
+like mine that is challenging the most powerful sitting incumbent and I'm not accepting the usual
+
+0:38:20.9 --> 0:38:28.6
+corporate PAC money. Yes, yes. So great for creating another avenue for donations and people to
+
+0:38:28.6 --> 0:38:30.2
+support of grassroots campaign.
+
+0:38:30.2 --> 0:38:31.0
+Well, it's-
+
+0:38:31.0 --> 0:38:32.0
+But-
+
+0:38:32.0 --> 0:38:33.0
+Go ahead.
+
+0:38:33.0 --> 0:38:36.5
+Sorry, I didn't mean to cut it in there, but this is like, you're perfectly juxtaposed
+
+0:38:36.5 --> 0:38:38.3
+at this point with Nancy Pelosi.
+
+0:38:38.3 --> 0:38:46.0
+I mean, it's like, you really couldn't get more of a polar opposite challenge here because,
+
+0:38:46.0 --> 0:38:47.8
+you know, like you said, it's-
+
+0:38:48.0 --> 0:38:55.0
+She's an institution and she's got all of the corporate money in her super PACs in her pockets
+
+0:38:55.0 --> 0:38:59.4
+And you're out here like now. I'm not gonna do that super PAC thing and by the way, I accept Bitcoin
+
+0:38:59.4 --> 0:39:01.4
+So let's get on this y'all come on now
+
+0:39:02.7 --> 0:39:08.0
+But and you can't see and right now politics is run by dark money run by
+
+0:39:08.6 --> 0:39:14.1
+private ledgers and super PACs and shell organizations where you can't trace the money and really see where it comes from
+
+0:39:14.1 --> 0:39:16.7
+That's what's running our politics right now.
+
+0:39:16.7 --> 0:39:23.2
+And so we need people to run grassroots campaign to talk about actual technologies that can
+
+0:39:23.2 --> 0:39:29.1
+help us move to a more fair and accountable just democratic system.
+
+0:39:29.1 --> 0:39:31.1
+That's a good place to cap it off.
+
+0:39:31.1 --> 0:39:36.1
+Well, where can our listeners go to hear more about your campaign, Agatha?
+
+0:39:36.1 --> 0:39:41.3
+It'd be great if you all check us out online at my website, AgathaForCongress.com.
+
+0:39:41.3 --> 0:39:47.1
+If you'd like to donate crypto, it's the same URL agitheforcongress.com slash crypto.
+
+0:39:47.1 --> 0:39:54.3
+I will also be doing a AMA on the R cryptocurrency thread on Reddit.
+
+0:39:54.3 --> 0:39:56.8
+And according to one of the mods, this is the mods.
+
+0:39:56.8 --> 0:40:03.1
+This is going to be the first time a political figure ever does an AMA on that cryptocurrency
+
+0:40:03.1 --> 0:40:04.1
+thread on Reddit.
+
+0:40:04.1 --> 0:40:05.1
+Checking that box.
+
+0:40:05.1 --> 0:40:06.1
+Welcome.
+
+0:40:06.1 --> 0:40:07.1
+Yeah.
+
+0:40:07.1 --> 0:40:14.9
+So please participate, ask me questions, cast those up votes, it'll be October 13th at 9am
+
+0:40:14.9 --> 0:40:16.2
+Pacific time.
+
+0:40:16.2 --> 0:40:19.8
+And then if you happen to live in the Bay Area, I'm going to be going to SF Watch in
+
+0:40:19.8 --> 0:40:21.5
+week at the end of October.
+
+0:40:21.5 --> 0:40:28.5
+My Twitter is at Agatha Basilar and my Instagram is at Aggie Basilar, A-G-G-I-E.
+
+0:40:28.5 --> 0:40:29.5
+Fantastic.
+
+0:40:29.5 --> 0:40:31.2
+Thanks for coming on the show.
+
+0:40:31.2 --> 0:40:32.2
+Thank you so much.
+
+0:40:32.2 --> 0:40:43.2
+The Bitcoin Magazine podcast is a BTC Media produced podcast on the Let's Talk Bitcoin
+
+0:40:43.2 --> 0:40:44.2
+network.
+
+0:40:44.2 --> 0:40:49.2
+You can find us over on Twitter at Bitcoin Magazine and you can find other engaging shows
+
+0:40:49.2 --> 0:40:52.6
+over at Let's Talk Bitcoin.com.
+
+0:40:52.6 --> 0:40:53.9
+Thanks for tuning in guys.
+
+0:40:53.9 --> 0:40:55.4
+We will see you next time.

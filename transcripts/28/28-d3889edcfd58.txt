@@ -1,0 +1,1682 @@
+0:00:06.5 --> 0:00:12.9
+What's up everyone and welcome back to the Bitcoin magazine podcast. I'm Graham and I'm Dave
+
+0:00:13.5 --> 0:00:18.9
+Well last week was the Bitcoin 2019 conference and oh boy
+
+0:00:19.5 --> 0:00:22.7
+Was it great? It sure was oh yeah
+
+0:00:23.0 --> 0:00:29.6
+But no honesty we met a lot of great people in the community and got a lot of great content a lot of good content
+
+0:00:30.0 --> 0:00:36.2
+Speaking of content how awesome was Snowden? Yeah, that was incredible. I can't believe he
+
+0:00:36.5 --> 0:00:38.1
+flew all the way from Russia.
+
+0:00:38.1 --> 0:00:42.6
+Yeah, he was behind the curtain in Wizard of Oz.
+
+0:00:42.6 --> 0:00:43.8
+He just didn't want people to know.
+
+0:00:43.8 --> 0:00:45.7
+He was really there.
+
+0:00:45.7 --> 0:00:47.0
+I'm kidding.
+
+0:00:47.0 --> 0:00:48.2
+He's got a tracker on him.
+
+0:00:48.2 --> 0:00:51.0
+He can't leave Moscow.
+
+0:00:51.0 --> 0:00:53.2
+Really, though, I really hope we can get him back next year.
+
+0:00:53.2 --> 0:00:56.1
+That was pretty surreal having him address the community
+
+0:00:56.1 --> 0:00:57.4
+like that.
+
+0:00:57.4 --> 0:00:58.8
+Yeah.
+
+0:00:58.8 --> 0:01:01.0
+But anyway, we're just going to have to wait and see.
+
+0:01:01.0 --> 0:01:05.2
+But one thing is for sure, Dave, Bitcoin 2020
+
+0:01:05.2 --> 0:01:07.4
+is gonna be lit, bro.
+
+0:01:07.4 --> 0:01:08.8
+I'm so excited.
+
+0:01:08.8 --> 0:01:11.2
+If you're even thinking about going,
+
+0:01:11.2 --> 0:01:14.3
+if you just have a shred of interest,
+
+0:01:14.3 --> 0:01:15.8
+go get your tickets ASAP.
+
+0:01:15.8 --> 0:01:19.1
+They're like $20 and 20 cents right now.
+
+0:01:19.1 --> 0:01:21.5
+And I think that only goes through July 4th
+
+0:01:21.5 --> 0:01:24.1
+and we've already sold over 130 tickets.
+
+0:01:24.1 --> 0:01:27.6
+So seriously, it's cheaper than a movie ticket.
+
+0:01:27.6 --> 0:01:31.6
+You can find them at bitcoin2020conference.com,
+
+0:01:31.6 --> 0:01:34.4
+go get them sweet little pups right now.
+
+0:01:34.4 --> 0:01:36.8
+20 bucks a ticket is just absurd.
+
+0:01:36.8 --> 0:01:40.3
+That's like not pay the IRS for your taxes
+
+0:01:40.3 --> 0:01:42.2
+for like a decade, a steal.
+
+0:01:42.2 --> 0:01:46.2
+Dude, I mean, what is, I mean, what is,
+
+0:01:46.2 --> 0:01:47.8
+what's less than $20?
+
+0:01:49.6 --> 0:01:54.5
+Everything.
+
+0:01:54.5 --> 0:01:56.6
+Our math show is launching next week.
+
+0:01:59.0 --> 0:02:01.4
+And it will be doing basic math problems
+
+0:02:01.4 --> 0:02:05.6
+and proving to you why we are smarter than calculators.
+
+0:02:05.6 --> 0:02:07.5
+That's, well, sort of.
+
+0:02:07.5 --> 0:02:08.6
+Oh, I know it's cheap.
+
+0:02:08.6 --> 0:02:11.4
+Dude, sandwich is what, 10 bucks?
+
+0:02:11.4 --> 0:02:13.0
+Two sandwiches.
+
+0:02:13.0 --> 0:02:13.8
+20 bucks, yeah.
+
+0:02:13.8 --> 0:02:14.6
+20 bucks.
+
+0:02:14.6 --> 0:02:16.0
+Yeah, it's cheaper than two sandwiches.
+
+0:02:16.0 --> 0:02:18.2
+It's cheaper than two sandwiches.
+
+0:02:19.7 --> 0:02:22.4
+To go to the only Bitcoin conference that matters.
+
+0:02:22.4 --> 0:02:24.8
+I would say it's probably cheaper than six bagels.
+
+0:02:24.8 --> 0:02:27.7
+You know, it's, ooh, wait.
+
+0:02:27.7 --> 0:02:29.6
+How expensive is a bagel?
+
+0:02:29.6 --> 0:02:30.4
+I don't know.
+
+0:02:30.4 --> 0:02:33.0
+Okay, if a bagel's three bucks,
+
+0:02:33.0 --> 0:02:36.1
+that means they're 18, it is, yeah, it's cheaper.
+
+0:02:36.1 --> 0:02:38.2
+I don't think it, what kind of bagels are you eating?
+
+0:02:38.2 --> 0:02:39.7
+I don't know how much a bagel is.
+
+0:02:39.7 --> 0:02:40.5
+I don't know either.
+
+0:02:40.5 --> 0:02:42.0
+I just kind of threw that out.
+
+0:02:43.4 --> 0:02:46.4
+Nice bagels, I eat fine bagels, Graham.
+
+0:02:46.4 --> 0:02:47.6
+The finest bagels.
+
+0:02:47.6 --> 0:02:48.4
+Okay.
+
+0:02:49.4 --> 0:02:51.0
+All right, anyway, enough shilling.
+
+0:02:52.0 --> 0:02:54.4
+Sorry that we were gone the last week.
+
+0:02:54.4 --> 0:02:55.8
+Obviously we were at the conference
+
+0:02:55.8 --> 0:02:58.1
+so we weren't able to put an episode out.
+
+0:02:58.9 --> 0:03:00.3
+But in the coming weeks.
+
+0:03:00.3 --> 0:03:01.3
+Probably months.
+
+0:03:01.3 --> 0:03:02.8
+Yeah, probably months.
+
+0:03:02.8 --> 0:03:05.6
+We're gonna be sorting through a lot of content
+
+0:03:05.6 --> 0:03:09.1
+that we grabbed and we're gonna be trying to get that out
+
+0:03:09.1 --> 0:03:10.1
+in a timely fashion.
+
+0:03:10.1 --> 0:03:12.4
+So look out for that.
+
+0:03:12.4 --> 0:03:13.7
+Yeah, it's some really good stuff.
+
+0:03:13.7 --> 0:03:15.0
+We'll be covering the conference
+
+0:03:15.0 --> 0:03:17.8
+and then get a lot of different interviews
+
+0:03:17.8 --> 0:03:19.6
+in the pipeline.
+
+0:03:19.6 --> 0:03:21.1
+So keep your ear to the ground.
+
+0:03:21.1 --> 0:03:22.9
+Yeah, woo!
+
+0:03:22.9 --> 0:03:25.2
+But before we left for the conference,
+
+0:03:25.2 --> 0:03:27.3
+I think it was like the day before,
+
+0:03:27.3 --> 0:03:29.9
+we were actually able to land a quick little interview
+
+0:03:29.9 --> 0:03:33.3
+with the one and only John McPhee,
+
+0:03:33.3 --> 0:03:35.9
+currently in exile in Cuba.
+
+0:03:35.9 --> 0:03:37.8
+Ah, exile.
+
+0:03:37.8 --> 0:03:41.7
+So for today's show, we'll be skipping the news and airing our conversation with John
+
+0:03:41.7 --> 0:03:43.2
+McAfee himself.
+
+0:03:43.2 --> 0:03:44.2
+Enjoy.
+
+0:03:44.2 --> 0:03:49.3
+Oh, hey, and real quick, this episode does contain explicit language, and none of it should be
+
+0:03:49.3 --> 0:03:53.0
+construed as investment, legal, or life advice.
+
+0:03:53.0 --> 0:03:57.5
+So put those kids away, lock them in their chambers, and enjoy.
+
+0:03:57.5 --> 0:04:05.2
+Seriously.
+
+0:04:05.2 --> 0:04:08.1
+We just wanted to get you on the show and talk to you.
+
+0:04:08.1 --> 0:04:13.6
+And honestly, we've just wanted to meet you because we both follow you on Twitter and
+
+0:04:13.6 --> 0:04:18.5
+you know, you have a lot going on all the time.
+
+0:04:18.5 --> 0:04:21.4
+I also know you used to live in Tennessee.
+
+0:04:21.4 --> 0:04:22.4
+I did.
+
+0:04:22.4 --> 0:04:27.2
+I lived in Lexington for quite a few years.
+
+0:04:27.2 --> 0:04:30.4
+Any chance you'll be coming back anytime soon?
+
+0:04:30.4 --> 0:04:33.7
+Well, that depends on the US Justice Department.
+
+0:04:33.7 --> 0:04:37.8
+I mean, if they want to drop their ridiculous charges, then yes.
+
+0:04:37.8 --> 0:04:40.4
+If not, we'd merely be walking back into a prison.
+
+0:04:40.8 --> 0:04:44.8
+Which at my age it doesn't seem like a fun thing to do.
+
+0:04:44.8 --> 0:04:45.8
+No, not at all.
+
+0:04:45.8 --> 0:04:49.8
+I mean that kind of leads into like our first thing we wanted to ask you.
+
+0:04:49.8 --> 0:04:55.8
+You know, like they've said we follow you on Twitter and we've seen that some of your constituents have been poisoned, allegedly poisoned.
+
+0:04:55.8 --> 0:04:59.8
+You're in Cuba. Can you just kind of tell us what's going on?
+
+0:04:59.8 --> 0:05:03.8
+Well, yes, it's starting in January.
+
+0:05:03.8 --> 0:05:11.5
+the IRS through the Justice Department convened a grand jury to charge myself, my wife, and
+
+0:05:11.5 --> 0:05:18.2
+four of our campaign workers with tax evasion. Admittedly, I have not paid taxes for eight
+
+0:05:18.2 --> 0:05:24.0
+years and have no intention of ever doing so again. Anybody with any sense will know
+
+0:05:24.0 --> 0:05:30.4
+that income taxes are illegal and unconstitutional. It clearly states in the Constitution and for
+
+0:05:30.4 --> 0:05:39.1
+good reason. Congress shall pass no laws to limit or restrict a person's ability to earn
+
+0:05:39.1 --> 0:05:47.1
+a living. Now, if the government is taking 25 to 30% of my money from my work and my
+
+0:05:47.1 --> 0:05:54.0
+labor, I'd say that kind of restricts my ability to earn a living. It's clearly unconstitutional,
+
+0:05:54.0 --> 0:05:59.2
+and not every country has income taxes. I was in the Bahamas for the specific reason
+
+0:05:59.2 --> 0:06:05.4
+they did not have income taxes nor have they ever. They're getting long just fine. The US had none
+
+0:06:05.4 --> 0:06:11.8
+before 1913 and the US got long just fine. We don't need them. That money goes into the pockets
+
+0:06:11.8 --> 0:06:17.5
+of politicians. Screw them. So in any case, I went to the Bahamas because it did not have
+
+0:06:17.5 --> 0:06:23.8
+an income tax and therefore I could not be extradited for that crime. I mean, if you have no income
+
+0:06:23.8 --> 0:06:29.5
+tax in the country, then it is not a crime not to pay them in another country that's international
+
+0:06:29.5 --> 0:06:34.6
+law. You cannot be extradited for something which is not a crime in the country in which
+
+0:06:34.6 --> 0:06:42.5
+you're living. So a month ago, the US with the help of the CIA compiled a list of crimes,
+
+0:06:42.5 --> 0:06:49.6
+including murder, money laundering and racketeering. I don't even know what racketeering means. I
+
+0:06:49.6 --> 0:06:54.6
+I haven't looked it up yet, but I do know that they could extradite me from anywhere with that.
+
+0:06:54.6 --> 0:07:01.6
+Now, their goal was to have me extradited on those charges, then drop those charges, and
+
+0:07:01.6 --> 0:07:05.1
+then go ahead and prosecute me on the income tax.
+
+0:07:05.1 --> 0:07:07.8
+So in any case, that did not interest me.
+
+0:07:07.8 --> 0:07:13.4
+And since I am John McAfee, and there is nothing in this world involving me that I do
+
+0:07:13.4 --> 0:07:17.8
+not know about, why I am really John fucking McAfee.
+
+0:07:17.8 --> 0:07:23.1
+Believe it or not, one of the great cybersecurity specialists of our time.
+
+0:07:23.1 --> 0:07:25.6
+So you can't hide something from me.
+
+0:07:25.6 --> 0:07:31.7
+Plus, I have half of anonymous and thousands of other people who actually are loyal to me
+
+0:07:31.7 --> 0:07:37.7
+and are watching every single transmission everywhere on the Internet, looking for my name.
+
+0:07:37.7 --> 0:07:42.2
+And if something involving my name looks suspicious or threatening, I know about it.
+
+0:07:42.2 --> 0:07:45.2
+So I knew that they were coming for me 24 hours in advance.
+
+0:07:45.2 --> 0:07:52.5
+And we, in fact, skipped out just a few hours before the Bahamian Army and the CIA arrived
+
+0:07:52.5 --> 0:07:54.6
+in Isumut to collect me.
+
+0:07:54.6 --> 0:07:56.6
+I'm now in Cuba.
+
+0:07:56.6 --> 0:07:58.8
+The Cubans love me.
+
+0:07:58.8 --> 0:08:00.4
+Let me tell you what else is happening.
+
+0:08:00.4 --> 0:08:05.6
+The CIA has a long arm and no conscience whatsoever.
+
+0:08:05.6 --> 0:08:12.1
+In the past 10 days, when the past 12 days now, one of my body doubles, who was to give
+
+0:08:12.1 --> 0:08:20.7
+my keynote speech on the blockchain cruise in Europe disappeared on the way to the airport
+
+0:08:20.7 --> 0:08:28.4
+to catch the plane to give my keynote speech. He woke up three days ago in the hospital,
+
+0:08:28.4 --> 0:08:35.4
+remembering nothing, having been in a coma the entire time. My head of security, Bruce
+
+0:08:35.4 --> 0:08:42.0
+Sir Eidelberg at the same time was hospitalized with a mysterious melody.
+
+0:08:42.0 --> 0:08:49.7
+At the same time, all six of my international campaign managers got sick and are in the
+
+0:08:49.7 --> 0:08:50.9
+hospital.
+
+0:08:50.9 --> 0:08:52.6
+One of them critical.
+
+0:08:52.6 --> 0:08:56.5
+From various sense under ailments, please God, see the truth here.
+
+0:08:56.5 --> 0:08:59.2
+I only have six campaign managers.
+
+0:08:59.2 --> 0:09:04.5
+All of them got sick and were in the hospital in different countries, in different countries
+
+0:09:04.5 --> 0:09:06.8
+within twenty four hours of each other
+
+0:09:06.8 --> 0:09:11.3
+my body double disappears on the way to the airport and wakes up two weeks later
+
+0:09:11.3 --> 0:09:13.9
+remembering nothing in a coma
+
+0:09:13.9 --> 0:09:18.6
+my head of security at the same time is hospitalized but fairs far better
+
+0:09:18.6 --> 0:09:22.4
+and listen there's something is happening in america
+
+0:09:22.4 --> 0:09:23.4
+wake up
+
+0:09:23.4 --> 0:09:25.2
+please god
+
+0:09:25.2 --> 0:09:27.6
+well john okay john
+
+0:09:27.4 --> 0:09:32.0
+Obviously you're touching on this. We know that you're playing on running for the 2020
+
+0:09:33.7 --> 0:09:39.0
+Election and I was just curious I know you've admitted that you know you're not gonna win. Why do it?
+
+0:09:41.2 --> 0:09:42.7
+Because
+
+0:09:42.7 --> 0:09:48.2
+Running gives me access to the national stage. I ran in 2016
+
+0:09:48.2 --> 0:09:51.4
+I lost to Governor Johnson for the libertarian nomination
+
+0:09:51.5 --> 0:09:55.5
+But I had a good year of telling the US what I wanted to say
+
+0:09:55.5 --> 0:10:02.0
+Same thing now, only what I have to say is far more urgent. Wake up America. Your government
+
+0:10:02.0 --> 0:10:11.6
+is lying to you. It is deceptive and controlling. Just today, I was told and I verified that freedom
+
+0:10:11.6 --> 0:10:21.3
+launched, which is the largest freedom organization in the world, has now ranked America 52nd in
+
+0:10:21.3 --> 0:10:29.8
+freedom right next to beliefs. One of the most cruel regimes on the planet. You think you have
+
+0:10:29.8 --> 0:10:34.8
+personal freedom? Please God, I'm here in Cuba. You try and come and join me? The government says,
+
+0:10:34.8 --> 0:10:41.4
+no, you may not go there. It is telling you where you can and cannot go. It tells you what you can
+
+0:10:41.4 --> 0:10:46.9
+put into your own fucking body. You may not put this in your body. It's not the government's body,
+
+0:10:46.9 --> 0:10:54.8
+It is yours. It is yours. We work as slaves up to 30 or 40% of the year for the government
+
+0:10:54.8 --> 0:11:02.4
+by working and paying them our taxes, which is our salary. We are not free. We are slaves,
+
+0:11:02.4 --> 0:11:08.0
+people. Even the corporate environment, which is merely one of the arms of the government,
+
+0:11:08.0 --> 0:11:12.5
+what is your life like? You wake up at 6 a.m. You have breakfast, you kiss your wife,
+
+0:11:12.5 --> 0:11:17.9
+by and say bye to the kids. You can move for up to an hour to work. You stay in a
+
+0:11:17.9 --> 0:11:22.6
+windowless, airless office for nine fucking hours. You come back, you commute
+
+0:11:22.6 --> 0:11:27.2
+home just in time to gobble down a dinner and kiss everybody good night. And
+
+0:11:27.2 --> 0:11:35.0
+you do this what? For 40 fucking years wake up America, you are slaves. You are
+
+0:11:35.0 --> 0:11:41.4
+slaves. I am a slave as an American. So yes, I'm doing this so that I can say
+
+0:11:41.4 --> 0:11:46.7
+what I just told you my friend. Thank you, Dave. Hey, John, going back to that ranking,
+
+0:11:46.7 --> 0:11:51.5
+the freedom ranking. Do you know how they calculate that? Well, it's based on a number
+
+0:11:51.5 --> 0:11:57.4
+of things, personal freedom in terms of movement, personal freedoms in terms of what you may
+
+0:11:57.4 --> 0:12:04.0
+or may not do with your body, personal freedoms and how easy or difficult is it to start
+
+0:12:04.0 --> 0:12:08.8
+a business or earn a living. It's a whole bunch of rankings where at the bottom of everything
+
+0:12:08.8 --> 0:12:12.3
+for fuck's sake, you can't start a business in America anymore.
+
+0:12:12.3 --> 0:12:13.6
+Try it.
+
+0:12:13.6 --> 0:12:16.7
+Look at the paperwork you have to fucking fill out.
+
+0:12:16.7 --> 0:12:17.7
+Look at OSHA.
+
+0:12:17.7 --> 0:12:21.5
+You've got to make sure that there's not a single screw anywhere that someone might trip
+
+0:12:21.5 --> 0:12:23.6
+over if they're working for you.
+
+0:12:23.6 --> 0:12:28.0
+Good God, you can't start one and make any money.
+
+0:12:28.0 --> 0:12:30.1
+You can't go anywhere.
+
+0:12:30.1 --> 0:12:32.1
+Try coming here and see what happens.
+
+0:12:32.1 --> 0:12:33.1
+Say, hi, I'm going to go to Cuba.
+
+0:12:33.1 --> 0:12:34.4
+I have the right to move.
+
+0:12:34.4 --> 0:12:38.2
+As I please, as a free human being, you'll find out you're not free.
+
+0:12:38.2 --> 0:12:39.2
+I promise you.
+
+0:12:39.2 --> 0:12:42.2
+Going back to what you're describing
+
+0:12:42.2 --> 0:12:45.9
+as just most Americans' lives,
+
+0:12:45.9 --> 0:12:48.2
+if they weren't going to go to work every day,
+
+0:12:48.2 --> 0:12:50.0
+how would they make a living?
+
+0:12:50.0 --> 0:12:53.4
+Well, I think you would be doing like they do it here in Cuba
+
+0:12:53.4 --> 0:12:56.7
+or anywhere else in a sane society,
+
+0:12:56.7 --> 0:13:00.7
+where your work is in your house or next to your house,
+
+0:13:00.7 --> 0:13:05.0
+where your day is not managed by somebody else,
+
+0:13:05.0 --> 0:13:07.3
+where you have the freedom to go home
+
+0:13:07.3 --> 0:13:10.8
+whenever you want and to come back whenever you want.
+
+0:13:10.8 --> 0:13:14.2
+We have the freedom to choose your environment
+
+0:13:14.2 --> 0:13:16.0
+or for good God Almighty.
+
+0:13:16.0 --> 0:13:17.4
+Why don't you folks travel?
+
+0:13:17.4 --> 0:13:20.0
+I'm not talking about you Dave, I'm talking about America.
+
+0:13:20.0 --> 0:13:24.2
+See the world, see how the rest of the world lives.
+
+0:13:24.2 --> 0:13:26.5
+They live in pretty much harmony and peace
+
+0:13:26.5 --> 0:13:28.6
+and everybody is smiling.
+
+0:13:28.6 --> 0:13:31.8
+America says, oh, Cuba is a horrible place.
+
+0:13:31.8 --> 0:13:34.2
+No, I haven't seen a non-smiling face here.
+
+0:13:34.2 --> 0:13:37.2
+I've never seen happier fucking people.
+
+0:13:37.2 --> 0:13:42.6
+The Wall Street Journal this morning had a huge article about the starvation happening
+
+0:13:42.6 --> 0:13:50.2
+now in Cuba and the Cuban government advising people to catch and eat rats.
+
+0:13:50.2 --> 0:13:55.1
+So I showed that article, the headlines to everybody I could hear.
+
+0:13:55.1 --> 0:13:59.4
+Left or right and left, it's false, it is not true.
+
+0:13:59.4 --> 0:14:01.5
+Why are they saying it?
+
+0:14:01.5 --> 0:14:06.6
+They're saying it because they don't want people traveling here and dropping their dollars.
+
+0:14:06.6 --> 0:14:13.6
+trying to continue to strangle Cuba like they have for 63 fucking years. Wake up America,
+
+0:14:13.6 --> 0:14:19.9
+you're being fed lies, deceptions, falters and propaganda. See the truth of this.
+
+0:14:20.4 --> 0:14:25.9
+I read your Wikipedia page and I saw you went to Rowanette College and did you grow up in Virginia?
+
+0:14:27.4 --> 0:14:33.7
+More or less. Actually, I was until I was 11 or 10. I lived in Tennessee in Bristol
+
+0:14:34.5 --> 0:14:36.5
+Then I moved to a Salem, Virginia
+
+0:14:37.4 --> 0:14:42.3
+Which is where Rowanette College is I stayed there till I was 21 then I moved to
+
+0:14:43.1 --> 0:14:46.5
+Louisiana to do my graduate study at Louisiana State
+
+0:14:46.5 --> 0:14:52.6
+And then I've moved around about every year for the rest of my life still doing it apparently
+
+0:14:53.0 --> 0:14:58.9
+Why did you get in interested in computers my view is in my 19 in 1969?
+
+0:14:59.9 --> 0:15:07.6
+Well as in graduate because I went from Louisiana State to Virginia Polytechnic Institute doing my natural rhythm of staying in a place for one
+
+0:15:07.6 --> 0:15:11.7
+Year and moving on I was living in Salem back in Salem again
+
+0:15:11.7 --> 0:15:18.7
+going to the Graduate School in Blacksburg, Virginia Polytechnic, that decided to take
+
+0:15:18.7 --> 0:15:20.1
+it somewhere off.
+
+0:15:20.1 --> 0:15:21.8
+There were two jobs available.
+
+0:15:21.8 --> 0:15:26.1
+One was an insurance actuary for, I think it was prudential.
+
+0:15:26.1 --> 0:15:29.4
+The other was for General Electric as a Programmer, trainee.
+
+0:15:29.4 --> 0:15:34.5
+No, I lied and said I was going to be there permanently, even though I thought I'm definitely
+
+0:15:34.5 --> 0:15:35.7
+going back to school.
+
+0:15:35.7 --> 0:15:41.7
+I chose the General Electric job because it paid $10 a month more, which in 19th century
+
+0:15:41.7 --> 0:15:55.7
+1968, 69, was a shitload of money. That's how I got into programming. And I got into programming the most complex and the most subtle form of computing, process control.
+
+0:15:55.7 --> 0:16:01.7
+And I worked on the automation of a steel mill in Australia called Port
+
+0:16:01.7 --> 0:16:07.9
+Kemble Steel Mill in New South Wales and I learned more there in six months
+
+0:16:07.9 --> 0:16:11.8
+than I did in the rest of my career in computing.
+
+0:16:11.8 --> 0:16:18.2
+Well, so this like natural rhythm where you move, you move just about every year.
+
+0:16:18.2 --> 0:16:23.0
+Is that something you've just sort of noticed or are you intentionally doing that?
+
+0:16:23.0 --> 0:16:31.7
+Who knows? Do you know what intention is in your life? I have no call it intention is in mind. I know no difference between the
+
+0:16:31.7 --> 0:16:46.0
+Urgings of nature, meaning the world around me and the urgings of my own desire. They mailed it into one thing. If you can figure that shit out, you will make a billion dollars. All I know is I move every year or two.
+
+0:16:46.0 --> 0:16:48.0
+Yeah, yeah, okay
+
+0:16:49.9 --> 0:16:55.0
+Yeah, so let's get back to the talking about the status quo in the country
+
+0:16:55.3 --> 0:17:00.6
+Does Bitcoin play to that world view at all? Do you see you see where it fits?
+
+0:17:01.5 --> 0:17:03.0
+Of course it does
+
+0:17:03.0 --> 0:17:09.1
+Listen, we are at the mercy of the governments that we create those of us who are managed to create
+
+0:17:09.2 --> 0:17:15.8
+governments and whether we create our own or whether they are dictated upon us by
+
+0:17:16.0 --> 0:17:19.9
+external forces or you call them dictatorships if you wish makes no fucking
+
+0:17:19.9 --> 0:17:24.4
+difference is all the same because who we elect always turns out to be a
+
+0:17:24.4 --> 0:17:29.3
+dictator always now maybe they'll need a dictator for four years or eight
+
+0:17:29.3 --> 0:17:35.6
+years but still a dictator so we have elected a government which is by any
+
+0:17:35.6 --> 0:17:42.9
+stretch of the imagination corrupt why would anybody in the right fucking mind
+
+0:17:42.9 --> 0:17:47.9
+pay $100 million to become president.
+
+0:17:47.9 --> 0:17:50.4
+When you get less than a million dollars in salary
+
+0:17:50.4 --> 0:17:54.6
+and you have the responsibility for serving 400 million people.
+
+0:17:54.6 --> 0:17:55.6
+Work it out.
+
+0:17:55.6 --> 0:17:56.4
+Power.
+
+0:17:56.4 --> 0:17:58.1
+Usually it's, pardon?
+
+0:17:58.1 --> 0:17:59.5
+Power, right?
+
+0:17:59.5 --> 0:18:00.4
+Power.
+
+0:18:00.4 --> 0:18:02.5
+Power, they do it to get the power.
+
+0:18:02.5 --> 0:18:03.5
+Blast yourself this.
+
+0:18:03.5 --> 0:18:05.2
+Oh, okay, they do it for the power.
+
+0:18:05.2 --> 0:18:07.2
+What's the power for?
+
+0:18:07.2 --> 0:18:09.9
+Power and money are the same thing.
+
+0:18:09.9 --> 0:18:13.4
+Look at Congress, there's not a single Congress person
+
+0:18:13.4 --> 0:18:16.9
+who's worth less than $1 million.
+
+0:18:16.9 --> 0:18:19.7
+If they all went into Congress's coffers,
+
+0:18:19.7 --> 0:18:21.8
+use your fucking heads, people.
+
+0:18:21.8 --> 0:18:24.4
+Okay, power is turned.
+
+0:18:24.4 --> 0:18:26.2
+So yes, so money is power.
+
+0:18:26.2 --> 0:18:29.7
+Power is money, they are interchangeable.
+
+0:18:29.7 --> 0:18:32.4
+So what happens is people,
+
+0:18:32.4 --> 0:18:34.8
+Congressmen, Senators, Presidents,
+
+0:18:34.8 --> 0:18:37.7
+government officials turn power into money,
+
+0:18:37.7 --> 0:18:41.3
+which they can then use to further their own goals,
+
+0:18:41.3 --> 0:18:44.4
+aims, and needs by all the hookers you want,
+
+0:18:44.4 --> 0:18:46.3
+all the coke you want, all the airplanes,
+
+0:18:46.3 --> 0:18:50.5
+all the houses, all the servants, all the everything.
+
+0:18:50.5 --> 0:18:52.1
+Please see this people.
+
+0:18:52.1 --> 0:18:57.1
+No one in their right mind would pay a dollar to be present
+
+0:18:57.4 --> 0:18:59.0
+if you wanted to do the job,
+
+0:18:59.0 --> 0:19:02.6
+which is serve 400 million people.
+
+0:19:03.0 --> 0:19:05.6
+Do you think George formed for the bus party?
+
+0:19:05.6 --> 0:19:07.8
+Do you think George Washington wanted to be president?
+
+0:19:07.8 --> 0:19:08.8
+Fuck no.
+
+0:19:08.8 --> 0:19:09.8
+That's true.
+
+0:19:09.8 --> 0:19:12.0
+He was the general of the Continental Army.
+
+0:19:12.0 --> 0:19:17.5
+It was a, you know, a demote to become the president.
+
+0:19:17.5 --> 0:19:18.8
+And yet he, why?
+
+0:19:18.8 --> 0:19:25.0
+He did it because everyone knew he was the best man for the job and he didn't want it.
+
+0:19:25.0 --> 0:19:28.6
+We need to elect people who don't fucking want to be president.
+
+0:19:28.6 --> 0:19:33.0
+Not that it's been millions to be president because if the man is spending that much
+
+0:19:33.0 --> 0:19:38.1
+much money or the woman. Good God, don't give them a single fucking vote. They're the wrong
+
+0:19:38.1 --> 0:19:39.3
+person for the job.
+
+0:19:39.3 --> 0:19:46.0
+John, is there anywhere in the world right now where we could sort of experiment with
+
+0:19:46.0 --> 0:19:49.3
+the self sovereign society that sort of plays into Bitcoin's philosophy?
+
+0:19:49.3 --> 0:19:57.2
+Well, I mean, I'm one of those people who has tried that. Well, yeah, I mean, for example,
+
+0:19:57.2 --> 0:20:01.5
+there are small islands in the Caribbean, which are virtually uninhabited if you wanted
+
+0:20:01.5 --> 0:20:06.5
+to spend the money, it will take billions of dollars to build an infrastructure sufficient
+
+0:20:06.5 --> 0:20:12.3
+to at least power a home. You know, you could try that. You might try taking over government
+
+0:20:12.3 --> 0:20:17.8
+what I would suggest is SABA, S-A-B-E-A, tiny little volcanic island, beautiful place, by
+
+0:20:17.8 --> 0:20:24.3
+the way, filled with people from the Netherlands who've been there for many generations and
+
+0:20:24.3 --> 0:20:29.5
+there are only two families, the Johnsons and the Joneses. Okay, they have so much
+
+0:20:29.5 --> 0:20:34.2
+into bread that the average IQ is less than 12.
+
+0:20:34.2 --> 0:20:38.2
+Now, taking over that would should be a piece of fucking cake.
+
+0:20:38.2 --> 0:20:40.2
+Problem is what you do with the population.
+
+0:20:40.2 --> 0:20:41.7
+Will America take them?
+
+0:20:41.7 --> 0:20:43.3
+Unlikely.
+
+0:20:43.3 --> 0:20:44.9
+No, of course, you could try that.
+
+0:20:44.9 --> 0:20:49.0
+I just don't know how to practically pull it off.
+
+0:20:49.0 --> 0:20:49.9
+Now you could.
+
+0:20:49.9 --> 0:20:53.8
+OK, for example, since I am John McAfee,
+
+0:20:53.8 --> 0:20:58.0
+every weirdo on the planet comes out of the woodwork
+
+0:20:58.0 --> 0:21:00.4
+and wants to talk to me.
+
+0:21:00.4 --> 0:21:03.1
+If I have the time, I talk to them all.
+
+0:21:03.1 --> 0:21:07.5
+There is, this is the craziest of all.
+
+0:21:07.5 --> 0:21:13.3
+Off the coast of England is an abandoned oil platform.
+
+0:21:13.3 --> 0:21:17.9
+Taken over by a man who just took a boat out there,
+
+0:21:17.9 --> 0:21:22.8
+put his own flag up, called it Freedom Land.
+
+0:21:22.8 --> 0:21:25.0
+But it's more like a dictatorship than anything else.
+
+0:21:25.0 --> 0:21:26.3
+I keep getting invited.
+
+0:21:26.3 --> 0:21:32.1
+I think we'll have to bring my entire security to wack you people in order just to live peacefully there.
+
+0:21:32.1 --> 0:21:39.6
+So, however, maybe you could convince him since it is offshore and international waters.
+
+0:21:39.6 --> 0:21:48.4
+And by law, it is a derelict vessel, even though it is connected to the ground, that belongs to that man.
+
+0:21:48.4 --> 0:21:55.3
+So, I don't know, I would suggest let's be mini-government and overthrow him, because he's not a decent fellow.
+
+0:21:55.3 --> 0:22:02.8
+And then try an experiment on the oil platform. I think you will not support more than 20 families and then in very cramped quarters
+
+0:22:03.2 --> 0:22:06.6
+Yeah, it doesn't sound that great. Have you tried the commune thing?
+
+0:22:07.4 --> 0:22:10.5
+Of course, of course. Let me tell you something
+
+0:22:10.8 --> 0:22:19.3
+You may not have heard of the original commune in America called the society of brothers in upstate New York in the Catskills
+
+0:22:19.5 --> 0:22:24.1
+Now I went there as a young man and lived for months among them
+
+0:22:24.1 --> 0:22:32.4
+Now, this is, if communism can possibly work, it will work there.
+
+0:22:32.4 --> 0:22:40.0
+What's unique about it is that it is a religious commune, whereas communism, going under Marx's
+
+0:22:40.0 --> 0:22:46.4
+philosophy that religion is the opiate of the masses, denies religion.
+
+0:22:46.4 --> 0:22:50.4
+This place, the Society of Brothers, claimed a religion.
+
+0:22:50.4 --> 0:22:53.7
+didn't start off religiously, but they claimed it.
+
+0:22:53.7 --> 0:22:56.9
+And the belief that Jesus Christ is the Lord and Savior
+
+0:22:56.9 --> 0:22:58.6
+somehow keeps everybody together.
+
+0:22:58.6 --> 0:23:02.0
+However, I'll tell you what, decent society.
+
+0:23:02.0 --> 0:23:04.7
+At least when I was there, if you smoked,
+
+0:23:04.7 --> 0:23:05.7
+they gave you cigarettes.
+
+0:23:07.1 --> 0:23:10.0
+And no alcohol, by the way, that is sort of a dollar.
+
+0:23:10.0 --> 0:23:12.3
+And I didn't ask about weed or heroin
+
+0:23:12.3 --> 0:23:14.8
+or anything else, which I might want to indulge in.
+
+0:23:14.8 --> 0:23:16.7
+Nevertheless, you got free cigarettes.
+
+0:23:16.7 --> 0:23:17.9
+You had to work.
+
+0:23:17.9 --> 0:23:20.8
+But you worked according to your fucking capacity.
+
+0:23:20.8 --> 0:23:22.9
+I started working in the toy shop.
+
+0:23:22.9 --> 0:23:27.1
+The toy shop was a shop building toys,
+
+0:23:27.1 --> 0:23:30.5
+spectacular fucking toys made out of wood.
+
+0:23:30.5 --> 0:23:34.1
+Toy trains, toy cars with wheels and so on.
+
+0:23:34.1 --> 0:23:38.6
+And a master craftsman would shape them
+
+0:23:38.6 --> 0:23:40.9
+and then I would put wheels on the fuckers.
+
+0:23:40.9 --> 0:23:42.2
+What in bad work?
+
+0:23:42.2 --> 0:23:44.8
+I wasn't required to put so much out
+
+0:23:44.8 --> 0:23:47.8
+or have, you know, whatever, it was nice.
+
+0:23:47.8 --> 0:23:49.8
+It was a great place.
+
+0:23:49.8 --> 0:23:54.8
+And at night they would have games with flashlights looking for kids and hide and say,
+
+0:23:54.8 --> 0:23:57.8
+Jesus God, a great society.
+
+0:23:57.8 --> 0:23:59.8
+However, however...
+
+0:24:00.8 --> 0:24:05.5
+We are not all made for such certainly not me
+
+0:24:06.2 --> 0:24:12.7
+I have to make my own world and remake it every year in order to be comfortable within it and
+
+0:24:13.4 --> 0:24:20.0
+For the past few years. I have been a drug-addled alcoholic whose madness is still douche at
+
+0:24:20.9 --> 0:24:26.4
+Alright, and so that would not have worked there and for years I took no drugs at all
+
+0:24:26.4 --> 0:24:33.2
+that might have worked there, but I had to do creativity. My language cannot be a
+
+0:24:33.2 --> 0:24:38.2
+censor. That's a problem. The reason that they don't ask me on Fox to CNN much
+
+0:24:38.2 --> 0:24:46.6
+anymore is because I just can't avoid saying fuck. So, so another sort. It didn't
+
+0:24:46.6 --> 0:24:51.9
+work for me, but honestly God, if you want communism in its purest fucking form in a
+
+0:24:51.9 --> 0:24:58.7
+system with a goddamn heart go to the society of brothers in upstate New York. I'm sorry.
+
+0:24:58.7 --> 0:25:03.4
+I no longer remember what the name of the town is, but I promise you even though I have not
+
+0:25:03.4 --> 0:25:09.1
+had contact for 40 years, I promise you they are still there because there is nothing that's
+
+0:25:09.1 --> 0:25:14.8
+going to put those people's spirits down. John, I have a question if you can just tell me to
+
+0:25:14.8 --> 0:25:17.8
+to fuck off if you don't want to answer it.
+
+0:25:17.8 --> 0:25:19.6
+But so,
+
+0:25:21.0 --> 0:25:22.2
+I got you in the drugs.
+
+0:25:22.2 --> 0:25:25.6
+Sounds like, sounds like something you not doing.
+
+0:25:25.6 --> 0:25:27.2
+Now you're doing it a lot more.
+
+0:25:28.6 --> 0:25:30.4
+Oh fuck off.
+
+0:25:30.4 --> 0:25:31.2
+No.
+
+0:25:31.2 --> 0:25:32.5
+I'm sorry.
+
+0:25:32.5 --> 0:25:33.4
+Hang on.
+
+0:25:33.4 --> 0:25:34.5
+I don't mind answering that question.
+
+0:25:34.5 --> 0:25:35.6
+Does it matter?
+
+0:25:35.6 --> 0:25:37.6
+Who's business is it except for mine?
+
+0:25:37.6 --> 0:25:39.2
+If I choose to make it public,
+
+0:25:39.2 --> 0:25:42.0
+which I frequently do, that's again my business.
+
+0:25:42.0 --> 0:25:44.3
+What I do is my body dates.
+
+0:25:44.3 --> 0:25:50.2
+It's just like what you do with yours is nobody else's fucking business.
+
+0:25:50.2 --> 0:25:53.9
+If I want to cut off my hand, I will fucking do so for whatever reasons.
+
+0:25:53.9 --> 0:25:55.4
+It's my goddamn reasons.
+
+0:25:55.4 --> 0:25:56.4
+Not yours.
+
+0:25:56.4 --> 0:26:03.2
+If I want to jock heroin into one of my veins and spend a few months exploring smack, I will
+
+0:26:03.2 --> 0:26:05.2
+fucking do so.
+
+0:26:05.2 --> 0:26:06.2
+It is my body.
+
+0:26:06.2 --> 0:26:08.5
+It's just like it is my mind.
+
+0:26:08.5 --> 0:26:09.5
+I'm just curious.
+
+0:26:09.5 --> 0:26:12.4
+How is it answered the question?
+
+0:26:12.4 --> 0:26:18.0
+Hey, John, let's shift gears a little bit here.
+
+0:26:18.0 --> 0:26:21.0
+Can you tell us about your new trading platform that launched recently?
+
+0:26:21.0 --> 0:26:23.5
+I can tell you about that.
+
+0:26:23.5 --> 0:26:30.4
+Okay, so for me, cryptocurrency offers the opportunity to free ourselves from governance,
+
+0:26:30.4 --> 0:26:33.8
+but it only works if we're all using it.
+
+0:26:33.8 --> 0:26:39.3
+If half hours still have to use the current season, we can't free ourselves from the currency
+
+0:26:39.3 --> 0:26:40.5
+which controls us.
+
+0:26:40.5 --> 0:26:45.3
+I want you to understand the absolute power of currency.
+
+0:26:45.3 --> 0:26:47.0
+If you're an American, you use US dollars,
+
+0:26:47.0 --> 0:26:49.6
+which are controlled by the number of dollars
+
+0:26:49.6 --> 0:26:51.6
+that are out there, the inflation, the deflation,
+
+0:26:51.6 --> 0:26:55.2
+everything controlled by a centralized government.
+
+0:26:55.2 --> 0:26:58.5
+Then without that dollar, I can't pay
+
+0:26:58.5 --> 0:27:00.1
+for my children's education.
+
+0:27:00.1 --> 0:27:04.0
+Can't pay my rent, can't buy a car, can't buy a house,
+
+0:27:04.0 --> 0:27:07.6
+can put clothes on my back, can't travel to and from
+
+0:27:07.6 --> 0:27:10.2
+or can't do shit without it.
+
+0:27:10.2 --> 0:27:13.3
+It is the ultimate foundation of power.
+
+0:27:13.3 --> 0:27:14.6
+Please see this.
+
+0:27:14.6 --> 0:27:19.6
+If that is replaced by something in which we control,
+
+0:27:19.7 --> 0:27:24.7
+each person, meaning there is no centralized authority for it.
+
+0:27:24.8 --> 0:27:28.9
+And once I accept it, I have full responsibility
+
+0:27:28.9 --> 0:27:32.4
+for my piece of it, then what happens?
+
+0:27:32.4 --> 0:27:35.9
+We don't need banks, we don't need financial institutions,
+
+0:27:35.9 --> 0:27:40.1
+and we sure as fuck, don't need governmental
+
+0:27:40.1 --> 0:27:49.8
+control over currency. So to me, this is the key to personal freedom. The problem is so
+
+0:27:49.8 --> 0:27:58.8
+far. It has been so technical, so frightening and so new that scam artists, con artists,
+
+0:27:58.8 --> 0:28:06.1
+deceivers are taking advantage of everyone. So people are afraid. So I developed a platform
+
+0:28:06.1 --> 0:28:13.7
+which interfaces with every exchange, every exchange, one platform, one interface, and
+
+0:28:13.7 --> 0:28:19.7
+a secondary platform which is part of it, which is a practice trading platform.
+
+0:28:19.7 --> 0:28:27.5
+Put $100 in, trade your bitcoins, move it to Panero, whatever to spend days, weeks, months,
+
+0:28:27.5 --> 0:28:32.7
+it doesn't matter in under real market conditions.
+
+0:28:32.7 --> 0:28:37.4
+Bitcoin goes up. If you bought Bitcoin, your part goes up. If it goes down and you purchased
+
+0:28:37.4 --> 0:28:42.5
+it, your money goes down. But you don't risk anything. At any point you stop, you still
+
+0:28:42.5 --> 0:28:44.2
+got you $100.
+
+0:28:44.5 --> 0:28:50.0
+The advantage, you can't lose anything, or you can't gain anything either, but you can
+
+0:28:50.0 --> 0:28:52.4
+spend as long as you want learning.
+
+0:28:52.4 --> 0:28:59.9
+When you understand what this means, the trading, the subtleties, and switch, click a button,
+
+0:28:59.9 --> 0:29:03.6
+and you're now live, and you can trade for real.
+
+0:29:03.6 --> 0:29:09.3
+These two things, a common interface which any asshole can understand, and a practice
+
+0:29:09.3 --> 0:29:15.8
+trading platform to give you the ability to learn and train under real market conditions.
+
+0:29:15.8 --> 0:29:25.1
+I think opens this up to everybody and we have had one new mental acceptance of this.
+
+0:29:25.1 --> 0:29:32.0
+So this is what I intend to do throughout, make the alternative currencies and Bitcoin
+
+0:29:32.0 --> 0:29:39.8
+and the blockchain available to the average human being without fear and without risk.
+
+0:29:40.5 --> 0:29:45.3
+I think that's great. Nobody's really focused on the educational part of it as far as I know,
+
+0:29:45.3 --> 0:29:49.8
+really. So I mean, I think that sounds really neat, especially for, you know, I believe, you know,
+
+0:29:49.8 --> 0:29:57.5
+David, I believe in education through experience, right? I think reading all the books in the world
+
+0:29:57.5 --> 0:30:02.3
+on trading is going to make you just as nervous the first day that you train as
+
+0:30:02.3 --> 0:30:07.7
+reading nothing. Because I think that actually playing with your own money under
+
+0:30:07.7 --> 0:30:13.3
+practice circumstances where you risk nothing under real market circumstances
+
+0:30:13.3 --> 0:30:18.6
+that fucking trains people. Well so everyone's talking about Libra the Facebook
+
+0:30:18.6 --> 0:30:24.3
+thing. What's your take on Libra? If you tell me you're going to use it I'm going to walk all
+
+0:30:24.3 --> 0:30:29.6
+the way up there in spite of the risk to my body from being collected and break your knees.
+
+0:30:29.6 --> 0:30:31.8
+Please see the truth of this.
+
+0:30:31.8 --> 0:30:33.2
+See the truth of this.
+
+0:30:33.2 --> 0:30:41.6
+We have created as technologists and innovators and forward thinkers a system in which finally
+
+0:30:41.6 --> 0:30:50.3
+privacy coins and distributed exchanges can free us from government control and intervention.
+
+0:30:50.3 --> 0:30:57.2
+is Libra is a nice little coin with great features that guarantees the government will be watching.
+
+0:30:57.2 --> 0:30:59.7
+You're sorry, and everything that you do.
+
+0:31:00.3 --> 0:31:08.3
+Yeah, I was just I was agreeing with you that Facebook is already monitoring everything that we do.
+
+0:31:08.3 --> 0:31:10.6
+And now they're going to have access to all of our money.
+
+0:31:10.6 --> 0:31:15.8
+The Libra is just one step further making it easier for Facebook and therefore the government
+
+0:31:15.8 --> 0:31:17.6
+to monitor every fucking thing you do.
+
+0:31:17.6 --> 0:31:23.6
+I swear to God those anybody if anybody ever uses Libra
+
+0:31:24.3 --> 0:31:27.3
+You deserve the help that you are going towards
+
+0:31:28.4 --> 0:31:32.9
+John let's say I'm a slave and I use Libra
+
+0:31:33.3 --> 0:31:36.2
+What what's the what do you see the cost of there?
+
+0:31:37.3 --> 0:31:43.3
+I mean, I don't I don't have enough security people to go and whack everybody in America
+
+0:31:43.3 --> 0:31:46.2
+Yeah, so probably the consequences won't be too great
+
+0:31:46.2 --> 0:31:54.0
+but the consequences will be this, you will have snuggled way deeper into the
+
+0:31:54.0 --> 0:31:59.3
+government's comfortable pocket than you have ever dreamed. That's a good place
+
+0:31:59.3 --> 0:32:04.0
+to end on as far as Lieber goes. True, I asked about the movie. Yeah, so John, I,
+
+0:32:04.0 --> 0:32:08.8
+this is Graham here, I come from a film and television background, I actually
+
+0:32:08.8 --> 0:32:14.0
+worked out in LA in production for a number of years and I was really excited
+
+0:32:14.0 --> 0:32:20.0
+I decided to see the announcement that there was going to be a movie made about you starring Michael Keaton, my one and only Batman.
+
+0:32:20.0 --> 0:32:22.0
+What's going on with that?
+
+0:32:22.0 --> 0:32:29.0
+Well, the movie's actually been going on for over a year. It was originally Johnny Depp, but Johnny Depp is unraveled.
+
+0:32:29.0 --> 0:32:30.0
+If anybody's been thanking it then.
+
+0:32:30.0 --> 0:32:32.0
+I do have a question about that.
+
+0:32:32.0 --> 0:32:34.0
+Yeah, that's where we...
+
+0:32:34.0 --> 0:32:35.0
+I'm sorry.
+
+0:32:35.0 --> 0:32:38.0
+Oh, that was one of my next questions is what happened with Johnny Depp.
+
+0:32:38.0 --> 0:32:40.0
+If you could just tell us where the film is on.
+
+0:32:40.0 --> 0:32:42.7
+Plus, not that I have any control.
+
+0:32:42.7 --> 0:32:44.2
+I have nothing to do with this movie.
+
+0:32:44.2 --> 0:32:47.4
+However, they would like my cooperation.
+
+0:32:47.4 --> 0:32:48.8
+And I said, I'm cooperating.
+
+0:32:48.8 --> 0:32:49.6
+Not with Johnny Depp.
+
+0:32:49.6 --> 0:32:50.1
+Fuck me.
+
+0:32:50.1 --> 0:32:51.7
+He can't play me.
+
+0:32:51.7 --> 0:32:53.7
+What is his depth of character,
+
+0:32:53.7 --> 0:32:56.6
+whereas Michael Keaton, motherfucking hell,
+
+0:32:56.6 --> 0:33:00.6
+he can play anybody from orphan Annie to Donald Trump.
+
+0:33:00.6 --> 0:33:02.2
+And you wouldn't know the difference.
+
+0:33:02.2 --> 0:33:05.7
+So yes, I'm happy with Michael Keaton.
+
+0:33:05.7 --> 0:33:07.5
+What the hell is going on with Depp?
+
+0:33:08.0 --> 0:33:14.8
+with who? With Johnny Depp. Yeah, I really don't know. I've drugs. I think. Okay.
+
+0:33:14.8 --> 0:33:22.2
+So it just comes down to you don't think he's as good of an actor as Michael Keaton.
+
+0:33:22.5 --> 0:33:29.3
+Oh fuck no, he's a no word please God look at Michael Keaton in his most recent movies. I
+
+0:33:29.7 --> 0:33:32.6
+Mean look at his range. Oh, yeah, he's great
+
+0:33:33.3 --> 0:33:35.5
+His range is fucking unbelievable
+
+0:33:36.1 --> 0:33:38.9
+From pure comedy to pure fucking horror
+
+0:33:39.4 --> 0:33:43.7
+Whatever that movie was in San Francisco where he played the landlord good God Almighty
+
+0:33:44.1 --> 0:33:49.0
+He's got depth. So yes, he's the man. Yeah, well, I'm really excited for that
+
+0:33:49.0 --> 0:33:54.9
+I hope it makes it through all the way to actually getting released because you know movies are
+
+0:33:55.8 --> 0:33:57.8
+Trepitations sometimes so
+
+0:33:59.9 --> 0:34:02.7
+We have limited time I have one more interview today
+
+0:34:06.3 --> 0:34:08.3
+Last train to midnight
+
+0:34:08.5 --> 0:34:13.5
+I swear to God that that man's voice. I don't know if you've heard his voice John Wells
+
+0:34:14.6 --> 0:34:16.4
+holy shit
+
+0:34:16.4 --> 0:34:24.4
+It sounds like a volcano from deep within the earth rumbling the words of God.
+
+0:34:24.4 --> 0:34:26.4
+I mean, it's spelled by me.
+
+0:34:26.4 --> 0:34:31.4
+I did an hour with him and my ears are still, my ears are still rumbling.
+
+0:34:31.4 --> 0:34:35.4
+Anyway, one more question, since I've got one more interview up to this here.
+
+0:34:35.4 --> 0:34:38.4
+What's a perfect day for John McAfee?
+
+0:34:38.4 --> 0:34:40.4
+The Naverish Day?
+
+0:34:40.4 --> 0:34:41.4
+Perfect day.
+
+0:34:41.4 --> 0:34:42.4
+A perfect day.
+
+0:34:42.4 --> 0:34:45.4
+Miss Janice, please come here, honey.
+
+0:34:45.4 --> 0:34:51.9
+Okay, because there is no perfect day without my lovely wife. I'm here instead here one second. Okay
+
+0:34:52.6 --> 0:34:54.6
+No
+
+0:34:55.4 --> 0:34:57.4
+Nice to meet you
+
+0:34:58.4 --> 0:35:03.7
+There is no perfect day without this woman why she manages my days number one
+
+0:35:03.7 --> 0:35:07.7
+So I would be in utter confusion without her and number two
+
+0:35:07.7 --> 0:35:12.2
+She is one of my greatest joys a perfect day is one of those rare days
+
+0:35:12.2 --> 0:35:19.2
+where we get to sneak off without our security, without people following us, without anybody
+
+0:35:19.2 --> 0:35:25.2
+knowing where we are or what we're doing. And you know what? You have caught us on one of
+
+0:35:25.2 --> 0:35:31.5
+those not days, one of those hours where we snuck off to a Chinese restaurant here in
+
+0:35:31.5 --> 0:35:36.7
+Havana, without our security. Now not far, I can see my security of me. It is only where
+
+0:35:36.7 --> 0:35:44.1
+the fuck we are. That's a perfect day where I'm free. And I do not care about what questions
+
+0:35:44.1 --> 0:35:51.3
+the world is asking, what intentions are coming with that next bullet is simply my wife and
+
+0:35:51.3 --> 0:35:55.9
+I. That's the perfect day. And thank you very much, boys.
+
+0:35:55.9 --> 0:36:00.2
+Thanks, John. It was good to thank you. Thanks, John. Best of luck to you. Stay safe out there.
+
+0:36:00.2 --> 0:36:06.3
+Okay. You guys are great. You guys are great, by the way. You're already keeping in touch.
+
+0:36:06.3 --> 0:36:07.3
+We will. Thank you, sir.
+
+0:36:44.4 --> 0:36:48.2
+and make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:36:48.2 --> 0:36:52.8
+You can find more engaging crypto podcast over at letstalkbikcoin.com and you can follow
+
+0:36:52.8 --> 0:36:56.9
+them on Twitter at the LCB Network for all the latest episodes.
+
+0:36:56.9 --> 0:37:00.9
+Be sure to subscribe to the show on the Apple Podcast Apps, Spotify or wherever else you
+
+0:37:00.9 --> 0:37:01.9
+get your podcasts.
+
+0:37:01.9 --> 0:37:04.5
+And if you've got the time, please leave us a review.
+
+0:37:04.5 --> 0:37:07.9
+It really helps us improve the show and reach new listeners.
+
+0:37:07.9 --> 0:37:10.8
+Thank you, thank you, thank you for tuning in guys.
+
+0:37:10.8 --> 0:37:26.4
+We'll see you next time.
+
+0:37:26.4 --> 0:37:27.4
+Please claim her.
+
+0:37:27.4 --> 0:37:30.7
+The following content is for informational purposes only.
+
+0:37:30.7 --> 0:37:36.2
+You should not construe any such information or other material as legal, tax, investment,
+
+0:37:36.2 --> 0:37:38.4
+financial, or other advice.
+
+0:37:38.4 --> 0:37:42.8
+Nothing contained in this presentation constitutes a solicitation recommendation endorsement
+
+0:37:42.8 --> 0:37:48.6
+or offer by BTC Media, the Let's Talk Bitcoin Network, or any third-party service provider
+
+0:37:48.6 --> 0:37:54.4
+to buy or sell any securities or other financial instruments in this or in any other jurisdiction
+
+0:37:54.4 --> 0:38:00.2
+in which such solicitation or offer would be unlawful under the securities laws of such
+
+0:38:00.2 --> 0:38:01.0
+jurisdiction.

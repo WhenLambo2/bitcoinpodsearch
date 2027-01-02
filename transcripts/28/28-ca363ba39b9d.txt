@@ -1,0 +1,2132 @@
+0:00:00.0 --> 0:00:04.0
+The Bitcoin 2019 conference is next week in San Francisco.
+
+0:00:04.0 --> 0:00:06.0
+And we're gonna be there!
+
+0:00:06.0 --> 0:00:13.5
+We really hope everyone can make it and to prove that, we're offering $100 tickets with the promo code BMag100.
+
+0:00:13.5 --> 0:00:18.5
+That's right, go to Bitcoin2019conference.com now to get your tickets.
+
+0:00:18.5 --> 0:00:21.0
+Again, the code is BMag100.
+
+0:00:21.0 --> 0:00:26.0
+Make sure you stop and say hi to Graham and I will be hanging out at Podcast Road next to the entrance.
+
+0:00:26.0 --> 0:00:27.0
+Hope to see you there.
+
+0:00:27.0 --> 0:00:38.3
+What's up guys, welcome back to the Bitcoin Magazine Podcast, I'm Dave.
+
+0:00:38.3 --> 0:00:39.3
+And I'm Graham.
+
+0:00:39.3 --> 0:00:44.6
+Today, we're bringing back on Dan Hell to discuss his recent essay on Bitcoin security,
+
+0:00:44.6 --> 0:00:48.5
+as well as some infamous tweets and a recent trip he had to Munich where he had the chance
+
+0:00:48.5 --> 0:00:51.3
+to discuss Bitcoin with a central banker.
+
+0:00:51.3 --> 0:00:52.6
+Ooh, a central banker.
+
+0:00:52.6 --> 0:00:53.6
+Exciting stuff.
+
+0:00:53.6 --> 0:00:54.8
+It's always fun having Dan on the show.
+
+0:00:54.8 --> 0:00:55.8
+Sure is.
+
+0:00:55.8 --> 0:01:05.5
+Anyway, that's coming up right after the news.
+
+0:01:05.5 --> 0:01:07.3
+Well, this Sunday was Father's Day.
+
+0:01:07.3 --> 0:01:12.9
+And if you're half the man I am you at least called your father to say hello and maybe even thanked him for all those diapers
+
+0:01:12.9 --> 0:01:14.9
+You change when you were a baby
+
+0:01:15.1 --> 0:01:21.6
+Right well many sons and daughters get their fathers a nice drill maybe a golf club or usually just a nice little card
+
+0:01:21.8 --> 0:01:25.4
+Many people don't tell their dads about Bitcoin and that it's not a Ponzi scheme
+
+0:01:26.1 --> 0:01:31.2
+Etoro a brokerage company that offers Bitcoin services made a very helpful dad-friendly infographic
+
+0:01:31.2 --> 0:01:33.8
+graphic exclusively for Bitcoin magazine.
+
+0:01:33.8 --> 0:01:37.9
+They can help guide you through a hopefully not so awkward conversation with your father.
+
+0:01:37.9 --> 0:01:40.1
+Even though Father's Day has passed, give it a look.
+
+0:01:40.1 --> 0:01:43.1
+It's a great refresher and it could come in handy the next time you're cornered at a
+
+0:01:43.1 --> 0:01:45.1
+family reunion.
+
+0:01:45.1 --> 0:01:49.9
+If and when your dad does decide it's time to invest in some Bitcoin, he may no longer
+
+0:01:49.9 --> 0:01:52.9
+be able to do so if he wants to do it through Binance.
+
+0:01:52.9 --> 0:01:56.3
+At least that's if he's a US-based dad.
+
+0:01:56.3 --> 0:02:01.1
+The cryptocurrency exchanges terms of service have been updated to indicate that it is unable
+
+0:02:01.1 --> 0:02:04.4
+to quote, provide services to any US person.
+
+0:02:04.4 --> 0:02:08.3
+This development may be the result of some security and compliance upgrades that Binance
+
+0:02:08.3 --> 0:02:11.7
+is going through following a $40 million hack in May.
+
+0:02:11.7 --> 0:02:16.5
+However, it also announced a new partnership with BAM Trading Services that will see the
+
+0:02:16.5 --> 0:02:20.1
+launch of Binance.us, a spinoff website.
+
+0:02:20.1 --> 0:02:24.8
+Not much is known yet about the spinoff site, but the initial site text appears to emphasize
+
+0:02:24.8 --> 0:02:28.6
+its compliance with US regulations.
+
+0:02:28.6 --> 0:02:33.4
+aside, the vulnerability of centralized exchanges has been a common narrative since the beginning
+
+0:02:33.4 --> 0:02:35.2
+of 2019.
+
+0:02:35.2 --> 0:02:39.3
+In Bitcoin magazine's most recent cover story, Colin Harper chronicles the shady lengths
+
+0:02:39.3 --> 0:02:44.7
+to which exchanges must go, whether by choice or necessity, to provide fiat currency to
+
+0:02:44.7 --> 0:02:45.7
+customers.
+
+0:02:45.7 --> 0:02:50.9
+Plenty of unanswered questions remain around Bitfinex and Quadrigacy X's liquidity failings,
+
+0:02:50.9 --> 0:02:55.6
+but the common link between these exchanges is their use of the mysterious payment processor,
+
+0:02:55.6 --> 0:02:57.1
+crypto capital.
+
+0:02:57.1 --> 0:03:01.6
+Crypto Capital's client base of cryptocurrency exchanges is so vast that it has been referred
+
+0:03:01.6 --> 0:03:04.8
+to some as the central point of failure for the industry.
+
+0:03:04.8 --> 0:03:08.2
+If you dig even further, things get murky pretty quick.
+
+0:03:08.2 --> 0:03:10.1
+Who owns crypto capital?
+
+0:03:10.1 --> 0:03:13.9
+Where's the $850 million in Bitfinex's missing funds?
+
+0:03:13.9 --> 0:03:16.7
+And what can be done to prevent this from happening in the future?
+
+0:03:16.7 --> 0:03:28.5
+Well, we don't really know yet, but stay tuned because we'll keep you posted.
+
+0:03:28.5 --> 0:03:32.2
+Dan Held is a co-founder and head of business development at Interchange.
+
+0:03:32.2 --> 0:03:39.0
+He's also been considered a rationalist, futurist, Texan, and most recently a Bitcoin economist.
+
+0:03:39.0 --> 0:03:43.4
+But to start off, we wanted to go over his new essay on Bitcoin's security.
+
+0:03:43.4 --> 0:03:46.9
+In it, Dan addresses the great fear around Bitcoin scarcity.
+
+0:03:46.9 --> 0:03:50.6
+As time goes on, miners will receive less reward for their work.
+
+0:03:50.6 --> 0:03:54.2
+Without higher transaction fees, this could mean Bitcoin miners would lose the incentive
+
+0:03:54.2 --> 0:03:55.2
+to participate.
+
+0:03:55.2 --> 0:04:04.7
+Okay, so I spent some time digging into your article.
+
+0:04:04.7 --> 0:04:09.8
+Obviously you're doing an extensive analysis of Bitcoin's security overall.
+
+0:04:09.8 --> 0:04:14.4
+But then in the last part you sort of turned around and kind of did something else.
+
+0:04:14.4 --> 0:04:16.0
+And I want to dig into that.
+
+0:04:16.0 --> 0:04:19.6
+But first, can you just describe what drew you to write this essay?
+
+0:04:19.6 --> 0:04:22.3
+Yeah, that sounds like a good start.
+
+0:04:22.3 --> 0:04:28.2
+So there's a lot of individuals in the space, especially on the Ethereum side that have said,
+
+0:04:28.2 --> 0:04:34.7
+you know, Bitcoiners criticize our monetary policy, but oh, look at Bitcoin.
+
+0:04:34.7 --> 0:04:37.2
+We don't know what's going to happen when the block subsidy runs out.
+
+0:04:37.2 --> 0:04:39.0
+Oh my God, it's the same thing.
+
+0:04:39.0 --> 0:04:42.7
+It's a false equivalency, but let's clap gloss over that.
+
+0:04:42.7 --> 0:04:46.6
+And so I found it really disingenuous and obviously intellectually dishonest.
+
+0:04:47.2 --> 0:04:52.8
+And then I started to dig into it and realized that their argument was predicated on a few papers done by
+
+0:04:56.0 --> 0:05:02.2
+again, the assumptions that these researchers made at Princeton and Harvard were honestly negligent.
+
+0:05:04.1 --> 0:05:12.0
+So their entire premise of Bitcoin becomes unstable or Bitcoin security becomes unstable when the block subsidy runs out or
+
+0:05:12.0 --> 0:05:16.6
+predicated on these few articles that were riddled full of terrible assumptions.
+
+0:05:16.6 --> 0:05:21.7
+And so once I had found that and once I started to ask around the community and I said, you know, hey,
+
+0:05:22.1 --> 0:05:27.2
+Has anyone really looked at this? I found that almost no one had no one had really dived in all the way
+
+0:05:27.5 --> 0:05:30.2
+Some people had touched on it. Some people have looked at this or that
+
+0:05:30.6 --> 0:05:33.3
+But I wanted to kind of comprehensively cover it
+
+0:05:33.3 --> 0:05:39.6
+And so that's why I wrote this was to at least get the conversation started around a rational framework for evaluating
+
+0:05:39.6 --> 0:05:42.4
+What might happen when Bitcoin's block subsidy runs out?
+
+0:05:42.4 --> 0:05:47.5
+So Dan, after you wrote this, what's your impression on Bitcoin security now?
+
+0:05:47.5 --> 0:05:54.7
+Yeah, so Bitcoin security is funded by the, essentially it's the mining revenue generated
+
+0:05:54.7 --> 0:05:56.3
+annually.
+
+0:05:56.3 --> 0:06:02.6
+So it's the amount of investment that miners put into their equipment because that represents
+
+0:06:02.6 --> 0:06:06.4
+the financial stake that they would lose if they were to meddle with the network by doing
+
+0:06:06.4 --> 0:06:12.3
+like a 51% attack because they expend current costs, which is the CAPX to buy the equipment
+
+0:06:12.3 --> 0:06:14.8
+and the optics of the electricity.
+
+0:06:14.8 --> 0:06:17.4
+And then they get a not guaranteed,
+
+0:06:17.4 --> 0:06:20.1
+but they get a certain percentage of future cash flows
+
+0:06:20.1 --> 0:06:22.2
+from mining operations.
+
+0:06:22.2 --> 0:06:24.3
+So the stability of the protocol,
+
+0:06:24.3 --> 0:06:27.5
+there's essentially and financially incentivized
+
+0:06:27.5 --> 0:06:31.9
+via game theory to not mess with the organization
+
+0:06:31.9 --> 0:06:34.2
+and transaction validation.
+
+0:06:34.2 --> 0:06:36.8
+And can you explain it another way?
+
+0:06:36.8 --> 0:06:39.5
+Maybe another way to phrase this would be
+
+0:06:39.5 --> 0:06:43.2
+that Bitcoin's ledger is protected by game theory and physics.
+
+0:06:43.2 --> 0:06:45.5
+And Bitcoin uses proof of work to make changes
+
+0:06:45.5 --> 0:06:47.7
+to the ledger difficult, which eliminates trust
+
+0:06:47.7 --> 0:06:51.1
+and introduces an external cost for any would be attacker.
+
+0:06:51.1 --> 0:06:53.7
+The miners that produce the proof of work
+
+0:06:53.7 --> 0:06:56.9
+by hardware and electricity with the expectation
+
+0:06:56.9 --> 0:07:01.5
+of receiving a percentage of the block reward in the future,
+
+0:07:01.5 --> 0:07:03.3
+which is representative of the proof of work
+
+0:07:03.3 --> 0:07:07.8
+that they put in for the essentially proof of work equals cost.
+
+0:07:07.8 --> 0:07:16.0
+And so Bitcoin's network is provided by essentially the amount of money spent to protect the network, to do proof of work.
+
+0:07:16.6 --> 0:07:20.8
+So you're saying Bitcoin security is built off game theory and physics.
+
+0:07:21.3 --> 0:07:27.2
+The game theory is proof of work and the physics is minor hardware and energy.
+
+0:07:28.2 --> 0:07:33.5
+I'd say the energy is the physics, proof of work and energy is the physics,
+
+0:07:34.0 --> 0:07:36.9
+and a proof of work validates that energy was spent.
+
+0:07:36.9 --> 0:07:37.9
+Okay.
+
+0:07:37.9 --> 0:07:40.2
+There's no other way to shortcut that.
+
+0:07:40.2 --> 0:07:48.4
+There is no way within the realm of physics to create a fake way to utilize the energy.
+
+0:07:48.4 --> 0:07:52.8
+That's why Bitcoin's energy usage is efficient because there is no more efficient way to
+
+0:07:52.8 --> 0:07:54.6
+provably burn the energy.
+
+0:07:54.6 --> 0:07:58.0
+You're building a wall of energy essentially.
+
+0:07:58.0 --> 0:08:02.0
+The game theory behind it is more of a cash flows.
+
+0:08:02.0 --> 0:08:08.2
+The miners to build that, to provably burn that electricity, so rooting Bitcoin's cost
+
+0:08:08.2 --> 0:08:12.3
+and physics, and there's no other way to fake that.
+
+0:08:12.3 --> 0:08:18.2
+The game theory behind it is that they expend the proof of work in order to receive financial
+
+0:08:18.2 --> 0:08:24.0
+rewards in the form of a block reward, which is the block subsidy plus transaction fees.
+
+0:08:24.0 --> 0:08:30.0
+So miners, because their future cash flows are where they generate their return from,
+
+0:08:30.0 --> 0:08:38.2
+are unlikely to try 51% attacks or they're unlikely to try to mess with certain types
+
+0:08:38.2 --> 0:08:43.0
+of transactions or try to reverse certain types or reorg chains because they will hurt their
+
+0:08:43.0 --> 0:08:45.8
+future cash flows because of that.
+
+0:08:45.8 --> 0:08:50.2
+Because if confidence in the protocol is undermined, then they damage their future cash flows
+
+0:08:50.2 --> 0:08:52.0
+because the price might drop.
+
+0:08:52.0 --> 0:08:54.6
+Did you know all this stuff before you set out to ride it?
+
+0:08:54.6 --> 0:08:55.6
+Yeah.
+
+0:08:55.6 --> 0:08:59.9
+So what's kind of nice is when you start to ride and explain things, it helps you better
+
+0:08:59.9 --> 0:09:05.8
+articulate and understand the problem and answer itself. So, the way that I
+
+0:09:05.8 --> 0:09:11.5
+construct most of my articles is it's about a three to four month process and I
+
+0:09:11.5 --> 0:09:16.6
+start by copy pasting tweets, medium article content that I read. So I kind of
+
+0:09:16.6 --> 0:09:23.7
+start by going across a wide swath of research done before me. I pull that all
+
+0:09:23.7 --> 0:09:27.1
+together what I find valuable and then I reach out to a lot of people who've
+
+0:09:27.1 --> 0:09:29.5
+talked about it and ask them if they have any suggestions.
+
+0:09:30.2 --> 0:09:35.1
+So that start with that that slowly the content slowly moves into
+
+0:09:36.6 --> 0:09:40.1
+Structure so I start to get a more complete picture and I'm like, okay
+
+0:09:40.1 --> 0:09:43.0
+Well, this section has to go before this one and wait a second
+
+0:09:43.0 --> 0:09:46.2
+I don't cover this which leads kind of a gaping hole in my argument and
+
+0:09:46.6 --> 0:09:53.1
+So I go ahead and structure it to have a good flow and as well to be comprehensive and attack all sides
+
+0:09:54.2 --> 0:09:58.7
+At uber when you had to communicate with many different stakeholders
+
+0:09:58.7 --> 0:10:04.2
+the way that we thought about that internally was you don't want them to find a thread that they can pull on and
+
+0:10:05.0 --> 0:10:07.4
+and with that thread unravel your argument so
+
+0:10:08.5 --> 0:10:13.3
+Usually I'll zoom out and zoom back in and zoom out and zoom back in to make sure that everything's been touched on
+
+0:10:13.5 --> 0:10:18.0
+To where if they have a counter like wait, did you think about this? It's addressed and then I'll be like, yes
+
+0:10:18.0 --> 0:10:20.0
+It's addressed in the article
+
+0:10:20.8 --> 0:10:23.0
+Yeah, it's a three to four months process, you know
+
+0:10:23.0 --> 0:10:28.0
+Just Sunday afternoon spending like an hour or two on it and then I had to work with the data scientists to
+
+0:10:28.7 --> 0:10:34.5
+plot out future projections, which are very, very much projections that have a bunch of
+
+0:10:34.5 --> 0:10:35.5
+assumptions plugged in.
+
+0:10:35.5 --> 0:10:36.5
+Yeah.
+
+0:10:36.5 --> 0:10:39.3
+And can you talk more about the data scientists who helped?
+
+0:10:39.3 --> 0:10:40.3
+Yeah.
+
+0:10:40.3 --> 0:10:44.0
+He did some really cool charts plotting Bitcoin's logarithic price curve.
+
+0:10:44.0 --> 0:10:46.2
+He's got some great design aesthetics.
+
+0:10:46.2 --> 0:10:48.9
+And the projections that I needed were very primitive.
+
+0:10:48.9 --> 0:10:54.2
+This didn't require, this wasn't really, you don't really need a data scientist for it.
+
+0:10:54.2 --> 0:10:56.3
+I built it in Excel.
+
+0:10:56.3 --> 0:11:01.1
+I wanted it to look a little bit nicer and also doing future projections were a bit difficult.
+
+0:11:01.1 --> 0:11:08.0
+So essentially I wanted to look at what happens over time as the block subsidy runs out,
+
+0:11:08.0 --> 0:11:15.2
+will transaction fees compensate in return and fill up the reward and the block reward to compensate
+
+0:11:15.2 --> 0:11:19.3
+for the production of new Bitcoin slowly dropping over time. We're not slowly dropping
+
+0:11:19.3 --> 0:11:23.7
+but dropping in half every half any event. Yeah, and that goes back to my next question.
+
+0:11:23.7 --> 0:11:25.8
+Can you explain what the halving is?
+
+0:11:25.8 --> 0:11:32.7
+So the halving every four years, the number of new bitcoins being printed per block drops in half.
+
+0:11:32.7 --> 0:11:34.6
+And printed is the same thing as minted.
+
+0:11:35.3 --> 0:11:41.5
+And so over time, the number of bitcoins produced will eventually reach a hard cap of approximately
+
+0:11:41.5 --> 0:11:48.4
+21 million. And at 21 million, essentially all new production of bitcoins will stop.
+
+0:11:48.4 --> 0:11:52.5
+And those bitcoins are produced, or minted per block, and that's called the block subsidy.
+
+0:11:52.5 --> 0:11:57.8
+And so as new bitcoins are being produced, they were produced more often, or they were
+
+0:11:57.8 --> 0:12:03.1
+minted more in greater quantities in the earlier days of bitcoins development.
+
+0:12:03.1 --> 0:12:09.2
+And since that number of newly minted bitcoins drops in half every four years, the number
+
+0:12:09.2 --> 0:12:11.6
+is exponentially decreasing.
+
+0:12:11.6 --> 0:12:15.1
+Why do you think Satoshi planned it to happen every four years?
+
+0:12:15.1 --> 0:12:17.0
+Is there any significance to that?
+
+0:12:17.0 --> 0:12:20.6
+Some people think that there's a certain engineering reason why he did that.
+
+0:12:20.6 --> 0:12:26.3
+engineers claim that a smoother supply curve would have been more logical, I personally
+
+0:12:26.3 --> 0:12:32.2
+believe that he understood that having events may actually create bubbles because he actually
+
+0:12:32.2 --> 0:12:34.1
+comments about this.
+
+0:12:34.1 --> 0:12:39.2
+Satoshi says, as the number of users grow, the value per coin increases.
+
+0:12:39.2 --> 0:12:42.9
+It has the potential for a positive feedback loop.
+
+0:12:42.9 --> 0:12:48.2
+As users increase, the value goes up, which could attract more users to take advantage
+
+0:12:48.2 --> 0:12:50.1
+of the increasing value.
+
+0:12:50.1 --> 0:12:53.5
+So Toshi understood basic human greedy behavior.
+
+0:12:53.5 --> 0:12:55.2
+And he understood that speculative bubbles,
+
+0:12:55.2 --> 0:12:58.0
+that statement I think very definitively
+
+0:12:58.0 --> 0:12:59.8
+shows that he understood speculative bubbles
+
+0:12:59.8 --> 0:13:02.2
+bringing in new ways of adherence
+
+0:13:02.2 --> 0:13:04.7
+or believers or hodlers or users.
+
+0:13:05.6 --> 0:13:09.8
+And so, havening events create something called a supply shock.
+
+0:13:09.8 --> 0:13:14.8
+So Bitcoin miners receive the block reward
+
+0:13:15.6 --> 0:13:17.0
+when they expend the proof of work
+
+0:13:17.0 --> 0:13:19.3
+and they usually need to sell that pretty quickly
+
+0:13:19.3 --> 0:13:21.6
+because their expenses for electricity
+
+0:13:21.6 --> 0:13:25.6
+and their original hardware is rooted in the physical world.
+
+0:13:25.6 --> 0:13:30.6
+So they need to sell that in order to pay for their operations.
+
+0:13:31.5 --> 0:13:33.9
+So that means that there's a certain percentage
+
+0:13:33.9 --> 0:13:37.5
+of Bitcoins that have to be forced to sold every day.
+
+0:13:38.5 --> 0:13:41.7
+And so any market out there, the price of any asset
+
+0:13:41.7 --> 0:13:44.2
+in the world is dictated by supply and demand.
+
+0:13:44.2 --> 0:13:45.8
+If supply and demand stay the same,
+
+0:13:45.8 --> 0:13:47.8
+the price stays level.
+
+0:13:47.8 --> 0:13:53.8
+demand increases, the price goes up. If supply increases, the price goes down. So this simply kind
+
+0:13:53.8 --> 0:14:01.8
+of plays on that as well as as the flow of new Bitcoins or as the newly minted Bitcoins keeps dropping.
+
+0:14:02.0 --> 0:14:06.8
+If demand stays the same or increases, the price slowly starts to trickle up, which causes
+
+0:14:06.8 --> 0:14:08.5
+a new boom cycle.
+
+0:14:08.5 --> 0:14:14.8
+And I have a chart shared by coin metrics where if we look at the first and second happenings,
+
+0:14:14.8 --> 0:14:19.0
+there was about a year later, we see, you know, having sort of marked the beginning of
+
+0:14:19.0 --> 0:14:21.6
+the new bear, the new bull market.
+
+0:14:21.6 --> 0:14:26.2
+And certainly some individuals will say, hey, well, we only have two data points.
+
+0:14:26.2 --> 0:14:27.2
+That's not enough.
+
+0:14:27.2 --> 0:14:31.8
+Well, fuck, you know, once we have 20 data points, it's already too late to really like action
+
+0:14:31.8 --> 0:14:37.2
+on that. Of course, data is always the problem with any projection because we can't predict
+
+0:14:37.2 --> 0:14:41.7
+the future. But there's certainly qualitative and quantitative reasons why we can believe
+
+0:14:41.7 --> 0:14:46.1
+that the halving events will create speculative bubbles. We're not just looking at two data
+
+0:14:46.1 --> 0:14:50.4
+points and extrapolating that. We're looking at basic human behavior and why they would do
+
+0:14:50.4 --> 0:14:53.0
+that. And then we also see two examples of it working.
+
+0:14:53.0 --> 0:14:58.4
+I imagine your research has sort of made you pour over all of Satoshi's communication through
+
+0:14:58.4 --> 0:15:05.2
+email and forums. I was just wondering, is there anyone quote by Satoshi about Bitcoin security
+
+0:15:05.2 --> 0:15:08.4
+that stands out as the hallmark of what you think he was thinking?
+
+0:15:09.6 --> 0:15:14.0
+Yeah, I mean, that's why I like going, I'm not like as a Toshi worship here.
+
+0:15:16.4 --> 0:15:21.5
+But it is cool to see how far ahead he was thinking. That's why I go back to some of his quotes,
+
+0:15:21.5 --> 0:15:25.3
+as a lot of people are like, oh Satoshi had no idea this was going to happen or that was going
+
+0:15:25.3 --> 0:15:30.6
+to happen or though it's coincidence and accidental like Satoshi planting Bitcoin in the middle
+
+0:15:30.6 --> 0:15:31.6
+of the financial crisis.
+
+0:15:31.6 --> 0:15:34.7
+Oh, he just shit it out in the middle, right?
+
+0:15:34.7 --> 0:15:40.4
+And I'm like, man, I feel like that's being really disingenuous with his intention because
+
+0:15:40.4 --> 0:15:46.4
+we've seen so many of his actions be very, very, he's very cognizant of what he says and how
+
+0:15:46.4 --> 0:15:50.1
+he says things and when things were done and how they were done.
+
+0:15:50.1 --> 0:15:54.5
+So I think it's at least fun to look back and see, okay, what did Satoshi think about this?
+
+0:15:54.5 --> 0:15:56.7
+and then use that as one tiny part
+
+0:15:56.7 --> 0:15:58.6
+of the overall narrative, right?
+
+0:15:58.6 --> 0:16:00.6
+It just adds a bit more color.
+
+0:16:00.6 --> 0:16:03.5
+So in typical fashion,
+
+0:16:03.5 --> 0:16:06.4
+I think he had a very, I think kind of funny quote,
+
+0:16:06.4 --> 0:16:08.0
+I guess I've been reading the shit so long,
+
+0:16:08.0 --> 0:16:09.7
+I think stuff's kind of funny now.
+
+0:16:09.7 --> 0:16:14.6
+But he goes, I'm sure that in 20 years,
+
+0:16:14.6 --> 0:16:17.1
+there will either be very large transaction volume
+
+0:16:17.1 --> 0:16:18.0
+or no volume.
+
+0:16:20.6 --> 0:16:21.5
+He's right.
+
+0:16:21.5 --> 0:16:23.3
+If there isn't a lot,
+
+0:16:23.3 --> 0:16:25.1
+and then that works dead anyways,
+
+0:16:25.1 --> 0:16:27.1
+and the security would be dead.
+
+0:16:27.1 --> 0:16:29.0
+So that's it.
+
+0:16:30.7 --> 0:16:33.2
+If there's large amounts of value being transferred
+
+0:16:33.2 --> 0:16:35.7
+and people willingly pay transaction fees
+
+0:16:35.7 --> 0:16:37.6
+to move large values,
+
+0:16:37.6 --> 0:16:40.1
+then it will have enough security.
+
+0:16:40.1 --> 0:16:43.8
+It's sort of like a big nothing burger.
+
+0:16:43.8 --> 0:16:47.1
+The TLDR of the whole security budget argument is that
+
+0:16:48.0 --> 0:16:50.5
+if people aren't using Bitcoin, then it's dead.
+
+0:16:50.5 --> 0:16:52.8
+If people are using other paying transaction fees,
+
+0:16:52.8 --> 0:16:55.0
+which will compensate the miners.
+
+0:16:55.0 --> 0:16:56.0
+That's it.
+
+0:16:56.0 --> 0:16:58.5
+And that's the core root of it all.
+
+0:16:58.5 --> 0:17:00.6
+I'm still thinking about that quote.
+
+0:17:00.6 --> 0:17:01.5
+It's pretty funny.
+
+0:17:01.5 --> 0:17:04.0
+We're either winners or losers,
+
+0:17:04.0 --> 0:17:07.2
+which is pretty true in life, I guess.
+
+0:17:07.2 --> 0:17:08.7
+But towards the end of the essay,
+
+0:17:08.7 --> 0:17:11.2
+you lay out future opportunities for Bitcoin
+
+0:17:11.2 --> 0:17:13.0
+after the block subsidy lowers
+
+0:17:13.0 --> 0:17:15.7
+and most of the network is running off of transaction fees.
+
+0:17:15.7 --> 0:17:18.1
+Can you sort of explain that section to us?
+
+0:17:18.1 --> 0:17:18.9
+Yeah, no problem.
+
+0:17:18.9 --> 0:17:21.6
+So, the basic argument here is that
+
+0:17:21.6 --> 0:17:24.8
+As the block subsidy exponentially decreases,
+
+0:17:24.8 --> 0:17:27.4
+or the newly minted coins exponentially decrease,
+
+0:17:27.4 --> 0:17:30.0
+transaction fees eventually have to compensate
+
+0:17:30.0 --> 0:17:32.9
+to replace the block subsidy.
+
+0:17:32.9 --> 0:17:35.9
+So after every single happening event
+
+0:17:35.9 --> 0:17:38.8
+when the block subsidy drops in half,
+
+0:17:38.8 --> 0:17:42.7
+we've seen exponential increases in the amount of users
+
+0:17:42.7 --> 0:17:45.1
+and the amount of transactions on the Bitcoin network.
+
+0:17:45.1 --> 0:17:46.9
+So we see this sort of organic trade off
+
+0:17:46.9 --> 0:17:49.2
+between the block subsidy dropping,
+
+0:17:49.2 --> 0:17:52.1
+that causing speculative bubbles, speculative bubbles
+
+0:17:52.1 --> 0:17:54.7
+bringing more transactions, which brings in more transaction
+
+0:17:54.7 --> 0:17:55.7
+fees.
+
+0:17:55.7 --> 0:18:00.7
+So that's, we've seen a very, very good sign of these huge waves
+
+0:18:00.7 --> 0:18:04.4
+of transactions coming in after each Bitcoin speculative bubble
+
+0:18:04.4 --> 0:18:07.5
+due to the increased usage of the network.
+
+0:18:07.5 --> 0:18:11.7
+So what I wanted to do was talk about in the future,
+
+0:18:11.7 --> 0:18:15.8
+what is the price elasticity or the sort of sensitivity
+
+0:18:15.8 --> 0:18:20.8
+that a transactor on Bitcoin's layer one would have to send a Bitcoin.
+
+0:18:20.8 --> 0:18:26.8
+So over time transaction fees will go up for the Bitcoin network.
+
+0:18:26.8 --> 0:18:32.8
+And sort of like Yogi Berra says, no one goes there, it's too crowded.
+
+0:18:32.8 --> 0:18:35.8
+Well, if Bitcoin's popular and people are using the network, they're using it for a reason.
+
+0:18:35.8 --> 0:18:40.8
+They're using it because of the thermodynamic guarantee that your payment won't be reversed
+
+0:18:40.8 --> 0:18:44.8
+or your large value that you transact won't be reversed.
+
+0:18:45.3 --> 0:18:52.3
+transaction fees will go up and I wanted to look at in the future, what would someone be willing to pay to send a Bitcoin transaction?
+
+0:18:52.3 --> 0:19:02.3
+Because again, using the cryptocurrency misnomer, people are like, oh my God, it's five cents, that's expensive.
+
+0:19:02.3 --> 0:19:06.3
+And you're like, well, yeah, sure, because your credit card is zero.
+
+0:19:06.3 --> 0:19:08.3
+And they're like, oh, well, credit cards have baked in fees.
+
+0:19:08.3 --> 0:19:09.3
+And I'm like, yeah, that doesn't matter.
+
+0:19:09.3 --> 0:19:15.2
+matter consumers don't care about that. Consumers don't see that fee. So any fee on any cryptocurrency
+
+0:19:15.2 --> 0:19:20.2
+network is too high because people don't have to pay for a transaction fee when they use cash or
+
+0:19:20.2 --> 0:19:26.3
+credit card. It's very, very infrequent. So one, I think that's like an expectation that we need to
+
+0:19:26.3 --> 0:19:31.2
+set in the cryptocurrency misnomer has totally misaligned that expectation. But if we look at,
+
+0:19:31.2 --> 0:19:37.9
+if we look at large value transfers or other store value assets, then Bitcoin's transaction fees are
+
+0:19:37.9 --> 0:19:40.9
+well within the price elasticity of a trans actor.
+
+0:19:40.9 --> 0:19:43.9
+And so let's start with wiring fiat dollars
+
+0:19:43.9 --> 0:19:45.9
+in the United States.
+
+0:19:45.9 --> 0:19:48.5
+The average domestic wire is their due to $40
+
+0:19:48.5 --> 0:19:51.1
+in 65 to $80 for international.
+
+0:19:52.1 --> 0:19:54.9
+I mean, that is many magnitudes higher
+
+0:19:54.9 --> 0:19:56.9
+than we are with Bitcoin's transaction fees.
+
+0:19:56.9 --> 0:19:59.9
+And people wire fiat money every day
+
+0:19:59.9 --> 0:20:01.6
+all across the US and the world.
+
+0:20:01.6 --> 0:20:06.6
+So consumers are more than happy to pay that transaction fee.
+
+0:20:06.6 --> 0:20:13.5
+Now, offshore banking, which is a $7 trillion market, the average setup fee for an offshore bank account is between
+
+0:20:14.8 --> 0:20:23.9
+like $2,03700. So just to set up a bank account overseas, and then they're paying $80 per wire,
+
+0:20:25.1 --> 0:20:33.8
+they set that up just to store their value. And then the real estate market, which is a $250 trillion market,
+
+0:20:33.8 --> 0:20:36.5
+Chinese buyers buy on average $30 billion
+
+0:20:36.5 --> 0:20:39.3
+of US real estate annually, and they spend on average
+
+0:20:39.3 --> 0:20:42.3
+of $440,000 per purchase.
+
+0:20:42.3 --> 0:20:44.9
+If you look at the average closing costs of a home,
+
+0:20:44.9 --> 0:20:47.3
+we're talking thousands or tens of thousands of dollars
+
+0:20:47.3 --> 0:20:50.5
+that they pay just to park their money into a piece of property,
+
+0:20:50.5 --> 0:20:52.9
+which, oh, by the way, that property has maintenance costs
+
+0:20:52.9 --> 0:20:57.0
+and taxes as well, which I didn't include in my analysis.
+
+0:20:57.0 --> 0:20:59.4
+So just to park their money and store their value
+
+0:20:59.4 --> 0:21:02.0
+in US real estate, they're willing to pay tens of thousands
+
+0:21:02.0 --> 0:21:07.5
+thousands of dollars on average. So I'm sure they're fine with paying a $50 Bitcoin transaction
+
+0:21:07.5 --> 0:21:13.7
+fee in the future. Then as well, you also have physical gold delivery. Well, we can look at
+
+0:21:13.7 --> 0:21:20.9
+big value transfers, which was a $12 billion one from the New York Fed to the Bundas Bank in Frankfurt.
+
+0:21:20.9 --> 0:21:28.1
+It took three years and it cost $5 million. So the price elasticity for large
+
+0:21:28.1 --> 0:21:34.1
+large value in large size payments, which I would say like it's $1,000 plus dollars is
+
+0:21:34.1 --> 0:21:35.9
+very, very high.
+
+0:21:35.9 --> 0:21:41.1
+And then also physical gold delivery for just a consumer when you're buying old coins online.
+
+0:21:41.1 --> 0:21:47.0
+You've got all sorts of insurance and extra types of shipping and the weight.
+
+0:21:47.0 --> 0:21:51.9
+If you're buying a lot of gold, you might have to go get an armored car in physical protection.
+
+0:21:51.9 --> 0:21:59.6
+So Bitcoin's transaction fees, when Bitcoin's transaction fees increase, even if they exponentially
+
+0:21:59.6 --> 0:22:04.6
+increase from here, consumers will still transact and users will still transact in Bitcoin's
+
+0:22:04.6 --> 0:22:09.7
+layer one because we've seen that their price elasticity for other transactors with other
+
+0:22:09.7 --> 0:22:12.6
+stores of value are much, much higher.
+
+0:22:12.6 --> 0:22:13.9
+You mentioned layer two scaling.
+
+0:22:13.9 --> 0:22:19.8
+So I want to address the unpopular opinion that lightning payments right out of the gate
+
+0:22:19.8 --> 0:22:26.3
+will have liquidity problems. Again, I've never used lightning payments, so I don't have firsthand
+
+0:22:26.3 --> 0:22:31.7
+experience. I was sort of wondering if you had an opinion on this. Yeah, no, it's always good
+
+0:22:31.7 --> 0:22:36.9
+that we constantly criticize the user experience in the cryptocurrency space, especially with
+
+0:22:36.9 --> 0:22:43.6
+Bitcoin. I think there's been a lot of negligence over the last eight years where user experience
+
+0:22:43.6 --> 0:22:50.5
+had to be a thing to where we're still very much in the dark ages. Let's all think about
+
+0:22:50.5 --> 0:22:57.0
+the first time we sent a Bitcoin transaction. It's fucking scary. I mean, hey, I'm copy pasting
+
+0:22:57.0 --> 0:23:01.0
+a long string of numbers and letters and I'm like, I don't know what the hell these things mean.
+
+0:23:01.7 --> 0:23:07.2
+I'm copy pasting that to a website. I'm double checking that I copy pasted it right or
+
+0:23:07.2 --> 0:23:09.3
+or on my ledger or something.
+
+0:23:09.3 --> 0:23:11.7
+And you're copy pasting that,
+
+0:23:11.7 --> 0:23:13.2
+and then it's like transaction fee.
+
+0:23:13.2 --> 0:23:15.6
+And remember, like the first time you're a consumer,
+
+0:23:15.6 --> 0:23:18.0
+you're like, what the fuck is a transaction fee?
+
+0:23:18.0 --> 0:23:20.2
+I mean, I guess.
+
+0:23:20.2 --> 0:23:22.1
+And then there's no explanation as to like,
+
+0:23:22.1 --> 0:23:24.5
+oh well, if you pay less, it'll just take longer.
+
+0:23:24.5 --> 0:23:25.8
+If you pay more, it'll happen now.
+
+0:23:25.8 --> 0:23:28.8
+Like the user experience around fees alone
+
+0:23:28.8 --> 0:23:31.4
+for across all blockchains is terrible.
+
+0:23:32.7 --> 0:23:33.7
+And then you're like,
+
+0:23:33.8 --> 0:23:38.3
+Unconfirmed shit did I send it to the wrong address?
+
+0:23:40.2 --> 0:23:46.3
+Unconfirmed six hours. It's terrible language to use which should say processing or
+
+0:23:47.4 --> 0:23:53.7
+Propagated or something else I actually worked with Dan Elitzer the head of the the blockchain design team over at IDO
+
+0:23:54.7 --> 0:23:58.9
+And a few and then Connie Yang the head of design at Coinbase and Matt
+
+0:23:59.5 --> 0:24:01.5
+Matt Storis had a design at 21 Co
+
+0:24:01.5 --> 0:24:06.7
+So we had a few working group meetings talking about these kind of standard, standard design
+
+0:24:06.7 --> 0:24:10.2
+patterns that should be across all wallets.
+
+0:24:10.2 --> 0:24:15.9
+And so yeah, like, okay, so user experience using Bitcoin on layer one is terrible.
+
+0:24:15.9 --> 0:24:17.7
+So people claiming that layer two is worse.
+
+0:24:17.7 --> 0:24:20.9
+I'm like, I don't know about that.
+
+0:24:20.9 --> 0:24:23.8
+It really couldn't get any worse than layer one.
+
+0:24:23.8 --> 0:24:27.3
+It's pretty bad.
+
+0:24:27.3 --> 0:24:31.3
+And then, you know, when was the last time we expected everyone in the world to understand
+
+0:24:31.3 --> 0:24:36.3
+how like the ACH system worked, how their payments routed, like, as long as it gets there and
+
+0:24:36.3 --> 0:24:41.2
+it gets there reasonably and it works most of the time, then people are pretty happy.
+
+0:24:41.2 --> 0:24:45.8
+So yeah, Lightning has a ton of user experience hurdles to jump through.
+
+0:24:45.8 --> 0:24:47.7
+I think they'll solve most of them.
+
+0:24:47.7 --> 0:24:53.3
+I will caveat this with that Lightning does not solve the volatility problem and that will
+
+0:24:53.3 --> 0:24:59.6
+fundamentally be a roadblock to any adoption of any cryptocurrency in the world, including
+
+0:24:59.6 --> 0:25:04.1
+bitcoins because the volatility will, if it's higher than the local currency, then users
+
+0:25:04.1 --> 0:25:08.2
+aren't going to want to store money that they're going to use for daily purchases because
+
+0:25:08.2 --> 0:25:12.8
+they're constantly going to have to reevaluate their purchasing power on a day-by-day basis.
+
+0:25:12.8 --> 0:25:18.0
+In its early stage, what do you see as the fundamental use case for lightning payments?
+
+0:25:18.0 --> 0:25:22.9
+There's a natural trade-off on the core protocol level where the transaction fees for bitcoin
+
+0:25:22.9 --> 0:25:27.6
+is based on bytes, so the transaction size in bytes or data size.
+
+0:25:27.6 --> 0:25:31.0
+And then the transaction fees on layer two for lightning are based on the value that you
+
+0:25:31.0 --> 0:25:32.2
+transferring.
+
+0:25:32.2 --> 0:25:36.0
+So there's a natural organic tradeoff between the two to where there's eventually going
+
+0:25:36.0 --> 0:25:42.0
+to be payment sizes that you'll always use layer one for, just based on the cost sort
+
+0:25:42.0 --> 0:25:45.7
+of cost crossover.
+
+0:25:45.7 --> 0:25:52.4
+You know, I see lightning being being super utilized between like lightning is still massively
+
+0:25:52.4 --> 0:25:57.0
+successful, even if it's only used between custodial counterparties.
+
+0:25:57.0 --> 0:26:02.7
+And that's not what I'm advocating for or projecting, but it's still massively successful if like,
+
+0:26:02.7 --> 0:26:05.9
+what if financing Coinbase open up a lightning channel?
+
+0:26:05.9 --> 0:26:11.6
+And all of a sudden, like that reduces, you know, 5% of transactions on layer one because
+
+0:26:11.6 --> 0:26:20.3
+Coinbase and other custodians can, exchanges can go really fast back and forth and enables,
+
+0:26:20.3 --> 0:26:23.8
+You know, it enables a whole new set of arbitrage out there.
+
+0:26:23.8 --> 0:26:27.4
+And that's just like use case number one, right?
+
+0:26:27.4 --> 0:26:31.2
+That one to me is like the clearest, easiest kind of like one to do now.
+
+0:26:32.9 --> 0:26:35.3
+Later down the road, there's a lot of other cool use cases.
+
+0:26:35.3 --> 0:26:39.3
+But I think trading fundamentally or speculation is the number one use case for
+
+0:26:39.3 --> 0:26:41.8
+Bitcoin and majority of the crypto assets for the next decade.
+
+0:26:43.7 --> 0:26:48.7
+And so I see that the first utilization of the Lightning Network is probably
+
+0:26:48.7 --> 0:26:52.7
+around trading infrastructure between different exchanges.
+
+0:26:52.7 --> 0:26:56.3
+So Dan, before this interview, we asked you to send us
+
+0:26:56.3 --> 0:26:59.4
+two different tweets for us to unpack on the show.
+
+0:26:59.4 --> 0:27:01.7
+And we asked you for a tweet by someone else
+
+0:27:01.7 --> 0:27:03.4
+that you wanted to talk about and then a tweet
+
+0:27:03.4 --> 0:27:05.3
+of your own that you wanted to discuss.
+
+0:27:05.3 --> 0:27:08.8
+So can we start with unpatching, excuse me,
+
+0:27:08.8 --> 0:27:10.4
+can we start with unpacking the tweet
+
+0:27:10.4 --> 0:27:12.7
+from someone else, Sam Pat?
+
+0:27:12.7 --> 0:27:14.6
+Can you tell us why you chose that one?
+
+0:27:14.6 --> 0:27:18.8
+Yeah, so I wrote a tweet storm that basically said,
+
+0:27:18.8 --> 0:27:21.7
+hey, look, Satoshi's original intent is kind of stupid
+
+0:27:21.7 --> 0:27:23.5
+because we are where we are now.
+
+0:27:23.5 --> 0:27:26.2
+But one side continues to cherry pick sentences
+
+0:27:26.2 --> 0:27:28.4
+from the white paper, like the word cash,
+
+0:27:28.4 --> 0:27:32.5
+and claim it as the moral superiority of their protocol,
+
+0:27:32.5 --> 0:27:33.6
+aka be cash.
+
+0:27:34.7 --> 0:27:36.3
+Be cash going, hey, well,
+
+0:27:36.3 --> 0:27:38.7
+so look, Satoshi said cash in the white paper,
+
+0:27:38.7 --> 0:27:40.2
+that gives us the moral authority
+
+0:27:40.2 --> 0:27:41.8
+because we have original intent.
+
+0:27:41.8 --> 0:27:44.7
+and I'm like, actually, that's not correct.
+
+0:27:44.7 --> 0:27:47.6
+So my tweet storm was a repudiation
+
+0:27:47.6 --> 0:27:50.2
+of that very tired old narrative.
+
+0:27:50.2 --> 0:27:52.8
+And which by the way, I start with the first sentence saying,
+
+0:27:52.8 --> 0:27:54.7
+the original intent doesn't matter.
+
+0:27:55.8 --> 0:27:58.0
+Sam got really triggered by that
+
+0:27:58.0 --> 0:28:02.7
+because Sam is at a, I don't know how they're still around,
+
+0:28:02.7 --> 0:28:04.5
+but it's a startup called Open Bizarre
+
+0:28:04.5 --> 0:28:08.5
+which is like a really lame marketplace product
+
+0:28:08.5 --> 0:28:10.4
+that came out in like 14, I think.
+
+0:28:10.4 --> 0:28:14.6
+Yeah, little to no traction. I would assume no traction
+
+0:28:15.8 --> 0:28:21.2
+You know, I repeated the ass and how much stuff he buys on open bizarre himself and he refuses to answer
+
+0:28:22.6 --> 0:28:28.8
+You know, it just doesn't make sense, right? And so he's one of the old remaining bee cashers that it's kind of a denialist
+
+0:28:29.7 --> 0:28:36.6
+in terms of what happened in 2017 and has kind of refused to let Bitcoin become digital gold.
+
+0:28:37.3 --> 0:28:40.2
+So he wrote a tweetstorm to my tweetstorm
+
+0:28:41.0 --> 0:28:44.8
+which he's like some in the way he started his was he said
+
+0:28:46.1 --> 0:28:50.3
+Bitcoin Bitcoin was always meant for payments anyone claiming otherwise
+
+0:28:50.3 --> 0:28:55.3
+is intentionally trying to deceive and change history.
+
+0:28:56.8 --> 0:28:59.4
+So I would like to note the distinctive start
+
+0:28:59.4 --> 0:29:01.6
+between our two tweetstorms were very different.
+
+0:29:01.6 --> 0:29:04.4
+Mine was that the original intent doesn't matter.
+
+0:29:04.4 --> 0:29:08.2
+One side insists on using this to give themselves credibility.
+
+0:29:08.2 --> 0:29:11.1
+And his was Dan's wrong and we're still right,
+
+0:29:11.1 --> 0:29:14.4
+which kind of goes back to my original point, right?
+
+0:29:14.4 --> 0:29:18.8
+So yeah, he went out to, it was a very bizarre sort of,
+
+0:29:18.8 --> 0:29:20.2
+which I guess I have to have,
+
+0:29:20.2 --> 0:29:21.9
+but it was a rebuttal to the tweet storm,
+
+0:29:21.9 --> 0:29:24.6
+which was a rebuttal to my tweet storm.
+
+0:29:24.6 --> 0:29:28.8
+But I think, you know, he, for example,
+
+0:29:28.8 --> 0:29:31.2
+creates kind of a weird scoring system
+
+0:29:31.2 --> 0:29:35.0
+where he adds points together to calculate Satoshi's intent,
+
+0:29:35.0 --> 0:29:38.1
+but you can't give rounded numbers of points
+
+0:29:38.1 --> 0:29:39.4
+to like different statements
+
+0:29:39.4 --> 0:29:40.6
+because they're weighted differently
+
+0:29:40.6 --> 0:29:43.1
+and different statements mean different things.
+
+0:29:43.1 --> 0:29:45.0
+So it's kind of like Roger Vier's chart
+
+0:29:45.0 --> 0:29:47.0
+where he has like two columns in one's Bitcoin
+
+0:29:47.0 --> 0:29:48.0
+and one's Bitcoin Cash
+
+0:29:48.0 --> 0:29:50.7
+and gives like the Bitcoin Cash one of these check marks,
+
+0:29:50.7 --> 0:29:52.3
+that's sort of what SAM set up.
+
+0:29:52.3 --> 0:29:53.8
+So I found that kind of bizarre.
+
+0:29:55.3 --> 0:29:58.2
+Plus one props for him for making it like simple.
+
+0:29:58.2 --> 0:30:02.4
+And some people who aren't that intelligent
+
+0:30:02.4 --> 0:30:04.4
+will use that chart and propagate it
+
+0:30:04.4 --> 0:30:06.3
+because they'll be like, look, points.
+
+0:30:08.2 --> 0:30:11.4
+So I found that to be dubious,
+
+0:30:11.4 --> 0:30:13.9
+to just artificially weight everything.
+
+0:30:13.9 --> 0:30:16.4
+And then as well, SAM, of course, uses
+
+0:30:16.4 --> 0:30:20.8
+around 10 comments around Bitcoin being used for micro payments as tallies for the payment
+
+0:30:20.8 --> 0:30:25.5
+side. But of course, leaves out a statement from Satoshi that says Bitcoin isn't made
+
+0:30:25.5 --> 0:30:33.2
+for micro payments at this stage. So Satoshi says Bitcoin doesn't work for micro payments.
+
+0:30:33.2 --> 0:30:41.6
+And also Satoshi hard coded in a 0.01 transaction fee, which automatically, back in the earlier
+
+0:30:41.6 --> 0:30:46.8
+days of Bitcoin automatically rejects any micro payments sort of narrative.
+
+0:30:46.8 --> 0:30:48.6
+So that was kind of silly.
+
+0:30:48.6 --> 0:30:54.5
+And then finally, like Sam ignores as well, I want to call this out because I find this
+
+0:30:54.5 --> 0:30:58.9
+again just really intellectually dishonest on their side.
+
+0:30:58.9 --> 0:31:01.7
+I was the first person to ever look holistically.
+
+0:31:01.7 --> 0:31:08.2
+So I looked across the white paper, all of his writing, his timing, timing being the financial
+
+0:31:08.2 --> 0:31:13.0
+crisis, his comments on the blockchain, his only comment that were on the blockchain,
+
+0:31:13.7 --> 0:31:19.1
+his peer-to-peer foundation profile, and the background on the cypherpunks. That's where I got my
+
+0:31:19.1 --> 0:31:25.5
+opinion from. They simply keep focusing on things that reinforce theirs. So I'd like to call that
+
+0:31:25.5 --> 0:31:31.8
+out because Sam again does this in his rebuttal, where Sam leaves out anything around timing
+
+0:31:32.4 --> 0:31:37.5
+that Satoshi possibly might have meant for Bitcoin to be to replace his central banking system,
+
+0:31:37.5 --> 0:31:42.6
+like he leaves that out conveniently that Satoshi planted Bitcoin in the middle of a financial crisis.
+
+0:31:43.7 --> 0:31:50.2
+And so I find that extremely dishonest. And then he also ignores that Satoshi's birth date on his
+
+0:31:50.2 --> 0:31:57.1
+peer-to-peer foundation profile that the year is the year that gold was allowed back in the United
+
+0:31:57.1 --> 0:32:01.7
+States or gold ownership was allowed again and that his birth date was the date that Bitcoin
+
+0:32:01.7 --> 0:32:09.3
+ownership was banned. Sorry, I had the gold ownership was banned. So like, you're leaving out some
+
+0:32:09.3 --> 0:32:15.9
+incredibly important details that conveniently would have debunked a lot of his narrative.
+
+0:32:16.5 --> 0:32:23.0
+Whereas I zoomed out all the way and looked across all the potential types of data that we can ingest
+
+0:32:23.0 --> 0:32:26.1
+to kind of form our opinion. And that's how I created mine.
+
+0:32:26.1 --> 0:32:32.0
+So then we asked you to send us your most infamous tweet and I kind of see a connection.
+
+0:32:32.0 --> 0:32:33.0
+Yeah.
+
+0:32:33.0 --> 0:32:39.4
+So yeah, the tweet is, you know, 2013, Bitcoin's too expensive, 2014, Bitcoin's too expensive,
+
+0:32:39.4 --> 0:32:42.5
+et cetera, et cetera.
+
+0:32:42.5 --> 0:32:46.8
+After Bitcoin broke a dollar of price parity, it became too expensive in the mind of a consumer
+
+0:32:46.8 --> 0:32:52.3
+because their minds typically go around price point, you know, when they look at like stocks,
+
+0:32:52.3 --> 0:32:55.9
+like shares of stock.
+
+0:32:54.2 --> 0:33:06.2
+They typically think of it per unit cost versus a market cap, which market cap is the only metric you should really care about because market cap is the entirety of all the you can have a billion shares or million shares.
+
+0:33:06.2 --> 0:33:08.2
+The price per share is meaningless.
+
+0:33:08.2 --> 0:33:11.2
+It just depends on how many shares are outstanding.
+
+0:33:11.2 --> 0:33:12.2
+Right.
+
+0:33:12.2 --> 0:33:18.2
+So after Bitcoin and broke dollar parity, again, the misnomer of it called being called cryptocurrency.
+
+0:33:18.2 --> 0:33:22.5
+If it was called crypto gold, it would have been way different.
+
+0:33:22.5 --> 0:33:26.8
+Instead, we've had to fight this narrative for the entire existence.
+
+0:33:26.8 --> 0:33:31.0
+But because it's called cryptocurrency and it broke dollar parity, it seems expensive because
+
+0:33:31.0 --> 0:33:34.6
+of the per unit problem.
+
+0:33:34.6 --> 0:33:38.6
+If I were to fault Satoshi with one thing, the thing I would fault him with is where he
+
+0:33:38.6 --> 0:33:40.6
+put the decimal.
+
+0:33:40.6 --> 0:33:45.2
+Because the decimal forever created this sort of perception that Bitcoin might be too expensive,
+
+0:33:45.2 --> 0:33:47.4
+most consumers don't think they can buy part of one.
+
+0:33:49.2 --> 0:33:52.2
+But my tweet storm was kind of a joke on that,
+
+0:33:52.2 --> 0:33:55.0
+that Bitcoin has always been too expensive
+
+0:33:55.0 --> 0:33:57.3
+due to the kind of breaking that dollar parity.
+
+0:33:57.3 --> 0:34:01.3
+And also, if someone doesn't believe in something,
+
+0:34:01.3 --> 0:34:03.5
+they're gonna make excuses not to buy it.
+
+0:34:03.5 --> 0:34:04.7
+Oh, it's too expensive.
+
+0:34:04.7 --> 0:34:09.0
+Well, I'd buy it if it went back down to a thousand again.
+
+0:34:09.0 --> 0:34:10.6
+Bullshit, you definitely wouldn't buy it
+
+0:34:10.6 --> 0:34:12.0
+if it went down to a thousand.
+
+0:34:12.0 --> 0:34:13.4
+And you've heard about it for seven years
+
+0:34:13.4 --> 0:34:15.2
+and you still haven't bought it.
+
+0:34:15.2 --> 0:34:22.8
+So it's sort of a parody on that as well, which is that people claim it's too expensive and they would buy it that it's cheaper, but
+
+0:34:23.4 --> 0:34:31.8
+they're never going to and because the price of Bitcoin is the total aggregate kind of shared belief in what its value should be.
+
+0:34:33.3 --> 0:34:37.0
+They just still don't believe it's valuable at all and any price is too expensive.
+
+0:34:38.5 --> 0:34:40.5
+Yeah, yeah.
+
+0:34:40.5 --> 0:34:42.5
+And I think to tie it back to Sam,
+
+0:34:42.9 --> 0:34:44.9
+who in the right fucking mind
+
+0:34:45.2 --> 0:34:52.6
+would want to buy a fucking coffee that requires a higher transaction fee, a higher volatility
+
+0:34:52.6 --> 0:34:57.2
+fee, which means the time in which you bought Bitcoin held it and then sold it for that
+
+0:34:57.2 --> 0:35:00.8
+coffee, and the exchange fee.
+
+0:35:00.8 --> 0:35:06.8
+Because you can't buy Bitcoin without at least being charged 10 BIPs on the trade.
+
+0:35:06.8 --> 0:35:11.6
+And that though by the way, BIPs and volatility fee scale with the size of the transaction.
+
+0:35:11.6 --> 0:35:14.2
+So which is terrible.
+
+0:35:14.2 --> 0:35:18.8
+It makes it a terrible way to pay for coffee because if you do many different payments
+
+0:35:18.8 --> 0:35:24.7
+in the aggregate values, $100 and there's a 10% fluctuation in price, you're paying $10
+
+0:35:24.7 --> 0:35:29.4
+in transaction fee plus the transaction fee plus the exchange fee.
+
+0:35:29.4 --> 0:35:35.0
+Anyways, so that plus, if Satoshi really wanted people to spend their coins, he would
+
+0:35:35.0 --> 0:35:38.6
+have made Bitcoin inflationary, but he made it deflationary.
+
+0:35:38.6 --> 0:35:43.9
+So who in the right mind wants to spend a hard-capped currency or hard-capped store
+
+0:35:43.9 --> 0:35:50.2
+of value digital gold that has only exponentially increased over time?
+
+0:35:50.2 --> 0:35:51.2
+Why would anyone do that?
+
+0:35:51.2 --> 0:35:55.9
+Do you think that people could use it for bigger payments, like a car or a house or
+
+0:35:55.9 --> 0:35:56.9
+something?
+
+0:35:56.9 --> 0:35:57.9
+Yeah.
+
+0:35:57.9 --> 0:35:58.9
+It's good.
+
+0:35:58.9 --> 0:35:59.9
+It's just like wires, right?
+
+0:35:59.9 --> 0:36:01.6
+You only do wire payments for really big payments.
+
+0:36:01.6 --> 0:36:02.6
+Mm-hmm.
+
+0:36:02.6 --> 0:36:07.3
+Yeah, I think lightning unlocks the additional value of Bitcoin being used and it's more
+
+0:36:07.3 --> 0:36:10.1
+transactional level if you choose to do so.
+
+0:36:10.1 --> 0:36:13.6
+I mean, by the way, I'm not prescriptive here.
+
+0:36:13.6 --> 0:36:18.5
+I'm more descriptive to where if someone wants to waste their money buying coffee, go ahead.
+
+0:36:18.5 --> 0:36:19.5
+I don't give a shit.
+
+0:36:19.5 --> 0:36:23.8
+I get some permissionless network, but it's also I've regretted every single purchase I've
+
+0:36:23.8 --> 0:36:24.8
+ever made.
+
+0:36:24.8 --> 0:36:28.2
+Do you have any past Bitcoin purchases you want to confess?
+
+0:36:28.2 --> 0:36:33.4
+I've had 100 Bitcoin purchase back in the day that I dwell on often.
+
+0:36:33.4 --> 0:36:35.0
+Oh, bye.
+
+0:36:37.9 --> 0:36:39.5
+Uh, special things.
+
+0:36:39.9 --> 0:36:42.6
+Yeah, to say, fair enough.
+
+0:36:43.0 --> 0:36:45.7
+But yeah, let's put it this way.
+
+0:36:45.7 --> 0:36:48.7
+I've never once spent my Bitcoin and been like, Oh, fuck.
+
+0:36:48.7 --> 0:36:49.8
+Yeah, that was a great purchase.
+
+0:36:50.2 --> 0:36:50.6
+Yeah.
+
+0:36:51.6 --> 0:36:55.5
+I mean, it was more of like, you know, and then people go, Oh, you can spend
+
+0:36:55.5 --> 0:36:56.2
+in a place.
+
+0:36:56.2 --> 0:36:59.9
+No, that's also a terrible idea because if you spend in a place, you still
+
+0:36:59.9 --> 0:37:01.4
+have capital gains tax.
+
+0:37:01.4 --> 0:37:08.7
+I guess that's why I don't like it either is because I had to go account for all those like little coffee and hamburger purchases
+
+0:37:08.7 --> 0:37:13.4
+We were doing in 13 and 14 to be cute and I'm like, oh man. This is such a pain in the ass
+
+0:37:13.4 --> 0:37:18.4
+And I'm like, ah, I can't believe I spent a whole Bitcoin on like a hamburger or something. I'm like, ah shit
+
+0:37:19.2 --> 0:37:20.6
+Yeah
+
+0:37:20.6 --> 0:37:27.8
+So, you know, it's it's it's my experience doing it. It's my experience building it at change chip and blockchain calm
+
+0:37:27.8 --> 0:37:30.8
+and seeing consumers interact with it.
+
+0:37:30.8 --> 0:37:32.6
+So it's all of those experiences together
+
+0:37:32.6 --> 0:37:34.6
+and then as well being at Uber
+
+0:37:34.6 --> 0:37:37.2
+and putting on like a consumer centric hat
+
+0:37:37.2 --> 0:37:39.1
+where you look at how they interact with products
+
+0:37:39.1 --> 0:37:43.1
+in India and China and Southeast Asia and in Africa.
+
+0:37:43.1 --> 0:37:44.2
+And you look at these videos
+
+0:37:44.2 --> 0:37:47.1
+where we took videos of people interacting with the app.
+
+0:37:47.0 --> 0:37:51.8
+and seeing how they interact with it and you're like, wow, user experience is huge.
+
+0:37:51.8 --> 0:37:56.0
+We should be really empathetic towards what that experience is like when they use Bitcoin
+
+0:37:56.0 --> 0:37:59.4
+and just going, oh, dude, you should totally use this because it's sound money.
+
+0:37:59.4 --> 0:38:00.8
+I think it's ridiculous.
+
+0:38:00.8 --> 0:38:04.2
+And I am the biggest proponent of this, and you guys know I love Bitcoin.
+
+0:38:04.2 --> 0:38:11.4
+But we're continually disappointing new potential users of Bitcoin when we frame it incorrectly.
+
+0:38:11.4 --> 0:38:17.1
+People are like, oh, well, there's no harm to a foul if people used it for coffee.
+
+0:38:17.1 --> 0:38:23.0
+I'm like, actually, we might have lost tens or hundreds of millions of potential hodlers
+
+0:38:23.0 --> 0:38:25.7
+because they saw you do a shitty coffee payment.
+
+0:38:25.7 --> 0:38:27.2
+And they're like, this sucks.
+
+0:38:27.2 --> 0:38:28.2
+Right?
+
+0:38:28.2 --> 0:38:30.2
+I mean, it's like 10 minutes.
+
+0:38:30.2 --> 0:38:33.8
+You're sitting around, you pay a transaction fee, and it's like a super awkward experience
+
+0:38:33.8 --> 0:38:36.1
+when you have to ask the manager to pay for something.
+
+0:38:36.1 --> 0:38:40.3
+Dan, before we started recording, you mentioned that you took a trip to Munich.
+
+0:38:40.3 --> 0:38:42.3
+Can you tell us a little more about that?
+
+0:38:42.3 --> 0:38:44.2
+Yeah, so that was really cool.
+
+0:38:44.2 --> 0:38:48.5
+And I really appreciate Daniel Vogel putting this all together.
+
+0:38:48.5 --> 0:38:54.9
+So what he did is he wanted a really professional environment for investment bankers and central
+
+0:38:54.9 --> 0:38:59.7
+bankers to talk to individuals who really understand Bitcoin.
+
+0:38:59.7 --> 0:39:01.4
+Some people call that Bitcoin economist.
+
+0:39:01.4 --> 0:39:06.3
+I feel kind of weird using that term personally because I don't really consider myself an
+
+0:39:06.3 --> 0:39:07.3
+economist.
+
+0:39:07.3 --> 0:39:08.3
+I see it.
+
+0:39:08.3 --> 0:39:09.3
+I mean, you're...
+
+0:39:09.3 --> 0:39:14.3
+I appreciate that, but I don't want to go too far with my knowledge.
+
+0:39:14.3 --> 0:39:20.7
+I understand Bitcoin really well, but in terms of, yeah, I know Bitcoin's incentives
+
+0:39:20.7 --> 0:39:21.7
+very well.
+
+0:39:21.7 --> 0:39:23.2
+Let's put it that way.
+
+0:39:23.2 --> 0:39:32.9
+And so I felt like it was a really refreshing and open conversation where each talk was only
+
+0:39:32.9 --> 0:39:37.8
+20 minutes, which was nice and kept up with very high cadence.
+
+0:39:37.8 --> 0:39:43.0
+And then as well, there was an early happy hour because in Germany, I guess, even at banks,
+
+0:39:43.0 --> 0:39:47.3
+they have beer at 3 p.m., which I thought was really cool.
+
+0:39:47.3 --> 0:39:50.8
+Definitely opened people up a little bit, and I think people became a little bit more open
+
+0:39:50.8 --> 0:39:54.0
+to talking and going, hey, that really challenged my thinking.
+
+0:39:54.0 --> 0:39:56.5
+That was cool.
+
+0:39:56.5 --> 0:40:01.9
+And then we saw some glimmers of some of the central bankers understand some of the core
+
+0:40:01.9 --> 0:40:05.0
+parts of what makes Bitcoin valuable.
+
+0:40:05.0 --> 0:40:09.7
+I can't name who it was, but one central banker came up to us
+
+0:40:09.7 --> 0:40:14.7
+and said, my religion is bigger than yours.
+
+0:40:15.0 --> 0:40:17.8
+And I think that's really cool
+
+0:40:17.8 --> 0:40:20.2
+because that's the core fundamental part of this all,
+
+0:40:20.2 --> 0:40:21.7
+which is faith.
+
+0:40:21.7 --> 0:40:23.8
+It's either faith in mathematics and physics,
+
+0:40:23.8 --> 0:40:26.6
+which is Bitcoin or faith in people,
+
+0:40:26.6 --> 0:40:30.5
+which is the current financial system.
+
+0:40:30.5 --> 0:40:31.3
+Mike, drop.
+
+0:40:32.4 --> 0:40:34.4
+Yeah, that's great.
+
+0:40:34.4 --> 0:40:37.1
+That's so cool that you had that experience.
+
+0:40:37.1 --> 0:40:38.2
+Yeah, it was fun.
+
+0:40:38.2 --> 0:40:42.6
+And at the dinner after as well, I had some really great chats
+
+0:40:42.6 --> 0:40:44.0
+with individuals.
+
+0:40:44.0 --> 0:40:48.7
+My talk was on Bitcoin's proof of work.
+
+0:40:48.7 --> 0:40:50.8
+And so in Germany right now, there's
+
+0:40:50.8 --> 0:40:54.0
+a politician who's very anti-Bitcoin because of its energy
+
+0:40:54.0 --> 0:40:54.6
+consumption.
+
+0:40:54.6 --> 0:40:57.7
+And I felt that it was important that they understood.
+
+0:40:57.7 --> 0:41:01.0
+The conference organizer Daniel did a really good job
+
+0:41:01.0 --> 0:41:03.1
+of structuring the content.
+
+0:41:03.1 --> 0:41:07.7
+first I went and then Alex DeBries, which I'm not sure if you guys know of him, but he's the
+
+0:41:09.5 --> 0:41:14.7
+pseudo-scientific researcher who came up with the Bitcoin as boiling the oceans narrative.
+
+0:41:16.0 --> 0:41:22.0
+Yeah, which has been quoted everywhere. So he went after me and then we debated. So that was,
+
+0:41:22.0 --> 0:41:26.4
+I think, a really cool format because they could get both sides of the argument and then here I
+
+0:41:26.4 --> 0:41:29.1
+we were supposed to talk about it against each other.
+
+0:41:29.1 --> 0:41:32.1
+And we kind of, we made a little bit,
+
+0:41:32.1 --> 0:41:34.4
+we made a kind of fun where we had the moderator
+
+0:41:34.4 --> 0:41:36.4
+get in between us and pretend like we were,
+
+0:41:36.4 --> 0:41:37.7
+you know, gonna be aggressive or something,
+
+0:41:37.7 --> 0:41:41.4
+but yeah, Alex was a good sport about it.
+
+0:41:41.4 --> 0:41:44.6
+And I thought it went really well.
+
+0:41:44.6 --> 0:41:47.9
+Well, would you ever debate Sam Pat?
+
+0:41:49.3 --> 0:41:50.8
+Yeah, absolutely.
+
+0:41:50.8 --> 0:41:54.7
+I've debated two different proof of work critics,
+
+0:41:54.7 --> 0:41:58.5
+which was Alex DeBries and David Gerard.
+
+0:41:58.5 --> 0:42:01.9
+So I've done one live, one live, not live,
+
+0:42:01.9 --> 0:42:04.1
+but via podcast.
+
+0:42:04.1 --> 0:42:07.2
+So yeah, I'd be happy to hop on and talk to Sam.
+
+0:42:07.2 --> 0:42:08.2
+Cool.
+
+0:42:08.2 --> 0:42:09.2
+All right.
+
+0:42:09.2 --> 0:42:10.0
+Thanks, man.
+
+0:42:10.0 --> 0:42:12.5
+We've again, we've taken way too much of your time.
+
+0:42:12.5 --> 0:42:14.0
+So.
+
+0:42:14.0 --> 0:42:15.0
+All good, all good.
+
+0:42:15.0 --> 0:42:17.4
+Are you guys gonna be out here in San Francisco?
+
+0:42:17.4 --> 0:42:18.2
+We will.
+
+0:42:18.2 --> 0:42:19.1
+Yeah.
+
+0:42:19.1 --> 0:42:19.9
+We'll see you then.
+
+0:42:19.8 --> 0:42:22.5
+Well, we'll have to have a beer and talk about in person.
+
+0:42:22.5 --> 0:42:23.5
+Definitely.
+
+0:42:23.5 --> 0:42:24.5
+Oh, for sure.
+
+0:42:24.5 --> 0:42:28.8
+We should do the 3PM Germany kind of drinking thing.
+
+0:42:28.8 --> 0:42:29.8
+That sounded pretty nice.
+
+0:42:29.8 --> 0:42:31.1
+A little October fest.
+
+0:42:31.1 --> 0:42:32.1
+Yeah.
+
+0:42:32.1 --> 0:42:34.1
+I think it made the conference a little bit more fun.
+
+0:42:34.1 --> 0:42:36.6
+I feel like the speakers are definitely more energetic.
+
+0:42:36.6 --> 0:42:37.6
+Oh, yeah.
+
+0:42:37.6 --> 0:42:40.4
+The baits would be way more fun.
+
+0:42:40.4 --> 0:42:41.4
+Yeah, exactly.
+
+0:42:41.4 --> 0:42:42.4
+Exactly.
+
+0:42:42.4 --> 0:42:43.6
+But yeah, thanks for having me, guys.
+
+0:42:43.6 --> 0:42:46.7
+Had a good time chatting and see you guys when you get out here.
+
+0:42:46.7 --> 0:42:48.0
+Yeah, take care, Dan.
+
+0:42:48.0 --> 0:42:49.0
+Awesome.
+
+0:42:49.0 --> 0:43:02.7
+Thanks again for listening to the show. We'll be in San Francisco for the Bitcoin 2019 conference
+
+0:43:02.7 --> 0:43:06.6
+and we hope to see you there. Come by, say hello and maybe we'll grab a drink.
+
+0:43:06.6 --> 0:43:07.6
+4-2
+
+0:43:07.6 --> 0:43:13.4
+The Bitcoin Magazine Podcast is a BTC Media-produced podcast on the Let's Talk Bitcoin Network.
+
+0:43:13.4 --> 0:43:16.3
+Today's episode was produced by myself and Dave.
+
+0:43:16.3 --> 0:43:20.9
+The stories of this episode come from articles written by the Bitcoin Magazine staff, including
+
+0:43:20.9 --> 0:43:25.9
+Peter Chwaga, Colin Harper, Jimmy Akey, Landon Manning, and Aaron Van Wierdom.
+
+0:43:25.9 --> 0:43:29.6
+Theme music provided by Billy Sly from the Crypto cantina.
+
+0:43:29.6 --> 0:43:34.8
+Special thanks to our guests Dan Held and Satoshi Nakamoto. We're eternally grateful.
+
+0:43:34.8 --> 0:43:37.2
+Indeed. Thanks again, Dan, for coming on again.
+
+0:43:39.4 --> 0:43:44.8
+Visit Bitcoin Magazine for more in-depth news, analysis, and resources about the most successful
+
+0:43:44.8 --> 0:43:49.0
+peer-to-peer currency. And make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:43:49.0 --> 0:43:55.5
+You can find more engaging crypto podcasts over at letstalkbikcoin.com and can follow them on Twitter
+
+0:43:55.5 --> 0:44:01.5
+at the LTB Network for all the latest episodes and news. Be sure to subscribe to the show on the
+
+0:44:01.5 --> 0:44:06.2
+Apple Podcast App, Spotify or wherever else you get your podcast. And if you've got the time,
+
+0:44:06.2 --> 0:44:11.4
+please leave us a review. You know how much it helps and it helps us find new listeners and
+
+0:44:11.4 --> 0:44:16.0
+everything is just generally better. It's a great world when you leave a review. Thanks for tuning in.
+
+0:44:16.0 --> 0:44:18.8
+We'll see you next time.

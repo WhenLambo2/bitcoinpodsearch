@@ -1,0 +1,1565 @@
+0:00:06.3 --> 0:00:12.4
+Hey guys and welcome back to the Bitcoin magazine podcast. I'm Dave and sitting across from me in the studio is Graham
+
+0:00:12.7 --> 0:00:14.1
+What's up guys?
+
+0:00:14.1 --> 0:00:20.4
+On today's episode we're jumping straight into an interview recently recorded by Bitcoin magazine writer Vlad Costio
+
+0:00:20.6 --> 0:00:23.1
+And for those of you who might not know Vlad
+
+0:00:23.1 --> 0:00:27.9
+He's based out of central Europe and he's been studying and writing about Bitcoin for quite a while
+
+0:00:28.3 --> 0:00:33.8
+Vlad's interview is with dr. Maxim Orlowski a neuroscientist turned Bitcoin researcher
+
+0:00:33.8 --> 0:00:38.6
+engineer and entrepreneur. And he just recently published a concept for a new
+
+0:00:38.6 --> 0:00:43.1
+second layer Bitcoin protocol called Storm. It's still pretty fresh but the
+
+0:00:43.1 --> 0:00:47.2
+idea is that Storm will use incentive mechanisms to create a file storm
+
+0:00:47.2 --> 0:00:51.2
+protocol on top of the Lightning Network. We've attached the GitHub post for
+
+0:00:51.2 --> 0:00:55.3
+Storm and our show notes. Without further ado, here's Vlad's interview with
+
+0:00:55.3 --> 0:01:05.6
+Dr. Maxim Orlowski on the Storm protocol. Hello and welcome to this Bitcoin
+
+0:01:05.6 --> 0:01:13.0
+magazine interview. I am glad that my guest today is Dr. Maxim Orlowski, who right now is
+
+0:01:13.0 --> 0:01:19.2
+working on a very interesting proposal, which is called Storm, and it's basically a system
+
+0:01:19.2 --> 0:01:25.6
+or a protocol on layer two or maybe layer three, something in between them. That's supposed
+
+0:01:25.6 --> 0:01:32.8
+to work for messaging and for file storage. They have released their GitHub repository,
+
+0:01:32.8 --> 0:01:37.8
+which can be checked and it's github.com-org.
+
+0:01:38.6 --> 0:01:40.5
+And it's a very interesting proposal
+
+0:01:40.5 --> 0:01:44.2
+and I'm happy that I get to talk to Mr. Orlavski.
+
+0:01:44.2 --> 0:01:45.6
+So hello.
+
+0:01:45.6 --> 0:01:46.7
+Hello.
+
+0:01:46.7 --> 0:01:48.6
+Thank you very much for the interest
+
+0:01:48.6 --> 0:01:51.3
+to the proposal that we've made.
+
+0:01:51.3 --> 0:01:53.8
+I will be happy to discuss and describe you
+
+0:01:53.8 --> 0:01:56.1
+in details and answering questions.
+
+0:01:56.1 --> 0:01:58.4
+I'm really happy that I get to talk
+
+0:01:58.4 --> 0:02:00.8
+to a developer of an interesting project
+
+0:02:00.8 --> 0:02:08.6
+I know that I think it was yesterday that your proposal was sent to the Bitcoin dev mailing list.
+
+0:02:09.2 --> 0:02:12.8
+Yes, correct. It was published there.
+
+0:02:12.8 --> 0:02:25.7
+I'm very glad that this happened because I instantly started receiving a very deep analysis and proposals from other members of the community.
+
+0:02:25.7 --> 0:02:32.7
+It was not coming only from Bitcoin, Dev Mail, but I assume that many people read it there
+
+0:02:32.7 --> 0:02:37.0
+and start writing me in Twitter or over the private channels.
+
+0:02:37.0 --> 0:02:43.4
+And also a very well-known developer of Lightning protocol.
+
+0:02:43.4 --> 0:02:45.3
+He is anonymous.
+
+0:02:45.3 --> 0:02:54.1
+He is using these letters like ZM and M. I just can't pronounce them, but he is quite
+
+0:02:54.1 --> 0:03:02.0
+Well, now in the community, he has done a very deep analysis of the protocol he has found
+
+0:03:02.0 --> 0:03:05.4
+a few potential improvements.
+
+0:03:05.4 --> 0:03:13.0
+And there is certainly a lot of work still ahead in order to make it more mature and more
+
+0:03:13.0 --> 0:03:17.6
+ready for being implemented into some production type systems.
+
+0:03:17.6 --> 0:03:27.6
+It's very early stage and well, basically I probably coming to the next question of the history of how we came to this idea.
+
+0:03:27.6 --> 0:03:34.6
+So is it okay to continue into that direction or will come to that later?
+
+0:03:34.6 --> 0:03:37.6
+Yes, that will be definitely one of the topics.
+
+0:03:37.6 --> 0:03:42.6
+But first of all, I'm curious what kind of feedback you got from the Bitcoin developers.
+
+0:03:42.6 --> 0:03:56.4
+Yeah, well, it was mainly an excitement that finally most famous cases for sheet coins that
+
+0:03:56.4 --> 0:04:04.3
+were brought by advocates of different coins, additional coins as we can't do that on top
+
+0:04:04.3 --> 0:04:05.3
+of Bitcoin.
+
+0:04:05.3 --> 0:04:11.8
+That's why we need to issue this new kind of money, type of money, or do a better Bitcoin
+
+0:04:11.8 --> 0:04:17.9
+because we need to incentivize storage and decentralized messaging. Basically, this case
+
+0:04:17.9 --> 0:04:24.7
+is now can be done on top of Bitcoin. And it's a good news because it demonstrates that Bitcoin
+
+0:04:24.7 --> 0:04:34.1
+is sufficient to implement even quite complex scenarios. And it is not a case that you have to
+
+0:04:34.1 --> 0:04:41.2
+invent new form of money or introduce new Bitcoin and do an ICO in order to create
+
+0:04:41.2 --> 0:04:46.2
+decentralized storage. So there was a lot of reaction in this regard in Bitcoin,
+
+0:04:46.2 --> 0:04:49.1
+and ready it in Twitter.
+
+0:04:49.6 --> 0:05:01.6
+And for sure there were people who were more technically advanced and they have created a number of issues on GitHub and this analysis from Bitcoin.
+
+0:05:01.6 --> 0:05:11.6
+and the participant is very also promising because we have discovered a number of issues with the proposal
+
+0:05:11.6 --> 0:05:23.6
+and there is already a proposal of how to resolve those issues so it's actually a community had taken this idea and started to develop it further.
+
+0:05:23.6 --> 0:05:32.2
+Okay, so if you're to explain to a newbie what storm is, how do you describe it?
+
+0:05:32.2 --> 0:05:42.1
+The storm is the way how you can do a translates storage of your data outside of your own computer.
+
+0:05:42.1 --> 0:05:47.8
+So for instance, if you have something to keep for a long term, today what you can do, you
+
+0:05:47.8 --> 0:05:51.7
+you can upload it to some cloud storage provider,
+
+0:05:51.7 --> 0:05:56.6
+to Google Drive, to Dropbox, to Dropbox,
+
+0:05:56.6 --> 0:05:59.1
+to many different kind of services.
+
+0:05:59.1 --> 0:06:03.0
+And all of these services are centralized.
+
+0:06:03.0 --> 0:06:06.5
+And the question how you can keep your data safe,
+
+0:06:06.5 --> 0:06:10.1
+not being relying on some centralized storage provider
+
+0:06:10.1 --> 0:06:15.0
+or how you can distribute your data across the network
+
+0:06:15.0 --> 0:06:19.0
+and not being blocked by, for instance,
+
+0:06:19.0 --> 0:06:22.7
+because of some censorship from internet service provider
+
+0:06:22.7 --> 0:06:25.8
+or because of censorship coming from the cloud storage
+
+0:06:25.8 --> 0:06:26.8
+providers.
+
+0:06:26.8 --> 0:06:30.6
+That is the problem that community and people
+
+0:06:30.6 --> 0:06:32.7
+try to address for many years.
+
+0:06:32.7 --> 0:06:37.5
+And we remember a bit torrent and projects
+
+0:06:37.5 --> 0:06:42.8
+before that for building storage in P2P networks.
+
+0:06:42.8 --> 0:06:47.8
+The storm is an attempt to merge ideas of Bitcoin,
+
+0:06:48.4 --> 0:06:51.3
+BitTorrent protocol with Bitcoin payments.
+
+0:06:51.3 --> 0:06:54.4
+So for instance, we have BitTorrent
+
+0:06:54.4 --> 0:06:57.4
+and we have IPFS, that type of systems
+
+0:06:57.4 --> 0:07:01.7
+that enable the trustless decentralized storage.
+
+0:07:01.7 --> 0:07:05.0
+However, we are unable to guarantee
+
+0:07:05.0 --> 0:07:08.6
+that the data will be kept in the future.
+
+0:07:08.6 --> 0:07:10.8
+So basically at some point of time,
+
+0:07:10.8 --> 0:07:13.3
+You can find out that the file is missed.
+
+0:07:13.3 --> 0:07:15.5
+You can't download it anymore.
+
+0:07:15.5 --> 0:07:17.8
+There is no stithers.
+
+0:07:17.8 --> 0:07:22.6
+And IPFS doesn't provide you with the data or torrent network,
+
+0:07:22.6 --> 0:07:24.8
+doesn't provide you with the data anymore.
+
+0:07:24.8 --> 0:07:28.9
+And in there is no way you can guarantee
+
+0:07:28.9 --> 0:07:33.9
+this delivery of your data in the future.
+
+0:07:33.9 --> 0:07:37.0
+The storm actually solves this problem
+
+0:07:37.0 --> 0:07:39.7
+because it creates escrolled contracts.
+
+0:07:39.7 --> 0:07:45.5
+Basically, it works and looks like another type of payment channels.
+
+0:07:45.5 --> 0:07:50.4
+Payment channel is the technology upon which lightning network is based.
+
+0:07:50.4 --> 0:07:55.2
+So it's another way of constructing payment channels,
+
+0:07:55.2 --> 0:07:56.8
+like lightning networks.
+
+0:07:56.8 --> 0:08:02.0
+And these payment channels provide you with the escrows and guarantees
+
+0:08:02.0 --> 0:08:08.0
+that the contract conditions, like keeping the data safe and stored
+
+0:08:08.0 --> 0:08:10.6
+in a trustless decentralized network,
+
+0:08:10.6 --> 0:08:14.6
+or delivering the data will be fulfilled.
+
+0:08:14.6 --> 0:08:16.9
+If these conditions wouldn't be fulfilled,
+
+0:08:16.9 --> 0:08:20.3
+there will be economical penalties
+
+0:08:20.3 --> 0:08:22.3
+which can't be avoided.
+
+0:08:22.3 --> 0:08:24.6
+That is fascinating, but I know that
+
+0:08:24.6 --> 0:08:26.6
+at the peak of the ICO bubble,
+
+0:08:26.6 --> 0:08:29.9
+there were so many projects like Filecoin or whatever,
+
+0:08:29.9 --> 0:08:34.1
+and even Tron promises to incentivize
+
+0:08:34.1 --> 0:08:37.1
+peer-to-peer transfers with their acquirement
+
+0:08:37.1 --> 0:08:39.9
+of BitTorrent, the company.
+
+0:08:39.9 --> 0:08:43.3
+So why do you think this is better on Lightning
+
+0:08:43.3 --> 0:08:45.8
+and why do you think it will work eventually?
+
+0:08:47.7 --> 0:08:51.1
+Well, I'm not sure that it will work.
+
+0:08:51.1 --> 0:08:54.6
+Everything can fail and there could be a major issue
+
+0:08:54.6 --> 0:08:56.2
+that will be discovered in the future
+
+0:08:56.2 --> 0:08:59.6
+preventing this protocol from being implemented.
+
+0:08:59.6 --> 0:09:03.2
+As well as we, I'm not sure that Bitcoin
+
+0:09:03.2 --> 0:09:08.2
+will not be hacked for the next 10 years or something.
+
+0:09:08.6 --> 0:09:12.9
+But there is a lot of trust in this
+
+0:09:12.9 --> 0:09:15.5
+because many people are working on Bitcoin
+
+0:09:15.5 --> 0:09:17.2
+and Lightning Network technology.
+
+0:09:17.2 --> 0:09:19.3
+And if it has been proven,
+
+0:09:19.3 --> 0:09:22.6
+or at least 10 years to be working
+
+0:09:22.6 --> 0:09:25.6
+and to be resilient to external attack.
+
+0:09:25.6 --> 0:09:31.8
+Unfortunately, today there is no other economic system, no other monetary system, no other
+
+0:09:31.8 --> 0:09:40.0
+form of programmable digital money that has shown this level of resilience, censorship
+
+0:09:40.0 --> 0:09:49.7
+resistance and decentralization properties and not dependence on some particular persons
+
+0:09:49.7 --> 0:09:51.1
+or companies and so on.
+
+0:09:51.1 --> 0:09:57.0
+We even heard that on recent Congress hearings that there is a Bitcoin and Bitcoin.
+
+0:09:57.0 --> 0:10:07.9
+It's like a official statement and Congress has stated that basically Bitcoin has proven
+
+0:10:07.9 --> 0:10:13.8
+itself to be resilient to different types of adags from companies trying to put their
+
+0:10:13.8 --> 0:10:19.0
+commercial interest into driving Bitcoin protocol that way or other.
+
+0:10:19.0 --> 0:10:27.6
+It is resilient to that, into hacker attacks, into negative PR and the rest.
+
+0:10:27.6 --> 0:10:30.3
+So basically Bitcoin is programmable money.
+
+0:10:30.3 --> 0:10:37.9
+And if you would like to incentivize data storage or decentralized messaging, you need programmable
+
+0:10:37.9 --> 0:10:38.9
+money.
+
+0:10:38.9 --> 0:10:49.0
+So what is the reason to invent some new form of assets or sheetcoins to ask the data to
+
+0:10:49.0 --> 0:10:52.0
+to pay for them, to remind them.
+
+0:10:52.0 --> 0:10:55.5
+And these should coins are backed by some company,
+
+0:10:55.5 --> 0:10:57.7
+by some individuals.
+
+0:10:57.7 --> 0:10:59.8
+And it's not the way you can construct
+
+0:10:59.8 --> 0:11:01.8
+this economical incentivization.
+
+0:11:01.8 --> 0:11:05.2
+It's a good business model for attracting investments
+
+0:11:05.2 --> 0:11:07.8
+or doing something like that.
+
+0:11:07.8 --> 0:11:10.2
+It could be that an interesting technology
+
+0:11:10.2 --> 0:11:12.6
+can appear from such experiments.
+
+0:11:12.6 --> 0:11:16.4
+But it's like to serve the problem
+
+0:11:16.4 --> 0:11:21.2
+And to solve the problem of making economical incentives
+
+0:11:21.2 --> 0:11:23.8
+or keeping the data, you need money
+
+0:11:23.8 --> 0:11:28.8
+to do economical incentives, programmable, trustless money,
+
+0:11:29.5 --> 0:11:33.4
+and you need a technology to do this data delivery.
+
+0:11:33.4 --> 0:11:36.2
+It's completely fine with the technology part
+
+0:11:36.2 --> 0:11:39.0
+because IPFS is a great technology
+
+0:11:39.0 --> 0:11:42.5
+and many others are doing a great technological part,
+
+0:11:42.5 --> 0:11:45.4
+but it misses programmable money.
+
+0:11:45.4 --> 0:11:53.5
+It misses economical incentives and attempts to build economical incentives from creating new sheet coins.
+
+0:11:53.5 --> 0:11:56.2
+It's just, wow, it's ridiculous.
+
+0:11:57.3 --> 0:11:57.6
+All right.
+
+0:11:57.6 --> 0:12:05.3
+So when we speak about file storage and the idea of having your files stored in a protocol that is called storm,
+
+0:12:05.3 --> 0:12:11.4
+which is decentralized as opposed to cloud storage, what kind of file sizes are we speaking?
+
+0:12:11.4 --> 0:12:16.0
+And are these files going to be stored in everybody's lightning node?
+
+0:12:17.2 --> 0:12:22.0
+No, definitely it wouldn't be that they will be stored in lightning nodes.
+
+0:12:22.0 --> 0:12:31.5
+Lightning nodes and lightning network will solve the problem of getting economical incentives and
+
+0:12:31.5 --> 0:12:38.9
+escrow contracts not being published on-chain by Captain Sideless Channel just to reduce the fees
+
+0:12:38.9 --> 0:12:43.4
+that you are paying for getting transactions on chain.
+
+0:12:43.4 --> 0:12:48.3
+But the actual files will be stored by separate notes
+
+0:12:48.3 --> 0:12:49.8
+and separate software.
+
+0:12:49.8 --> 0:12:54.0
+And a storm is just an economical instantiation layer.
+
+0:12:54.0 --> 0:12:57.6
+So you can add it to different types of storage,
+
+0:12:57.6 --> 0:13:01.6
+existing storage protocols like BitTorrent or IPFS
+
+0:13:01.6 --> 0:13:03.4
+or maybe some else.
+
+0:13:03.4 --> 0:13:07.8
+It just provides you with guarantees and escrowed contracts,
+
+0:13:07.8 --> 0:13:11.1
+not with the actual data.
+
+0:13:11.1 --> 0:13:14.8
+Of course, with the development of the protocol,
+
+0:13:14.8 --> 0:13:18.2
+I assume that community will choose the best
+
+0:13:19.6 --> 0:13:22.7
+of existing storage protocols, like I think.
+
+0:13:22.7 --> 0:13:25.8
+Probably it will be IPFS or maybe some modification
+
+0:13:25.8 --> 0:13:26.8
+of deterrent.
+
+0:13:26.8 --> 0:13:28.6
+I don't know yet, and it wouldn't be me
+
+0:13:28.6 --> 0:13:31.5
+who will be making this decision.
+
+0:13:31.5 --> 0:13:36.1
+And it will be a normal evolution process.
+
+0:13:36.1 --> 0:13:39.4
+And basically, you can store the same type of data and files
+
+0:13:39.4 --> 0:13:42.9
+as you can store with the picture and with IPFS.
+
+0:13:42.9 --> 0:13:45.5
+You can even split your files into pieces
+
+0:13:45.5 --> 0:13:49.2
+and store them in a redundant way.
+
+0:13:49.2 --> 0:13:52.9
+So you have a couple of storage providers,
+
+0:13:52.9 --> 0:13:57.0
+which gives you another level of resilience
+
+0:13:57.0 --> 0:14:01.4
+for safety to data and guarantees that the data wouldn't
+
+0:14:01.4 --> 0:14:02.4
+be lost.
+
+0:14:02.4 --> 0:14:05.0
+So there could be a lot of potential options
+
+0:14:05.0 --> 0:14:09.0
+how you can organize the actual data storage and transfer.
+
+0:14:09.0 --> 0:14:11.0
+That sounds really interesting.
+
+0:14:11.2 --> 0:14:14.0
+Maybe that I overused the word interesting,
+
+0:14:14.0 --> 0:14:19.0
+but it's useful to have such a protocol if it proves to work.
+
+0:14:19.0 --> 0:14:23.1
+Also, the fact that it's built on top of a more robust protocol as
+
+0:14:23.1 --> 0:14:27.4
+opposed to just starting the new blockchain, that's really good.
+
+0:14:27.4 --> 0:14:32.2
+But how do you envision that the node operators will function?
+
+0:14:32.2 --> 0:14:35.2
+Are they going to be just like Cloud Storage right now?
+
+0:14:35.2 --> 0:14:46.2
+I assume that it's basically anyone will be able to download the necessary software and there will be probably a number of different software implementations.
+
+0:14:46.2 --> 0:15:00.2
+Maybe some of them will be even commercial or not. I don't know. And they will use this software to to reserve part of their disk space or keeping somebody's data saved.
+
+0:15:00.2 --> 0:15:07.2
+For sure, such providers will need to rely on their own Bitcoin note and fully validating
+
+0:15:07.2 --> 0:15:12.2
+Bitcoin note in order to provide them with the necessary economical guarantees that the
+
+0:15:12.2 --> 0:15:20.9
+contracts they are signing wouldn't be enforced and published and mined properly.
+
+0:15:20.9 --> 0:15:24.6
+And a Lightning note as well.
+
+0:15:24.6 --> 0:15:28.8
+And they will provide commercial services of any kind of size.
+
+0:15:28.8 --> 0:15:33.2
+I assume that even global and large players can be providing
+
+0:15:33.2 --> 0:15:37.4
+site services over the storm, like Amazon, why not,
+
+0:15:37.4 --> 0:15:43.1
+or a small home-based stations from private individuals,
+
+0:15:43.1 --> 0:15:45.1
+from small, medium enterprise, they
+
+0:15:45.1 --> 0:15:49.2
+will be also able to provide a storage facilities.
+
+0:15:49.2 --> 0:15:53.2
+They will compete on the open market by the price,
+
+0:15:53.2 --> 0:15:57.0
+and it could be that smaller players
+
+0:15:57.0 --> 0:16:02.6
+will be able to offer much lower prices than large players.
+
+0:16:02.6 --> 0:16:05.8
+Because for instance, if you have an old book with a laptop
+
+0:16:05.8 --> 0:16:07.7
+or desktop computer with a large disk
+
+0:16:07.7 --> 0:16:10.7
+and you are not utilizing it, why not sell it?
+
+0:16:10.7 --> 0:16:15.0
+You have zero additional objects on top of that.
+
+0:16:15.0 --> 0:16:18.0
+While if you have a big data center like Amazon,
+
+0:16:18.0 --> 0:16:20.4
+you have very significant objects.
+
+0:16:20.4 --> 0:16:23.0
+So your prices will be probably higher,
+
+0:16:23.0 --> 0:16:26.7
+much higher than prices from multiple private
+
+0:16:26.7 --> 0:16:29.1
+and small business providers.
+
+0:16:29.1 --> 0:16:33.7
+The other use case which you mentioned for storm is messaging.
+
+0:16:33.7 --> 0:16:38.6
+And when you see messaging, is it like signal or WhatsApp?
+
+0:16:38.6 --> 0:16:42.5
+The idea of broadcasting your two peer messages?
+
+0:16:42.5 --> 0:16:46.5
+Now, storm source, economical problem
+
+0:16:46.5 --> 0:16:50.0
+of guaranteed message delivery.
+
+0:16:50.0 --> 0:16:53.0
+So, and it doesn't solve any,
+
+0:16:54.2 --> 0:16:58.6
+it doesn't solve all type of message delivery problems.
+
+0:16:58.6 --> 0:17:02.0
+Because today with the Lightning Network development,
+
+0:17:02.0 --> 0:17:05.1
+you will be able to send somebody a message
+
+0:17:05.1 --> 0:17:09.2
+and pay for this message delivery.
+
+0:17:09.2 --> 0:17:14.2
+So what a storm does is add to this particular scammer
+
+0:17:16.1 --> 0:17:19.5
+you can use with a Lightning Network.
+
+0:17:19.5 --> 0:17:27.4
+another option. So you can pay somebody to deliver a message to you. So it's not
+
+0:17:27.4 --> 0:17:31.6
+you are paying to deliver a message to somebody but you are paying to somebody
+
+0:17:31.6 --> 0:17:37.2
+to get some kind of message and data. It can be either a file for some message.
+
+0:17:37.2 --> 0:17:43.6
+So it's not about privacy or encryption of this message. You can use any
+
+0:17:43.6 --> 0:17:49.2
+encryption tools or privacy tools on top of that. It's not about data
+
+0:17:49.2 --> 0:17:56.3
+distribution channels, again you can use any existing product or delivering them to these messages.
+
+0:17:56.3 --> 0:18:02.8
+It is about providing guarantees that if you pay you will be delivered with this data.
+
+0:18:02.8 --> 0:18:09.4
+If you wouldn't be delivered with this data you will not lose your money and probably you will
+
+0:18:10.0 --> 0:18:17.1
+even get some insurance, monetary insurance, a form of a stake from the provider that promised
+
+0:18:17.1 --> 0:18:22.2
+you to perform this delivery and deliver it. So, Storm is a layer of
+
+0:18:22.2 --> 0:18:26.7
+economical guarantees and incentivization. It's not layer of data
+
+0:18:26.7 --> 0:18:34.0
+encryption or data delivery channels. So, now tell me about the team behind Storm
+
+0:18:34.0 --> 0:18:39.4
+how many developers have worked on it and also where does the idea come from
+
+0:18:39.4 --> 0:18:45.6
+more originally. I will probably start with the second part.
+
+0:18:44.1 --> 0:18:52.6
+The idea of a storm was discussed for, not idea for a storm, but idea of instant devising
+
+0:18:52.6 --> 0:19:00.1
+and guaranteeing message delivery with some form of escrow or contracts, payment channels
+
+0:19:00.1 --> 0:19:06.5
+for HTLC type contracts, which are used in Lightning Networks, has been discussed inside
+
+0:19:06.5 --> 0:19:09.5
+Bitcoin community for a very long time.
+
+0:19:09.5 --> 0:19:18.8
+In particular, my initial talks on that was, it was a Jacka Mazzucco who said me that we
+
+0:19:18.8 --> 0:19:25.3
+can utilize lightning and TSHLC smart contracts to build such a system and it would be nice
+
+0:19:25.3 --> 0:19:31.3
+to think about that and it was two years ago or probably even more.
+
+0:19:31.3 --> 0:19:39.8
+And since that time, my project and my company, which is named in Pandora Core, we are located
+
+0:19:39.8 --> 0:19:48.6
+in Switzerland, we are working on building decentralized trustless computing on top of
+
+0:19:48.6 --> 0:19:50.3
+Bitcoin and Lightning network.
+
+0:19:50.3 --> 0:19:56.5
+And of course, having a guaranteed data delivery is critical for all the computing.
+
+0:19:56.5 --> 0:20:00.0
+or we have started looking into this problem as well.
+
+0:20:01.4 --> 0:20:04.5
+The technology that we've been developing
+
+0:20:04.5 --> 0:20:09.7
+called Prometheus, it utilizes this quite advanced
+
+0:20:09.7 --> 0:20:12.7
+cryptographic zero knowledge things
+
+0:20:12.7 --> 0:20:15.3
+like probabilistic checkable proofs.
+
+0:20:15.3 --> 0:20:20.3
+And based on this experience, some time ago,
+
+0:20:20.6 --> 0:20:23.8
+we had this idea, I actually had this idea
+
+0:20:23.8 --> 0:20:27.0
+of combining probabilistic shapeable proofs
+
+0:20:27.0 --> 0:20:29.7
+with the HTC contracts,
+
+0:20:29.7 --> 0:20:33.2
+that this combination can allow possibility
+
+0:20:33.2 --> 0:20:37.2
+to prove that you've been delivered with the data
+
+0:20:37.2 --> 0:20:41.6
+and to link together the fact of data delivery
+
+0:20:41.6 --> 0:20:44.1
+and payment in an atomic way.
+
+0:20:44.1 --> 0:20:48.0
+So if you are not delivered the data, you are not paying.
+
+0:20:48.0 --> 0:20:49.7
+If you've was delivered the data,
+
+0:20:49.7 --> 0:20:52.1
+there is no way for you to escape the fact.
+
+0:20:52.1 --> 0:20:55.1
+So basically, these two coin store storms,
+
+0:20:55.1 --> 0:20:57.8
+or zero knowledge probabilistic checkable pools
+
+0:20:57.8 --> 0:21:02.0
+and HDLC contracts is the technological combination
+
+0:21:02.0 --> 0:21:04.2
+that enables a storm.
+
+0:21:05.2 --> 0:21:09.1
+I've come with this idea to initially to Jack Amal,
+
+0:21:09.1 --> 0:21:14.1
+we discussed a lot and he proposed a couple of directions
+
+0:21:15.0 --> 0:21:18.2
+in which the protocol has to be improved.
+
+0:21:18.2 --> 0:21:25.6
+And after that, we worked on that with an in-bitcoin team in Bitcoin Valley.
+
+0:21:25.6 --> 0:21:30.1
+It's an area in Northern Italy.
+
+0:21:30.1 --> 0:21:37.3
+It's actually a transfer area where they have a lot of businesses using
+
+0:21:37.3 --> 0:21:42.4
+Bitcoin payments and lighting network payments, normal businesses like hotels,
+
+0:21:42.4 --> 0:21:44.2
+restaurants and so on.
+
+0:21:44.2 --> 0:21:48.7
+And in Bitcoin company is leading service provider
+
+0:21:48.7 --> 0:21:51.7
+in Bitcoin payments for that area.
+
+0:21:51.7 --> 0:21:55.9
+So I came to them because me,
+
+0:21:55.9 --> 0:22:00.9
+Jack Amazooka Dam and a number of independent developers
+
+0:22:00.9 --> 0:22:04.3
+are working on our GPN spectrum protocols,
+
+0:22:04.3 --> 0:22:07.7
+which are an assets on top of Bitcoin
+
+0:22:07.7 --> 0:22:09.8
+and lighting networks.
+
+0:22:09.8 --> 0:22:12.0
+So we was working on these main protocols
+
+0:22:12.0 --> 0:22:17.0
+and also discussed the idea of message and storage
+
+0:22:17.3 --> 0:22:19.5
+but the economical escrow that we discussed
+
+0:22:19.5 --> 0:22:20.9
+with the Japanese before.
+
+0:22:20.9 --> 0:22:23.1
+They came with a number of different proposals
+
+0:22:23.1 --> 0:22:25.4
+which would be a really great couple of times.
+
+0:22:25.4 --> 0:22:26.8
+And at the end of the day,
+
+0:22:26.8 --> 0:22:31.0
+we received this version of storm specification
+
+0:22:31.0 --> 0:22:32.7
+that was published to Bitcoin,
+
+0:22:32.7 --> 0:22:34.4
+that mail list and indeed.
+
+0:22:34.4 --> 0:22:39.4
+So it's a kind of intercompany intercommunity idea
+
+0:22:39.4 --> 0:22:43.9
+community idea that was circulating in the community for some time.
+
+0:22:43.9 --> 0:22:50.2
+And there is no particular team leading the developmental
+
+0:22:50.2 --> 0:22:51.6
+project.
+
+0:22:51.6 --> 0:22:56.3
+I was just an originator of idea and Jack and Mark and
+
+0:22:56.3 --> 0:23:04.7
+the coin guys and Federico Danga from a chain site in San
+
+0:23:04.7 --> 0:23:05.4
+Ramar.
+
+0:23:05.4 --> 0:23:08.6
+They all contributed to the developmental this idea.
+
+0:23:08.6 --> 0:23:12.4
+and it now is being developed even further with new people
+
+0:23:12.4 --> 0:23:14.8
+from Bitcoin and Lightning Network community
+
+0:23:14.8 --> 0:23:18.0
+attracted to discuss this over different channels.
+
+0:23:18.0 --> 0:23:23.0
+So it's pretty much like lightning networks were born.
+
+0:23:24.7 --> 0:23:27.0
+And I assume that there will be a number
+
+0:23:27.0 --> 0:23:29.5
+of independent teams assembling
+
+0:23:30.8 --> 0:23:34.4
+and to join their efforts to create
+
+0:23:35.2 --> 0:23:41.0
+open source implementations of the protocol after the protocol itself will be finalized.
+
+0:23:41.0 --> 0:23:47.7
+So it's not that there is some dedicated team of developers under some brand or company is
+
+0:23:47.7 --> 0:23:51.4
+working on doing this technology.
+
+0:23:51.4 --> 0:23:59.5
+My own company, Pandora Core, it will certainly invest into building the stack of open source
+
+0:23:59.5 --> 0:24:05.2
+programs around storm, but it will probably happen at some point down the road because
+
+0:24:05.2 --> 0:24:12.4
+right now we are focused on doing the RGB on spectrum and after that we will probably
+
+0:24:12.4 --> 0:24:20.5
+dedicate some effort on enhancing the speed of storm development as well.
+
+0:24:20.5 --> 0:24:27.5
+So basically I think that covers what's history and the way the protocol will be developed
+
+0:24:27.5 --> 0:24:29.9
+in the nearest future.
+
+0:24:29.9 --> 0:24:34.5
+Now that I think about it, the first interview that I did for Bitcoin Magazine was with
+
+0:24:34.5 --> 0:24:41.2
+Giacomo Zuko, and he basically spoke about RGB tokens built on top of Layer 2.
+
+0:24:41.2 --> 0:24:48.6
+So now that you mentioned how your teams are connected, it's funny to think how this lightning
+
+0:24:48.6 --> 0:24:53.4
+project and people building on top of it, there's actually a small number of people
+
+0:24:53.4 --> 0:24:56.4
+or maybe visionaries around this time,
+
+0:24:56.4 --> 0:24:59.8
+and they want to test all the use cases that they can.
+
+0:24:59.8 --> 0:25:04.1
+So I'm happy that both the RGB color coins
+
+0:25:04.1 --> 0:25:06.0
+and storm are around,
+
+0:25:06.0 --> 0:25:09.4
+and we have this type of experimentation.
+
+0:25:09.4 --> 0:25:13.2
+Yes, and one of the reasons we were discussing storm a lot
+
+0:25:13.2 --> 0:25:17.0
+is because with RGB, with the assets,
+
+0:25:17.0 --> 0:25:19.6
+we have this client-side validation for a dime,
+
+0:25:19.6 --> 0:25:23.1
+when clients are responsible for keeping the approves.
+
+0:25:23.1 --> 0:25:30.5
+It helps in scalability terms because we are not dependent on the use of Bitcoin blockchain.
+
+0:25:30.5 --> 0:25:37.4
+We are not adding any data to the way we put information is by tweaking the public pieces
+
+0:25:37.4 --> 0:25:41.6
+without adding a single byte to the transaction.
+
+0:25:41.6 --> 0:25:48.8
+And it adds a lot of privacy because you can't track not only ownership of shares of some
+
+0:25:48.8 --> 0:25:55.8
+assets, but you can't track even transactions through the Bitcoin blockchain.
+
+0:25:55.8 --> 0:25:57.7
+It's a very private technology.
+
+0:25:57.7 --> 0:26:01.6
+So this plant-side validation is a huge benefit in this regard.
+
+0:26:01.6 --> 0:26:06.6
+But from the other point of view, the client is responsible to keep those data.
+
+0:26:06.6 --> 0:26:10.6
+It rises this problem of decentralized storage.
+
+0:26:10.6 --> 0:26:18.0
+And RGB, well, we certainly will start with some simple schemes for keeping and decoding
+
+0:26:18.0 --> 0:26:25.7
+these data, but later down the road, such projects as RGB or even lightning network itself, which
+
+0:26:25.7 --> 0:26:33.3
+needs to keep the track of these toxic historical cryptographic ways, let's call it the like that,
+
+0:26:33.3 --> 0:26:40.0
+in order to maintain the channel. The same problem of storage and save data delivery,
+
+0:26:40.0 --> 0:26:46.0
+with economical guarantees will be phased by most of the layer two and layer three projects.
+
+0:26:46.0 --> 0:26:54.0
+So basically that's why we started thinking about how it can be solved and how we came to these ideas of storm protocol.
+
+0:26:55.0 --> 0:26:59.0
+Yes, and I'm happy that there is so much going on with lightning.
+
+0:26:59.5 --> 0:27:09.5
+It seems like all of this spells bad news for Ethereum and all the other altcoins which basically try to do something similar but on the main chain.
+
+0:27:09.5 --> 0:27:16.5
+and they did not figure out a proper incentive system and they relied on some kind of shitcoin that nobody wanted.
+
+0:27:16.5 --> 0:27:23.5
+And whoever was interested in the technology maybe just waited for it to be implemented on more solid grounds.
+
+0:27:23.5 --> 0:27:27.5
+I guess this is where Bitcoin's layer two steps in.
+
+0:27:27.5 --> 0:27:30.5
+Yeah, that's true. That's true.
+
+0:27:30.5 --> 0:27:36.8
+So what is your background before doing all of this and working on storm and collaborating with
+
+0:27:36.8 --> 0:27:41.9
+Giacomo Zuko and everything else? What have you been doing in the space or outside it?
+
+0:27:43.6 --> 0:27:51.7
+Well, I've been into AD industry since school time. It was, I started programming at school with
+
+0:27:51.7 --> 0:27:56.7
+with a C and C++, about 25 or even more years ago.
+
+0:27:57.1 --> 0:28:00.1
+And I was very much interested
+
+0:28:00.1 --> 0:28:03.6
+into both computer science and the way
+
+0:28:03.6 --> 0:28:06.8
+the human mind and human brain works.
+
+0:28:06.8 --> 0:28:10.2
+And so when I had to choose which education I will get,
+
+0:28:10.2 --> 0:28:12.4
+I decided to go to medical university
+
+0:28:12.4 --> 0:28:14.5
+to understand human brain first.
+
+0:28:14.6 --> 0:28:42.6
+So my background is neuroscience, I have a PhD in neuroscience topic, but throughout the history of my scientific and my business, I was trying to merge the computer science with the neuroscience and fear of machine learning, artificial intelligence and improvement of current technologies to merge and bring closer
+
+0:28:42.6 --> 0:28:47.0
+browser was humanity and computers for building some,
+
+0:28:47.0 --> 0:28:48.8
+was human future or something like that.
+
+0:28:48.8 --> 0:28:51.6
+So I might be the futurist and looking very much
+
+0:28:51.6 --> 0:28:53.4
+into this direction.
+
+0:28:53.4 --> 0:28:58.4
+And in 1940, in 2014, it was the year where I was,
+
+0:29:01.7 --> 0:29:04.1
+I get to know about Bitcoin.
+
+0:29:04.1 --> 0:29:07.6
+And at that year, we decided to establish a Bitcoin
+
+0:29:07.6 --> 0:29:11.0
+foundation in Ukraine, which was actively involved
+
+0:29:11.0 --> 0:29:17.0
+in promotion and explanation of what Bitcoin is even to governmental bodies.
+
+0:29:17.0 --> 0:29:22.0
+And since that time I've been quite active in this year of Bitcoin.
+
+0:29:22.0 --> 0:29:31.0
+I was attracted for some time by this idea of two incomplete smart contracts, blockchain,
+
+0:29:31.0 --> 0:29:37.0
+in the enterprise, but later mainly with the help of Jack and Mozuka,
+
+0:29:37.0 --> 0:29:43.9
+who I know for about three years for now, I understood that basically the key is for blockchain
+
+0:29:43.9 --> 0:29:50.6
+and for touring complete smart contracts are not that sound.
+
+0:29:50.6 --> 0:29:56.6
+And basically you can do the same stuff in a more proper way, in a business proper way
+
+0:29:56.6 --> 0:29:57.6
+with just Bitcoin.
+
+0:29:57.6 --> 0:30:01.1
+Bitcoin that is important, not blockchain.
+
+0:30:01.1 --> 0:30:04.4
+And basically that's how my attention.
+
+0:30:04.4 --> 0:30:09.2
+We started this Pandora project more than two years ago,
+
+0:30:09.2 --> 0:30:11.9
+and the goal of the project is to build scalable machine
+
+0:30:11.9 --> 0:30:15.6
+learning and different forms of advanced computing
+
+0:30:15.6 --> 0:30:17.1
+in a decentralized network.
+
+0:30:17.1 --> 0:30:19.0
+And we started playing with the Ethereum,
+
+0:30:19.0 --> 0:30:21.9
+but later we placed, but it's actually canceled
+
+0:30:21.9 --> 0:30:25.3
+with the technological challenges that we have.
+
+0:30:25.3 --> 0:30:29.9
+And we moved completely to be based on Bitcoin
+
+0:30:29.9 --> 0:30:33.2
+and Lightning work stack with the second generation
+
+0:30:33.2 --> 0:30:35.1
+of our protocols.
+
+0:30:35.1 --> 0:30:39.7
+And we was friends with the Jackum of for a long time.
+
+0:30:39.7 --> 0:30:44.4
+And at some point we understood that we
+
+0:30:44.4 --> 0:30:46.6
+need to put an effort into developing
+
+0:30:46.6 --> 0:30:49.4
+more infrastructure-based technologies
+
+0:30:49.4 --> 0:30:52.2
+before implementing full-fledged machine learning
+
+0:30:52.2 --> 0:30:54.5
+or very advanced computing forms on Bitcoin.
+
+0:30:54.5 --> 0:30:57.8
+So we need to create a single-use sales
+
+0:30:57.8 --> 0:31:02.7
+of a idea of Peter Taut that is used by RGB and Spectrum.
+
+0:31:02.7 --> 0:31:04.2
+we need to develop it further.
+
+0:31:04.2 --> 0:31:08.6
+So we are working on that and we are doing these assets
+
+0:31:08.6 --> 0:31:13.6
+and with RGB and this another storm which came out
+
+0:31:16.0 --> 0:31:21.0
+all the same human factory that RGB
+
+0:31:21.0 --> 0:31:22.2
+and other protocols.
+
+0:31:22.2 --> 0:31:25.8
+And after this stage, we will move to more closer
+
+0:31:25.8 --> 0:31:29.0
+to our goals with distributed machine learning.
+
+0:31:29.0 --> 0:31:34.3
+Okay, so your journey with Bitcoin started in 2014.
+
+0:31:34.3 --> 0:31:39.6
+And when I called you a doctor, you're an actual medical doctor.
+
+0:31:39.6 --> 0:31:44.2
+And medical doctor and PhD in neuroscience.
+
+0:31:44.2 --> 0:31:46.7
+So I'm also a clinical.
+
+0:31:46.7 --> 0:31:47.9
+Okay.
+
+0:31:47.9 --> 0:31:53.7
+So my question for you is, how does Bitcoin look like from the perspective of somebody
+
+0:31:53.7 --> 0:31:56.7
+who studied medicine and the human brain?
+
+0:31:56.7 --> 0:32:07.0
+Well, I'm also into computer science, so my response wouldn't be probably representative.
+
+0:32:07.0 --> 0:32:13.2
+Bitcoin looks like a sound money for everybody.
+
+0:32:13.2 --> 0:32:16.1
+It doesn't matter which background you have.
+
+0:32:16.1 --> 0:32:24.2
+If you have spent some time looking into economics and reading Austrian school and so on, you
+
+0:32:24.2 --> 0:32:28.6
+will be just understanding that Bitcoin is a form of money,
+
+0:32:28.6 --> 0:32:33.3
+sound money, and important property of sound money
+
+0:32:33.3 --> 0:32:36.8
+with Bitcoin is the ability to program that.
+
+0:32:36.8 --> 0:32:40.6
+So it's programmable sound money based on
+
+0:32:40.6 --> 0:32:42.4
+more than computer science.
+
+0:32:43.3 --> 0:32:44.4
+It's a digital money.
+
+0:32:44.4 --> 0:32:49.0
+So I think this point of view is not anyhow different
+
+0:32:49.0 --> 0:32:53.2
+from any other point of view that can be outside
+
+0:32:53.2 --> 0:32:56.7
+medical background. I was just
+
+0:32:56.7 --> 0:32:58.5
+shooting in the dark hoping that I would
+
+0:32:58.5 --> 0:33:00.7
+get some kind of different answer as
+
+0:33:00.7 --> 0:33:02.7
+you know people from different fields
+
+0:33:02.7 --> 0:33:04.4
+come into Bitcoin and they bring their
+
+0:33:04.4 --> 0:33:06.8
+expertise and to a lot of people
+
+0:33:06.8 --> 0:33:10.7
+Bitcoin looks like different stuff.
+
+0:33:10.6 --> 0:33:19.3
+Well, I can say that actually, not only medical, but more general biological backgrounds, made
+
+0:33:19.3 --> 0:33:27.2
+me easily, made it easy for me to understand the concept, why it's not the case that we
+
+0:33:27.2 --> 0:33:32.7
+need different blockchains and different forms of digital money to be competing.
+
+0:33:32.7 --> 0:33:39.6
+It's rather that there will be one single dominant form of sound and digital money.
+
+0:33:39.6 --> 0:33:47.0
+And the reason for that is it's like with the evolution of complex forms of matter like
+
+0:33:47.0 --> 0:33:56.2
+life or more than day technologies, we will have a layerization of different levels.
+
+0:33:56.2 --> 0:34:03.2
+And the levels which are of really big importance, they are very conservative and they are singular.
+
+0:34:03.2 --> 0:34:12.6
+So evolution basically converges all possible options into some single, very conservative
+
+0:34:12.6 --> 0:34:13.9
+solution.
+
+0:34:13.9 --> 0:34:17.0
+In terms of biology, you have a DNA.
+
+0:34:17.0 --> 0:34:24.4
+And the DNA has the same chemical structure and the same genetic code across all of the
+
+0:34:24.4 --> 0:34:29.6
+species, starting from bacteria up to the humans.
+
+0:34:29.6 --> 0:34:35.6
+It is the same for plants, it is the same for fungi, it is the same for animals, it is the
+
+0:34:35.6 --> 0:34:39.0
+same for ancient bacteria.
+
+0:34:39.0 --> 0:34:40.4
+It is everywhere, the same.
+
+0:34:40.4 --> 0:34:44.6
+It is very conservative form at the very bottom layer.
+
+0:34:44.6 --> 0:34:51.0
+And that's why salad money is another conservative form that will be at the bottom layer of many
+
+0:34:51.0 --> 0:34:52.0
+things.
+
+0:34:52.0 --> 0:34:58.4
+The multiplicity and competition will come on other layers, like layer two and layer three,
+
+0:34:58.4 --> 0:35:03.4
+where there will be multiple projects using different ways of doing different stuff,
+
+0:35:03.4 --> 0:35:08.4
+experimenting with that, and we have the same situation with the lighting network
+
+0:35:08.4 --> 0:35:11.4
+and technologies on top of lighting networks.
+
+0:35:11.4 --> 0:35:15.4
+You can use Bitcoin in many different ways for many business cases,
+
+0:35:15.4 --> 0:35:19.4
+but there is no reason for you to invent a new form of DNA.
+
+0:35:19.4 --> 0:35:24.4
+Well, maybe out of scientific interest, it is interesting,
+
+0:35:24.4 --> 0:35:27.4
+but there is no business reason for doing that today.
+
+0:35:27.4 --> 0:35:33.8
+today. And there is no business reason for inviting new forms of money, of digital programmable
+
+0:35:33.8 --> 0:35:40.4
+money, if you have a conservative proven technology like DNA, which Bitcoin is. So basically, that's
+
+0:35:40.4 --> 0:35:48.0
+probably would be the most precise answer on how medical background person can see and perceive
+
+0:35:48.0 --> 0:35:49.0
+Bitcoin.
+
+0:35:49.0 --> 0:35:55.2
+All right. So let's get back on track and talk a little bit about storm before we end this.
+
+0:35:55.2 --> 0:36:01.9
+If you were to encourage other developers and coders and people who have an expertise in
+
+0:36:01.9 --> 0:36:08.8
+reviewing code, why would they look at storm and why do you think it's important as a protocol
+
+0:36:08.8 --> 0:36:12.9
+to be deployed in a functional form?
+
+0:36:12.9 --> 0:36:20.3
+Well, I was actually surprised by the amount of reaction I got from the community after publishing
+
+0:36:20.3 --> 0:36:27.5
+that proposal because before that we had a number of other ideas for different
+
+0:36:27.5 --> 0:36:34.5
+technologies on top of Bitcoin and I never received such a lot of reaction. So it
+
+0:36:34.5 --> 0:36:41.6
+seems that the problem of decentralized storage and messaging is a really
+
+0:36:41.6 --> 0:36:46.5
+important problem and many different types of projects are blocked from further
+
+0:36:46.5 --> 0:36:51.9
+progress without solving this problem. So the problem with this, this is why the community reacts
+
+0:36:51.9 --> 0:37:00.8
+and people are got interested into these things. And also everybody is very, very tired of all those
+
+0:37:00.8 --> 0:37:08.4
+and few promises with new coins. We will do these coins, give us our money and we will build a new
+
+0:37:08.4 --> 0:37:16.0
+shiny technology that we will be working on. There is some technological progress for sure.
+
+0:37:16.5 --> 0:37:22.8
+but it's very early stage experiments which are not delivering to the actual promises that they
+
+0:37:22.8 --> 0:37:31.3
+have. So people are today with this second or not even second but third rise of Bitcoin from
+
+0:37:31.3 --> 0:37:37.6
+in separation from altcoin in the medium sphere. So people start understanding very
+
+0:37:37.6 --> 0:37:44.6
+Bitcoin and with cheap coins even at congress level. So that's why probably one of the first
+
+0:37:44.6 --> 0:37:54.0
+proposals in terms of escrow economical guaranteed storage on top of Bitcoin got such a lot of interest.
+
+0:37:55.2 --> 0:38:06.2
+Okay, but this was more specific a way for you to basically pitch storm to other developers who might listen to this podcast and get interested.
+
+0:38:06.2 --> 0:38:13.2
+What do you do tell to them in just a few phrases as a way of convincing them to put some work into your project.
+
+0:38:13.2 --> 0:38:21.0
+Bitcoin is a programmable sound card money.
+
+0:38:21.0 --> 0:38:27.4
+And to build the economy of the future, we just, we need to rely on the money, but we
+
+0:38:27.4 --> 0:38:35.8
+will also need other type of resources, namely computing, storage, data delivery transfers,
+
+0:38:35.8 --> 0:38:36.8
+messaging.
+
+0:38:36.8 --> 0:38:41.6
+That's three cornerstones that still have to be solved.
+
+0:38:41.6 --> 0:38:50.5
+And they have to be built at the same censorship resistance level as Bitcoin.
+
+0:38:50.5 --> 0:38:54.6
+And this actually the new frontiers to join.
+
+0:38:54.6 --> 0:38:58.2
+Bitcoin becomes more and more conservative.
+
+0:38:58.2 --> 0:39:03.9
+And it's really hard to contribute something there because it requires very, very advanced
+
+0:39:03.9 --> 0:39:07.2
+skills in cryptography.
+
+0:39:07.2 --> 0:39:14.7
+these new frontiers, which is storage, messaging, computing, you can build a lot of new stuff,
+
+0:39:14.7 --> 0:39:20.8
+experiment with that, not being afraid of breaking some core properties of Bitcoin protocol.
+
+0:39:20.8 --> 0:39:31.2
+And you can make a lot of reputation and a lot of nice things working in this area. So that's why
+
+0:39:31.2 --> 0:39:38.6
+such things as a storm product or can be very interesting for those who would like to bring
+
+0:39:38.6 --> 0:39:42.4
+something into table in this Bitcoin community.
+
+0:39:42.4 --> 0:39:48.7
+Okay, so doctor, and by that I mean a real medical doctor, Maximo Rolovski.
+
+0:39:48.7 --> 0:39:53.8
+This was a pleasure and I'm happy that we got to talk and I will also write an article
+
+0:39:53.8 --> 0:39:59.6
+about storm and what you told me that it is and it tries to be.
+
+0:39:59.6 --> 0:40:03.1
+This interview actually will be attached to the article.
+
+0:40:03.1 --> 0:40:07.5
+And I wish you all the best with the product and I hope that sometime in the future we'll
+
+0:40:07.5 --> 0:40:13.3
+do another interview where you talk about your experiences with the more mature project.
+
+0:40:13.3 --> 0:40:28.1
+Thank you very much for your questions and your time and the interest to what we are doing.
+
+0:40:28.1 --> 0:40:33.5
+The Bitcoin Magazine Podcast is a BTC Media-produced podcast on the Let's Talk Bitcoin Network.
+
+0:40:33.5 --> 0:40:36.8
+The music provided by Billy Sly from the crypto cantina.
+
+0:40:36.8 --> 0:40:40.9
+visit bitcoinmagazine.com for more in-depth news, analysis, and resources about the most
+
+0:40:40.9 --> 0:40:42.5
+successful peer-to-peer currency.
+
+0:40:42.5 --> 0:40:45.6
+And make sure to follow us on Twitter at bitcoinmagazine.
+
+0:40:45.6 --> 0:40:48.4
+Find and subscribe to the show wherever you get your podcast.
+
+0:40:48.4 --> 0:40:50.2
+And give us that 5-star review.
+
+0:40:50.2 --> 0:40:53.4
+It helps us find new listeners and it helps improve the show.
+
+0:40:53.4 --> 0:40:54.4
+Thanks for tuning in guys.
+
+0:40:54.4 --> 0:40:55.0
+We'll see you next time.

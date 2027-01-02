@@ -1,0 +1,1937 @@
+0:00:03.9 --> 0:00:12.0
+What's up Twitter bots welcome back to the Bitcoin magazine podcast. I'm Dave and I'm watching the Bitcoin price. I mean I'm Graham
+
+0:00:12.7 --> 0:00:18.6
+How's Bitcoin looking Dave? That's an irrelevant question by the time this episode airs. It's gonna change dramatically
+
+0:00:18.6 --> 0:00:22.8
+So it doesn't matter good point today's episode is gonna be short
+
+0:00:22.8 --> 0:00:27.4
+It's been kind of a quiet week for Bitcoin news and yeah
+
+0:00:27.4 --> 0:00:32.4
+I'm sure an exchange is getting hacked quietly somewhere, but you know when it happens will report on it
+
+0:00:32.4 --> 0:00:39.4
+Yesterday we were on the Bitcoin Twitter's and basically all anyone's talking about is Justin's son's buffet lunch.
+
+0:00:39.4 --> 0:00:42.4
+Ah yes, the great Buffett buffet.
+
+0:00:42.4 --> 0:00:49.4
+Here's what happened. Justin's son, the founder of the cryptocurrency Tron, won a lunch with Warren Buffett through a charity auction.
+
+0:00:49.4 --> 0:00:55.4
+He bid $4,5,6,7,8,8,8 million dollars.
+
+0:00:55.4 --> 0:00:56.4
+Clever girl.
+
+0:00:56.4 --> 0:01:01.4
+And now, son gets to invite seven friends to lunch with Buffett.
+
+0:01:01.4 --> 0:01:04.4
+This sounds like a setup to a really poor joke.
+
+0:01:04.4 --> 0:01:06.2
+Actually, it does.
+
+0:01:06.2 --> 0:01:10.6
+For newcomers, Lesa Quain did with Warren Buffett's stance on cryptocurrency.
+
+0:01:10.6 --> 0:01:12.9
+He called it rat poison last year.
+
+0:01:12.9 --> 0:01:16.4
+Here's a quick sound bite from an interview he did back in February.
+
+0:01:16.4 --> 0:01:18.6
+I'll ask this very fleetingly.
+
+0:01:18.6 --> 0:01:21.5
+Has your position changed on Bitcoin?
+
+0:01:21.5 --> 0:01:23.7
+No, I mean, it's too bad.
+
+0:01:23.7 --> 0:01:27.5
+But Bitcoin, it's ingenious.
+
+0:01:27.5 --> 0:01:32.4
+And blockchain is important, but Bitcoin has no unique value at all.
+
+0:01:32.4 --> 0:01:35.0
+It doesn't produce anything. You can stare at it all day, and a little
+
+0:01:35.0 --> 0:01:41.6
+Bitcoin's come out or anything like that. It's a delusion, basically.
+
+0:01:43.0 --> 0:01:47.2
+Bitcoin is a delusion. A collusion delusion.
+
+0:01:48.1 --> 0:01:51.3
+So today we thought this would be a fun topic to speculate on.
+
+0:01:51.3 --> 0:01:53.9
+Who's he going to bring to lunch? What's he going to wear?
+
+0:01:53.9 --> 0:01:55.2
+What are they going to eat?
+
+0:01:55.2 --> 0:01:58.6
+At what point does Buffett slap Sun in the face?
+
+0:01:58.6 --> 0:02:01.9
+Or, at what point does Sun slap Buffett in the face?
+
+0:02:01.9 --> 0:02:03.4
+Oh.
+
+0:02:03.4 --> 0:02:05.8
+But seriously, this is a heck of an opportunity.
+
+0:02:05.8 --> 0:02:07.6
+Sun's basically got a golden ticket.
+
+0:02:07.6 --> 0:02:10.0
+Will Wonka hand over the keys to the factory?
+
+0:02:10.0 --> 0:02:13.0
+Or will Justin Sung drown in the Chocolate River?
+
+0:02:13.0 --> 0:02:14.2
+I don't know.
+
+0:02:14.2 --> 0:02:16.2
+Well, we may never know.
+
+0:02:16.2 --> 0:02:18.8
+Today, we're joined by our friend Tom Shaughnessy,
+
+0:02:18.8 --> 0:02:20.6
+co-founder at Delphi Digital,
+
+0:02:20.6 --> 0:02:23.2
+and host of the Chain Reaction Podcast.
+
+0:02:23.2 --> 0:02:24.9
+Tom, thanks for joining us.
+
+0:02:24.9 --> 0:02:30.7
+Thanks for having me on guys. All right, so to start, what are your initial thoughts of this whole
+
+0:02:30.7 --> 0:02:36.8
+buffet lunch? Well, I mean, first off, I think it's great that people are bidding it up and all the
+
+0:02:36.8 --> 0:02:41.7
+money goes to charity. So I don't think we could knock that. I think that's always a good thing.
+
+0:02:41.7 --> 0:02:47.9
+I don't know about what you guys think in there. Yeah, yeah, I mean, it's a, I mean, one thing,
+
+0:02:47.9 --> 0:02:53.9
+you know, obviously we were thinking, you know, how is Justin going to come in there and talk to
+
+0:02:54.9 --> 0:03:10.9
+Buffett about Bitcoin. But I think that might be way too narrow of a thought. Like it's hard to understand, you know, he says he said he's he's bringing friends from like across the blockchain industry. So it's hard to understand what they're really going to focus on, you know.
+
+0:03:10.9 --> 0:03:16.7
+Yeah, I mean, to be honest, I think Justin's probably the absolute worst person that we
+
+0:03:16.7 --> 0:03:18.0
+could possibly send.
+
+0:03:18.0 --> 0:03:22.7
+I mean, I think it would be hard to find a worse person to send to a launcher buffet, but
+
+0:03:22.7 --> 0:03:25.2
+you know, this is my take.
+
+0:03:25.2 --> 0:03:31.0
+Yeah, I mean, I don't know that, I mean, we need to send somebody that, you know, it's
+
+0:03:31.0 --> 0:03:35.7
+hard enough to understand crypto and respect the mountains that we're moving on, basically
+
+0:03:35.7 --> 0:03:37.6
+moving financial boundaries here.
+
+0:03:37.6 --> 0:03:42.8
+But we're sending a guy who the crypto community doesn't even respect.
+
+0:03:42.8 --> 0:03:47.0
+So it's kind of hard to judge whether or not he's going to make a difference with the investing
+
+0:03:47.0 --> 0:03:51.0
+tight number of generation when we're sending somebody that nobody in crypto even has any
+
+0:03:51.0 --> 0:03:52.0
+respect for.
+
+0:03:52.0 --> 0:03:53.0
+Yeah.
+
+0:03:53.0 --> 0:03:58.1
+Like, can you, I know a little bit of his too, but like to go over his background.
+
+0:03:58.1 --> 0:04:03.8
+So he was born in 1990, which means he's a year older than me.
+
+0:04:03.8 --> 0:04:05.8
+He has a lot more money than me.
+
+0:04:05.8 --> 0:04:09.8
+Tom, I'm going to assume he's got more money than you two.
+
+0:04:09.8 --> 0:04:11.6
+He definitely does.
+
+0:04:11.6 --> 0:04:19.4
+So what is generally just in the cryptocurrency community,
+
+0:04:19.4 --> 0:04:21.4
+what do people have a problem with him about?
+
+0:04:21.4 --> 0:04:24.7
+Nick Carter tweeted this today in response
+
+0:04:24.7 --> 0:04:27.6
+to what's going on with the Buffett lunch.
+
+0:04:27.6 --> 0:04:31.8
+He said, Justin's son is a time traveling AI who was sent back
+
+0:04:31.8 --> 0:04:35.1
+by Voltaire to ruthlessly parody the cryptocurrency
+
+0:04:35.1 --> 0:04:42.5
+industry. Wow. Yeah. I mean, I love nicks takes they're insanely smart and they resonate with people but
+
+0:04:42.8 --> 0:04:50.4
+I don't know if there's too much to go into, Justin, because it just feels like a pump-and-dumpish-type
+
+0:04:50.4 --> 0:04:52.4
+figure in the space.
+
+0:04:52.4 --> 0:04:55.4
+Copy and paste it a lot of Ethereum code.
+
+0:04:55.4 --> 0:05:01.0
+It seems like everything he does is for media and attention and not real building.
+
+0:05:01.0 --> 0:05:05.8
+Take your pick there by buying BitTorrent, by basically being the lead sponsor at consensus
+
+0:05:05.8 --> 0:05:09.8
+this year with his weird pictures everywhere.
+
+0:05:09.8 --> 0:05:12.9
+or even just recently with the Buffett lunch.
+
+0:05:12.9 --> 0:05:14.9
+I mean, he's basically taking money
+
+0:05:14.9 --> 0:05:17.3
+that ICO investors gave him.
+
+0:05:17.3 --> 0:05:20.4
+He's spending $4.5 million on a lunch with Buffett.
+
+0:05:20.4 --> 0:05:22.8
+And in my opinion, the only reason he's doing that
+
+0:05:22.8 --> 0:05:25.8
+is to push up the price of China itself.
+
+0:05:25.8 --> 0:05:29.2
+So I don't really know that, I mean,
+
+0:05:29.2 --> 0:05:32.2
+everybody has qualms with other founders in the space.
+
+0:05:32.2 --> 0:05:35.0
+Vitalik gets a lot of flak, Vlad for their views
+
+0:05:35.0 --> 0:05:36.3
+on certain subjects.
+
+0:05:36.3 --> 0:05:38.9
+But those are guys that are out there
+
+0:05:38.9 --> 0:05:41.3
+building and creating and innovating.
+
+0:05:41.3 --> 0:05:44.6
+Meanwhile, I feel like Justin is just trolling Vitalik
+
+0:05:44.6 --> 0:05:48.2
+on Twitter all day and trying to be a pump-and-up marketer
+
+0:05:48.2 --> 0:05:49.4
+on Twitter as well.
+
+0:05:49.4 --> 0:05:53.0
+Right, and Sun even said that he planned on bringing Vitalik
+
+0:05:53.0 --> 0:05:55.9
+and Litecoin founder, Charlie Lee,
+
+0:05:55.9 --> 0:05:58.8
+which leads me to believe they might not even be talking
+
+0:05:58.8 --> 0:06:00.9
+about Bitcoin.
+
+0:06:00.9 --> 0:06:04.3
+Warren Buffett's, in his latest interview,
+
+0:06:04.3 --> 0:06:07.0
+I think that was in February, Dave.
+
+0:06:07.0 --> 0:06:08.7
+He said blockchain was important,
+
+0:06:08.7 --> 0:06:11.0
+but Bitcoin was a delusion.
+
+0:06:11.0 --> 0:06:15.3
+So I'm really curious as to whether they're even gonna touch
+
+0:06:15.3 --> 0:06:16.4
+on Bitcoin.
+
+0:06:16.4 --> 0:06:19.3
+Yeah, I mean, if I was Justin and, you know,
+
+0:06:19.3 --> 0:06:21.6
+yeah, everybody's a sales guy for their own platform.
+
+0:06:21.6 --> 0:06:24.2
+I mean, there's no reason why he wouldn't push Tron,
+
+0:06:24.2 --> 0:06:28.1
+but I mean, we want Buffett to understand Bitcoin here, right?
+
+0:06:28.1 --> 0:06:29.7
+I mean, everybody could have their own views
+
+0:06:29.7 --> 0:06:33.1
+on other projects, but I think it's really worthwhile
+
+0:06:33.1 --> 0:06:35.4
+for to get, to give Buffett an understanding
+
+0:06:35.4 --> 0:06:37.5
+of what Bitcoin actually is.
+
+0:06:37.5 --> 0:06:55.5
+And I don't think that we're going to get that across by sending the guy who's running a super highly centralized platform that that's copy and based it to the dinner, but it is reassuring that Vitalik and Charlie Lee will be going because hopefully they could, you know, share some insight.
+
+0:06:55.5 --> 0:07:00.5
+Graham, didn't you pick up a little intel on where they're going to be dining.
+
+0:07:00.5 --> 0:07:05.6
+I did. Let's see. I'll find the link here. It's the Smith and
+
+0:07:05.6 --> 0:07:10.9
+Wielinski steakhouse in New York, which is a little weren't
+
+0:07:10.9 --> 0:07:15.0
+weren't I'm on the website right now and just like their tagline
+
+0:07:15.0 --> 0:07:17.6
+is a steakhouse to end all arguments.
+
+0:07:19.4 --> 0:07:24.8
+All appropriate. I was really hoping it was going to be like
+
+0:07:24.8 --> 0:07:28.2
+red lobster. I would have died. I would have died. That would have
+
+0:07:28.2 --> 0:07:32.8
+been so funny. I thought they would have been at a Dairy Queen or McDonald's. I mean, Buffett's
+
+0:07:32.8 --> 0:07:34.4
+known for loving those places.
+
+0:07:34.4 --> 0:07:40.2
+Yeah, yeah. I mean, I think we can at least imagine it's going to be a nice, I mean, a
+
+0:07:40.2 --> 0:07:46.0
+steak might be a little bit too heavy for lunch, but it's going to be a nice lunch. It probably
+
+0:07:46.0 --> 0:07:51.3
+maybe some like linguiney and clams like I can only imagine. I'm probably never going
+
+0:07:51.3 --> 0:07:52.6
+to end up in a place like that.
+
+0:07:52.6 --> 0:07:58.7
+So I imagine the stakes at that steakhouse probably way more than Justin's song anyway.
+
+0:07:58.7 --> 0:08:02.0
+So I don't know what he's going to eat.
+
+0:08:02.0 --> 0:08:03.0
+Yeah.
+
+0:08:03.0 --> 0:08:04.0
+Okay.
+
+0:08:04.0 --> 0:08:05.0
+Yeah.
+
+0:08:05.0 --> 0:08:13.3
+And then so like actually getting to the point here is let's like forget what's going
+
+0:08:13.3 --> 0:08:18.1
+to happen and what Justin's son's going to do with this opportunity and just like think
+
+0:08:18.1 --> 0:08:24.0
+about if you had the opportunity, if any of us had the opportunity to have a three-hour lunch
+
+0:08:24.0 --> 0:08:30.6
+with Warren Buffett and we could bring seven friends, who would we bring to convince the
+
+0:08:30.6 --> 0:08:33.3
+Buffett of Bitcoin's value?
+
+0:08:33.3 --> 0:08:40.0
+Yeah, I mean, just stepping back, I guess we have to think about who our audience is here,
+
+0:08:40.0 --> 0:08:45.1
+and Buffett's obviously investing tight, but he definitely thinks about things and cash
+
+0:08:45.1 --> 0:08:52.3
+flows and dividends and what he can buy out and fearless founders and things along that nature.
+
+0:08:52.3 --> 0:08:58.1
+So I think we really have to bring, or I would try and bring people who could kind of, in a way,
+
+0:08:58.1 --> 0:09:04.1
+potentially, I know this is our three hours, but kind of rearchitect his view on Bitcoin from being
+
+0:09:04.7 --> 0:09:10.0
+what he called rat poison to being a foundational element in the global economy here.
+
+0:09:10.0 --> 0:09:17.5
+And I think it has to take somebody who could mentally move Buffett from, hey, this is a fraud,
+
+0:09:17.5 --> 0:09:22.7
+or this is some type of company to, hey, this is the value that's going to flow within all
+
+0:09:22.7 --> 0:09:27.6
+the businesses and the people of the future. And it's a really hard mental model to jump.
+
+0:09:27.6 --> 0:09:31.6
+And I definitely think it's going to be hard over three hours, but I think we should focus on
+
+0:09:31.6 --> 0:09:37.1
+people that could drive that point home. Just like clear understanding with Buffett is he's one of the
+
+0:09:37.6 --> 0:09:45.2
+most successful investors ever and he's also living at the end of his life. So he's made his fortune
+
+0:09:46.1 --> 0:09:48.1
+he's he's no reason to
+
+0:09:48.6 --> 0:09:50.6
+seek out Bitcoin or
+
+0:09:50.7 --> 0:09:57.9
+any other cryptocurrency project in order to as an investing thing. So I think the whole idea
+
+0:09:58.3 --> 0:10:04.6
+All of that, you know is sort of off the table. So like, you know, what is it that would actually
+
+0:10:04.6 --> 0:10:10.5
+make Buffett want to get out of his comfort zone because that's the other thing is
+
+0:10:10.5 --> 0:10:16.6
+that he has like an area of competency and where he knows a lot about
+
+0:10:16.6 --> 0:10:22.5
+particular subjects and he doesn't usually invest outside of that area so
+
+0:10:22.5 --> 0:10:29.4
+like I know one point yeah I know he's a I mean I think for the last 20 years
+
+0:10:29.4 --> 0:10:36.5
+she's been uh he's pretty anti-gold he he basically he just is not interested in it so
+
+0:10:37.4 --> 0:10:46.1
+kind of things he does invest in is like coke um ice cream you know very tangible things that
+
+0:10:46.1 --> 0:10:51.6
+you know you you can you can pick up at the store yeah you know that's a really good point I guess
+
+0:10:51.6 --> 0:10:57.1
+the question is like are we actually going to be able to ever convince Spuffet and you know I think
+
+0:10:57.1 --> 0:11:03.4
+think the answer is probably not. But I think that the best that we could probably do is where
+
+0:11:03.4 --> 0:11:08.4
+the best that people at the lunch could do, whoever ends up going with with Sun is hopefully
+
+0:11:08.4 --> 0:11:14.0
+planting the seed or the idea of like inception style of, you know, hey, this is interesting,
+
+0:11:14.0 --> 0:11:17.8
+this is happening and it's not going away. And it's going to change a lot of things. So,
+
+0:11:17.8 --> 0:11:22.0
+you know, maybe that will lead Buffett to say, you know, when he's looking for people to take
+
+0:11:22.0 --> 0:11:26.3
+over, you know, maybe he'll be open to people who were, you know, a little more innovative
+
+0:11:26.3 --> 0:11:31.0
+been looking at the stuff. And look, I don't knock Buffett for having that circle of confidence.
+
+0:11:31.0 --> 0:11:33.8
+You know, he always talks about it. I think that's, you know, it's hard to stay within
+
+0:11:33.8 --> 0:11:38.9
+that. And he obviously is is unbeaten there and he's a legend. But I think the best we
+
+0:11:38.9 --> 0:11:43.6
+could do is kind of plant the seeds that, you know, Bitcoin and crypto is here to stay.
+
+0:11:43.6 --> 0:11:50.0
+And Tom, you have more of a, I want to say, a mainstream financial background. Graham and
+
+0:11:50.0 --> 0:11:53.5
+And I, you know, we come from media.
+
+0:11:53.5 --> 0:11:59.9
+So I'd be interested, could you just briefly explain sort of like your experience in finance
+
+0:11:59.9 --> 0:12:01.7
+and like how it got you here?
+
+0:12:01.7 --> 0:12:02.7
+Yeah, sure.
+
+0:12:02.7 --> 0:12:08.4
+So I went to Rutgers Business School and then I had a position as an equity research associate
+
+0:12:08.4 --> 0:12:11.0
+at Oppenheimer on the cloud and communications team.
+
+0:12:11.0 --> 0:12:15.6
+So it was a lot of white papers in tech, but you know, the nitty gritty was a lot of, you
+
+0:12:15.6 --> 0:12:21.9
+normal models with DCFs and evaluation of multiples and bottoms up approaches.
+
+0:12:21.9 --> 0:12:28.1
+So a lot of modeling and just the traditional kind of equity research and finance route.
+
+0:12:28.1 --> 0:12:31.4
+So the models were really clear.
+
+0:12:31.4 --> 0:12:36.4
+You already had all of the frameworks in place and you could make easy comparisons company
+
+0:12:36.4 --> 0:12:38.6
+to company or sector to sector.
+
+0:12:38.6 --> 0:12:43.2
+And then individual analysts will get exotic on where they want to call plays and stuff
+
+0:12:43.2 --> 0:12:44.2
+like that.
+
+0:12:44.2 --> 0:12:46.5
+I come from a normal traditional background.
+
+0:12:46.5 --> 0:12:50.9
+So I wrote a 100-page blockchain white paper at my previous job,
+
+0:12:50.9 --> 0:12:53.1
+and then I fell down the rabbit hole and I said,
+
+0:12:53.1 --> 0:12:54.0
+I can't do this here.
+
+0:12:54.0 --> 0:12:58.7
+And I opened up 51 percent crypto research and was just pumping out
+
+0:12:58.7 --> 0:13:02.4
+research every two weeks and then we merged that with Delphi Digital.
+
+0:13:02.4 --> 0:13:05.4
+And now I have four amazing partners along with myself.
+
+0:13:05.4 --> 0:13:09.7
+Word. Sorry if that was really long.
+
+0:13:09.7 --> 0:13:11.8
+I feel like I have that down at this point.
+
+0:13:11.8 --> 0:13:12.8
+Yeah. Yeah.
+
+0:13:12.8 --> 0:13:17.8
+100 page blockchain research, white paper, Jesus Christ.
+
+0:13:18.6 --> 0:13:20.5
+Yeah, no, it's nothing like I wasn't,
+
+0:13:20.5 --> 0:13:22.7
+I wasn't creating code or anything like that,
+
+0:13:22.7 --> 0:13:25.3
+just covering everything that happened to date.
+
+0:13:25.3 --> 0:13:29.6
+And yeah, I got a similar response from the bank.
+
+0:13:29.6 --> 0:13:33.4
+I was at the time because they didn't even want to cover it
+
+0:13:33.4 --> 0:13:36.2
+to begin with, but thank God I had a really progressive
+
+0:13:37.3 --> 0:13:39.0
+analyst at the time that I was working for.
+
+0:13:39.0 --> 0:13:40.9
+So he was okay with it.
+
+0:13:40.9 --> 0:13:45.9
+Yeah, so I'm changing my lunch friend list to include Tom.
+
+0:13:45.9 --> 0:13:50.3
+And you can bring your Hunter page paper.
+
+0:13:50.3 --> 0:13:56.1
+I don't know if I'm allowed to pass it around, but I'll slip you a copy.
+
+0:13:56.1 --> 0:13:58.5
+Might be insider trading actually.
+
+0:13:58.5 --> 0:14:02.1
+Look guys, I'm trying to have fun at this podcast.
+
+0:14:02.1 --> 0:14:03.3
+I don't want to go to jail.
+
+0:14:03.3 --> 0:14:03.8
+Yes.
+
+0:14:03.8 --> 0:14:04.0
+Yeah.
+
+0:14:04.0 --> 0:14:07.3
+No, nobody wants to go to jail here.
+
+0:14:07.3 --> 0:14:10.6
+So Tom, this being the Bitcoin magazine podcast,
+
+0:14:10.6 --> 0:14:12.6
+we're talking about Bitcoin primarily,
+
+0:14:12.6 --> 0:14:17.6
+but I'm just curious, like where do you fall with blockchain?
+
+0:14:17.9 --> 0:14:18.7
+Blockchain is
+
+0:14:18.8 --> 0:14:22.9
+Become it's hit a lot of hurdles as far as like being adopted more widely
+
+0:14:23.8 --> 0:14:30.0
+What's your take since you've written a hundred page white paper on it? Yeah, I mean, you know
+
+0:14:30.0 --> 0:14:32.6
+That was basically for their institutional clients that white paper
+
+0:14:32.6 --> 0:14:36.4
+So it wasn't you know like redo and code or anything crazy like you know
+
+0:14:36.4 --> 0:14:38.7
+No, we're on the level of the people in the space, but
+
+0:14:39.7 --> 0:14:45.3
+Yeah, I'm definitely not a Bitcoin maximalist. I'm not an ethmaximalist. I'm not a maximalist on anything
+
+0:14:45.3 --> 0:14:47.3
+I'm definitely a tech maximalist.
+
+0:14:47.3 --> 0:14:49.7
+I love Bitcoin own it.
+
+0:14:49.7 --> 0:14:54.3
+My own Ethereum, Tezos, Decrad, Maker, a bunch of others as well.
+
+0:14:54.3 --> 0:14:58.7
+But I don't ever want to become a maximalist in anything.
+
+0:14:58.7 --> 0:15:03.3
+I think holding maximalist viewpoints, if you hold a maximalist viewpoint in gold, you never
+
+0:15:03.3 --> 0:15:04.4
+would have bought Bitcoin, right?
+
+0:15:04.4 --> 0:15:09.6
+So I never want to be pigeonholed when it comes to tech or innovation, especially considering
+
+0:15:09.6 --> 0:15:12.0
+how fast it evolves and mutates.
+
+0:15:12.0 --> 0:15:14.6
+So while I think Bitcoin is amazing.
+
+0:15:14.6 --> 0:15:18.7
+I think Ethereum is the innovation playground for blockchain.
+
+0:15:18.7 --> 0:15:21.0
+And I don't think that's even disputed at this point
+
+0:15:21.0 --> 0:15:23.4
+with the number of devs working on it.
+
+0:15:23.4 --> 0:15:26.6
+I think everything, as this is doing is super interesting,
+
+0:15:26.6 --> 0:15:30.6
+decred as numerous cool features and changes
+
+0:15:30.6 --> 0:15:33.6
+that they made to make that platform really interesting.
+
+0:15:33.6 --> 0:15:36.4
+But yeah, I mean, I like to,
+
+0:15:36.4 --> 0:15:38.2
+the space is definitely not short on projects.
+
+0:15:38.2 --> 0:15:39.4
+I mean, there's hundreds of them.
+
+0:15:39.4 --> 0:15:42.6
+And at Delphi, we cover projects all the time.
+
+0:15:42.6 --> 0:15:44.8
+So we get to see them all in real time.
+
+0:15:44.8 --> 0:15:48.4
+And, you know, I really want to be able to get involved
+
+0:15:48.4 --> 0:15:50.6
+with the entire landscape of the space.
+
+0:15:50.6 --> 0:15:51.6
+Right.
+
+0:15:51.6 --> 0:15:55.6
+Okay, so getting to our list, our list of friends,
+
+0:15:55.6 --> 0:15:57.8
+our super friends who we would call out to
+
+0:15:57.8 --> 0:16:01.4
+if we had the chance to have a lunch with Buffett.
+
+0:16:01.4 --> 0:16:05.0
+Tom, do you want to go first or I can go first or?
+
+0:16:05.0 --> 0:16:07.8
+Oh, I feel like there's definitely going to be some overlap.
+
+0:16:07.8 --> 0:16:09.8
+I mean, maybe we should go at the same time or.
+
+0:16:09.8 --> 0:16:10.6
+Yeah, yeah.
+
+0:16:10.6 --> 0:16:13.4
+How about you do one and I'll do one.
+
+0:16:13.4 --> 0:16:17.2
+And then I'll do one and then Graham goes.
+
+0:16:17.2 --> 0:16:18.0
+Yeah.
+
+0:16:18.0 --> 0:16:19.1
+All right, sweet.
+
+0:16:19.1 --> 0:16:22.6
+I probably start with Pomp, Anthony Pompiano.
+
+0:16:22.6 --> 0:16:24.8
+He's on our board.
+
+0:16:24.8 --> 0:16:26.2
+He's institutional.
+
+0:16:26.2 --> 0:16:30.7
+He's investing in real enterprises that are actually
+
+0:16:30.7 --> 0:16:33.6
+building out use cases today.
+
+0:16:33.6 --> 0:16:36.1
+I believe Morgan Creek Digital Invested in BlockFi,
+
+0:16:36.1 --> 0:16:37.2
+which is crushing it.
+
+0:16:37.2 --> 0:16:38.4
+I think they just put out a million dollars
+
+0:16:38.4 --> 0:16:40.2
+in interest yesterday.
+
+0:16:40.2 --> 0:16:43.8
+Lightning Labs, they have a bunch of other, but I feel like he has his ear to the ground
+
+0:16:43.8 --> 0:16:49.4
+on the actual companies enterprises that aren't strictly token-based, that are innovating and
+
+0:16:49.4 --> 0:16:50.4
+building today.
+
+0:16:50.4 --> 0:16:55.9
+And the other thing about Pomp is as anybody who deals with him knows as Pomp delivers
+
+0:16:55.9 --> 0:16:57.0
+any closes.
+
+0:16:57.0 --> 0:17:00.9
+And I think that he would be able to get his point across in a nice way.
+
+0:17:00.9 --> 0:17:01.9
+Yeah.
+
+0:17:01.9 --> 0:17:06.5
+I mean, just to add to that, I had Pomp on my list too, so I'll start with him.
+
+0:17:06.5 --> 0:17:12.2
+But I think a lot of people might look at him in the industry and they might say, he doesn't
+
+0:17:12.2 --> 0:17:18.4
+have the full technical knowledge that some of these people really do about what Bitcoin
+
+0:17:18.4 --> 0:17:19.8
+is.
+
+0:17:19.8 --> 0:17:25.7
+But I think when you're talking to Buffett, you're going to want somebody who can sit there
+
+0:17:25.7 --> 0:17:30.5
+and drive a really good argument and be persuasive.
+
+0:17:30.5 --> 0:17:37.2
+And, Pomp, he kind of, he has this position to where he, you know, he did a CNBC interview
+
+0:17:37.2 --> 0:17:42.6
+recently with one of the Shark Tank guys, Kevin O'Leary.
+
+0:17:42.6 --> 0:17:50.1
+The guy admitted to like buying all of the alt coins on Coinbase and losing his money.
+
+0:17:50.1 --> 0:17:53.4
+He lost $70.
+
+0:17:53.4 --> 0:17:57.6
+But pop basically just ran circles around him.
+
+0:17:57.6 --> 0:18:03.4
+And, you know, I think he taught, he does a podcast like almost every day, it seems like
+
+0:18:03.4 --> 0:18:08.9
+it's hard to imagine that he would not be somebody who would at least help move the conversation
+
+0:18:08.9 --> 0:18:09.9
+forward.
+
+0:18:09.9 --> 0:18:10.9
+Yeah, totally.
+
+0:18:10.9 --> 0:18:15.9
+And, you know, the other thing is, you know, given the nature of what he invests in, I think
+
+0:18:15.9 --> 0:18:22.4
+he's uniquely positioned to kind of bridge the gap between Bitcoin and enterprises and
+
+0:18:22.4 --> 0:18:27.8
+companies and that's probably where Buffett is most interested in, is how's BlockFi going
+
+0:18:27.8 --> 0:18:33.2
+out perform or Lightning Labs or what have you, but if Palm's able to tie in the Bitcoin use
+
+0:18:33.2 --> 0:18:37.2
+case there, which I think he can and how it underpins all those companies, I think he could
+
+0:18:37.2 --> 0:18:39.3
+do some damage at the launch.
+
+0:18:39.3 --> 0:18:40.7
+Well, I agree.
+
+0:18:40.7 --> 0:18:49.0
+I had Palmp on my list too, and you guys pretty much already said it all, but I agree he's institutional.
+
+0:18:49.0 --> 0:18:52.0
+I'm outside of Bitcoin and all the technical stuff.
+
+0:18:52.0 --> 0:18:56.0
+I'm going to appeal to the human side of Warren Buffett and...
+
+0:18:56.0 --> 0:19:00.3
+And I think that Warren Buffett would see a younger version of himself and Pomp,
+
+0:19:00.3 --> 0:19:03.3
+and he could play those strings.
+
+0:19:03.3 --> 0:19:06.6
+And it's like you said with that interview with Kevin O'Leary.
+
+0:19:06.6 --> 0:19:09.8
+He was level-headed, he didn't lose his cool,
+
+0:19:09.8 --> 0:19:13.6
+and he just kind of rained circles around him in a really professional manner.
+
+0:19:13.6 --> 0:19:17.6
+And I think he's a great ambassador for Bitcoin.
+
+0:19:17.6 --> 0:19:19.0
+Yeah, it just occurred to me too.
+
+0:19:19.0 --> 0:19:22.3
+I think I heard a podcast where Pomp was talking,
+
+0:19:22.3 --> 0:19:24.8
+and he admitted to loving McDonald's.
+
+0:19:24.8 --> 0:19:29.4
+So he and Buffett actually both love McDonald's cheeseburgers.
+
+0:19:29.4 --> 0:19:30.4
+That's a...
+
+0:19:30.4 --> 0:19:31.4
+See, there you go.
+
+0:19:31.4 --> 0:19:32.7
+It's not about the technical stuff.
+
+0:19:32.7 --> 0:19:35.2
+It's about connecting over fast food.
+
+0:19:35.2 --> 0:19:36.5
+Exact, sell yourself.
+
+0:19:36.5 --> 0:19:40.4
+I think Palm tweeted that out that he goes there every week with his, with Paulina or
+
+0:19:40.4 --> 0:19:41.4
+his girlfriend.
+
+0:19:41.4 --> 0:19:43.0
+I believe he tweeted that out.
+
+0:19:43.0 --> 0:19:44.9
+I hope he did at this point.
+
+0:19:44.9 --> 0:19:45.9
+That's hilarious.
+
+0:19:45.9 --> 0:19:47.8
+We won't fact check it.
+
+0:19:47.8 --> 0:19:49.5
+We'll just assume it's right.
+
+0:19:49.5 --> 0:19:51.8
+I mean, that's awesome.
+
+0:19:51.8 --> 0:19:53.9
+It sells and it's human, right?
+
+0:19:53.9 --> 0:19:54.9
+Yeah.
+
+0:19:54.9 --> 0:19:58.6
+Tom, on to your next one.
+
+0:19:58.6 --> 0:20:04.2
+I would probably send NextUp, going out of order a little bit here, but Dan held.
+
+0:20:04.2 --> 0:20:05.6
+I would send it.
+
+0:20:05.6 --> 0:20:12.8
+He posted that lengthy report, but it's totally worth the read on Bitcoin security is fine.
+
+0:20:12.8 --> 0:20:18.2
+But the real reason is the pleasure of being in a conversation with him and a couple of
+
+0:20:18.2 --> 0:20:22.8
+others at a meetup we went to a couple of weeks ago or Coin Center dinner, whatever it
+
+0:20:22.8 --> 0:20:37.8
+And I won't give the names of who he was talking to, but his ability to kind of take the person's example of who didn't understand Bitcoin and Dan to put himself in that person's shoes and then argue it or explain it from that viewpoint was just awesome.
+
+0:20:37.8 --> 0:20:49.8
+So, I definitely think Dan somebody who's level headed and he can really kind of explain Bitcoin in like a rearchitected mental fashion for people. And I think that's pretty powerful.
+
+0:20:49.8 --> 0:20:56.5
+Yeah, I had Dan on my list too, and we actually spoke with him recently on an older episode
+
+0:20:56.5 --> 0:20:57.9
+of the show.
+
+0:20:57.9 --> 0:21:05.3
+And I think the thing that I like most about Dan is that he believes in capitalism and he
+
+0:21:05.3 --> 0:21:07.0
+believes in freedom.
+
+0:21:07.0 --> 0:21:11.3
+And that's sort of where he bases all of his beliefs.
+
+0:21:11.3 --> 0:21:14.5
+And I feel like Warren Buffett could relate to that.
+
+0:21:14.5 --> 0:21:16.9
+Yeah, I would definitely agree there.
+
+0:21:16.9 --> 0:21:21.6
+Yeah, so you guys want to hear my secret weapon?
+
+0:21:21.6 --> 0:21:22.6
+Yes.
+
+0:21:22.6 --> 0:21:23.6
+Okay.
+
+0:21:23.6 --> 0:21:30.7
+Okay, so, and I was not really as familiar about her until today is Abigail Johnson.
+
+0:21:30.7 --> 0:21:33.4
+She's the CEO of Fidelity Investments.
+
+0:21:33.4 --> 0:21:41.5
+So Abigail is somebody who is in the mainstream, in mainstream finance, who is showing interest
+
+0:21:41.5 --> 0:21:44.5
+in adoption of cryptocurrency already.
+
+0:21:44.5 --> 0:21:53.2
+announced in 2015 that Fidelity would start mining Bitcoin. They've recently announced
+
+0:21:53.2 --> 0:22:02.6
+their offering a, I think it's a Bitcoin carrier, if it's a futures product, or if it's a Bitcoin
+
+0:22:02.6 --> 0:22:04.6
+trading product.
+
+0:22:04.6 --> 0:22:08.4
+I mean, that's a great secret weapon. I didn't even see that one coming, but that is a really
+
+0:22:08.4 --> 0:22:12.7
+good idea given how long Fidelity has been the space. I think they've been mining since
+
+0:22:12.7 --> 0:22:18.9
+2014 and then up until today with their institutional focus with custody and trading, that's a huge
+
+0:22:18.9 --> 0:22:19.9
+draw.
+
+0:22:19.9 --> 0:22:20.9
+Yeah, yeah.
+
+0:22:20.9 --> 0:22:27.1
+And I was thinking to, if you really were trying to think that Buffett could be convinced
+
+0:22:27.1 --> 0:22:34.4
+by the end of the lunch, you'd want to go with somebody who could actually argue his perspectives
+
+0:22:34.4 --> 0:22:41.3
+and actually move the conversation in a way that not everybody is in complete siloed agreement
+
+0:22:41.3 --> 0:22:46.7
+and Buffett is just sort of like having to just like tolerate them all talking at it.
+
+0:22:46.7 --> 0:22:51.1
+Yeah, I mean, well, I mean, they don't really get that much time.
+
+0:22:51.1 --> 0:22:55.1
+I mean, it says that he could bring, I saw conflicting reports.
+
+0:22:55.1 --> 0:22:58.1
+I'm reading a news article now and it says seven people with Justin's.
+
+0:22:58.1 --> 0:23:01.3
+That's what eight people total and they only have three hours.
+
+0:23:01.3 --> 0:23:05.5
+So, I mean, minus all the back and forth and Buffett's questions in between.
+
+0:23:05.5 --> 0:23:08.5
+I mean, what do these guys have like 10 or 15 minutes each, really?
+
+0:23:08.5 --> 0:23:09.5
+Yeah.
+
+0:23:09.5 --> 0:23:16.6
+another point to that Harrison Ballard, a coworker of ours, brought up is that, you know, like,
+
+0:23:16.6 --> 0:23:20.9
+if you really want to talk to Buffett and like make a connection with him, you're not
+
+0:23:20.9 --> 0:23:24.5
+going to want to have seven people. You're going to want to have, you know, like, maybe
+
+0:23:24.5 --> 0:23:26.3
+three or four.
+
+0:23:26.3 --> 0:23:30.5
+He's totally, I couldn't agree more there. I mean, you got to do eight introductions like
+
+0:23:30.5 --> 0:23:35.4
+that there. He sends a 33% of each person's 15 minutes or 20 minutes. So you're totally
+
+0:23:35.4 --> 0:23:37.9
+right there. It's just like a waste of time at that point.
+
+0:23:37.9 --> 0:23:40.8
+Okay, so Tom, who's the next one on your list?
+
+0:23:40.8 --> 0:23:41.6
+Um...
+
+0:23:41.8 --> 0:23:44.7
+Tough one, but I probably go Nick Carter
+
+0:23:45.5 --> 0:23:47.6
+Just excellent at dispelling FUD
+
+0:23:48.9 --> 0:23:54.1
+Obviously found a coin metric. So he definitely has the analytical backing to discuss it
+
+0:23:54.2 --> 0:24:00.6
+Doubt it with the conversation would go there, but he also has castle on venture so he can discuss a lot on the investing side
+
+0:24:00.9 --> 0:24:03.4
+but I don't know I just feel like
+
+0:24:04.4 --> 0:24:06.0
+He's able to
+
+0:24:06.0 --> 0:24:14.5
+kind of go back and forth with anybody and he's very open to ideas and issues and problems and is happy to explore and learn more and
+
+0:24:15.2 --> 0:24:18.8
+All my interactions with him have been you know great and really personable
+
+0:24:18.8 --> 0:24:24.9
+So I think he could definitely do some damage especially given his you know insane amount of knowledge about Bitcoin as well
+
+0:24:25.2 --> 0:24:28.1
+Right on I can't really speak to Nick Carter as much
+
+0:24:28.1 --> 0:24:31.7
+I'm I love his tweets, but I'm not as familiar with his work
+
+0:24:31.7 --> 0:24:38.3
+But I mean by all that accounts, it sounds like he would be a good analytics person too because that's sort of what we're
+
+0:24:38.7 --> 0:24:45.0
+What we're missing in the conversation about the people we're talking about is somebody who can who can actually like talk about the data?
+
+0:24:45.8 --> 0:24:48.8
+Yeah, I think Nick Nick could definitely go in depth on the data
+
+0:24:48.8 --> 0:24:56.9
+But I think probably his selling point is that he knows not what not to get lost on like I'm pretty sure he's would be well-versed
+
+0:24:56.9 --> 0:25:02.3
+in, you know, not going down some ultra technical routes that really wouldn't provide me value
+
+0:25:02.3 --> 0:25:07.3
+to Buffett. I think that he can answer Buffett's questions and he's done enough research that
+
+0:25:07.3 --> 0:25:14.7
+he could zoom out in a good way. So the next two I had are sort of like by the same reason. So
+
+0:25:14.7 --> 0:25:21.6
+so Buffett, it's well known that he spends about two hours every day reading. He's basically just
+
+0:25:21.6 --> 0:25:25.6
+reading any kind of investment stuff, what companies are doing.
+
+0:25:25.8 --> 0:25:27.4
+He reads papers, mostly.
+
+0:25:28.2 --> 0:25:33.7
+So I think if you can get Buffett curious to read something, once he
+
+0:25:33.7 --> 0:25:40.1
+gets sort of like an interest that way, he would, he would be more, more
+
+0:25:40.1 --> 0:25:44.9
+obliging to not only hear what they're saying, but to look, look into it
+
+0:25:44.9 --> 0:25:45.9
+in his own time.
+
+0:25:45.9 --> 0:25:49.9
+So the first person I brought up for that was
+
+0:25:50.5 --> 0:25:51.6
+Savedeen
+
+0:25:51.6 --> 0:25:58.4
+Amis who he read the Bitcoin standard and in my opinion, that's just the simplest best explanation
+
+0:25:59.2 --> 0:26:03.5
+for what Bitcoin is in an economic way and
+
+0:26:04.0 --> 0:26:09.0
+I don't know if you guys have read the Bitcoin standard. Yeah, I mean, it's really easy to read you right
+
+0:26:09.0 --> 0:26:14.2
+I think that he would definitely enjoy reading it. I'm just wondering yeah, you're right
+
+0:26:14.2 --> 0:26:18.5
+I mean, I feel like the space is so podcast driven. I forget people read books, right?
+
+0:26:19.6 --> 0:26:23.6
+I don't know. I mean, the Bitcoin Center is obviously great to send. But you know,
+
+0:26:23.6 --> 0:26:28.9
+another idea that we could hit them with even is just get like the top medium posts out there,
+
+0:26:29.5 --> 0:26:34.8
+you know, throwing a couple of white papers and maybe some podcast transcripts. And I think
+
+0:26:34.8 --> 0:26:37.3
+you could really do some damage in two hours of reading time too.
+
+0:26:37.3 --> 0:26:46.0
+And then to add to that another person who comes at Bitcoin with a completely different angle is Alex Gladstein
+
+0:26:46.2 --> 0:26:48.1
+He works for the
+
+0:26:48.1 --> 0:26:53.1
+HHF I think it is I can't I cannot think what's called I think it's HRF
+
+0:26:53.7 --> 0:26:55.0
+HRF
+
+0:26:55.0 --> 0:26:59.7
+Yeah, the Human Rights Foundation. I think it's a nonprofit. Yeah, the Human Rights Foundation
+
+0:26:59.7 --> 0:27:08.5
+And they also do the Oslo Freedom Forum, which I went to back in September.
+
+0:27:08.5 --> 0:27:16.4
+And Alex sees a big use case in how foreign aid can be helped by cryptocurrency.
+
+0:27:16.4 --> 0:27:19.8
+And a lot of ways he's looking at remittance payments.
+
+0:27:19.8 --> 0:27:28.9
+He also is looking at the anti-censorship nature of cryptocurrencies, especially Bitcoin.
+
+0:27:28.9 --> 0:27:34.0
+So I think like, you know, if you do talk to Buffett about, if you show him like Venezuela,
+
+0:27:34.0 --> 0:27:38.7
+things like that, I'm sure he's already heard of it, but it's a way, it's a way to get his
+
+0:27:38.7 --> 0:27:45.0
+interest in another direction as opposed to just talking about sort of like the traditional
+
+0:27:45.0 --> 0:27:47.0
+enterprise business use cases.
+
+0:27:47.0 --> 0:27:49.8
+No, that's Alex is a great addition.
+
+0:27:49.8 --> 0:27:52.0
+That's a great call, especially given his foreign aid work.
+
+0:27:52.0 --> 0:27:54.2
+You know, I was thinking over who I would bring in.
+
+0:27:54.2 --> 0:27:58.7
+I was thinking like, you know, why don't we get somebody from Venezuela to kind of drive
+
+0:27:58.7 --> 0:28:04.1
+home that's, you know, use Bitcoin to kind of drive home, you know, how destructive, horrible
+
+0:28:04.1 --> 0:28:07.8
+monetary policies could be, but, you know, and then stay inflation.
+
+0:28:07.8 --> 0:28:11.2
+But I just don't know how valuable it would be with how many other people you could bring,
+
+0:28:11.2 --> 0:28:12.2
+you know?
+
+0:28:12.2 --> 0:28:13.2
+Right.
+
+0:28:13.2 --> 0:28:14.2
+Sure.
+
+0:28:14.2 --> 0:28:15.2
+Sure.
+
+0:28:15.2 --> 0:28:20.4
+And so Alex has written this like New York Times article basically explaining bitcoins used for
+
+0:28:20.4 --> 0:28:21.7
+foreign aid.
+
+0:28:21.7 --> 0:28:25.7
+So that, I mean, the idea there is that maybe like he would, they would be able to share that
+
+0:28:25.7 --> 0:28:28.0
+beforehand or you could tell him about it.
+
+0:28:28.0 --> 0:28:29.5
+They could at least mention it.
+
+0:28:29.5 --> 0:28:30.5
+I don't know.
+
+0:28:30.5 --> 0:28:35.0
+But yeah, so those are my two, my two riders that I recommend.
+
+0:28:35.0 --> 0:28:36.0
+Right.
+
+0:28:36.0 --> 0:28:45.6
+Well, since you chose to, I'm going to pick two.
+
+0:28:39.0 --> 0:28:42.0
+And it's the Winkle Boss twins.
+
+0:28:42.0 --> 0:28:42.8
+Ooh.
+
+0:28:42.8 --> 0:28:43.8
+Yeah.
+
+0:28:43.8 --> 0:28:47.4
+They're huge cryptocurrency and blockchain advocates.
+
+0:28:47.4 --> 0:28:49.6
+And I think with their connection to Facebook
+
+0:28:49.6 --> 0:28:53.3
+and all the investment stuff that they do,
+
+0:28:53.3 --> 0:28:56.8
+I think that they would be well fitted to sit at that table.
+
+0:28:56.8 --> 0:28:58.2
+And going back to what you said,
+
+0:28:58.2 --> 0:29:00.5
+like having more of a small council type meeting
+
+0:29:00.5 --> 0:29:02.0
+Game of Thrones reference there,
+
+0:29:03.0 --> 0:29:05.5
+I think those two with another couple of big hitters
+
+0:29:05.5 --> 0:29:08.4
+like Dan and Pomp would just like knock it out of the park.
+
+0:29:09.0 --> 0:29:23.0
+Yeah, that's a really good point to winkovostrons. I didn't think of them originally, but I think that's a great call because they're not only well-versed on crypto, obviously everything with Gemini, but they're obviously really well-versed on the tech connection.
+
+0:29:23.0 --> 0:29:29.0
+And the other thing is they're both polished and they can probably talk to Pomp on his field.
+
+0:29:29.0 --> 0:29:30.0
+Yes, I agree.
+
+0:29:30.0 --> 0:29:34.4
+agree. And then I was just kind of having fun with this. And I was, you know, sort of thinking
+
+0:29:34.4 --> 0:29:40.8
+about the fact that actually convincing Buffett that Bitcoin is something worth paying attention
+
+0:29:40.8 --> 0:29:47.2
+to might not happen. So in that scenario, I was thinking, you know, maybe this would
+
+0:29:47.2 --> 0:29:52.6
+be just one big media boom. Like I'm pretty sure this is not going to be televised. But
+
+0:29:52.6 --> 0:29:58.8
+if it is televised, I would really like to see John McAfee on there just having lunch
+
+0:29:58.8 --> 0:30:01.5
+with them just eating steak with buffet.
+
+0:30:01.5 --> 0:30:06.8
+I mean, would John McAfee go drugged up or would he be normal?
+
+0:30:06.8 --> 0:30:09.5
+You know, it's always a question mark, right?
+
+0:30:09.5 --> 0:30:13.2
+I would want I would want full on Mac.
+
+0:30:13.2 --> 0:30:17.8
+He's like cutting his steak with a big Rambo knife.
+
+0:30:17.8 --> 0:30:21.3
+Turn off a few warning shots.
+
+0:30:21.3 --> 0:30:23.4
+Yeah, just to announce his arrival.
+
+0:30:23.4 --> 0:30:24.4
+Yeah.
+
+0:30:24.4 --> 0:30:28.8
+And obviously, obviously, if it's not going to be televised, McAfee is probably the last
+
+0:30:28.8 --> 0:30:34.8
+person I would want to be at that lunch. Yeah, that's that's
+
+0:30:34.8 --> 0:30:39.3
+true. It might go off the rails. But it would be
+
+0:30:39.3 --> 0:30:43.6
+interesting. So Tom, do you have who are the rest of your
+
+0:30:43.6 --> 0:30:50.4
+people? Yeah, I'm torn between Ari Paul, who I think does
+
+0:30:50.8 --> 0:30:53.8
+probably an unmatched job on his tweet threads on Twitter,
+
+0:30:53.8 --> 0:30:56.4
+obviously, all his work through block towers incredible. But
+
+0:30:56.4 --> 0:31:05.2
+his ability to link like really complex financial, you know, ideas like options and all and reflectivity and all that stuff
+
+0:31:05.4 --> 0:31:11.3
+Back to crypto and Bitcoin. I think is really powerful. So I think he would definitely be a really good
+
+0:31:12.0 --> 0:31:17.2
+financial type Bitcoinish link for Buffett as well and he's also
+
+0:31:17.6 --> 0:31:23.4
+You know well versed and polished and I think that he could definitely he would definitely prepare and know what he's gonna
+
+0:31:23.4 --> 0:31:25.7
+Say at that lunch before he walked in the door. Yeah
+
+0:31:25.7 --> 0:31:34.0
+Yeah, yeah, I definitely agree with that. I mean, I think the idea of actually synthesizing
+
+0:31:34.0 --> 0:31:39.8
+that would actually be trying to take the technical aspects and make it try and help Buffett understand
+
+0:31:39.8 --> 0:31:44.9
+it, which is like, you know, it's definitely a worthy attempt is worthy is the other thing
+
+0:31:44.9 --> 0:31:50.4
+for speculating on. Yeah, and I mean, he's, you know, he's raised a, you know, he raised
+
+0:31:50.4 --> 0:31:55.8
+a large fund and his investors are from USB and injuries and Horowitz and stuff like
+
+0:31:55.8 --> 0:31:56.8
+that.
+
+0:31:56.8 --> 0:31:58.9
+He has a really great blog.
+
+0:31:58.9 --> 0:32:03.6
+If you haven't been on there, he's written about governance and all types of topics in
+
+0:32:03.6 --> 0:32:06.3
+a really understandable way.
+
+0:32:06.3 --> 0:32:10.3
+If we were going to send Buffett anything to read, I would definitely send him probably
+
+0:32:10.3 --> 0:32:12.0
+Ari's last five blog posts.
+
+0:32:12.0 --> 0:32:15.0
+Tom, last one on the list.
+
+0:32:15.0 --> 0:32:18.7
+Last one on the list, I'd probably send Marad.
+
+0:32:18.7 --> 0:32:21.8
+I think that's probably one of your guys's list too, right?
+
+0:32:21.8 --> 0:32:23.4
+Yeah, yeah, I had Marad.
+
+0:32:23.4 --> 0:32:27.8
+Yeah, obviously talked to Marad a lot on Telegram and stuff
+
+0:32:27.8 --> 0:32:28.3
+like that.
+
+0:32:28.3 --> 0:32:34.5
+But he's known for his crazy charts that are great on Twitter.
+
+0:32:34.5 --> 0:32:35.4
+I'm not a TA guy.
+
+0:32:35.4 --> 0:32:36.7
+I don't understand most of it.
+
+0:32:36.7 --> 0:32:40.5
+But what I do think Marad could do damage on
+
+0:32:40.5 --> 0:32:44.8
+is it's not the institutional, but the global macro
+
+0:32:44.8 --> 0:32:46.0
+argument for Bitcoin.
+
+0:32:46.0 --> 0:32:49.7
+And he's done a really good job with that on circling back here,
+
+0:32:49.7 --> 0:32:53.5
+Palm's podcast where I think it's, I think the title is even the
+
+0:32:53.5 --> 0:32:55.7
+ultimate case for Bitcoin or something along those lines.
+
+0:32:55.7 --> 0:32:59.5
+But, you know, just zoomy out from Venezuela talking about Bitcoin
+
+0:32:59.5 --> 0:33:00.3
+and macro scale.
+
+0:33:00.3 --> 0:33:04.5
+I think that could really resonate with Buffett and kind of hopefully
+
+0:33:04.5 --> 0:33:08.7
+changes thinking if he's thinking about this as company or a scam to,
+
+0:33:09.1 --> 0:33:12.3
+you know, something greater in the real store of value of the future here.
+
+0:33:12.8 --> 0:33:13.1
+Yeah.
+
+0:33:13.1 --> 0:33:18.7
+I don't follow Marad a lot, but from some of the stuff I do see, a lot of it gets back to
+
+0:33:19.5 --> 0:33:26.6
+the importance of scarcity. Save a Dean also does this in his book. It's like that root thing
+
+0:33:26.6 --> 0:33:37.8
+that you can explain to anybody for what has value and what doesn't.
+
+0:33:31.2 --> 0:33:37.2
+Yeah, no, that's that's a really good point. You know, one of the other things like think about I mean scarce these huge
+
+0:33:37.2 --> 0:33:39.2
+It's an easy selling points easy to understand
+
+0:33:39.4 --> 0:33:46.4
+My partner Kevin Kelly just wrote the institutional case for crypto and Bitcoin on our site for our members
+
+0:33:46.4 --> 0:33:51.5
+And you know what he did in a really great manner was he kind of just walked through all the issues
+
+0:33:51.8 --> 0:33:57.8
+With what we have today with pension plans you're gonna funded and central banks and inflation and you know
+
+0:33:57.8 --> 0:34:04.6
+and everything and he makes a really good, you know, zoomed out case for why Bitcoin could work.
+
+0:34:04.6 --> 0:34:10.5
+So anything along those lines to macro the global argument, I think somebody with that footing should be at the table.
+
+0:34:10.5 --> 0:34:18.0
+Yeah, and I think I'm going to keep my list off there, just with the understanding that it's really
+
+0:34:18.0 --> 0:34:24.0
+It's hard to assume that they would have enough time to add more people.
+
+0:34:24.0 --> 0:34:26.4
+Yeah, that's true.
+
+0:34:26.4 --> 0:34:28.4
+That's true.
+
+0:34:28.4 --> 0:34:34.8
+But if there's more time, I'd have to say BTC CEO David Bailey.
+
+0:34:34.8 --> 0:34:42.7
+If you, like his mom, if you get David actually going, if you get him actually talking about
+
+0:34:42.7 --> 0:34:50.5
+always Bitcoin, but pretty much anything. He's a very, he's very smart. His background is
+
+0:34:50.5 --> 0:34:58.2
+micro finance. And he knows the stuff and how, you know, he is probably the guy who has started
+
+0:34:58.2 --> 0:35:05.2
+most of my understanding and like beliefs in that Bitcoin is something that can work. So I would
+
+0:35:05.2 --> 0:35:10.5
+definitely point to David. Yeah, that's a great call. And you know, just a side note before we close
+
+0:35:10.5 --> 0:35:16.0
+I would love to see somebody just send Buffett Bitcoin, give him a wallet.
+
+0:35:16.0 --> 0:35:24.1
+What's 7 or 8 grand to somebody when you could even press release it or just to show him and get him involved with it?
+
+0:35:24.1 --> 0:35:26.7
+That could be really powerful if they're able to do that at the lunch.
+
+0:35:26.7 --> 0:35:36.9
+I agree. I had David on my list too. He's been around since the beginning and he just really wants to drive the conversation of Bitcoin and make it fun again.
+
+0:35:36.9 --> 0:35:41.6
+And I think that's really important right now when you look at Bitcoin, Twitter, and people are
+
+0:35:42.1 --> 0:35:49.9
+sort of this civil war going on and it's you know we need to have sort of a real community in one narrative and
+
+0:35:49.9 --> 0:35:52.7
+I think he's he's a good guy to have at that table
+
+0:35:53.4 --> 0:35:54.8
+totally
+
+0:35:54.8 --> 0:35:59.6
+I have a question for you guys outside of cryptocurrency Bitcoin people
+
+0:36:01.5 --> 0:36:05.6
+Who would who's your guests dead or alive that you'd like to throw in there?
+
+0:36:05.6 --> 0:36:09.0
+I'll let you guys go first. David.
+
+0:36:09.0 --> 0:36:11.4
+I'm Lincoln. He were Lincoln.
+
+0:36:11.4 --> 0:36:15.2
+Free. Someone who doesn't even know what the Internet is.
+
+0:36:15.2 --> 0:36:18.1
+That would be great. I don't think he would get along well.
+
+0:36:18.1 --> 0:36:21.8
+Buffet. I think it would be a buffet would probably have a good time of it.
+
+0:36:21.8 --> 0:36:24.2
+And I don't think any explain it more than that.
+
+0:36:26.2 --> 0:36:27.7
+Hey, you know, that's a tough one.
+
+0:36:27.7 --> 0:36:30.3
+I would I'd probably send how many?
+
+0:36:30.3 --> 0:36:31.5
+Yeah, how many?
+
+0:36:31.5 --> 0:36:33.1
+But I mean, that's Bitcoin.
+
+0:36:33.1 --> 0:36:34.3
+You know, I don't know.
+
+0:36:34.3 --> 0:36:39.3
+But, you know, not really outside Bitcoin, but that's who I just automatically think of.
+
+0:36:39.3 --> 0:36:42.6
+Graham, I'm looking at your list right now.
+
+0:36:42.6 --> 0:36:43.6
+Yeah.
+
+0:36:43.6 --> 0:36:44.6
+You like it?
+
+0:36:44.6 --> 0:36:45.6
+Okay.
+
+0:36:45.6 --> 0:36:48.5
+I went off the rails a little bit with my list.
+
+0:36:48.5 --> 0:36:49.5
+Okay.
+
+0:36:49.5 --> 0:36:50.5
+Explain it.
+
+0:36:50.5 --> 0:36:51.5
+Okay.
+
+0:36:51.5 --> 0:36:59.7
+So I wrote Mike Tyson down because Mike Tyson did partner with Bitcoin Direct and launched
+
+0:36:59.7 --> 0:37:03.5
+So, Bitcoin, ATMs in Vegas back in 2015.
+
+0:37:03.5 --> 0:37:06.6
+And I just think Mike Tyson's really funny.
+
+0:37:06.6 --> 0:37:09.5
+And it would be funny to see him in that conversation.
+
+0:37:11.6 --> 0:37:14.2
+And then I wrote Batman, just cause Batman's rich.
+
+0:37:14.2 --> 0:37:16.2
+And I feel like Batman would get Bitcoin
+
+0:37:16.2 --> 0:37:18.2
+and he would own a lot of it.
+
+0:37:18.2 --> 0:37:20.9
+Which Batman though, are we talking Christian Bell
+
+0:37:20.9 --> 0:37:22.4
+or who we talking here?
+
+0:37:22.4 --> 0:37:24.7
+Man, I wasn't even thinking actors.
+
+0:37:24.7 --> 0:37:28.9
+I was thinking comic book, but if I had to go with an actor,
+
+0:37:28.9 --> 0:37:31.0
+I'm gonna go with Michael Keaton Batman.
+
+0:37:31.0 --> 0:37:31.8
+Oh, wow.
+
+0:37:31.8 --> 0:37:33.2
+All right, I can't argue there.
+
+0:37:34.8 --> 0:37:37.3
+I just love the dark night and, you know,
+
+0:37:37.3 --> 0:37:39.4
+I thought that was great, but I get it.
+
+0:37:39.4 --> 0:37:41.4
+I can totally see what, like,
+
+0:37:41.4 --> 0:37:44.0
+one of these future Batman movies having something to do
+
+0:37:44.0 --> 0:37:48.5
+with like cyber criminals and like cryptocurrencies.
+
+0:37:48.5 --> 0:37:50.3
+Yeah, hopefully it's not Ben Affleck though.
+
+0:37:50.3 --> 0:37:52.0
+He was a horrible Batman.
+
+0:37:52.0 --> 0:37:54.5
+Is it Robert Pattinson, the new Batman?
+
+0:37:54.5 --> 0:37:55.8
+I think so, yeah.
+
+0:37:55.8 --> 0:37:57.7
+There's already a new Batman.
+
+0:37:57.7 --> 0:37:58.5
+Yeah.
+
+0:37:58.5 --> 0:37:59.8
+They ruined it.
+
+0:37:59.8 --> 0:38:01.9
+The third Batman movie with Christian Bell,
+
+0:38:01.9 --> 0:38:04.4
+where Robin swings in to the layer.
+
+0:38:04.4 --> 0:38:06.0
+They should have just kept it going.
+
+0:38:06.0 --> 0:38:07.5
+Oh, yeah.
+
+0:38:09.0 --> 0:38:09.9
+I don't know.
+
+0:38:09.9 --> 0:38:11.7
+I think Robert Pattinson would be a great Batman.
+
+0:38:11.8 --> 0:38:21.8
+But, you know, I was talking to my buddies about this, and it really all depends on how DC approaches these next few movies because they have just been turning out shit.
+
+0:38:21.8 --> 0:38:26.8
+Yeah, Marvel's not making it easy. I mean, Marvel's a movie out here.
+
+0:38:26.8 --> 0:38:35.8
+Yeah, well, now that they kind of wrapped up their universe with in-game, DC has kind of an opportunity here to reset what they've done.
+
+0:38:35.8 --> 0:38:39.8
+Rivercount their sins.
+
+0:38:39.8 --> 0:38:44.4
+Yeah, we'll see. I mean, it's hard to go from Twilight to Batman, but we'll see if
+
+0:38:44.4 --> 0:38:49.2
+Patton's second pull it off, right? Yeah. Well, you got to respect the guy. He hasn't really done.
+
+0:38:49.9 --> 0:38:55.5
+Well, let me let me rephrase that. Since the Twilight movies, he's pretty much only done projects
+
+0:38:55.5 --> 0:39:00.9
+that he wants to do. Yeah, I'm kind of like a movie buff, but I really did like his movie,
+
+0:39:00.9 --> 0:39:05.4
+Good Time. I think it came out two or three years ago. Yeah, that was a good flick. I like that one.
+
+0:39:05.4 --> 0:39:09.9
+Yeah. Anyway, off the rails. Let's just put Robert Pattinson at the table. Why not?
+
+0:39:10.5 --> 0:39:13.8
+All right. Yeah. Yeah. Get him to the list.
+
+0:39:14.8 --> 0:39:18.2
+And you also had our co-worker Mikey Tyberg.
+
+0:39:18.2 --> 0:39:26.8
+Oh, yeah. Michael Tyberg, he works with us at BTC Media. And to me, I got into this space about
+
+0:39:26.8 --> 0:39:33.5
+a year ago. And I just found it really interesting. And I'm like you, Tom. I'm not a crazy maximalist
+
+0:39:33.5 --> 0:39:40.5
+on anything either. But when I ask this guy that I work with Michael Tiber, just, you know, like,
+
+0:39:40.5 --> 0:39:46.9
+what is this thing? Like, what is it all about? Help me understand it. To me, he represents the new
+
+0:39:46.9 --> 0:39:53.1
+age. He represents what young people are going to be saying everywhere in another 10 years.
+
+0:39:53.1 --> 0:40:01.2
+Scared? Yeah, it's scary. But he does it in a way that helps you understand it and not be as scared
+
+0:40:01.2 --> 0:40:07.1
+of it. Yeah, no, I, when I meet people like that, I love it because it's, you know, the reason I own
+
+0:40:07.1 --> 0:40:12.2
+Bitcoin and the reason I'm in the space, I love the macro argument for it. I love the scarcity.
+
+0:40:12.2 --> 0:40:17.8
+I love proof of work. I like all of the aspects of it. But, you know, there's just, it's easy
+
+0:40:18.6 --> 0:40:22.0
+to kind of forget about that. And when you meet people that kind of bring that to the
+
+0:40:22.0 --> 0:40:27.7
+surface again, especially younger people, it's great to see. It's pretty cool. It's going to be
+
+0:40:27.7 --> 0:40:33.1
+a crazy wild ride in the next 10 years guys. Yeah. I know. I wonder who's gonna who's gonna
+
+0:40:33.1 --> 0:40:41.0
+bid on Buffett's launch next year. That's a big question. Maybe it'll be us. Maybe maybe Justin
+
+0:40:41.0 --> 0:40:46.7
+Sun is setting a trend and we'll just will cost warm Buffett for the rest of his life at a launch
+
+0:40:46.7 --> 0:40:51.7
+every year. I mean, you noise the hell out of Vitalik to begin with. I wouldn't be surprised if
+
+0:40:51.7 --> 0:40:54.0
+you start tweeting at Buffett every day.
+
+0:40:54.0 --> 0:40:55.3
+Yeah.
+
+0:40:55.3 --> 0:40:56.5
+We can only hope.
+
+0:40:56.5 --> 0:40:57.5
+Yeah.
+
+0:40:57.5 --> 0:41:02.2
+You guys think we're going to see any Buffett sign billboards come up?
+
+0:41:02.2 --> 0:41:07.7
+I wouldn't put it past the Tron marketing team.
+
+0:41:07.7 --> 0:41:10.2
+I hope not.
+
+0:41:10.2 --> 0:41:12.5
+They'll do anything for a view.
+
+0:41:12.5 --> 0:41:20.5
+Well, anyway, Tom, thanks for getting on the show with us and just speculating.
+
+0:41:20.5 --> 0:41:26.2
+We'd love to have you back on some other time, but you've got another shed or record, so we'll let you go.
+
+0:41:26.2 --> 0:41:31.6
+Yeah, guys, it's been awesome and fun and literally whenever you want, just text me, I'll come on.
+
+0:41:31.6 --> 0:41:32.6
+Right on.
+
+0:41:32.6 --> 0:41:33.4
+Thanks, Tom.
+
+0:41:33.4 --> 0:41:34.8
+You guys around?
+
+0:41:34.8 --> 0:41:44.5
+See you, buddy.
+
+0:41:44.5 --> 0:41:50.6
+The Bitcoin Magazine podcast is a BTC Media-produced podcast on the Let's Talk Bitcoin Network.
+
+0:41:50.6 --> 0:41:54.5
+It was produced and edited by Graham and myself.
+
+0:41:54.5 --> 0:41:58.0
+Theme music provided by Billy Sly from the Crypto Cantina.
+
+0:41:58.0 --> 0:42:04.1
+Special thanks to our guests Tom Chaunacie and Satoshi Nakamoto. We are eternally grateful.
+
+0:42:04.1 --> 0:42:09.5
+Visit bitcoinmagazine.com for more in-depth news, analysis, and resources about the most
+
+0:42:09.5 --> 0:42:14.3
+successful peer-to-peer currency. And make sure to follow us on Twitter at Bitcoin Magazine.
+
+0:42:14.8 --> 0:42:19.4
+You can find more engaging crypto podcasts over at letstalkbighoin.com
+
+0:42:19.4 --> 0:42:24.6
+and can follow them on Twitter at the LTB Network for all the latest episodes.
+
+0:42:24.6 --> 0:42:29.1
+Be sure to subscribe to the show on the Apple Podcast app, Spotify,
+
+0:42:29.1 --> 0:42:33.9
+or wherever else you get your podcasts. And if you get the time, please leave us a review.
+
+0:42:33.9 --> 0:42:39.8
+It really helps us improve the show and reach new listeners. Thanks for tuning in. We'll see you next time.

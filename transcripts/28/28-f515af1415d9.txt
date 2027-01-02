@@ -1,0 +1,2477 @@
+0:00:00.0 --> 0:00:04.6
+The following content is for informational purposes only.
+
+0:00:04.6 --> 0:00:09.0
+You should not construe any such information or other material as legal, tax, investment,
+
+0:00:09.0 --> 0:00:11.2
+financial or other advice.
+
+0:00:11.2 --> 0:00:15.7
+Nothing contained in this presentation constitutes a solicitation, recommendation, endorsement
+
+0:00:15.7 --> 0:00:20.4
+or offer by BTC Media, the Let's Talk Bitcoin Network or any third-party service provider
+
+0:00:20.4 --> 0:00:23.9
+to buy or sell any securities or other financial instruments.
+
+0:00:23.9 --> 0:00:34.6
+Hey guys, welcome back to the Bitcoin Magazine Podcast.
+
+0:00:34.6 --> 0:00:35.6
+I'm Dave.
+
+0:00:35.6 --> 0:00:38.0
+Hey guys, welcome back to the Bitcoin Magazine podcast.
+
+0:00:38.0 --> 0:00:39.5
+I'm Dave as well.
+
+0:00:39.5 --> 0:00:44.0
+Well anyway, today we've got some news and an interview with Robert Allen, executive producer
+
+0:00:44.0 --> 0:00:47.2
+of the animated series, Bitcoin and Friends.
+
+0:00:47.2 --> 0:00:50.7
+For those of you who haven't seen it, Bitcoin and Friends is dark.
+
+0:00:50.7 --> 0:00:55.8
+It's very cartoonish and sometimes sick, but hilariously satirical.
+
+0:00:55.8 --> 0:00:58.4
+I absolutely loved it.
+
+0:00:58.4 --> 0:01:02.3
+But before we get into that interview, here's what's going on in the Bitcoin world.
+
+0:01:02.3 --> 0:01:14.2
+The last few days seem to have been a turning point for the Bitcoin industry and how it
+
+0:01:14.2 --> 0:01:18.2
+will wrestle with the increasing regulatory pressure around the world.
+
+0:01:18.2 --> 0:01:23.2
+In June, the G7's Financial Action Task Force released recommendations that cryptocurrency
+
+0:01:23.2 --> 0:01:28.5
+service providers implement stricter KYC measures to track transactions and better
+
+0:01:28.5 --> 0:01:30.8
+combat criminal activity.
+
+0:01:30.8 --> 0:01:35.4
+These have been likened to cryptocurrency equivalents of the Travel Rule, a U.S. Bank
+
+0:01:35.4 --> 0:01:39.7
+Secrecy Act that requires reporting about fund transfers.
+
+0:01:39.7 --> 0:01:45.9
+In response, the FATF recommendation, Digital ID Firm NetKey, has introduced a retooled
+
+0:01:45.9 --> 0:01:51.9
+version of its Transact ID that allows crypto companies to comply with the rule while maintaining
+
+0:01:51.9 --> 0:01:54.1
+some level of user privacy.
+
+0:01:54.1 --> 0:02:00.4
+Similarly, Blockchain security provider CypherTrace has introduced its travel rule information-sharing
+
+0:02:00.4 --> 0:02:06.5
+architecture. Its own reference implementation for complying with rules in privacy-preserving
+
+0:02:06.5 --> 0:02:12.2
+ways. As Bitcoin continues to grow and regulatory scrutiny increases, service providers will
+
+0:02:12.2 --> 0:02:17.3
+definitely be looking for ways to comply while maintaining the private and secure ethos of
+
+0:02:17.3 --> 0:02:21.0
+the technology. And this is proof that the sector can self-regulate.
+
+0:02:21.0 --> 0:02:25.6
+Well, if you've been out of the Bitcoin game for the past couple months, the one thing
+
+0:02:25.6 --> 0:02:28.9
+you need to know is that Bitcoin is growing.
+
+0:02:28.9 --> 0:02:34.1
+Amid a price rally that began in April, Bitcoin's hashrate has been rising steadily, an indicator
+
+0:02:34.1 --> 0:02:38.4
+that more miners are participating in the network and at a more efficient pace.
+
+0:02:38.4 --> 0:02:43.1
+When Bitmain, a major Bitcoin miner manufacturer, launched two new versions of its popular Ant
+
+0:02:43.1 --> 0:02:45.3
+Miner 17 product recently.
+
+0:02:45.3 --> 0:02:47.8
+The inventory was snatched up within minutes.
+
+0:02:47.8 --> 0:02:53.9
+The Ant Miner S17E and the T17E offered some significant upgrades to previous models and
+
+0:02:53.9 --> 0:02:58.7
+and their activation in the space may drive the hash rate up even further.
+
+0:02:58.7 --> 0:03:02.7
+While network and regulatory compliance growth are critical to Bitcoin, a recent interview
+
+0:03:02.7 --> 0:03:08.7
+with the NFL's Russell O'Kung emphasized how vital evangelism and messaging is to adoption
+
+0:03:08.7 --> 0:03:09.7
+as well.
+
+0:03:09.7 --> 0:03:15.5
+Speaking with Bitcoin magazine's Conharper, the Los Angeles Chargers pro-bowl left tackle
+
+0:03:15.5 --> 0:03:20.0
+described his own journey in discovering the power of Bitcoin and its efforts to get
+
+0:03:20.0 --> 0:03:23.6
+it added to the payment option for NFL players.
+
+0:03:23.6 --> 0:03:28.9
+Okung plugged his recent conference, Bitcoin is, and stressed the need for the Bitcoin community
+
+0:03:28.9 --> 0:03:33.7
+to reach out to those who haven't adopted the technology with messages that will resonate.
+
+0:03:33.7 --> 0:03:37.0
+We talk a lot about mass adoption, but what does that really mean?
+
+0:03:37.0 --> 0:03:42.2
+Okung asked, if I could challenge people in this industry, it would be getting creative
+
+0:03:42.2 --> 0:03:43.9
+about how to get people involved.
+
+0:03:43.9 --> 0:03:56.4
+The animated web series, Bitcoin and Friends, launched this spring, specifically in March,
+
+0:03:56.4 --> 0:03:59.1
+up to date its release three episodes,
+
+0:03:59.1 --> 0:04:02.8
+and today we're joined by its co-creator, Robert Allen.
+
+0:04:02.8 --> 0:04:06.6
+Real quick, if you guys haven't seen Bitcoin and Friends yet,
+
+0:04:06.6 --> 0:04:09.1
+just pause the episode and check it out on YouTube
+
+0:04:09.1 --> 0:04:12.9
+or the website, there will be some slight spoilers ahead.
+
+0:04:12.9 --> 0:04:20.8
+Ooh, spoilers.
+
+0:04:20.8 --> 0:04:22.7
+Moving forward, should we call you Robert,
+
+0:04:22.7 --> 0:04:24.1
+Robert, Brockley, Rob?
+
+0:04:26.1 --> 0:04:29.9
+I guess the adult name that I've gravitated towards
+
+0:04:29.9 --> 0:04:38.2
+Robert, but you know for the show we thought it would be fun to just throw some silly names together.
+
+0:04:38.2 --> 0:04:46.2
+So whatever you guys want really I'm pretty calm about it. Okay, all right I'll probably go back
+
+0:04:46.2 --> 0:04:52.5
+in and out of different names throughout it. But okay I mean that's a good start. Can you just
+
+0:04:52.5 --> 0:04:56.8
+just sort of explain to our audience what Bitcoin and friends is.
+
+0:04:57.8 --> 0:05:09.0
+Yeah, so Bitcoin Friends is a series, a cartoon that is geared towards adults and it chronicles
+
+0:05:09.0 --> 0:05:18.6
+the story and the life of Bitcoin where Bitcoin is sort of a personification of the network.
+
+0:05:18.6 --> 0:05:19.6
+That's the idea.
+
+0:05:19.6 --> 0:05:25.0
+And so we're starting the first episode when, of course, when Bitcoin is created is a good
+
+0:05:25.0 --> 0:05:26.0
+place to start.
+
+0:05:26.0 --> 0:05:31.4
+we have Satoshi with Bitcoin and Bitcoin is on sort of an operating table.
+
+0:05:31.4 --> 0:05:32.4
+Great.
+
+0:05:32.4 --> 0:05:40.0
+It is brought to life and then immediately starts puking up block rewards, which is kind of our way of
+
+0:05:40.0 --> 0:05:47.6
+explaining how the currency is issued and trying to differentiate between the network and the currency.
+
+0:05:47.6 --> 0:05:55.3
+And you know, and so then Satoshi leaves and Bitcoin has this existential crisis trying to figure
+
+0:05:55.3 --> 0:05:59.2
+out why he was created and why his father has abandoned him.
+
+0:05:59.2 --> 0:06:01.1
+It doesn't really end.
+
+0:06:01.1 --> 0:06:03.8
+Yeah, it doesn't end, you said?
+
+0:06:03.8 --> 0:06:07.2
+Yeah, no, the crisis is still going.
+
+0:06:07.2 --> 0:06:09.8
+So I mean, it's incredibly dark.
+
+0:06:09.8 --> 0:06:11.0
+I'd love it.
+
+0:06:11.0 --> 0:06:18.9
+Within the first two minutes, there are maybe less, there are two suicides.
+
+0:06:18.9 --> 0:06:21.4
+What were you sort of going for there?
+
+0:06:21.4 --> 0:06:29.7
+Well, I think we were trying to capture the crisis in the United States in terms of the
+
+0:06:29.7 --> 0:06:34.3
+economy and the crash in 2007 and 2008.
+
+0:06:34.3 --> 0:06:39.9
+So we wanted to share the despair and the misery that a lot of people were living through.
+
+0:06:39.9 --> 0:06:45.5
+Of course, really not a whole lot has changed for a lot of Americans in that, you know,
+
+0:06:45.5 --> 0:06:47.6
+the 10 years roughly since then,
+
+0:06:47.6 --> 0:06:52.0
+in spite of the current administration,
+
+0:06:52.0 --> 0:06:54.6
+growing about how amazing everything is,
+
+0:06:54.6 --> 0:06:56.4
+there's still a lot of struggling people out here
+
+0:06:56.4 --> 0:06:59.0
+in California, in Los Angeles,
+
+0:06:59.0 --> 0:07:03.0
+you have just droves of people living on the streets intense.
+
+0:07:03.0 --> 0:07:08.0
+And we're in the middle of a pretty significant decade long
+
+0:07:08.8 --> 0:07:12.0
+depression, in my opinion, but the media is pretty good
+
+0:07:12.0 --> 0:07:18.4
+trying to shape the narrative to distract people from that fact and of course the
+
+0:07:18.4 --> 0:07:21.6
+government and what you know every administration that is in office
+
+0:07:21.6 --> 0:07:27.2
+regardless of left to right it's gonna paint with the rosiest you know brush that
+
+0:07:27.2 --> 0:07:32.0
+they can try to convince everyone that everything is great but yeah so we
+
+0:07:32.0 --> 0:07:37.6
+wanted to show that the struggle that is very real for many many people and and
+
+0:07:37.6 --> 0:07:42.1
+and do it in a, you know, I mean comedy to me is really about
+
+0:07:42.8 --> 0:07:49.9
+putting harsh truths in front of people in such a way that in one way it is funny, but in another way it's terrifying and
+
+0:07:50.2 --> 0:07:53.2
+You kind of have to I think thread that needle
+
+0:07:54.1 --> 0:07:57.9
+To make good comedy it needs to really be a little bit shocking. So that's
+
+0:07:58.8 --> 0:08:04.6
+Glad that we we did that for you. Yeah, there's always an underlying truth to comedy and right
+
+0:08:04.6 --> 0:08:10.5
+You guys definitely went the exact opposite route. I like that.
+
+0:08:10.5 --> 0:08:16.3
+And I guess it'd be oversimplifying to call it a satire.
+
+0:08:16.3 --> 0:08:25.2
+I mean, I think there's definitely a lot that is satirical and that's a type of comedy that I really enjoy.
+
+0:08:25.2 --> 0:08:31.3
+And I think Chris, the writer director as well. So I think that comes out in it.
+
+0:08:31.3 --> 0:08:37.8
+But you know, we also like grew up, you know, watching shows like Monty Python.
+
+0:08:38.2 --> 0:08:42.9
+So there's there's some of that more absurd kind of comedy that's mixed in there as well here and there.
+
+0:08:43.8 --> 0:08:52.0
+So I, you know, hopefully people see there's there's a lot of referencing of different genres and types of comedy and,
+
+0:08:53.5 --> 0:08:58.8
+you know, we try to play a lot with with what we're presenting there and to keep it hopefully interesting and fresh.
+
+0:08:58.8 --> 0:09:04.6
+Right. You know, now that you say that, there's all sorts of pop culture references scattered
+
+0:09:04.6 --> 0:09:10.9
+throughout. I love the Men in Black reference in episode three. Yeah. Sugar water. Yeah.
+
+0:09:10.9 --> 0:09:18.0
+Sugar water. Yeah. More. More. Exactly. Has anybody brought up sick animation to you
+
+0:09:18.0 --> 0:09:25.9
+yet? Sick animation. Sick animation. It was a cartoon internet series back in the early
+
+0:09:25.9 --> 0:09:29.4
+days not early days of the internet but like I don't know 2000
+
+0:09:30.1 --> 0:09:35.1
+five 2006 and I just, there were a lot of similarities to that.
+
+0:09:37.2 --> 0:09:38.7
+You remember Ebombs World,
+
+0:09:38.7 --> 0:09:40.8
+Ebombs World featured a lot of their videos.
+
+0:09:40.8 --> 0:09:42.9
+Oh yeah, yeah, I know what you're talking about.
+
+0:09:42.9 --> 0:09:45.6
+Yeah, I got a lot of sick animation vibes in this.
+
+0:09:45.6 --> 0:09:46.4
+Oh cool, yeah.
+
+0:09:46.4 --> 0:09:48.6
+I brought that up to you yet.
+
+0:09:48.6 --> 0:09:51.1
+No, actually you're the first and I don't believe,
+
+0:09:51.1 --> 0:09:53.6
+I've never seen their comedy.
+
+0:09:53.6 --> 0:09:55.0
+I don't think Chris has either.
+
+0:09:55.0 --> 0:09:57.2
+So that's kind of new to us.
+
+0:09:57.2 --> 0:10:05.6
+I wonder they're just looking now on online the art style does remind me a little bit of some of the stuff that bird has done.
+
+0:10:05.6 --> 0:10:10.0
+Birdie and Torres are chief or lead artists I should say.
+
+0:10:10.0 --> 0:10:12.2
+Similar kind of style a little bit.
+
+0:10:12.2 --> 0:10:15.2
+But yeah, we'll definitely have to take a look at that.
+
+0:10:15.2 --> 0:10:16.9
+That's interesting.
+
+0:10:16.9 --> 0:10:25.4
+Right. So speaking of your artist, can we kind of just go back to like where this whole idea kind of gestated
+
+0:10:25.4 --> 0:10:30.6
+and where you guys sort of narrowed down your artistic style and the voices and all that.
+
+0:10:30.6 --> 0:10:34.4
+Like, was it, did it start with one person or was it kind of like a group tank thing?
+
+0:10:35.4 --> 0:10:43.3
+Well, so the, I think the very first germ of the idea was Chris and I were actually thinking
+
+0:10:43.3 --> 0:10:51.6
+about producing an advertisement that would have been, you know, like sort of an AA meeting with
+
+0:10:51.6 --> 0:10:59.7
+a bunch of different actors in these big coin kind of plush costumes, if you will. So you can imagine
+
+0:11:00.9 --> 0:11:06.6
+all these coins sitting around talking about their troubles in crypto land. And that was
+
+0:11:07.3 --> 0:11:12.0
+something that we were in the middle of developing, and then we ended up just kind of
+
+0:11:12.0 --> 0:11:19.2
+accent it. But that was, I think, the start of this idea of sort of personifying these networks
+
+0:11:19.2 --> 0:11:26.7
+as characters. And then maybe six months or so after that, that project was abandoned. Chris,
+
+0:11:27.4 --> 0:11:36.1
+talked to me about the idea of taking kind of a cartoon approach. And he had the idea of Bitcoin
+
+0:11:36.1 --> 0:11:41.7
+as the network, and then Bitcoin puking up the Block reward and a bunch of other ideas.
+
+0:11:41.7 --> 0:11:46.9
+And then so Chris really had the gist of it already kind of down in his mind.
+
+0:11:46.9 --> 0:11:52.9
+And then I started working with him on flushing out the direction of the show and other characters
+
+0:11:52.9 --> 0:11:55.8
+to include and so on and so forth.
+
+0:11:55.8 --> 0:12:04.8
+And it was apparent to me very quickly that A, the idea was compelling and fun and B, that
+
+0:12:04.8 --> 0:12:12.5
+there's so much rich content and historical good, interesting content in crypto and the
+
+0:12:12.5 --> 0:12:17.0
+history of Bitcoin that we felt like, wow, this is just a huge opportunity and it's kind
+
+0:12:17.0 --> 0:12:21.5
+of surprising that no one's actually trying to do something like this already.
+
+0:12:21.5 --> 0:12:27.4
+Yeah, so then I was sold from then on and we started working, outlining things.
+
+0:12:27.4 --> 0:12:32.9
+I've been traveling, living for quite a bit of time in Mexico on and off and doing a lot
+
+0:12:32.9 --> 0:12:33.9
+of traveling.
+
+0:12:33.9 --> 0:12:39.7
+Anyway, we were kind of working remote on it and then last fall I went out to
+
+0:12:40.9 --> 0:12:46.5
+Utah where Chris was looking at that point and we worked for a few months on getting episode one,
+
+0:12:46.5 --> 0:12:53.5
+you know, kind of further ironed out and then we started working on finding animators and
+
+0:12:54.3 --> 0:13:00.7
+Bertie and was a friend of Chris's from before and so that worked out really well because we already
+
+0:13:00.7 --> 0:13:05.5
+knew him and knew he was a talented artist.
+
+0:13:05.5 --> 0:13:10.3
+And so that's where there's Chris and he worked on the characters
+
+0:13:10.3 --> 0:13:14.5
+and the design, which of course has morphed a little bit,
+
+0:13:14.5 --> 0:13:18.9
+like Bitcoin in the first episode looks a little different
+
+0:13:18.9 --> 0:13:21.0
+than he does now in episodes two, three.
+
+0:13:21.0 --> 0:13:23.2
+So we're still kind of refining things.
+
+0:13:23.2 --> 0:13:25.9
+And ideally, we'd love for the show
+
+0:13:25.9 --> 0:13:29.9
+to get picked up at some point by network to where we would
+
+0:13:29.9 --> 0:13:34.6
+a little more budget and we would probably go back and actually revise the first few episodes.
+
+0:13:35.6 --> 0:13:41.1
+Because we're happy given the budget and where we've come from, that we're happy with how things
+
+0:13:41.1 --> 0:13:48.8
+look. But of course, as any artist will feel, there's always room for improvement. I'd like to brush
+
+0:13:48.8 --> 0:13:56.7
+things up a bit. Still, it's still early days for the show. There's been a lot of ups and downs by
+
+0:13:56.7 --> 0:14:02.4
+frankly we've gotten sponsors but you know here we are.
+
+0:14:01.0 --> 0:14:07.5
+Right now waiting on sponsorship for episode four. So hopefully we've got some interest and we're talking to some people
+
+0:14:07.5 --> 0:14:11.5
+But you know until someone ponies up the money we may be waiting
+
+0:14:12.3 --> 0:14:17.9
+And we already invested a significant amount around 40,000 in in episode one
+
+0:14:18.5 --> 0:14:21.2
+So we feel like you know, yeah on our end
+
+0:14:21.5 --> 0:14:23.5
+We need to you know
+
+0:14:23.5 --> 0:14:28.8
+It be a little little prudent and cautious and make sure that we don't keep dumping money into something
+
+0:14:28.8 --> 0:14:32.0
+if there isn't a business model that's working.
+
+0:14:32.0 --> 0:14:35.3
+But yeah, I mean, so far it seems like the sponsorship route
+
+0:14:35.3 --> 0:14:40.3
+is going to work and we've been able to get fun
+
+0:14:40.4 --> 0:14:43.0
+for episodes two and three that way.
+
+0:14:43.0 --> 0:14:45.7
+And of course, the idea being that we're bringing eyeballs
+
+0:14:45.7 --> 0:14:47.1
+to sponsors and they're helping us
+
+0:14:47.1 --> 0:14:49.7
+to create the content through their sponsorship funds.
+
+0:14:49.7 --> 0:14:53.2
+So that's the approach that we're taking now.
+
+0:14:53.2 --> 0:14:56.5
+But again, longer term, the hope is that we can secure
+
+0:14:56.5 --> 0:15:01.5
+a network spot in some capacity with maybe adults,
+
+0:15:02.1 --> 0:15:04.4
+them or Netflix or something like that.
+
+0:15:04.4 --> 0:15:07.9
+Yeah, there's definitely an adult swim vibe there.
+
+0:15:07.9 --> 0:15:10.9
+Yeah, what's your process for reaching out to sponsors?
+
+0:15:10.9 --> 0:15:15.9
+We've seen your donation page on the website.
+
+0:15:16.3 --> 0:15:18.3
+It's very cool that you guys have set that up.
+
+0:15:18.3 --> 0:15:20.9
+I also checked out your marketing deck too.
+
+0:15:20.9 --> 0:15:24.7
+And that is really robust and just very clear
+
+0:15:24.7 --> 0:15:27.0
+and like simple to understand.
+
+0:15:27.0 --> 0:15:32.0
+So, well, we have actually been fairly lucky in that,
+
+0:15:32.7 --> 0:15:34.5
+you know, most of the sponsors,
+
+0:15:34.5 --> 0:15:38.0
+well, all the sponsors that have given us money,
+
+0:15:38.0 --> 0:15:41.5
+except for one, actually approached us.
+
+0:15:41.5 --> 0:15:45.3
+And so, yeah, so that's also been just very encouraging
+
+0:15:45.3 --> 0:15:47.1
+to see that there's enough interest out there
+
+0:15:47.1 --> 0:15:50.9
+that we haven't had to knock on too many doors ourselves.
+
+0:15:50.9 --> 0:15:54.1
+But Christian, who's done some marketing,
+
+0:15:54.1 --> 0:15:59.9
+one of the guys on the team did reach out, I believe, to Celsius that work and you know brought
+
+0:15:59.9 --> 0:16:06.1
+them on board and that was really excellent. So yeah, we may have to start knocking on more
+
+0:16:06.1 --> 0:16:10.4
+doors now as things are a little bit more up in the air for this next episode. We want to have to
+
+0:16:10.4 --> 0:16:16.9
+start pushing a little bit more. But yeah, generally, you know, the website, we're actually
+
+0:16:16.9 --> 0:16:22.4
+having that redesigned right now. We had a company come forward and offer to do that for us. So we're
+
+0:16:22.4 --> 0:16:27.9
+We're really excited their design looks quite a bit better than what we currently have.
+
+0:16:27.9 --> 0:16:28.9
+So that's exciting.
+
+0:16:28.9 --> 0:16:31.8
+And this is a big endeavor.
+
+0:16:31.8 --> 0:16:35.1
+There's a lot that's going on, obviously, to keep it all running.
+
+0:16:35.1 --> 0:16:41.7
+But thankfully we've had a lot of people step up and offer to help us in different ways.
+
+0:16:41.7 --> 0:16:47.7
+So we're hopeful we'll just keep pushing ahead and data time and we'll make this thing successful,
+
+0:16:47.7 --> 0:16:48.7
+I hope.
+
+0:16:48.7 --> 0:16:49.7
+Right.
+
+0:16:49.7 --> 0:16:50.7
+And this you're planning to do.
+
+0:16:50.7 --> 0:16:52.7
+eight part series, correct?
+
+0:16:52.7 --> 0:16:55.9
+Yeah, so season one is eight episodes.
+
+0:16:55.9 --> 0:16:56.9
+That's what we have planned.
+
+0:16:56.9 --> 0:17:00.1
+And we actually have the story arc
+
+0:17:00.1 --> 0:17:04.7
+and quite a bit of the writing done for three seasons.
+
+0:17:04.7 --> 0:17:05.9
+And so.
+
+0:17:05.9 --> 0:17:06.5
+Oh, wow.
+
+0:17:06.5 --> 0:17:09.0
+That's what we're hoping at the bare minimum.
+
+0:17:09.0 --> 0:17:10.5
+That's what we'd love to be able to do,
+
+0:17:10.5 --> 0:17:13.7
+because we've got a story that we want to tell
+
+0:17:13.7 --> 0:17:15.6
+and it's going to take us some time.
+
+0:17:15.6 --> 0:17:19.5
+And of course, unless Bitcoin and crypto
+
+0:17:19.5 --> 0:17:24.0
+somehow die tomorrow, which I highly doubt will happen.
+
+0:17:24.0 --> 0:17:25.6
+It's possible that we could continue
+
+0:17:25.6 --> 0:17:29.1
+to produce the show for many years to come
+
+0:17:29.1 --> 0:17:30.5
+if there's enough of an audience
+
+0:17:30.5 --> 0:17:34.8
+and we can make it work financially speaking.
+
+0:17:34.8 --> 0:17:38.1
+So yeah, I mean, for me and Chris,
+
+0:17:38.1 --> 0:17:42.8
+I think we've been investing and following and working
+
+0:17:42.8 --> 0:17:47.8
+to some capacity in this space since 2014.
+
+0:17:47.8 --> 0:17:50.5
+It's been a real passion of mine.
+
+0:17:50.5 --> 0:17:55.1
+And it's just exciting to try to put something out there
+
+0:17:55.1 --> 0:17:58.9
+to help push this story forward.
+
+0:17:58.9 --> 0:18:03.3
+And hopefully to connect with people who are maybe not
+
+0:18:03.3 --> 0:18:06.4
+as crypto savvy, that's our goal.
+
+0:18:06.4 --> 0:18:11.7
+So of course, the show has a lot of kind of little hidden
+
+0:18:11.7 --> 0:18:14.8
+Easter eggs and fun things for crypto people.
+
+0:18:14.8 --> 0:18:18.8
+But our hope is that it'll eventually have a broader appeal.
+
+0:18:19.7 --> 0:18:23.6
+And we can start to actually just, you know, entertain and then bring people in
+
+0:18:24.0 --> 0:18:25.9
+to Bitcoin through the show.
+
+0:18:25.9 --> 0:18:27.9
+And so that's really the goal.
+
+0:18:28.6 --> 0:18:31.5
+We do want to talk about some of the characters in the show.
+
+0:18:32.0 --> 0:18:37.9
+Before we do that, you said you had three seasons lined up in your head or maybe on paper.
+
+0:18:38.7 --> 0:18:43.5
+Where are you at in the timeline of everything going on through season three
+
+0:18:43.5 --> 0:18:45.6
+without giving away too much obviously.
+
+0:18:45.6 --> 0:18:48.1
+Yeah, so through season three,
+
+0:18:48.1 --> 0:18:53.1
+I think we would be getting through the 2017 bubble.
+
+0:18:53.0 --> 0:18:57.3
+or whatever you want to call that, but the mania phase there.
+
+0:18:57.3 --> 0:18:58.5
+ICS.
+
+0:18:58.5 --> 0:19:00.0
+Yeah, the ICOs.
+
+0:19:00.0 --> 0:19:02.6
+He's definitely able to hit on the ICOs.
+
+0:19:02.6 --> 0:19:12.9
+But of course, there's some flexibility there in the sense that depending on how the first season goes and funding,
+
+0:19:12.9 --> 0:19:16.5
+maybe we only have funding for two seasons or who knows.
+
+0:19:16.5 --> 0:19:20.8
+So I mean, I think we're going to be flexible to the point of trying to get the story told,
+
+0:19:20.8 --> 0:19:27.5
+but ideally three seasons would give us, you know, enough space to really jump into all
+
+0:19:27.5 --> 0:19:31.6
+the different things we want to discuss and bring to the table.
+
+0:19:32.2 --> 0:19:38.2
+Um, and speaking of your characters, um, I got to say one of my favorites is it's not
+
+0:19:38.2 --> 0:19:39.8
+Vitalik, it's metallic, right?
+
+0:19:40.0 --> 0:19:40.5
+Right.
+
+0:19:40.5 --> 0:19:40.9
+Right.
+
+0:19:40.9 --> 0:19:50.4
+So there's sort of a duality with him where, you know, on one hand, he's this, you know, nerd or like the whitest person on Earth.
+
+0:19:50.4 --> 0:19:51.4
+Sure.
+
+0:19:51.4 --> 0:19:58.9
+But on the other hand, he's kind of a big proponent of Bitcoin and is sort of the first person to figure out what B is.
+
+0:19:58.9 --> 0:20:05.9
+You know, what was your approach when writing that character? Like, what are you trying to convey with who this person is?
+
+0:20:05.9 --> 0:20:14.6
+So, metallic, as you point out, is technically minded and is the first person in that group
+
+0:20:14.6 --> 0:20:18.8
+to figure out what's going on with Bitcoin.
+
+0:20:18.8 --> 0:20:24.6
+Now, there's so much within the history of Bitcoin in terms of hundreds and hundreds
+
+0:20:24.6 --> 0:20:29.1
+of people contributing code and running servers and everything.
+
+0:20:29.1 --> 0:20:37.3
+So it's hard to, in other words, we're trying to boil down sort of an archetype of a type
+
+0:20:37.3 --> 0:20:42.4
+of person and project that through one character.
+
+0:20:42.4 --> 0:20:50.7
+And so in some ways he's in amalgamation of maybe a few people or a lot of people.
+
+0:20:50.7 --> 0:20:57.8
+But in general, we want him to also, we're obviously sticking to some of the history of
+
+0:20:57.8 --> 0:21:03.9
+Vitalik in the sense that, you know, he was early on while he was involved with Bitcoin magazine, right?
+
+0:21:03.9 --> 0:21:10.5
+So he's been he's been in the space for a long time and he was primarily interested initially in Bitcoin and then
+
+0:21:11.0 --> 0:21:13.0
+my understanding is he wanted to
+
+0:21:13.2 --> 0:21:20.4
+enhance some ideas for adding additional functionality to Bitcoin or additional, you know, kind of layer two type ideas and
+
+0:21:20.4 --> 0:21:25.4
+and got some sort of kickback from the community
+
+0:21:25.6 --> 0:21:28.8
+or started from the other developers, some pushback,
+
+0:21:28.8 --> 0:21:31.2
+and then he decided, kind of got discouraged
+
+0:21:31.2 --> 0:21:33.4
+and decided to move on to Ethereum.
+
+0:21:33.4 --> 0:21:38.2
+And so that, you see that in the first few episodes there
+
+0:21:38.2 --> 0:21:41.0
+where he's very excited and he tells Bitcoin
+
+0:21:41.0 --> 0:21:43.3
+that Bitcoin will be able to do all these other things
+
+0:21:43.3 --> 0:21:44.6
+aside from just being money
+
+0:21:44.6 --> 0:21:45.9
+and he's very excited about it.
+
+0:21:45.9 --> 0:21:48.7
+And then Bitcoin just kind of leaves him.
+
+0:21:48.7 --> 0:21:53.7
+And so, yeah, so we wanna show a character
+
+0:21:54.3 --> 0:21:57.9
+who's excited about Bitcoin,
+
+0:21:57.9 --> 0:21:59.8
+but also has his own ideas.
+
+0:21:59.8 --> 0:22:03.6
+And then he kind of hits this sort of impasse.
+
+0:22:04.9 --> 0:22:07.6
+But what we'll see, obviously, as the season goes,
+
+0:22:07.6 --> 0:22:11.1
+I'm sure, it's not to say that his relationship
+
+0:22:11.1 --> 0:22:14.2
+with Bitcoin is over by any stretch,
+
+0:22:14.2 --> 0:22:17.0
+but he's kind of got his own journey to take.
+
+0:22:17.0 --> 0:22:19.4
+and Ethereum obviously being a big part of that.
+
+0:22:19.4 --> 0:22:22.3
+And regardless of what people think about Ethereum,
+
+0:22:22.3 --> 0:22:26.6
+it has been a project that has made a lot of waves
+
+0:22:26.6 --> 0:22:30.5
+and is still number two in market cap,
+
+0:22:30.5 --> 0:22:32.2
+or usually at number two, I should say.
+
+0:22:32.2 --> 0:22:35.8
+But so I think it's an important piece of the story
+
+0:22:35.8 --> 0:22:36.8
+that we wanted to tell
+
+0:22:36.8 --> 0:22:40.2
+and he's the kind of character to help us do that.
+
+0:22:40.2 --> 0:22:43.6
+Yeah, some of the references I got immediately
+
+0:22:43.6 --> 0:22:47.8
+like in the Herald, he's sort of kind of like,
+
+0:22:47.8 --> 0:22:51.1
+to me it seemed like the bearish Bitcoin supporter,
+
+0:22:51.1 --> 0:22:53.0
+like the guy who's always sort of a naysayer,
+
+0:22:53.0 --> 0:22:55.4
+but he's still kind of going along with it.
+
+0:22:55.4 --> 0:22:58.4
+And then obviously Ross being a libertarian.
+
+0:22:58.4 --> 0:22:59.2
+Yeah.
+
+0:22:59.2 --> 0:23:00.5
+So three.
+
+0:23:00.5 --> 0:23:03.0
+But some of the stuff went over my head.
+
+0:23:03.0 --> 0:23:05.4
+And I know like when you're doing something
+
+0:23:05.4 --> 0:23:08.4
+like this artistically, it doesn't have to fit neatly.
+
+0:23:08.4 --> 0:23:11.5
+And like, oh, I chose to make this character
+
+0:23:11.5 --> 0:23:13.8
+to symbolize this.
+
+0:23:13.8 --> 0:23:17.9
+But I was curious about generally your take
+
+0:23:17.9 --> 0:23:23.1
+on the character design, and then also some specific things,
+
+0:23:23.1 --> 0:23:26.2
+like light coin coming from aliens.
+
+0:23:26.6 --> 0:23:36.9
+And Bitcoin just at the end of episode three, just basically, you know, just getting in with
+
+0:23:36.9 --> 0:23:40.7
+the rich crowd and like losing his way and all that stuff.
+
+0:23:40.7 --> 0:23:41.7
+Right.
+
+0:23:41.7 --> 0:23:42.7
+Right.
+
+0:23:42.7 --> 0:23:43.7
+Yeah.
+
+0:23:43.7 --> 0:23:46.7
+So, well, I'm curious to hear some of the things that you didn't understand or some of
+
+0:23:46.7 --> 0:23:48.1
+the stuff you felt was over your head.
+
+0:23:48.1 --> 0:23:50.0
+That'd be interesting.
+
+0:23:50.0 --> 0:23:51.2
+So perhaps after this.
+
+0:23:51.2 --> 0:23:57.6
+But so yeah, Harold is definitely supposed to be a cautionary tale.
+
+0:23:57.6 --> 0:24:06.2
+So he's, you know, the guy that is generally skeptical, a little bit late to the, late to
+
+0:24:06.2 --> 0:24:10.8
+the technology in some ways, and then tends to just make a lot of bad decisions.
+
+0:24:10.8 --> 0:24:16.2
+And, you know, so later on in the show, he's going to get into ICOs and start pumping.
+
+0:24:16.2 --> 0:24:20.2
+He's going to have his own YouTube channel where he shills a lot of stuff.
+
+0:24:20.2 --> 0:24:22.9
+So it'll be fun. He's a really fun character
+
+0:24:23.7 --> 0:24:26.8
+And yeah, I'm real happy with the voice actor we have
+
+0:24:27.4 --> 0:24:29.4
+voicing him is doing a great job too. So
+
+0:24:30.5 --> 0:24:32.5
+yeah, kind of again an amalgamation of
+
+0:24:34.0 --> 0:24:39.8
+people in the sense or of but generally speaking kind of pushing in that direction of being a cautionary tale is
+
+0:24:40.3 --> 0:24:42.3
+What we're doing with him
+
+0:24:42.3 --> 0:24:45.2
+And then yeah like coin and the whole alien thing
+
+0:24:45.2 --> 0:24:55.5
+that was Chris and I think a really good idea and you know way to obviously kind of pay homage to
+
+0:24:56.7 --> 0:25:03.4
+to men in black and kind of pull in some pop culture references but ultimately the idea there is
+
+0:25:03.4 --> 0:25:09.2
+that you know Bitcoin and this well maybe this is more my opinion than Chris's but I think
+
+0:25:09.2 --> 0:25:19.3
+I think, first and foremost, as a community that we need to be united in building a sound
+
+0:25:19.3 --> 0:25:26.3
+monetary system, because that to me is the main innovation that Bitcoin is offering.
+
+0:25:26.3 --> 0:25:31.0
+It's not so much about fast payments or some new payment system, although of course I think
+
+0:25:31.0 --> 0:25:34.2
+that's going to be part of it.
+
+0:25:34.2 --> 0:25:42.0
+But the idea that we can have a money that is separated and divorced from government,
+
+0:25:42.0 --> 0:25:49.6
+the separation of money and state, that idea is, I think, really what is most important
+
+0:25:49.6 --> 0:25:51.2
+about Bitcoin.
+
+0:25:51.2 --> 0:25:59.4
+And so, you know, there's a danger with projects like Litecoin where people can get sort of
+
+0:25:59.4 --> 0:26:04.0
+sucked into, well, I'm just going to, you know, I miss the boat on Bitcoin.
+
+0:26:04.0 --> 0:26:05.3
+So I'm going to get into this other thing.
+
+0:26:05.3 --> 0:26:07.9
+And oh, I can only buy point whatever Bitcoin,
+
+0:26:07.9 --> 0:26:10.7
+but I can buy 50 of this new coin.
+
+0:26:10.7 --> 0:26:12.4
+And so there are a lot of ways where
+
+0:26:12.4 --> 0:26:16.4
+I think people can get tricked into investing in projects
+
+0:26:16.4 --> 0:26:21.9
+that have probably very, very little chance of success
+
+0:26:21.9 --> 0:26:25.8
+because of network effects and first-mover advantage.
+
+0:26:25.8 --> 0:26:29.6
+And so like coin is kind of a project in my mind
+
+0:26:29.6 --> 0:26:32.1
+that's a lot like that, where it doesn't really
+
+0:26:32.1 --> 0:26:38.0
+have a lot to offer aside in terms of anything new or different from Bitcoin.
+
+0:26:38.0 --> 0:26:42.6
+So, it's reason to exist as questionable.
+
+0:26:42.6 --> 0:26:50.4
+But in the show, it's going to be fun because Litecoin is going to be like a crash test dummy
+
+0:26:50.4 --> 0:26:51.4
+for Bitcoin.
+
+0:26:51.4 --> 0:26:56.6
+And so they're going to, and that said, maybe arguably the one redeeming quality of Litecoin
+
+0:26:56.6 --> 0:27:02.4
+is that they've used it to try to test out some different upgrades like SegWit and so on.
+
+0:27:02.4 --> 0:27:07.9
+So we'll be able to kind of play around with that where, you know, Litecoin is going to kind of get
+
+0:27:07.9 --> 0:27:15.7
+abused a little bit in a playful way as he's helping Bitcoin to succeed. And I guess, you know,
+
+0:27:15.7 --> 0:27:20.0
+to temper all that, I will also say that I do think that it's important, of course,
+
+0:27:20.0 --> 0:27:24.2
+for people to have the freedom to try different things and to try different technologies. And so,
+
+0:27:24.2 --> 0:27:33.1
+So, and I do think there's some benefit in having more than one protocol that's existing
+
+0:27:33.1 --> 0:27:35.3
+and being worked on.
+
+0:27:35.3 --> 0:27:38.3
+But do we need a thousand of these projects?
+
+0:27:38.3 --> 0:27:39.3
+I don't know.
+
+0:27:39.3 --> 0:27:42.3
+It seems like there's things have gotten a little crazy.
+
+0:27:42.3 --> 0:27:43.8
+And so, yeah.
+
+0:27:43.8 --> 0:27:49.9
+So we're trying to kind of thread the needle there too, because I would say we're huge proponents
+
+0:27:49.9 --> 0:27:50.9
+of Bitcoin.
+
+0:27:50.9 --> 0:27:58.2
+We're quite as far as some of the Bitcoin maximalists would go, but we're probably leaning in that direction.
+
+0:27:58.2 --> 0:28:06.5
+And, you know, so we're trying to, you know, to have fun, to show the evolution of the space,
+
+0:28:06.5 --> 0:28:09.6
+but, you know, to not lose focus on Bitcoin.
+
+0:28:09.6 --> 0:28:10.6
+Right.
+
+0:28:10.6 --> 0:28:12.2
+So that's kind of that.
+
+0:28:12.2 --> 0:28:20.3
+And the alien part, I mean, that's more just for fun, but, you know, I like this idea of Bitcoin potentially leading to...
+
+0:28:20.5 --> 0:28:29.7
+a more advanced civilization for humans, the idea that if we can coordinate the economy
+
+0:28:29.7 --> 0:28:35.8
+more efficiently and with less fraud and less theft through government money printing
+
+0:28:35.8 --> 0:28:42.6
+and coercion, then theoretically we're going to all be much wealthier because our resources
+
+0:28:42.6 --> 0:28:46.4
+will be used more efficiently and that's good for everyone.
+
+0:28:46.4 --> 0:28:49.6
+So Bitcoin does, I believe, have the potential
+
+0:28:49.6 --> 0:28:54.1
+to really push humanity forward pretty dramatically,
+
+0:28:54.1 --> 0:28:59.1
+similar to the difference between pre and post-industrial
+
+0:28:59.1 --> 0:29:00.5
+revolution.
+
+0:29:00.5 --> 0:29:04.5
+And so if that's the case and kind of claim with that idea,
+
+0:29:04.5 --> 0:29:08.7
+if the aliens didn't want us to advance for some reason,
+
+0:29:08.7 --> 0:29:12.6
+then maybe they would try to muddle and confuse and distract
+
+0:29:12.6 --> 0:29:17.6
+and keep us from embracing this new paradigm.
+
+0:29:18.2 --> 0:29:19.8
+And so that's kind of the idea.
+
+0:29:21.2 --> 0:29:22.7
+We're gonna take a quick break.
+
+0:29:22.7 --> 0:29:27.4
+We will be right back.
+
+0:29:27.4 --> 0:29:29.8
+So Dave, you still living on the dark net?
+
+0:29:29.8 --> 0:29:31.7
+Yep, all day, every day.
+
+0:29:31.7 --> 0:29:34.6
+Do you really need that much privacy, bro?
+
+0:29:34.6 --> 0:29:36.5
+Graham, are you that you don't care
+
+0:29:36.5 --> 0:29:39.0
+about the right to privacy because you have nothing to hide?
+
+0:29:39.0 --> 0:29:41.1
+It's the same as saying you don't care
+
+0:29:41.1 --> 0:29:43.6
+about free speech because you have nothing to say.
+
+0:29:43.6 --> 0:29:45.9
+Oh, okay, I guess that's true.
+
+0:29:45.9 --> 0:29:48.7
+I'm telling you, man, too many spam emails.
+
+0:29:48.7 --> 0:29:50.3
+Targeted ads.
+
+0:29:50.3 --> 0:29:51.9
+I just can't take it anymore.
+
+0:29:51.9 --> 0:29:53.4
+Well, it's easy, Dave.
+
+0:29:53.4 --> 0:29:55.1
+Haven cares about your privacy.
+
+0:29:55.1 --> 0:29:56.5
+Have you downloaded it yet?
+
+0:29:56.5 --> 0:29:57.7
+Oh, yeah, I have.
+
+0:29:57.7 --> 0:29:59.1
+I've even sold a few stuff.
+
+0:29:59.1 --> 0:30:00.5
+I sold a few things.
+
+0:30:00.5 --> 0:30:01.8
+Like what?
+
+0:30:01.8 --> 0:30:03.1
+That's private.
+
+0:30:03.1 --> 0:30:05.9
+Okay, well, for those of you who don't know,
+
+0:30:05.9 --> 0:30:08.4
+Haven is the world's first privacy-focused shopping app
+
+0:30:08.4 --> 0:30:10.3
+for iOS and Android devices.
+
+0:30:10.3 --> 0:30:11.9
+You can shop and chat with other users
+
+0:30:11.9 --> 0:30:14.8
+with a warm security blanket of end-to-end encryption.
+
+0:30:14.8 --> 0:30:18.2
+And you can buy and sell stuff using popular cryptocurrencies,
+
+0:30:18.2 --> 0:30:22.6
+like Litecoin, Zcash, and even Bitcoin, if you want to.
+
+0:30:22.6 --> 0:30:24.2
+I'm a whole other. I wouldn't do it.
+
+0:30:24.2 --> 0:30:25.3
+I don't blame you, Dave.
+
+0:30:25.3 --> 0:30:27.3
+Tell us how the privacy works again.
+
+0:30:27.3 --> 0:30:30.6
+All your crypto data about your transactions, messages,
+
+0:30:30.6 --> 0:30:34.6
+and all your sensitive information is stored locally on your device.
+
+0:30:34.6 --> 0:30:37.4
+So, in other words, it's completely under your control.
+
+0:30:37.4 --> 0:30:41.2
+Yep. Haven uses advanced technology to keep your information private
+
+0:30:41.2 --> 0:30:42.8
+while being simple to use.
+
+0:30:42.8 --> 0:30:45.7
+You don't need to know how end-to-end encryption works
+
+0:30:45.7 --> 0:30:47.7
+or understand decentralization.
+
+0:30:47.7 --> 0:30:50.5
+You just need to know it works for you on Haven.
+
+0:30:50.5 --> 0:30:51.6
+Well, that's great.
+
+0:30:51.6 --> 0:30:54.0
+It also says that all communication is peer-to-peer
+
+0:30:54.0 --> 0:30:55.2
+and end-to-end encrypted.
+
+0:30:55.2 --> 0:30:56.6
+There's no middleman.
+
+0:30:56.6 --> 0:30:59.2
+And you know how I feel about middleman, Dave.
+
+0:30:59.2 --> 0:31:01.6
+I can't stand them either, Graham.
+
+0:31:01.6 --> 0:31:03.5
+Their time will come.
+
+0:31:03.5 --> 0:31:06.4
+Their time will come.
+
+0:31:06.4 --> 0:31:09.7
+If you care about your privacy, check out Haven today.
+
+0:31:09.7 --> 0:31:11.4
+Go to gethaven.app.
+
+0:31:11.4 --> 0:31:15.2
+slash Bitcoin Magpod to get $5 in free crypto today.
+
+0:31:15.8 --> 0:31:22.9
+Again, that's gethaven.app slash B-I-T-C-O-I-N-M-A-G-P-O-D.
+
+0:31:23.2 --> 0:31:24.5
+That's a lot of spelling, Dave.
+
+0:31:24.9 --> 0:31:25.5
+Boom.
+
+0:31:25.7 --> 0:31:28.2
+Privacy engaged to the moon.
+
+0:31:36.3 --> 0:31:41.3
+Going back to some of the references in episode.
+
+0:31:41.3 --> 0:31:54.3
+I think it's episode two where Bitcoin goes to a libertarian festival and then lines up in a fight with the US dollar in gold.
+
+0:31:54.3 --> 0:31:55.3
+Right.
+
+0:31:55.3 --> 0:32:04.3
+Is that any sort of commentary on Bitcoin maximalism or maybe freedom fest since you did say that you've been to it?
+
+0:32:04.3 --> 0:32:14.0
+Yeah, I think for sure the sort of inspiration for some of that was my experience in 2011
+
+0:32:14.0 --> 0:32:16.5
+at Freedom Fest.
+
+0:32:16.5 --> 0:32:20.0
+And overall, we have a lot of love for libertarianism.
+
+0:32:20.0 --> 0:32:24.2
+I would consider myself to be in that category.
+
+0:32:24.2 --> 0:32:27.8
+But it's also just fun to poke a little bit of fun at people.
+
+0:32:27.8 --> 0:32:38.2
+So regardless of your ideology, people are just strange and get pulled into...
+
+0:32:38.2 --> 0:32:48.2
+Well, I guess what I'll say is, free thinking people tend to be very free in many different
+
+0:32:48.2 --> 0:32:50.2
+ways.
+
+0:32:50.2 --> 0:32:55.4
+And sometimes they'll gravitate towards ideas that, especially in the mainstream, are going
+
+0:32:55.4 --> 0:32:57.4
+to be very, very odd.
+
+0:32:58.5 --> 0:33:04.9
+You know like we have a guy selling his wife's breast milk and you know so just kind of taking
+
+0:33:05.4 --> 0:33:11.0
+Stuff that would be you know, maybe a little more fringy like you know like there's the whole you know
+
+0:33:12.8 --> 0:33:14.8
+Unpasterized milk movement
+
+0:33:15.6 --> 0:33:19.2
+Which is fine. I mean I don't I don't buy
+
+0:33:19.5 --> 0:33:25.2
+Unpasterized milk myself, but I mean I know people swear by it or at least the people that are in that category
+
+0:33:25.2 --> 0:33:30.0
+So, you know, it's just stuff like that where people get kind of far out on a limb in some respects
+
+0:33:30.0 --> 0:33:35.2
+and it can be kind of fun to just poke a little bit. Yeah, that's all we're doing there. Hopefully,
+
+0:33:35.2 --> 0:33:40.8
+we don't offend anyone too much. I think you guys take a good South Park, Rick and Morty approach
+
+0:33:40.8 --> 0:33:46.8
+where to not offend anyone, you offend everyone. Yeah. And I think that's the best way to go.
+
+0:33:48.1 --> 0:33:54.9
+Right. You know, if you're really trying to put out ideas out there and, you know, because
+
+0:33:54.9 --> 0:33:58.2
+Because everything, most ideas, you know,
+
+0:33:58.2 --> 0:34:00.2
+you can criticize in some way.
+
+0:34:00.2 --> 0:34:01.0
+Sure.
+
+0:34:01.0 --> 0:34:03.9
+There's not really a lot of that in this space, actually.
+
+0:34:03.9 --> 0:34:06.6
+At least it comes from the space as far as media goes,
+
+0:34:06.6 --> 0:34:08.0
+which is kind of interesting.
+
+0:34:08.0 --> 0:34:09.5
+Yeah, I think that's exactly right.
+
+0:34:09.5 --> 0:34:12.7
+And our hope is that in laughing at ourselves,
+
+0:34:12.7 --> 0:34:15.1
+we can lighten up a bit.
+
+0:34:15.1 --> 0:34:17.7
+And because things were definitely,
+
+0:34:17.7 --> 0:34:20.7
+and still aren't to some degree, but I mean,
+
+0:34:20.7 --> 0:34:23.2
+I feel like maybe a year ago, is that it's worse.
+
+0:34:23.2 --> 0:34:27.7
+you know, when the price is crashing and people are really, really pissed and it just
+
+0:34:27.7 --> 0:34:30.0
+starts to get nasty on Twitter or other places.
+
+0:34:30.0 --> 0:34:35.5
+And, you know, so yeah, our hope is that people can have a little bit of a pressure release
+
+0:34:35.5 --> 0:34:40.4
+valve in the show and, you know, have some fun laughing at themselves.
+
+0:34:40.4 --> 0:34:41.4
+Right.
+
+0:34:41.4 --> 0:34:46.7
+I mean, I've got to be honest, the whole thing was a breath of fresh air to me.
+
+0:34:46.7 --> 0:34:53.0
+Specifically, I'm just thinking about the battlefield that I call crypto Twitter.
+
+0:34:53.0 --> 0:34:54.5
+What was your approach?
+
+0:34:54.5 --> 0:34:58.6
+Like, did it have anything to do with sort of the volatility of the community?
+
+0:34:59.2 --> 0:35:02.1
+Uh, in terms of which aspect of it.
+
+0:35:02.1 --> 0:35:08.4
+Just, you know, like taking this approach that's just, you know, very raw, uh, sometimes absurd.
+
+0:35:08.6 --> 0:35:10.8
+Um, everybody can laugh at themselves.
+
+0:35:10.8 --> 0:35:18.5
+Like, was there any, was there any time in the development of this that you're like, listen, we need to stop fighting each other.
+
+0:35:18.5 --> 0:35:19.8
+Let's just make something funny.
+
+0:35:19.8 --> 0:35:26.8
+Yeah, I mean, I think that's a big part of what motivated the show for Chris and I.
+
+0:35:26.8 --> 0:35:42.8
+You know, again, not we've both been kind of more on the sidelines in terms of like, I have a Twitter account, you know, I mostly just retweet, you know, or like things like I tend to not, yeah, to not engage too much there.
+
+0:35:42.8 --> 0:35:43.8
+Yeah.
+
+0:35:43.8 --> 0:35:50.5
+Yeah, part mostly just because I don't know, I've never really, and there have been the kind
+
+0:35:50.5 --> 0:35:54.5
+of person who likes to go out there and make a big scene.
+
+0:35:54.5 --> 0:35:58.9
+Like I'd rather just work on projects that I'm interested in.
+
+0:35:58.9 --> 0:36:05.5
+I mean, I do see as time goes by, there definitely are benefits in having a Twitter following
+
+0:36:05.5 --> 0:36:07.9
+and engaging in that way.
+
+0:36:07.9 --> 0:36:10.2
+Monotarily for a lot of people it can pay off.
+
+0:36:10.2 --> 0:36:15.8
+And obviously for the show, we're trying to do our best to get the workout through social
+
+0:36:15.8 --> 0:36:16.8
+media.
+
+0:36:16.8 --> 0:36:22.0
+And we have, I think, 3,000 and change followers for our show now on Twitter, which is nice.
+
+0:36:22.0 --> 0:36:26.2
+So I see the utility.
+
+0:36:26.2 --> 0:36:33.9
+But for sure, we were both just kind of a little discouraged by some of the vitriol and negativity.
+
+0:36:33.9 --> 0:36:39.9
+And I mean, I think there's, of course, from the Bitcoin-Mac on the side, I do see the argument
+
+0:36:39.9 --> 0:36:46.7
+of saying, hey, you know what, we need to stand up and call out scams when we see them
+
+0:36:46.7 --> 0:36:54.3
+and not be afraid to say things that are unpopular or that might be divisive if it's
+
+0:36:54.3 --> 0:37:02.3
+ended the interest of truth and the interest of maybe discouraging people from getting burned.
+
+0:37:02.3 --> 0:37:04.6
+So I can see that.
+
+0:37:04.6 --> 0:37:12.2
+But at the same time, I also see, I tend to come from the perspective, which is basically
+
+0:37:12.2 --> 0:37:19.3
+that markets need to be free and there needs to be a lot of competition there for the best
+
+0:37:19.3 --> 0:37:20.3
+outcome.
+
+0:37:20.3 --> 0:37:25.8
+And so I don't think we would be in a better place if it was just Bitcoin only.
+
+0:37:25.8 --> 0:37:31.1
+I think it would actually be quite a bit more dangerous in the sense that governments would
+
+0:37:31.1 --> 0:37:34.1
+have just one single target.
+
+0:37:34.1 --> 0:37:35.1
+So I don't know.
+
+0:37:35.1 --> 0:37:39.4
+I mean, I think my thinking is still evolving with a lot of this stuff.
+
+0:37:39.4 --> 0:37:46.2
+Yeah, that's an interesting take though to say that, you know, if there weren't other
+
+0:37:46.2 --> 0:37:53.4
+ones like Litecoin, for example, as you mentioned earlier, it'd be a little bit more difficult
+
+0:37:53.4 --> 0:37:56.4
+maybe.
+
+0:37:54.2 --> 0:37:59.9
+Yeah, and I think you know I grew up in a fairly conservative
+
+0:38:00.6 --> 0:38:08.1
+almost fundamentalist kind of Christian home and I think I've seen and this happens, you know in
+
+0:38:08.4 --> 0:38:14.7
+many places and many ideologies, but there's definitely some danger when you start to get into a place where
+
+0:38:15.0 --> 0:38:20.2
+You've got an echo chamber and you're only hearing what you want to hear right and you know
+
+0:38:20.2 --> 0:38:26.5
+you're only reinforcing your ideas. And so I see a little bit of that in the maximalist side.
+
+0:38:26.5 --> 0:38:35.4
+I see that in other places as well. So I think it's important to put your ideas out there, but also
+
+0:38:36.8 --> 0:38:43.7
+to be humble enough to realize that, hey, you could be wrong. I mean, a bit as much as I'm very,
+
+0:38:43.7 --> 0:38:50.3
+very excited and bullish on Bitcoin, I don't know the future. I can't predict what's going
+
+0:38:50.3 --> 0:38:58.7
+to happen. So I think some humility is in order, I think sometimes with certain personalities.
+
+0:38:58.7 --> 0:39:06.8
+But yeah, but poking and laughing and bringing a bit of that court jester aspect to the space,
+
+0:39:06.8 --> 0:39:09.7
+I think will be helpful for everyone.
+
+0:39:09.7 --> 0:39:14.7
+So, wait, where are you from and what denomination was your family?
+
+0:39:14.7 --> 0:39:21.5
+Well, my dad was, and my grandfather, actually, we'll go back to my grandfather, was a Christian
+
+0:39:21.5 --> 0:39:25.3
+and missionary alliance pastor in Ohio.
+
+0:39:25.3 --> 0:39:28.0
+That's where I was born.
+
+0:39:28.0 --> 0:39:33.6
+And he started a bunch of churches and, you know, new Billy Graham and so on and so forth.
+
+0:39:33.6 --> 0:39:38.6
+And then my dad worked for CNMA for a while before I was born.
+
+0:39:39.7 --> 0:39:44.1
+And he got out of Christian ministry
+
+0:39:44.1 --> 0:39:47.1
+and was actually a financial advisor and did like,
+
+0:39:47.1 --> 0:39:50.4
+he had a series six, so he sold mutual funds annuities.
+
+0:39:50.4 --> 0:39:53.8
+And yeah.
+
+0:39:53.8 --> 0:39:57.4
+So the religious background, is that why you're so sick?
+
+0:39:57.4 --> 0:39:58.4
+I'm kidding.
+
+0:39:58.4 --> 0:40:09.6
+To add to that, what Graham's saying, my dad's a priest.
+
+0:40:09.6 --> 0:40:16.6
+So I think what he means is like, are you, you know, there's like a, there's like a stereotype
+
+0:40:16.6 --> 0:40:18.6
+about a bottled up for so long.
+
+0:40:18.6 --> 0:40:19.6
+Yeah.
+
+0:40:19.6 --> 0:40:20.6
+Yeah.
+
+0:40:20.6 --> 0:40:22.0
+And then you create Bitcoin friends.
+
+0:40:22.0 --> 0:40:23.9
+Feel free to tell a gram to fuck off.
+
+0:40:23.9 --> 0:40:24.9
+Yes, please do.
+
+0:40:24.9 --> 0:40:25.9
+No, no, that's cool.
+
+0:40:25.9 --> 0:40:26.9
+I trust me.
+
+0:40:26.9 --> 0:40:39.9
+I'm not easily offended. That was funny. Yeah, I don't know. I mean, it's interesting. You know, my journey in terms of, you know, my ideas of spirituality is still in process.
+
+0:40:39.9 --> 0:40:50.9
+And I think like a lot of people who grew up in the church and left it because I definitely did for quite a while. And I still, I mean, I still don't attend church in any sort of regularity.
+
+0:40:50.9 --> 0:40:55.7
+But, you know, I went through kind of a very angry atheist phase.
+
+0:40:55.7 --> 0:41:02.0
+I was actually very involved in churches when I was in high school and early college.
+
+0:41:02.0 --> 0:41:10.4
+I used to lead, you know, singing and devotional groups and Bible studies.
+
+0:41:10.4 --> 0:41:16.2
+And I was, you know, very, very committed for a period of my life.
+
+0:41:16.2 --> 0:41:23.4
+And then I think for me, you know, moving, I moved out of Ohio to New York after college.
+
+0:41:23.4 --> 0:41:30.2
+And I think that was really the beginning of the end of a lot of that thinking, which,
+
+0:41:30.2 --> 0:41:34.3
+you know, maybe it was simply just a matter of putting me in a different environment was
+
+0:41:34.3 --> 0:41:35.3
+enough to do it.
+
+0:41:35.3 --> 0:41:43.2
+But, you know, I'd had a lot of, a lot of, what are you going to say, doubts and I think,
+
+0:41:43.2 --> 0:41:49.1
+I think you could put me in the doubting Thomas category in terms of where I was just even
+
+0:41:49.1 --> 0:41:53.8
+from a young age I was always thinking like well this doesn't quite make sense or I don't
+
+0:41:53.8 --> 0:42:00.9
+understand why this literal interpretation needs to be the only interpretation and that sort
+
+0:42:00.9 --> 0:42:01.9
+thing.
+
+0:42:01.9 --> 0:42:07.3
+And so I would say the religion that I grew up with was very legalistic in the sense that
+
+0:42:07.3 --> 0:42:10.1
+there was a very prescribed way of living.
+
+0:42:11.1 --> 0:42:13.3
+But in hindsight, and seeing it now,
+
+0:42:13.3 --> 0:42:15.8
+I see a lot of it being very arbitrary.
+
+0:42:16.9 --> 0:42:18.6
+But it's interesting though too,
+
+0:42:18.6 --> 0:42:20.2
+because I went through a very,
+
+0:42:20.2 --> 0:42:22.5
+like I said, a very dark atheist phase
+
+0:42:22.5 --> 0:42:26.9
+where I would definitely say that I was probably the most
+
+0:42:28.7 --> 0:42:30.8
+kind of angry that I'd ever been in my life
+
+0:42:30.8 --> 0:42:32.5
+during that period.
+
+0:42:32.5 --> 0:42:36.5
+And I think it was really because I had attached myself
+
+0:42:36.5 --> 0:42:40.5
+to rationalism so strongly that
+
+0:42:41.8 --> 0:42:52.8
+It was very easy for me then to judge anyone that did not subscribe to my very literal rationalistic view of the world as just being an idiot.
+
+0:42:52.8 --> 0:42:57.8
+And so then I just was walking around thinking that most of the people I talked to were just total idiots.
+
+0:42:57.8 --> 0:43:02.8
+And that's a very unhealthy way to live.
+
+0:43:02.8 --> 0:43:05.8
+It's probably a good way to get cancer or something.
+
+0:43:05.8 --> 0:43:11.5
+you know, if you're, yeah, it's, it's obvious that going through all of that has made you
+
+0:43:11.5 --> 0:43:17.8
+a funnier person and like the whole existential dread that Bitcoin faces throughout these
+
+0:43:17.8 --> 0:43:21.6
+episodes is fricking hilarious. I mean, like the song.
+
+0:43:21.6 --> 0:43:24.5
+Well, it's sort of like a religion too. And yeah, and you're right, a lot of the most
+
+0:43:24.5 --> 0:43:29.0
+funny people were like so suppressed that they just exploded. And then suddenly like
+
+0:43:29.0 --> 0:43:32.6
+they have this crazy flipped viewpoint of the world because they can actually associate
+
+0:43:32.6 --> 0:43:37.5
+with that suppression. Yeah. Right. Yeah. Sure. Yeah. I'm not
+
+0:43:37.5 --> 0:43:40.1
+laughing at you during that. I'm laughing because I went through
+
+0:43:40.1 --> 0:43:44.5
+a very similar thing in my life. I was raised Lutheran, which is I
+
+0:43:44.5 --> 0:43:48.2
+just call it lazy, lazy Catholicism. Yeah. Yeah. Yeah.
+
+0:43:48.2 --> 0:43:55.1
+Catholic. Yeah. So no, I thought that was interesting. Some of
+
+0:43:55.1 --> 0:43:58.6
+my some of the funniest people I know were like hardcore Catholics
+
+0:43:58.6 --> 0:44:01.8
+or Lutherans, a couple of Baptist here and there.
+
+0:44:03.0 --> 0:44:05.4
+Yeah, that's really interesting.
+
+0:44:05.4 --> 0:44:08.4
+Yeah, there's no doubt that that upbringing,
+
+0:44:08.4 --> 0:44:11.3
+for sure shaped Chris and I quite a bit.
+
+0:44:11.3 --> 0:44:14.0
+And I think you could probably see some pieces of that.
+
+0:44:14.0 --> 0:44:16.2
+Actually, back to one of your other questions
+
+0:44:16.2 --> 0:44:20.6
+about Bitcoin kind of going through this hedonistic phase
+
+0:44:20.6 --> 0:44:24.8
+where he's buying friends, feels a little bit
+
+0:44:24.8 --> 0:44:28.3
+like sort of a prodigal son kind of thing.
+
+0:44:28.3 --> 0:44:32.5
+And that's, I think, of course, on one level,
+
+0:44:32.5 --> 0:44:34.8
+we're kind of echoing some of the history of Bitcoin
+
+0:44:34.8 --> 0:44:39.8
+with the early dark market usage and so on.
+
+0:44:40.6 --> 0:44:45.5
+But of course, it's also fun to just bring a character
+
+0:44:45.5 --> 0:44:49.2
+into a situation where, and I mean, I think bottom line
+
+0:44:49.2 --> 0:44:51.9
+is a lot of people, we've all, most people I should say,
+
+0:44:51.9 --> 0:44:54.9
+probably had experiences where they felt
+
+0:44:54.9 --> 0:44:58.6
+let down by people that they thought were their friend
+
+0:44:58.6 --> 0:44:59.5
+for whatever reason.
+
+0:44:59.5 --> 0:45:04.5
+And in a bigger sense, we're really trying to make Bitcoin
+
+0:45:05.2 --> 0:45:09.7
+into a character that is relatable to people.
+
+0:45:09.7 --> 0:45:14.8
+And so part of that is that he's struggling
+
+0:45:14.8 --> 0:45:17.7
+to find his way and he gets let down quite often
+
+0:45:17.7 --> 0:45:18.6
+by different people.
+
+0:45:18.6 --> 0:45:23.6
+And in like a young child, he's naive and innocent
+
+0:45:23.6 --> 0:45:28.6
+And he can't lie because he's a mutable public ledger.
+
+0:45:28.6 --> 0:45:31.3
+And so it's going to be fun to keep playing with that.
+
+0:45:31.3 --> 0:45:34.2
+I do think there's going to be a progression where he's going
+
+0:45:34.2 --> 0:45:37.5
+to wise up in some ways in mature.
+
+0:45:37.5 --> 0:45:40.5
+But we also don't want to lose some of that innocence
+
+0:45:40.5 --> 0:45:44.0
+because I think it's, well, like Jesus said,
+
+0:45:44.0 --> 0:45:47.2
+if you want to come to me, you have to be like a child.
+
+0:45:47.2 --> 0:45:52.2
+And I think that's, you know, while I'm not, you know,
+
+0:45:53.4 --> 0:45:54.9
+a Bible believing Christian,
+
+0:45:54.9 --> 0:45:59.0
+I find myself thinking a lot about scriptures
+
+0:45:59.0 --> 0:46:02.0
+and ideas from the Bible.
+
+0:46:02.0 --> 0:46:03.4
+Anyway, it would be.
+
+0:46:03.4 --> 0:46:05.0
+I think the general,
+
+0:46:07.8 --> 0:46:08.9
+the way that it was created,
+
+0:46:08.9 --> 0:46:10.6
+it was supposed to be for wisdom
+
+0:46:10.6 --> 0:46:15.4
+and it just got bastardized over hundreds and thousands
+
+0:46:15.4 --> 0:46:16.2
+of years.
+
+0:46:16.2 --> 0:46:18.2
+I digress.
+
+0:46:18.2 --> 0:46:19.2
+Yeah.
+
+0:46:19.2 --> 0:46:24.2
+Yeah, changing tax a little bit.
+
+0:46:24.2 --> 0:46:27.2
+So Chris, you keep mentioning Chris.
+
+0:46:27.2 --> 0:46:29.2
+He's your co-creator from what I understand.
+
+0:46:29.2 --> 0:46:32.2
+And on the credits, he's uncle Chris.
+
+0:46:32.2 --> 0:46:33.2
+Right.
+
+0:46:33.2 --> 0:46:37.2
+Can you tell us a little bit more about Chris and then also y'all's
+
+0:46:37.2 --> 0:46:40.2
+writing process together for the episodes?
+
+0:46:40.2 --> 0:46:41.2
+Right.
+
+0:46:41.2 --> 0:46:42.2
+Sure.
+
+0:46:42.2 --> 0:46:44.2
+So, well, Chris is my brother.
+
+0:46:44.2 --> 0:46:50.9
+brother I think I mentioned that before. Oh yeah. Yeah, he's my younger brother. We so you know it's
+
+0:46:50.9 --> 0:46:57.4
+easy to work together in many respects because you know our brains are pretty similar you know it's
+
+0:46:58.3 --> 0:47:05.0
+we have the same family history, same experiences to some degree. So I think that helps a lot in terms
+
+0:47:05.0 --> 0:47:12.3
+of the writing and you know the fact that we have a similar sense of humor and so on. So it's really
+
+0:47:12.3 --> 0:47:18.1
+definitely been a lot of fun and fairly easy to work on the project with him.
+
+0:47:18.1 --> 0:47:20.3
+I think part of that is because we're brothers.
+
+0:47:20.7 --> 0:47:25.2
+But you know, Chris started, I've said this before,
+
+0:47:25.2 --> 0:47:26.3
+and I'll say it again, you know,
+
+0:47:26.3 --> 0:47:31.1
+I think he really was made to produce,
+
+0:47:31.1 --> 0:47:33.6
+to write, to create this show.
+
+0:47:34.5 --> 0:47:37.7
+His life journey really was a lot of things
+
+0:47:37.7 --> 0:47:38.5
+that set him up for it.
+
+0:47:38.5 --> 0:47:41.6
+So, you know, for example, he was really into comics
+
+0:47:41.6 --> 0:47:45.0
+growing up when he was in elementary school
+
+0:47:45.0 --> 0:47:47.6
+and he had like all of the
+
+0:47:47.6 --> 0:47:54.6
+Calvin and Hobbes, he had tons and tons of Calvin Hobbes books and other comics.
+
+0:47:54.6 --> 0:48:03.8
+So he would create his own comic strips and was very diligent and prolific in doing that.
+
+0:48:03.8 --> 0:48:08.6
+Then he started getting into writing screenplays when he was, I think, senior year, junior
+
+0:48:08.6 --> 0:48:18.9
+of high school actually, and has been writing and producing independent films since then.
+
+0:48:18.9 --> 0:48:19.9
+Cool.
+
+0:48:19.9 --> 0:48:25.8
+And, you know, and like for most people, you know, it's been a journey and I've seen him
+
+0:48:25.8 --> 0:48:32.9
+grow as a writer and director and creator over that period of time.
+
+0:48:32.9 --> 0:48:37.5
+And, you know, he's really starting to, I think, to come into his own in terms of kind
+
+0:48:37.5 --> 0:48:42.5
+of the perfect storm of different past experiences
+
+0:48:43.0 --> 0:48:44.6
+and obviously his interest in Bitcoin
+
+0:48:44.6 --> 0:48:48.4
+and all this stuff culminating in the show.
+
+0:48:48.4 --> 0:48:50.7
+So yeah, it's interesting where,
+
+0:48:50.7 --> 0:48:52.7
+you know, there are a lot of examples,
+
+0:48:52.7 --> 0:48:57.8
+I think where we don't realize the journey
+
+0:48:57.8 --> 0:48:59.9
+that's required for someone to get to the point
+
+0:48:59.9 --> 0:49:01.3
+where they are successful.
+
+0:49:01.3 --> 0:49:03.4
+We just see the success.
+
+0:49:03.4 --> 0:49:07.8
+And, you know, we don't see all the struggle along the way.
+
+0:49:07.8 --> 0:49:12.0
+So it's fun to be in a position where I can see
+
+0:49:12.0 --> 0:49:13.9
+and his diligence paying off,
+
+0:49:13.9 --> 0:49:16.8
+but, you know, seeing him working and struggling for years.
+
+0:49:17.8 --> 0:49:20.3
+And it's really tough to make it in entertainment
+
+0:49:20.3 --> 0:49:23.3
+because it's a really bloated market.
+
+0:49:23.3 --> 0:49:25.6
+There's just tons of stuff out there.
+
+0:49:26.6 --> 0:49:28.9
+And of course, you know, we're still early stages
+
+0:49:28.9 --> 0:49:30.2
+with this project, so who knows?
+
+0:49:30.2 --> 0:49:32.5
+I mean, we may not even finish the first season.
+
+0:49:32.5 --> 0:49:34.8
+I surely hope that we do.
+
+0:49:34.8 --> 0:49:35.7
+Right.
+
+0:49:35.7 --> 0:49:39.5
+Well, I actually come from a background in film and television.
+
+0:49:39.5 --> 0:49:42.4
+I was out in LA for a number of years.
+
+0:49:42.4 --> 0:49:42.9
+OK.
+
+0:49:42.9 --> 0:49:44.6
+So I can totally relate.
+
+0:49:44.6 --> 0:49:47.6
+And I can tell just watching this series
+
+0:49:47.6 --> 0:49:53.0
+that there is a lot of love and production value put into it.
+
+0:49:53.0 --> 0:49:53.6
+Thank you.
+
+0:49:53.6 --> 0:49:56.8
+How big is the team?
+
+0:49:56.8 --> 0:49:58.9
+I tried to watch all I tried to take
+
+0:49:58.9 --> 0:50:00.1
+mental note of all the credits.
+
+0:50:00.1 --> 0:50:03.4
+but I couldn't really tell if it was in-house
+
+0:50:03.4 --> 0:50:05.2
+or if you're outsourcing work.
+
+0:50:05.2 --> 0:50:06.4
+Can you kind of walk us through
+
+0:50:06.4 --> 0:50:09.2
+what your pre-production to completion looks like?
+
+0:50:09.2 --> 0:50:10.1
+Yeah, yeah.
+
+0:50:10.1 --> 0:50:14.8
+So the core team, I would say,
+
+0:50:14.8 --> 0:50:18.5
+is Chris and I and Jake,
+
+0:50:18.5 --> 0:50:20.6
+jumper Jake and the credits.
+
+0:50:20.6 --> 0:50:25.6
+He's done production work and also voices, metallic,
+
+0:50:25.6 --> 0:50:34.2
+the grandpa from the first episode, and then also the grandfather, who is, you know, Don
+
+0:50:34.2 --> 0:50:40.1
+Cornhole as we call him, but yeah. And then a few other characters as well. So he's done
+
+0:50:40.1 --> 0:50:48.4
+quite a bit of the voice scene. Chris does Bitcoin and a bunch of other voices. And then
+
+0:50:48.4 --> 0:50:54.9
+bird, Bertie and Torres, who does, who's our lead artist, and has helped, you know, with
+
+0:50:54.9 --> 0:51:00.7
+creating the characters and the feel of the animation and so on. So that's the core team,
+
+0:51:00.7 --> 0:51:07.0
+and in terms of the process, and then we have animators and illustrators that we've been paying
+
+0:51:07.6 --> 0:51:13.1
+to bring this thing to life for us, but I'll get to those in a second. So, yeah, so obviously
+
+0:51:13.1 --> 0:51:20.3
+writing the script as first and well before that is really the story and so you know Chris and I've
+
+0:51:20.3 --> 0:51:27.5
+been outlining and working on a story outline for a while now and obviously that can change and be
+
+0:51:27.5 --> 0:51:33.1
+massaged as we go but we've got we've got the big arc there for the first three seasons in place.
+
+0:51:33.9 --> 0:51:40.3
+So then from the story outline Chris will write the first draft of the script and then typically
+
+0:51:40.3 --> 0:51:46.6
+I'll come in. We also have another guy, a friend of ours, Zach. Um, and some of his also been starting
+
+0:51:46.6 --> 0:51:51.6
+to get involved in writing. So at that point, you know, we're putting input and feedback into
+
+0:51:52.2 --> 0:51:58.2
+the script. And then occasionally I've, I've done, um, like episode two, I did some writing in there,
+
+0:51:59.1 --> 0:52:05.3
+some of the speeches from, from Ross, I wrote. So, you know, so I contribute where I need to. I also
+
+0:52:05.3 --> 0:52:13.0
+So I've helped a bit with some of the technical stuff and making sure that we're fairly accurate
+
+0:52:13.0 --> 0:52:16.8
+and true to the technology and how it works.
+
+0:52:17.2 --> 0:52:19.8
+some of the lingo and jargon and so on.
+
+0:52:19.8 --> 0:52:22.1
+And so then once the script is in place,
+
+0:52:23.0 --> 0:52:24.6
+then Chris creates an animatic,
+
+0:52:24.6 --> 0:52:27.8
+which is basically, well, he creates storyboards
+
+0:52:27.8 --> 0:52:29.4
+and then puts those into an animatic,
+
+0:52:29.4 --> 0:52:33.1
+but basically it's storyboards with, you know,
+
+0:52:33.1 --> 0:52:38.1
+voicing and music and sound effects on top of that.
+
+0:52:38.1 --> 0:52:41.3
+And so from there, we're able to get a pretty good idea
+
+0:52:41.3 --> 0:52:43.8
+of, you know, kind of the timing of jokes
+
+0:52:43.8 --> 0:52:51.8
+the timing of scenes and the flow of everything. And that obviously gets worked on and reworked
+
+0:52:51.8 --> 0:52:59.9
+several times until we're happy with the animatic. And then from there, we give that to, well,
+
+0:53:00.7 --> 0:53:05.1
+she back up. So then Bird is creating the puppets. So we're using
+
+0:53:07.1 --> 0:53:11.7
+character animator, which is an Adobe program. We're starting to use that more. We also use
+
+0:53:11.7 --> 0:53:15.9
+is Adobe Animate, which used to be Flash.
+
+0:53:15.9 --> 0:53:18.6
+So Flash Animation, Adobe Animate Animation,
+
+0:53:18.6 --> 0:53:20.7
+is very, very slow.
+
+0:53:20.7 --> 0:53:23.2
+It's frame by frame animation.
+
+0:53:23.2 --> 0:53:25.6
+And so we've had a team of guys, most of them
+
+0:53:25.6 --> 0:53:30.4
+are in the Philippines that have been doing the animation for us.
+
+0:53:30.4 --> 0:53:33.8
+We've got some really talented guys involved there.
+
+0:53:33.8 --> 0:53:38.2
+And then we also have two main illustrators
+
+0:53:38.2 --> 0:53:41.9
+that are doing our backgrounds for all of the different scenes.
+
+0:53:41.9 --> 0:53:44.3
+And so typically the backgrounds are done
+
+0:53:44.3 --> 0:53:46.8
+quite a bit ahead, of course, of the animation.
+
+0:53:47.7 --> 0:53:50.3
+And so then basically we give the backgrounds the animatic
+
+0:53:50.3 --> 0:53:53.6
+and the different assets and puppets and so on
+
+0:53:53.6 --> 0:53:55.2
+to the animators and then they're gonna go ahead
+
+0:53:55.2 --> 0:53:56.5
+and put that all together.
+
+0:53:56.5 --> 0:54:00.0
+And that's the final step with animation.
+
+0:54:00.0 --> 0:54:03.9
+And then finally, of course, we do some audio mixing,
+
+0:54:03.9 --> 0:54:07.4
+which I've done most, well, Chris, Chris
+
+0:54:07.4 --> 0:54:09.7
+I've done a lot of that, I should say, not all of it.
+
+0:54:09.7 --> 0:54:12.5
+We've also hired some help here and there.
+
+0:54:14.3 --> 0:54:16.2
+But yeah, so that's,
+
+0:54:16.2 --> 0:54:19.4
+I think that's pretty much the flow.
+
+0:54:19.4 --> 0:54:22.1
+Sounds like a classic independent production.
+
+0:54:23.3 --> 0:54:25.5
+Yeah, I mean, it's a lot of work.
+
+0:54:25.5 --> 0:54:27.9
+Yeah, it's definitely been a labor of love
+
+0:54:27.9 --> 0:54:30.6
+and we're not making money yet on it,
+
+0:54:30.6 --> 0:54:33.4
+but we're hopeful that it'll get to the part
+
+0:54:33.4 --> 0:54:36.6
+where it can be our full time only gig
+
+0:54:36.6 --> 0:54:41.6
+and we don't have to worry about where we're getting paid.
+
+0:54:41.6 --> 0:54:44.8
+Well, I think you guys are off to a great start.
+
+0:54:44.8 --> 0:54:47.1
+Robert, thanks for coming on the show.
+
+0:54:47.1 --> 0:54:49.2
+We love what you guys are doing
+
+0:54:49.2 --> 0:54:52.3
+and we want to see more episodes of Bitcoin and Friends.
+
+0:54:52.3 --> 0:54:53.7
+And just for our listeners,
+
+0:54:53.7 --> 0:54:55.6
+could you sort of explain the best way
+
+0:54:55.6 --> 0:54:57.8
+they could donate to the project?
+
+0:54:58.8 --> 0:54:59.6
+Sure, yeah.
+
+0:54:59.6 --> 0:55:04.6
+So if they go to BTCandfriends.com,
+
+0:55:04.6 --> 0:55:10.6
+then there's a link there to donate and obviously we'll accept a bunch of different types of crypto
+
+0:55:10.6 --> 0:55:17.2
+there and it's fairly straightforward. We're actually going to be launching a Patreon page as well
+
+0:55:18.0 --> 0:55:23.1
+in the next month I would say otherwise I mean really the biggest way that people can help
+
+0:55:23.1 --> 0:55:31.8
+honestly even more than money is to you know retweet to share links to get people watching the show
+
+0:55:31.8 --> 0:55:39.9
+and to get the word out. So if you go to Twitter, it's BTC and friends. We're on Facebook, I believe,
+
+0:55:39.9 --> 0:55:47.9
+with the same handle. So yeah, and obviously YouTube, it's youtube.com forward slash bitcoin
+
+0:55:47.9 --> 0:55:53.3
+and friends. So if you can just anyone listening, if you like the show, or even if you don't like it,
+
+0:55:55.4 --> 0:56:00.2
+get the word out. But no, I hope you do. So thank you, thank you, Graham. Really pleasure,
+
+0:56:00.2 --> 0:56:01.8
+a challenge for you.
+
+0:56:01.8 --> 0:56:02.5
+Thanks so much.
+
+0:56:02.5 --> 0:56:04.0
+I really appreciate it.
+
+0:56:04.0 --> 0:56:04.6
+Cool.
+
+0:56:04.6 --> 0:56:05.4
+Thanks, guys.
+
+0:56:05.4 --> 0:56:06.0
+All right, take care.
+
+0:56:06.0 --> 0:56:07.0
+Take care.
+
+0:56:07.0 --> 0:56:14.3
+Bye.
+
+0:56:14.3 --> 0:56:16.8
+Special thanks to Robert Allen for coming on at the show.
+
+0:56:16.8 --> 0:56:19.5
+You can check out Bitcoin and Friends on their web page.
+
+0:56:19.5 --> 0:56:23.6
+That is www.btcinfriends.com.
+
+0:56:23.6 --> 0:56:27.7
+You can check them out over at youtube at youtube.com slash
+
+0:56:27.7 --> 0:56:29.0
+Bitcoin and Friends.
+
+0:56:29.0 --> 0:56:32.6
+Or just do a little simple search like every other American does.
+
+0:56:32.6 --> 0:56:36.3
+The Bitcoin magazine podcast is a BTC media produced podcast
+
+0:56:36.3 --> 0:56:41.8
+on the Let's Talk Bitcoin network. You can find us over on Twitter at Bitcoin Magazine,
+
+0:56:41.8 --> 0:56:46.2
+and you can find other engaging shows over at Let's Talk Bitcoin dot com.
+
+0:56:47.0 --> 0:56:50.5
+Thanks for tuning in guys. We will see you next time.

@@ -1,0 +1,1502 @@
+0:00:00.4 --> 0:00:09.0
+Hey everyone, my name is Peter Chihuaga and I want to welcome you to the first ever episode
+
+0:00:09.0 --> 0:00:12.6
+of Bitcoin Magazine's weekly bids podcast.
+
+0:00:12.6 --> 0:00:17.4
+I'm an editor here in the Bitcoin Magazine newsroom and right now I'm joined in the studio
+
+0:00:17.4 --> 0:00:22.0
+by my co-host and fellow Bitcoin Magazine editor Colin Harper.
+
+0:00:22.0 --> 0:00:23.4
+Yo, what's good Peter?
+
+0:00:23.4 --> 0:00:28.0
+Like you said, I'm an associate editor and also a staff writer here at Bitcoin Magazine.
+
+0:00:28.0 --> 0:00:35.9
+cover a lot of things from just general news announcements, culture and technology and really stoked about this inaugural podcast and
+
+0:00:36.2 --> 0:00:38.9
+awesome, man. The goal of the show is to
+
+0:00:39.9 --> 0:00:44.6
+discuss some of the stories we're covering at Bitcoin magazine in the newsroom.
+
+0:00:45.1 --> 0:00:53.0
+We'll dissect some of those stories that you or another one of our intrepid reporters have written that I've edited and
+
+0:00:53.0 --> 0:00:58.4
+that people might want to hear more about. So without further ado, let's just dive
+
+0:00:58.4 --> 0:01:03.0
+into our first story. Coming up first today, I wanted to talk about a story
+
+0:01:03.0 --> 0:01:08.3
+that you wrote Colin. It's on the site now. It's titled is GAB is launching a
+
+0:01:08.3 --> 0:01:14.4
+Bitcoin education effort soliciting donations. So to start, maybe you could
+
+0:01:14.4 --> 0:01:19.9
+give some background on what exactly GAB is. Yeah, so GAB is this pretty
+
+0:01:19.9 --> 0:01:24.9
+controversial alternative social media platform. It looks a lot like Twitter if
+
+0:01:24.9 --> 0:01:30.2
+you've ever used it. It's UI is quite similar. A different color scheme green and
+
+0:01:30.2 --> 0:01:33.8
+black though. And the reason I call it highly controversial something I kind of
+
+0:01:33.8 --> 0:01:38.2
+got flack for in the Twitter mentions for the article that we published is
+
+0:01:38.2 --> 0:01:42.6
+because it's billed as a free speech network and what they mean by that is
+
+0:01:42.6 --> 0:01:46.4
+they don't moderate what gets put on the site unless it's like you know
+
+0:01:46.4 --> 0:01:51.8
+something like obviously off limits like child porn like they will monitor stuff like that
+
+0:01:51.8 --> 0:01:54.5
+But they typically don't moderate any speech
+
+0:01:54.5 --> 0:01:59.7
+So that's why it has become a an oasis for things like the alt-right the far right
+
+0:02:00.2 --> 0:02:05.6
+Not always there are just some general run-of-the-mill conservatives or there are even some leftists on the platform
+
+0:02:05.6 --> 0:02:10.1
+There aren't that many though. It's mainly used as a kind of a hub for
+
+0:02:10.8 --> 0:02:15.3
+you know far-right thinking in some cases white nationalist thinking and
+
+0:02:15.3 --> 0:02:21.4
+And this is why it's been controversial because GAB will not police most of the speech that's on its platform
+
+0:02:22.1 --> 0:02:24.6
+the Pittsburgh synagogue shooter in
+
+0:02:25.0 --> 0:02:27.4
+2018 actually posted on the site a lot and
+
+0:02:28.0 --> 0:02:33.6
+That led to it being blacklisted by like web servers. It went down for a while
+
+0:02:33.9 --> 0:02:37.7
+They had to find a new host to actually host the website
+
+0:02:38.2 --> 0:02:43.7
+I think cloud flare booted them off and they've also been censored from a lot of other things like, you know
+
+0:02:43.7 --> 0:02:52.5
+AOL and Gmail and Yahoo are starting to blacklist their emails. PayPal, Stripe, Square, even BitPay
+
+0:02:52.5 --> 0:02:58.8
+and Coinbase have barred them from accepting payments along with a lot of payment processors.
+
+0:02:58.8 --> 0:03:04.4
+A lot of banks won't open business accounts with them. So it's become a real case study
+
+0:03:04.4 --> 0:03:08.8
+in what free speech means on the internet if it means anything.
+
+0:03:08.8 --> 0:03:17.5
+Right, so that sort of controversy and philosophy of encouraging free speech, but then the practicality
+
+0:03:17.5 --> 0:03:23.5
+that that means it's in some people's eyes for lack of a better word, a bit of a cesspool of
+
+0:03:23.5 --> 0:03:29.1
+hate speech and sort of a breeding ground for potential violent action in real life.
+
+0:03:29.1 --> 0:03:36.6
+That's sort of what's left it as a platform unable to find the funding it needs to operate,
+
+0:03:36.6 --> 0:03:42.4
+And that's sort of what's prompted this latest news that we covered in your article, which is that it wants to increasingly
+
+0:03:42.8 --> 0:03:45.6
+Turn to Bitcoin as a funding mechanism
+
+0:03:45.6 --> 0:03:51.8
+It wants to prompt Bitcoin education to get more people to adopt it to sort of spread Bitcoin
+
+0:03:51.8 --> 0:03:54.6
+I think in turn kind of helping its own coffers
+
+0:03:55.1 --> 0:03:56.8
+Is the thinking?
+
+0:03:56.8 --> 0:03:58.8
+Yeah, absolutely. And you know
+
+0:03:59.2 --> 0:04:02.6
+Like you were saying it when the mainstream media covers GAB
+
+0:04:02.6 --> 0:04:07.7
+Like you can expect in the first paragraph just like relentless and vective, right?
+
+0:04:07.7 --> 0:04:11.9
+It's like alt-right cesspool gab like you know
+
+0:04:12.2 --> 0:04:18.3
+Kicked off of cloud flare for hosting white nationalist rhetoric that led to the slaughter of innocence something like that, right?
+
+0:04:18.7 --> 0:04:21.2
+It totally embellish it because they know their audience
+
+0:04:21.6 --> 0:04:24.1
+But you know they're not wrong in some of the criticisms
+
+0:04:24.1 --> 0:04:30.4
+I think but whether or not you think that that speech should be hosted is kind of beside the point because gab has not
+
+0:04:30.8 --> 0:04:35.0
+Like you said, they've been cut off from primary payment rails.
+
+0:04:35.0 --> 0:04:41.8
+You know, they can't get fiat in unless it's through a check that's mailed to Andrew Torba or their headquarters.
+
+0:04:41.8 --> 0:04:48.4
+So they've increasingly relied on Bitcoin. They built their own Bitcoin Porter with BTC Pay Server, I think a little while back.
+
+0:04:48.4 --> 0:04:52.3
+And now they're doubling down on it. They want to start integrating lightning.
+
+0:04:52.3 --> 0:05:00.6
+They haven't really released a roadmap for what that's going to look like. That might also be, you know, they might integrate it into GAB's very designed,
+
+0:05:00.6 --> 0:05:03.1
+where you can start doing micro tips and things like that.
+
+0:05:03.1 --> 0:05:05.5
+But Bitcoin has become its primary,
+
+0:05:05.5 --> 0:05:08.0
+like I think it's something like, not primary,
+
+0:05:08.0 --> 0:05:12.7
+but I think in the blog post that Torba posted yesterday,
+
+0:05:12.7 --> 0:05:15.3
+something like 30% of their operating budget
+
+0:05:15.3 --> 0:05:17.6
+is funded directly from Bitcoin payments,
+
+0:05:17.6 --> 0:05:19.2
+which is pretty incredible, right?
+
+0:05:19.2 --> 0:05:22.4
+I mean, and again, I think that the whole thing here,
+
+0:05:22.4 --> 0:05:24.9
+whether or not you agree with what GAB is saying,
+
+0:05:24.9 --> 0:05:26.5
+they're proving that Bitcoin's use case
+
+0:05:26.5 --> 0:05:29.0
+is a censorship resistant form of money
+
+0:05:29.0 --> 0:05:30.2
+is really paying off.
+
+0:05:30.2 --> 0:05:33.1
+then of course they were censored by BitPay and Coinbase,
+
+0:05:33.1 --> 0:05:34.9
+but those are centralized anyway.
+
+0:05:34.9 --> 0:05:37.5
+They went to the route of using BTCPaser
+
+0:05:37.5 --> 0:05:39.8
+for donations now.
+
+0:05:39.8 --> 0:05:43.9
+And I think it's gonna be one of those things
+
+0:05:43.9 --> 0:05:46.7
+where it's simultaneously going to prove
+
+0:05:46.7 --> 0:05:49.4
+Bitcoin's value and use case,
+
+0:05:49.4 --> 0:05:52.4
+but it also could be a kind of something
+
+0:05:52.4 --> 0:05:54.7
+that would give people who aren't already in the industry
+
+0:05:54.7 --> 0:05:56.0
+a little bit of hesitancy and say,
+
+0:05:56.0 --> 0:05:57.5
+oh, GAB uses this thing.
+
+0:05:57.5 --> 0:05:58.7
+You know what I mean?
+
+0:05:58.7 --> 0:05:59.5
+Yeah, definitely.
+
+0:05:59.5 --> 0:06:01.6
+I mean, when I was reading your article,
+
+0:06:01.6 --> 0:06:04.8
+I'm thinking like, okay, is this good or bad for Bitcoin?
+
+0:06:04.8 --> 0:06:07.2
+Which is a question that runs in my mind
+
+0:06:07.2 --> 0:06:09.4
+with almost anything that we cover.
+
+0:06:09.4 --> 0:06:10.8
+And I'm up two minds of it.
+
+0:06:10.8 --> 0:06:13.0
+Like you say, I'm thinking on the one hand,
+
+0:06:13.0 --> 0:06:15.6
+this is another piece of news
+
+0:06:15.6 --> 0:06:18.0
+that normies are gonna bring up to me to be like,
+
+0:06:18.0 --> 0:06:21.2
+oh, Bitcoin, you mean that gap money?
+
+0:06:21.2 --> 0:06:25.0
+Or, you know, that money that's potentially fueling
+
+0:06:25.0 --> 0:06:27.0
+like hate speech on the internet?
+
+0:06:27.0 --> 0:06:28.2
+But on the other hand,
+
+0:06:28.2 --> 0:06:33.7
+I mean, this is a perfect use case for Bitcoin and an example of Bitcoin functioning pretty
+
+0:06:33.7 --> 0:06:36.8
+much as I would think Satoshi kind of designed it to function.
+
+0:06:36.8 --> 0:06:37.8
+Yeah, absolutely.
+
+0:06:37.8 --> 0:06:41.3
+And, you know, I think this is this is this good or bad for Bitcoin.
+
+0:06:41.3 --> 0:06:44.4
+There are plenty of people who would say it's good for Bitcoin because everything's good
+
+0:06:44.4 --> 0:06:46.6
+for Bitcoin to these people, right?
+
+0:06:46.6 --> 0:06:49.5
+I'm neither here nor there whether it's good or bad.
+
+0:06:49.5 --> 0:06:51.3
+It's going to be bad for some people, right?
+
+0:06:51.3 --> 0:06:55.2
+Like you said, the normies are like people who probably weren't inclined towards even giving
+
+0:06:55.2 --> 0:06:56.2
+Bitcoin.
+
+0:06:56.2 --> 0:06:57.2
+It's time of day anyway.
+
+0:06:57.2 --> 0:07:01.5
+They're gonna see it as a negative thing and you know, we're all gonna have to withstand the conversations
+
+0:07:01.6 --> 0:07:07.4
+But at this by the same token gabs educational effort it says it wants to bring Bitcoin to a million new users
+
+0:07:07.6 --> 0:07:10.4
+Gabs got more than a million users on its platform
+
+0:07:10.4 --> 0:07:14.0
+Some of them are Bitcoin fans already a lot of them probably know about it
+
+0:07:14.0 --> 0:07:17.5
+But might not be totally into it might be a little skeptical, you know
+
+0:07:18.0 --> 0:07:21.4
+But gabs going to increase exposure to those people
+
+0:07:21.4 --> 0:07:25.8
+So it's like if a million more people are buying Bitcoin and supporting the cryptocurrency
+
+0:07:25.8 --> 0:07:27.6
+Does it really matter who those people are?
+
+0:07:27.6 --> 0:07:29.4
+Well, to the network, obviously it doesn't.
+
+0:07:29.4 --> 0:07:32.0
+But I'd also kind of would push back against,
+
+0:07:32.0 --> 0:07:34.7
+obviously I would push back against people who tell me,
+
+0:07:34.7 --> 0:07:36.4
+oh look, it's just that gab money.
+
+0:07:36.4 --> 0:07:38.6
+Well, no, it's used by gab, of course,
+
+0:07:38.6 --> 0:07:39.7
+but it's just money.
+
+0:07:39.7 --> 0:07:41.9
+Dave and I this week, one of our other,
+
+0:07:41.9 --> 0:07:44.0
+one of the Bitcoin Magazine podcast hosts,
+
+0:07:44.0 --> 0:07:48.7
+interviewed Agatha Basilar for the podcast,
+
+0:07:48.7 --> 0:07:50.6
+and she's challenging Nancy Pelosi
+
+0:07:50.6 --> 0:07:52.8
+for one of the most left-leaning seats in the country,
+
+0:07:52.8 --> 0:07:57.2
+San Francisco California's 12th congressional district seat.
+
+0:07:57.2 --> 0:07:58.1
+She's a Bitcoiner.
+
+0:07:58.1 --> 0:07:59.7
+She's held Bitcoins since 2011.
+
+0:07:59.7 --> 0:08:01.5
+She believes in single pair of health care
+
+0:08:01.5 --> 0:08:03.7
+and also is fighting for the new green deal.
+
+0:08:03.7 --> 0:08:05.4
+It was like highly progressive candidate.
+
+0:08:05.4 --> 0:08:08.4
+And she thinks that Bitcoin could also be used
+
+0:08:08.4 --> 0:08:11.3
+to boost transparency in the political campaign
+
+0:08:11.3 --> 0:08:12.2
+and donations realm.
+
+0:08:12.2 --> 0:08:13.9
+So you know, it's on the obverse side,
+
+0:08:13.9 --> 0:08:16.1
+like, yeah, it's giving GAB money
+
+0:08:16.1 --> 0:08:18.9
+so that it can create a platform and curate a platform
+
+0:08:18.9 --> 0:08:22.7
+that is hospitable to these extremist far right views.
+
+0:08:22.7 --> 0:08:27.2
+But by the same token, someone on the progressive side of the aisle sees it as being an agent
+
+0:08:27.2 --> 0:08:33.4
+for political campaign reform and also social activism and social justice reform.
+
+0:08:33.4 --> 0:08:40.0
+So it's all about Andreas Antonopoulos told me in an interview in 2018, you know, people
+
+0:08:40.0 --> 0:08:45.0
+tend to see Bitcoin through their preconceived political biases and lens, right?
+
+0:08:45.0 --> 0:08:46.2
+That's exactly what this is.
+
+0:08:46.2 --> 0:08:50.7
+So people on the left are going to say, oh, it's just for those crazy far right people,
+
+0:08:50.7 --> 0:08:53.5
+people on their side of the aisle see good in it as well.
+
+0:08:53.5 --> 0:08:58.9
+For sure. I think so anyone who reads the gap coverage and feels like, oh man, I hate
+
+0:08:58.9 --> 0:09:04.4
+Bitcoin being associated with GAB. Just stay tuned by the time this podcast is live. Call
+
+0:09:04.4 --> 0:09:08.6
+and Zag, the story will be up there as well. So then you can just read that one right after
+
+0:09:08.6 --> 0:09:13.7
+and realize it's really in the hand of the user to determine whether Bitcoin is quote,
+
+0:09:13.7 --> 0:09:17.6
+quote, use for a good or evil. Absolutely. I'm with the mindset. It's like Bitcoin's
+
+0:09:17.6 --> 0:09:22.0
+agnostic. It doesn't care what you use it for. I mean, it's been used for drugs. It's been used
+
+0:09:22.0 --> 0:09:28.0
+to launder money, been used to buy food, coffee. It's been used to send funds to Venezuela, through
+
+0:09:28.0 --> 0:09:29.5
+or BT's even as well too.
+
+0:09:29.5 --> 0:09:34.2
+feed Venezuelans ravaged by the socio-political and economic turmoil there.
+
+0:09:34.2 --> 0:09:39.3
+It doesn't care what you use it for, and that's the beauty of it. I might not agree with everything
+
+0:09:39.3 --> 0:09:45.1
+that's set on GAB, but I'm going to defend GAB's right to have a payment rail that will keep it going.
+
+0:09:45.7 --> 0:09:51.7
+Okay, so the next story I want to discuss here. It's published on the site under the
+
+0:09:51.7 --> 0:10:00.0
+headline widow of Quadriga CX founder to forfeit $9 million to exchange victims. It was actually
+
+0:10:00.0 --> 0:10:05.9
+written by our staff writer Jimmy, but Colin, I know you've followed this story for months,
+
+0:10:05.9 --> 0:10:13.7
+very well versed in all the details of the Quadriga CX drama. So I'll give you the chance
+
+0:10:13.7 --> 0:10:19.6
+to catch up briefly any listeners who aren't so familiar just with the TLDR on it.
+
+0:10:19.6 --> 0:10:22.8
+Yeah, so this whole saga kind of fell out of the news cycle for a while.
+
+0:10:22.8 --> 0:10:28.6
+I mean, rightfully so, because like, you know, it was harped on for so long,
+
+0:10:28.6 --> 0:10:33.2
+and we didn't really have any notable news, and it's kind of like been dormant.
+
+0:10:33.2 --> 0:10:38.4
+But for those of you who don't know, Quadriga CX was the largest exchange in Canada.
+
+0:10:38.4 --> 0:10:42.3
+Most used are one of our other editors, Christy Harkin used it,
+
+0:10:42.3 --> 0:10:45.4
+one of our writers, Jesse Williams, have used it.
+
+0:10:45.4 --> 0:10:50.4
+And what ended up happening was, is it went offline following the alleged death of its
+
+0:10:50.4 --> 0:10:53.9
+founder, Gerald Cotton, while he was honeymooning in India.
+
+0:10:53.9 --> 0:10:59.7
+This happened at the end of 2017 and in January of, or sorry, excuse me, this happened at
+
+0:10:59.7 --> 0:11:04.9
+the end of 2018 and come January 2019.
+
+0:11:04.9 --> 0:11:06.9
+Basically the exchange was like, we're insolvent.
+
+0:11:06.9 --> 0:11:12.4
+And they claimed that Gerald Cotton died with the only knowledge of its private keys.
+
+0:11:12.4 --> 0:11:15.6
+Now, depending on your view on this,
+
+0:11:15.6 --> 0:11:18.4
+depending on how scrupulous you wanna be,
+
+0:11:18.4 --> 0:11:21.3
+someone running in exchange with the most trading volume
+
+0:11:21.3 --> 0:11:24.2
+in Canada not having a backup for its private keys.
+
+0:11:24.2 --> 0:11:27.1
+You know, it sounds at best,
+
+0:11:27.1 --> 0:11:29.9
+just complete malfeasance, at worst,
+
+0:11:29.9 --> 0:11:32.3
+like a completely sketchy just scapegoat
+
+0:11:32.3 --> 0:11:34.6
+for other sketchy stuff.
+
+0:11:34.6 --> 0:11:37.0
+And there were some mysterious circumstances
+
+0:11:37.0 --> 0:11:38.9
+around Cotton's death.
+
+0:11:38.9 --> 0:11:39.8
+Yeah, for sure.
+
+0:11:39.8 --> 0:11:47.6
+There was the the Globe and Mail, one of one of Canada's like big news outlets did a really good feature
+
+0:11:47.6 --> 0:11:53.8
+investigative story where they went to India where he died. They interviewed a woman who was going to,
+
+0:11:53.8 --> 0:11:58.5
+one of the women who was going to embalm him, one of the doctors, she was a private practice doctor,
+
+0:11:59.1 --> 0:12:03.1
+and she wouldn't take his body because it came from the hotel that he was staying at rather than the
+
+0:12:03.1 --> 0:12:08.6
+hospital that he allegedly died at. And that raised red flags for her. There's some other
+
+0:12:08.6 --> 0:12:12.0
+other things, you know, he had Crohn's disease and they said that he died from basically a
+
+0:12:12.0 --> 0:12:22.0
+perforated intestine and he basically got infected from that and died of septic shock.
+
+0:12:22.0 --> 0:12:27.1
+So there's a lot of murky stuff surrounding it. And there are a lot of shady actors involved
+
+0:12:27.1 --> 0:12:31.9
+like this dude named Omar Denani, also known as Michael Patrean, who was, you know, got
+
+0:12:31.9 --> 0:12:35.8
+arrested in the United States, moved to Canada, got arrested in the United States for financial
+
+0:12:35.8 --> 0:12:38.1
+fraud, move to Canada, change his name.
+
+0:12:38.1 --> 0:12:39.9
+So it's just this whole mess, right?
+
+0:12:39.9 --> 0:12:42.1
+And basically what happened was,
+
+0:12:42.1 --> 0:12:46.9
+is it went to Canadian court for basically
+
+0:12:46.9 --> 0:12:48.9
+the estate filed for creditor protections,
+
+0:12:48.9 --> 0:12:49.9
+because you had all these people,
+
+0:12:49.9 --> 0:12:52.3
+they owed people 190 million dollars.
+
+0:12:52.3 --> 0:12:54.9
+These are exchange users who are kind of left high
+
+0:12:54.9 --> 0:12:59.1
+and dry with the excuse that we can't access your funds
+
+0:12:59.1 --> 0:13:01.2
+because they died with our CEO.
+
+0:13:01.2 --> 0:13:01.9
+Exactly.
+
+0:13:01.9 --> 0:13:05.1
+And not even just not access like cryptocurrency funds,
+
+0:13:05.1 --> 0:13:08.3
+but they had some outstanding debts in actual fiat.
+
+0:13:08.3 --> 0:13:10.1
+And they had these crazy schemes.
+
+0:13:10.1 --> 0:13:13.8
+Like I did a, this story occupied, I was obsessed.
+
+0:13:13.8 --> 0:13:17.4
+Everyone stay tuned for the Quadriga CX,
+
+0:13:17.4 --> 0:13:22.4
+full on nonfiction novel that Colin's working on.
+
+0:13:23.5 --> 0:13:25.9
+I mean, I would love to do something like that one day
+
+0:13:25.9 --> 0:13:28.3
+because I mean, it occupied as you remember,
+
+0:13:28.3 --> 0:13:31.1
+like I think this was, you were editing,
+
+0:13:31.1 --> 0:13:33.8
+you were about to pivot towards Bitcoin Magazine
+
+0:13:33.8 --> 0:13:34.8
+from distributed at the time,
+
+0:13:34.8 --> 0:13:41.1
+But from February until March, I think it was like 50% of my output was just quadriga stories.
+
+0:13:41.1 --> 0:13:49.2
+And I broke some news on it, the news that basically they were sending users cash deposits.
+
+0:13:49.2 --> 0:13:54.3
+That was an option where you could have not just a few hundred dollars, but tens of thousands
+
+0:13:54.3 --> 0:13:57.1
+of dollars mailed to your doorstep.
+
+0:13:57.1 --> 0:13:58.9
+They had physical pickup locations.
+
+0:13:58.9 --> 0:13:59.9
+Yeah, right.
+
+0:13:59.9 --> 0:14:01.3
+I mean, just this crazy.
+
+0:14:01.3 --> 0:14:04.9
+The more I got into it, the fishier this thing smelled.
+
+0:14:04.9 --> 0:14:09.9
+And they just had all these unconventional practices.
+
+0:14:09.8 --> 0:14:17.1
+which some of them were basically justified as basically Quadricka had to do this because the banking
+
+0:14:18.5 --> 0:14:22.2
+for crypto businesses in Canada is just so screwed up, even more screwed up in the United States.
+
+0:14:22.8 --> 0:14:28.2
+But anyway, so this thing went to court. They filed for creditor protections because there
+
+0:14:28.2 --> 0:14:36.2
+were like 100,000 people with claims for 190 million dollars worth of funds. And Ernst & Young was
+
+0:14:36.2 --> 0:14:39.4
+appointed as the monitor of this case.
+
+0:14:39.4 --> 0:14:44.1
+Eventually it got moved to bankruptcy proceedings because Ernst & Young basically said, guys,
+
+0:14:44.1 --> 0:14:46.2
+we don't think the money is even here at all.
+
+0:14:46.2 --> 0:14:48.7
+We think the money has been spent.
+
+0:14:48.7 --> 0:14:57.3
+Gerald and Jennifer Robertson is a widow, had a very lavish vacationing habit, spent money
+
+0:14:57.3 --> 0:15:01.4
+at some of the nicest hotels around the world, India, Asia, all those places.
+
+0:15:01.4 --> 0:15:03.8
+So all that to get to the most recent news.
+
+0:15:03.8 --> 0:15:06.6
+Quadriga through the bankruptcy court proceedings basically
+
+0:15:07.5 --> 0:15:14.1
+secured a I don't know it's like basically I don't know what you would call it informal legal A's but the court is telling
+
+0:15:14.1 --> 0:15:20.6
+Jennifer Robertson that she has to liquidate nine million dollars worth of assets to pay back creditors and this is just a drop in the bucket for
+
+0:15:20.6 --> 0:15:26.8
+the hundred ninety million dollars that they owe these creditors outstanding but you know finally these people are gonna get some sort of
+
+0:15:26.8 --> 0:15:33.4
+relief Jennifer Robertson is kind of washing her hands of it and saying I thought this was legitimate money from Gerald's business and his salary
+
+0:15:33.4 --> 0:15:35.0
+I did not know that it was dirty money.
+
+0:15:35.0 --> 0:15:42.4
+Yeah, so Jimmy's article largely focuses on this statement from Robertson sort of describing
+
+0:15:42.4 --> 0:15:49.6
+the, she doesn't get into any of the details about how many, how much money is in the resolution.
+
+0:15:49.6 --> 0:15:54.8
+That's from a joint separate statement from EY.
+
+0:15:54.8 --> 0:15:59.8
+But her statement is largely like, I'm so glad I'll be able to move on after this.
+
+0:15:59.8 --> 0:16:03.7
+since I had no idea that Gerald, who she calls Jerry,
+
+0:16:03.7 --> 0:16:06.4
+was involved in these nefarious activities.
+
+0:16:06.4 --> 0:16:10.2
+And I just wanna, all those aggrieved parties
+
+0:16:10.2 --> 0:16:12.8
+to just feel like relief after this.
+
+0:16:12.8 --> 0:16:15.2
+And my impression reading it is kind of like,
+
+0:16:15.2 --> 0:16:17.9
+okay, I hope that this brings some resolution
+
+0:16:17.9 --> 0:16:21.9
+to Jennifer Robertson, but for the users, I don't know,
+
+0:16:21.9 --> 0:16:23.3
+I wouldn't feel that relieved.
+
+0:16:23.3 --> 0:16:25.6
+I'd feel like this was still not enough
+
+0:16:25.6 --> 0:16:28.7
+to compensate me for such a crazy saga.
+
+0:16:28.7 --> 0:16:31.0
+And so I am curious on your perspective, Colin,
+
+0:16:31.0 --> 0:16:35.0
+someone who really had the bulletin board set up
+
+0:16:35.0 --> 0:16:38.0
+with all the threads tying all the conspiracies
+
+0:16:38.0 --> 0:16:40.0
+and trying to get to the bottom of this.
+
+0:16:40.0 --> 0:16:41.9
+I'm sure there's gonna be more to come,
+
+0:16:41.9 --> 0:16:44.9
+but the idea that this $9 million payout
+
+0:16:44.9 --> 0:16:47.8
+is some sort of resolution wrapping up this drama.
+
+0:16:47.8 --> 0:16:49.1
+Do you feel satisfied?
+
+0:16:49.1 --> 0:16:50.2
+Like there's a bow around it?
+
+0:16:50.2 --> 0:16:54.1
+No, I think that that's that like her saying that like,
+
+0:16:54.1 --> 0:16:56.3
+look, her saying I can finally move on.
+
+0:16:56.3 --> 0:16:58.5
+That's either naive, insular, or callous,
+
+0:16:58.5 --> 0:17:02.6
+all of the above because like, you know, this has been probably a stressful time for
+
+0:17:02.6 --> 0:17:07.4
+her and you know, no one really knows what her role in all of this is, right?
+
+0:17:07.4 --> 0:17:11.2
+I mean, there are people who have speculated that she like conspired to murder Gerald.
+
+0:17:11.2 --> 0:17:12.2
+Right.
+
+0:17:12.2 --> 0:17:14.6
+There's some theory that she's the bad a factor.
+
+0:17:14.6 --> 0:17:15.6
+Yes.
+
+0:17:15.6 --> 0:17:16.6
+Yeah.
+
+0:17:16.6 --> 0:17:19.5
+And that like some people say that even she and like Gerald's former business partner,
+
+0:17:19.5 --> 0:17:23.6
+Omar Denani slash Michael patron, the ex convict from the United States, like conspired
+
+0:17:23.6 --> 0:17:25.9
+with her, which is like, you know, kind of crazy.
+
+0:17:25.9 --> 0:17:27.6
+and you can't totally give that oxygen
+
+0:17:27.6 --> 0:17:29.2
+because there's nothing to corroborate that.
+
+0:17:29.2 --> 0:17:31.9
+But one thing I do know for certain
+
+0:17:31.9 --> 0:17:35.3
+is that people were sent money or wired money
+
+0:17:35.3 --> 0:17:37.4
+from a bank account that was linked
+
+0:17:37.4 --> 0:17:39.3
+to a real estate business that was in
+
+0:17:39.3 --> 0:17:40.5
+Jennifer Robertson's name.
+
+0:17:40.5 --> 0:17:44.0
+Now, to what extent she knew what Gerald was doing,
+
+0:17:44.0 --> 0:17:47.2
+I can't say, but she was definitely involved
+
+0:17:47.2 --> 0:17:50.0
+in their business dealings to some marginal degree.
+
+0:17:50.0 --> 0:17:52.3
+And I would be shocked that she didn't know
+
+0:17:52.3 --> 0:17:54.4
+that something a little bit shady was going on, right?
+
+0:17:54.4 --> 0:18:00.4
+like she was either naive to it or she knew what was going on and just kind of did enough
+
+0:18:00.4 --> 0:18:04.8
+at arms linked to kind of like have enough of separation there to where she wasn't going
+
+0:18:04.8 --> 0:18:06.4
+to get fully implicated.
+
+0:18:06.4 --> 0:18:10.2
+But you know, sure, maybe she can step away from this at this point, but there are still
+
+0:18:10.2 --> 0:18:13.5
+hundreds of thousands, you know, 100,000 plus people out there.
+
+0:18:13.5 --> 0:18:16.0
+Some of these people I've talked to them, they had hundreds of thousands of millions
+
+0:18:16.0 --> 0:18:17.7
+of dollars worth of money on this exchange.
+
+0:18:17.7 --> 0:18:19.2
+They're not going to get any of it back.
+
+0:18:19.2 --> 0:18:21.1
+And you know, I think that that's pretty sad.
+
+0:18:21.1 --> 0:18:23.8
+I think that there are a few lenses
+
+0:18:23.8 --> 0:18:25.0
+through which to look at this.
+
+0:18:25.0 --> 0:18:27.0
+Number one, you could look at it through the lens
+
+0:18:27.0 --> 0:18:29.6
+of some skeptical crypto journalist like Amy Castro,
+
+0:18:29.6 --> 0:18:31.6
+David Gerard, like look at crypto companies
+
+0:18:31.6 --> 0:18:34.2
+just doing shady crypto company stuff, which is true.
+
+0:18:34.2 --> 0:18:37.3
+But again, I would just point to the regulators
+
+0:18:37.3 --> 0:18:39.0
+at this point and say, look guys,
+
+0:18:39.0 --> 0:18:42.0
+you need to get something structured.
+
+0:18:42.0 --> 0:18:44.7
+You need to have some formal process
+
+0:18:44.7 --> 0:18:46.6
+by which to vet these companies.
+
+0:18:46.5 --> 0:18:50.8
+and to license them so that shit like this stops happening.
+
+0:18:50.8 --> 0:18:54.5
+I mean, how many exchange hacks and just weird stuff,
+
+0:18:54.5 --> 0:18:57.3
+because the mountain gocks hack in 2013, 2014,
+
+0:18:57.3 --> 0:18:59.0
+I mean, we still don't know what happened there.
+
+0:18:59.0 --> 0:19:02.1
+People are still calling that saying it could be an inside job, right?
+
+0:19:02.1 --> 0:19:06.7
+And you know, until we get some real clear regulations and frameworks
+
+0:19:06.7 --> 0:19:09.3
+constructed around these companies and these entities,
+
+0:19:09.3 --> 0:19:11.2
+this stuff's just going to keep happening.
+
+0:19:11.2 --> 0:19:16.1
+And you know, the creditors and the users are going to be the one footing the bill
+
+0:19:16.1 --> 0:19:17.3
+for this kind of malfeasance.
+
+0:19:17.3 --> 0:19:18.5
+Yeah, definitely.
+
+0:19:18.5 --> 0:19:25.1
+I think most of us probably around the company in the newsroom are eager for more clear
+
+0:19:25.1 --> 0:19:26.1
+regulations.
+
+0:19:26.1 --> 0:19:32.1
+It's not super helpful when the regulations to the degree that they have come out because
+
+0:19:32.1 --> 0:19:37.3
+they kind of miss a lot of details, almost add more confusion than they clear up.
+
+0:19:37.3 --> 0:19:40.4
+That leads us to the third story I want to talk about here.
+
+0:19:40.4 --> 0:19:42.7
+This just hit our site.
+
+0:19:42.7 --> 0:19:48.9
+This headline is IRS releases tax guidance on hard forks and air drops.
+
+0:19:48.9 --> 0:19:55.3
+So this is reporting on an announcement from the IRS leading to a new regulation they've
+
+0:19:55.3 --> 0:20:02.5
+put out, trying to add some tax clarity around what the implications are when a cryptocurrency
+
+0:20:02.5 --> 0:20:08.2
+hard forks and or you're just air drops on tokens.
+
+0:20:08.2 --> 0:20:10.1
+When do you have to pay taxes and why?
+
+0:20:10.1 --> 0:20:12.9
+I think that's been a big question on everyone's mind.
+
+0:20:12.9 --> 0:20:15.5
+And to quickly summarize the article,
+
+0:20:15.5 --> 0:20:18.2
+I think people were hoping for a little bit more
+
+0:20:18.2 --> 0:20:19.1
+clear guidance.
+
+0:20:19.1 --> 0:20:22.1
+And if anything, the guidance kind of misses the mark
+
+0:20:22.1 --> 0:20:25.5
+or seems to betray some kind of lack of understanding
+
+0:20:25.5 --> 0:20:28.5
+of exactly what an air drop is from the IRS.
+
+0:20:28.5 --> 0:20:30.2
+Was that your take?
+
+0:20:30.2 --> 0:20:31.6
+Yeah, a little bit.
+
+0:20:31.6 --> 0:20:35.7
+So I think the IRS seems to have somewhat,
+
+0:20:35.7 --> 0:20:37.3
+so like a lot of the initial reports said
+
+0:20:37.3 --> 0:20:40.2
+they mix up air drops and hard forks?
+
+0:20:40.2 --> 0:20:43.2
+A little bit, I think that they're just lacking understanding
+
+0:20:43.2 --> 0:20:45.1
+of how these things actually work in practice
+
+0:20:45.1 --> 0:20:46.6
+and the nuance they're in.
+
+0:20:46.6 --> 0:20:50.0
+I saw a lot of criticisms about them saying, you know,
+
+0:20:50.0 --> 0:20:53.6
+if you hold token A and then you get air drop 25 of token B
+
+0:20:53.6 --> 0:20:55.6
+then you owe taxes on token B.
+
+0:20:55.6 --> 0:20:57.4
+People are saying, well that doesn't happen.
+
+0:20:57.4 --> 0:20:58.9
+Are you talking about a fork?
+
+0:20:58.9 --> 0:21:00.9
+And I think that's where a lot of the confusion came from.
+
+0:21:00.9 --> 0:21:02.2
+But one thing they're talking about
+
+0:21:02.2 --> 0:21:04.1
+with those air drops is that those things happen
+
+0:21:04.1 --> 0:21:05.2
+all the time, right?
+
+0:21:05.2 --> 0:21:06.4
+Like when I...
+
+0:21:06.4 --> 0:21:10.7
+How many air-dropped shitcoinsens do you think you have?
+
+0:21:10.7 --> 0:21:12.2
+Oh, last time I checked,
+
+0:21:12.2 --> 0:21:14.6
+so when I was still back in the go-go days,
+
+0:21:14.6 --> 0:21:16.2
+when I was still doing stuff with Ethereum,
+
+0:21:16.2 --> 0:21:18.7
+before I joined the Bitcoin Magazine team,
+
+0:21:18.7 --> 0:21:22.2
+I checked my ERC20 wallet from my ledger,
+
+0:21:22.2 --> 0:21:25.1
+like on my Ether wallet a while ago,
+
+0:21:25.1 --> 0:21:28.2
+and I had like 10 or 12 random tokens
+
+0:21:28.2 --> 0:21:31.8
+for like, I think the cumulative value, like value,
+
+0:21:31.8 --> 0:21:33.8
+because these things are extremely illiquid.
+
+0:21:33.8 --> 0:21:35.3
+I think it was like 30 bucks worth.
+
+0:21:35.3 --> 0:21:37.8
+But yeah, I've been airdropped about a dozen, I think,
+
+0:21:37.8 --> 0:21:40.1
+over the course of being in the industry.
+
+0:21:40.1 --> 0:21:43.1
+And so, to kind of like step back
+
+0:21:43.1 --> 0:21:46.9
+and say what was said in the IRS's latest guidance,
+
+0:21:46.9 --> 0:21:49.9
+basically they said, if you claim or have possession
+
+0:21:49.9 --> 0:21:52.8
+of a forked currency at the time of the forked,
+
+0:21:52.8 --> 0:21:55.0
+so let's just use Bitcoin and Bitcoin cash for an example.
+
+0:21:55.0 --> 0:21:59.2
+When Bitcoin cash hit your wallet in August, whatever, 2017,
+
+0:21:59.2 --> 0:22:02.2
+I think that was, or maybe a little bit earlier, in 2017,
+
+0:22:02.2 --> 0:22:04.1
+When Bitcoin Cash forked from Bitcoin,
+
+0:22:04.1 --> 0:22:05.8
+when that Bitcoin Cash hit your account,
+
+0:22:05.8 --> 0:22:08.6
+the market rate that it was when it hit your account
+
+0:22:08.6 --> 0:22:11.4
+is basically what you owe for taxes
+
+0:22:11.4 --> 0:22:12.9
+when you got that currency, right?
+
+0:22:12.9 --> 0:22:15.1
+And the same applies for air drops.
+
+0:22:15.1 --> 0:22:17.2
+So once it comes in your possession,
+
+0:22:17.2 --> 0:22:20.8
+the market rate for that fourth coin or that air drop
+
+0:22:20.8 --> 0:22:22.0
+is a taxable event.
+
+0:22:22.0 --> 0:22:25.4
+And so for the shitcoin thing, my question is like,
+
+0:22:25.4 --> 0:22:27.9
+so like I just have my Ethereum wallet, right?
+
+0:22:27.9 --> 0:22:30.8
+Like, and they drop these tokens based on what some,
+
+0:22:30.8 --> 0:22:32.1
+like whether or not you have an address
+
+0:22:32.1 --> 0:22:34.6
+or like what tokens you had at the time, you know?
+
+0:22:34.6 --> 0:22:36.3
+So like if you held one token,
+
+0:22:36.3 --> 0:22:39.1
+then for whatever reason, the airdrop token
+
+0:22:39.1 --> 0:22:40.5
+is like we're gonna airdrop tokens
+
+0:22:40.5 --> 0:22:41.6
+to all of these token holders.
+
+0:22:41.6 --> 0:22:43.3
+So if you held shitcoin A,
+
+0:22:43.3 --> 0:22:45.2
+then shitcoin B is gonna airdrop
+
+0:22:45.2 --> 0:22:46.7
+just because you held shitcoin A.
+
+0:22:46.7 --> 0:22:49.2
+Well, for me, just me personally,
+
+0:22:49.2 --> 0:22:51.4
+I don't, I'm not claiming those
+
+0:22:51.4 --> 0:22:52.6
+because I haven't touched them
+
+0:22:52.6 --> 0:22:54.2
+and I didn't even know they were in my wallet
+
+0:22:54.2 --> 0:22:57.8
+until I viewed my wallet to see that they were in there, right?
+
+0:22:57.8 --> 0:23:00.1
+Like, and I did not solicit these.
+
+0:23:00.1 --> 0:23:01.2
+I've never touched them.
+
+0:23:01.2 --> 0:23:05.7
+I have no, I have absolutely zero plans
+
+0:23:05.7 --> 0:23:07.0
+to liquidate these coins.
+
+0:23:07.0 --> 0:23:09.4
+So this seems like the most vocal
+
+0:23:09.4 --> 0:23:13.1
+and like kind of clear cut outrage that I saw on crypto Twitter.
+
+0:23:13.1 --> 0:23:16.4
+I think Peter van Valkenburg put it from Coin Center,
+
+0:23:16.4 --> 0:23:19.7
+put it like, so if you, someone comes and buries
+
+0:23:19.7 --> 0:23:21.7
+a gold bar in your backyard.
+
+0:23:21.7 --> 0:23:22.5
+Exactly.
+
+0:23:22.5 --> 0:23:25.0
+And I think I also saw from one personality
+
+0:23:25.0 --> 0:23:26.1
+stop indie grips, he said,
+
+0:23:26.1 --> 0:23:29.8
+if someone drops a bag of garbage on my doorstep,
+
+0:23:29.8 --> 0:23:33.5
+Does that mean that I am then responsible for that bag of garbage?
+
+0:23:33.5 --> 0:23:34.5
+Right.
+
+0:23:34.5 --> 0:23:36.7
+Garbage might be a better metaphor than gold.
+
+0:23:36.7 --> 0:23:41.1
+I mean like the analogy that Peter gave stands up.
+
+0:23:41.2 --> 0:23:50.2
+I think and I think that is the question there. I mean that's the big question I have like what constitutes ownership and what constitutes control
+
+0:23:50.2 --> 0:23:53.6
+Like certainly I control those coins, but am I claiming them?
+
+0:23:53.6 --> 0:23:55.4
+No, I would not say that I'm claiming them
+
+0:23:55.4 --> 0:24:01.3
+These were unsolicited air drops and that's some of the nuance that I think that the that the IRS is just missing
+
+0:24:01.3 --> 0:24:05.9
+Where they don't really understand the like the complexities of like okay guys know
+
+0:24:05.9 --> 0:24:11.6
+but this isn't like, um, shit coin company B sent out like a poll or like some sort of
+
+0:24:11.6 --> 0:24:13.4
+thing and said, would you like our airdrop?
+
+0:24:13.4 --> 0:24:15.3
+No, they just do this stuff, right?
+
+0:24:15.3 --> 0:24:18.8
+I mean, anyone who has an account on Binance knows this.
+
+0:24:18.8 --> 0:24:22.1
+Like I got airdropped 500 Tron back in the day.
+
+0:24:22.1 --> 0:24:23.1
+Like what?
+
+0:24:23.1 --> 0:24:24.1
+Like I didn't ask for Tron.
+
+0:24:24.1 --> 0:24:27.8
+Like this was back in 2017 and it just showed up in my Binance account.
+
+0:24:27.8 --> 0:24:31.0
+And I think that's another question that we have to ask ourselves too, right?
+
+0:24:31.0 --> 0:24:35.7
+If you have an account at Binance or Coinbase and they support a fork or an airdrop on
+
+0:24:35.7 --> 0:24:37.2
+on behalf of all their users.
+
+0:24:37.2 --> 0:24:41.0
+Am I liable for those assets because I'm not holding the keys, right?
+
+0:24:41.0 --> 0:24:46.0
+I would think that actually no Coinbase and Binance should be liable for those taxes
+
+0:24:46.0 --> 0:24:49.8
+because I never asked for that and they're doing it on behalf of their users.
+
+0:24:49.8 --> 0:24:54.4
+But whether or not I decide to trade or withdraw that asset is up to me.
+
+0:24:54.4 --> 0:24:59.8
+If I don't touch those coins, in my opinion, I'm not a lawyer and I'm not at the IRS
+
+0:24:59.8 --> 0:25:01.8
+making these laws or making these regulations.
+
+0:25:01.8 --> 0:25:05.0
+For me, I think that intent to capitalize on an air drop
+
+0:25:05.0 --> 0:25:07.2
+or fork should be dictated by whether or not
+
+0:25:07.2 --> 0:25:11.1
+you move that asset or try to trade it on the open market.
+
+0:25:11.1 --> 0:25:13.5
+Yeah, that seems like a bit of a no-brainer,
+
+0:25:13.5 --> 0:25:16.7
+also coming from someone who doesn't work at the IRS.
+
+0:25:16.7 --> 0:25:21.2
+But I think sentiment-wise, and the way we cover the news-wise,
+
+0:25:21.2 --> 0:25:24.6
+my feeling was people were really eager for more clarity
+
+0:25:24.6 --> 0:25:27.7
+from the IRS and in general in this space.
+
+0:25:27.7 --> 0:25:31.2
+We're not resistant for the most part to regulations,
+
+0:25:31.2 --> 0:25:35.9
+but when a regulation comes out that's a bit kind of missing the mark, unfair,
+
+0:25:36.3 --> 0:25:39.6
+kind of betrays some sort of lack of understanding of how air drops,
+
+0:25:39.6 --> 0:25:42.6
+for instance, like actually work, it's almost less helpful.
+
+0:25:42.6 --> 0:25:47.5
+It's almost like a step back or, but hopefully it will be the framework that gets
+
+0:25:47.5 --> 0:25:52.2
+built upon to give the industry a little bit more structure that that kind of needs.
+
+0:25:52.5 --> 0:25:52.8
+Yeah.
+
+0:25:52.8 --> 0:25:55.4
+I think that's really the thing there is it's like, you know,
+
+0:25:55.4 --> 0:25:58.0
+you're going to have some people who just think Bitcoin shouldn't be taxed at all.
+
+0:25:58.0 --> 0:25:59.5
+And like that's just not realistic.
+
+0:25:59.5 --> 0:26:00.6
+I hate to break it to you.
+
+0:26:00.6 --> 0:26:06.3
+Like sure, sure, you can buy it on a like a decentralized exchange or from a buddy and mix it and like hide it somewhere
+
+0:26:06.3 --> 0:26:09.9
+And like you probably would escape scrutiny at least right now
+
+0:26:09.9 --> 0:26:11.4
+Like you can still do that
+
+0:26:11.4 --> 0:26:17.2
+But like if you buy it over the market KYC or open market KYC spot market OTC whatever
+
+0:26:17.2 --> 0:26:19.0
+They're gonna want to get taxes
+
+0:26:19.0 --> 0:26:23.4
+And I think that the the thing that we're asking for like you pointed out is like a lot of us
+
+0:26:23.4 --> 0:26:24.8
+They're not even asking for no taxes
+
+0:26:24.8 --> 0:26:30.4
+We're just like work with us for something that makes sense any other thing that they came out with they clarified
+
+0:26:30.4 --> 0:26:36.4
+that every time. So if you move Bitcoin or cryptocurrency to another wallet in
+
+0:26:36.4 --> 0:26:40.8
+your control, that's not a taxable event. But one thing they did say if you pay for
+
+0:26:40.8 --> 0:26:45.6
+services in Bitcoin, then you got to report it. And it goes both ways. If you
+
+0:26:45.6 --> 0:26:49.4
+bought Bitcoin at 10k and you used it to buy something at 8k, then that's a
+
+0:26:49.4 --> 0:26:52.9
+capital loss, which actually kind of works in your benefit. But if you bought
+
+0:26:52.9 --> 0:26:55.7
+it at 10k and it goes up to 12k and then you spend it on something, that's a
+
+0:26:55.7 --> 0:27:00.2
+capital gains. So they were very clear on that, which is a blow to people like me
+
+0:27:00.2 --> 0:27:04.4
+who like to spend their Bitcoin because it just creates a huge tax headache.
+
+0:27:04.4 --> 0:27:10.8
+It's a headache for my two sets that at least follows kind of basic logic, those two.
+
+0:27:10.8 --> 0:27:14.8
+And I mean, it would have been absurd if you had to pay some sort of penalty
+
+0:27:14.8 --> 0:27:19.4
+when you're a Bitcoin or whatever never gets converted into US dollars,
+
+0:27:19.4 --> 0:27:25.0
+which is the only, you know, which is where the IRS should be focusing their tax implications.
+
+0:27:25.0 --> 0:27:28.0
+If you're just moving between walls, that seemed good.
+
+0:27:28.0 --> 0:27:34.0
+I guess always good to get that confirmation, but I wasn't surprised by that, right? That's like fairly common sense.
+
+0:27:34.0 --> 0:27:39.0
+No, I wasn't surprised by it either and you know, I do think that there is a logic to this, right?
+
+0:27:39.0 --> 0:27:41.5
+It's like we've never like people don't pay for things in gold
+
+0:27:41.5 --> 0:27:45.6
+But like if you could pay for things in other commodities like if that commodity increases in value
+
+0:27:45.9 --> 0:27:47.5
+Theoretically your wealth grew there
+
+0:27:47.5 --> 0:27:52.7
+So yeah, like the IRS is gonna still want to tax those events when you spend it because like what was worth two dollars one
+
+0:27:52.7 --> 0:27:56.4
+Day is now worth four dollars and you can spend those four dollars where that used to be too, you know
+
+0:27:56.4 --> 0:28:01.8
+So you just had a you know a 100% increase in your wealth for that transaction
+
+0:28:01.8 --> 0:28:04.8
+I don't like it, but like like you said it makes sense
+
+0:28:04.8 --> 0:28:11.8
+But you know what net net if that means like bitcoins gaining value your crypto currencies gaining value and a little bit
+
+0:28:11.8 --> 0:28:17.5
+That's skimmed off the top you keep getting rich faster, but not too bad of a problem to have I guess
+
+0:28:19.4 --> 0:28:25.0
+So that should do it for the first episode of the weekly bits podcast thanks for joining us
+
+0:28:25.0 --> 0:28:29.2
+You can find me on Twitter at As I Lay Hodling.
+
+0:28:29.2 --> 0:28:35.1
+Be sure to subscribe to the Less Talk Bitcoin network and all of Bitcoin Magazine's podcasts.
+
+0:28:35.1 --> 0:28:39.6
+We've got some fun new ones like this coming out and also Bitcoin Magazine Happy Hour,
+
+0:28:40.3 --> 0:28:42.7
+which we're trying to release every Friday.
+
+0:28:42.7 --> 0:28:47.2
+So be sure to stay tuned for those new podcasts and give us a listen,
+
+0:28:47.2 --> 0:28:54.8
+subscribe and tell your friends.
